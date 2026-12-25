@@ -1,0 +1,1909 @@
+{
+  "schemaVersion": 1,
+  "lane": "oss-b",
+  "agentIds": [
+    "nod",
+    "khoj",
+    "open-interpreter",
+    "nanoclaw"
+  ],
+  "sources": [
+    {
+      "agentId": "nod",
+      "source": {
+        "id": "nod-github",
+        "label": "Nod GitHub releases",
+        "url": "https://github.com/n8n-io/nod/releases",
+        "method": "github",
+        "repository": "n8n-io/nod"
+      }
+    },
+    {
+      "agentId": "nanoclaw",
+      "source": {
+        "id": "nanoclaw-github",
+        "label": "NanoClaw GitHub releases",
+        "url": "https://github.com/nanocoai/nanoclaw/releases",
+        "method": "github",
+        "repository": "nanocoai/nanoclaw"
+      }
+    },
+    {
+      "agentId": "open-interpreter",
+      "source": {
+        "id": "open-interpreter-repo",
+        "label": "Open Interpreter official repository",
+        "url": "https://github.com/openinterpreter/openinterpreter",
+        "method": "research"
+      }
+    }
+  ],
+  "coverage": {
+    "nod-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Launch publication read and analyzed; preview."
+    },
+    "nod-docs": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Read overview; linked pages not exhaustively reviewed."
+    },
+    "nod-github": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Selected three published release pages checked; feed not exhaustively enumerated."
+    },
+    "khoj-github": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Ten exact historical release pages reviewed; previous complete feed check retained.",
+      "lastSuccessAt": "2026-12-25"
+    },
+    "khoj-dev": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Verified development status and maintenance mode."
+    },
+    "open-interpreter-github": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Eight selected release pages analyzed; four earlier pages examined had minimal or no descriptive release notes, previous feed check retained.",
+      "lastSuccessAt": "2026-12-25"
+    },
+    "open-interpreter-repo": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Read official repository README."
+    },
+    "nanoclaw-notes": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Changelog read; unreleased section not treated as shipped."
+    },
+    "nanoclaw-repo": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official README inspected."
+    },
+    "nanoclaw-github": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Three stable milestones and one separately labeled beta reviewed; feed not exhaustive."
+    }
+  },
+  "entries": [
+    {
+      "id": "nod:research-preview",
+      "agentId": "nod",
+      "sourceId": "nod-announce",
+      "date": "2026-11-10",
+      "version": null,
+      "title": "Nod research preview",
+      "summary": "n8n Labs released an early open-source personal assistant preview as a separate desktop app.",
+      "status": "beta",
+      "url": "https://blog.n8n.io/meet-nod/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "nod:nod-v0.10.17",
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "date": "2026-12-15",
+      "version": "nod-v0.10.17",
+      "title": "Nod nod-v0.10.17",
+      "summary": "Desktop release improves visibility of open tasks and follow-up scheduling.",
+      "status": "released",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.17",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "nod:nod-v0.11.0",
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "date": "2026-12-16",
+      "version": "nod-v0.11.0",
+      "title": "Nod nod-v0.11.0",
+      "summary": "Desktop release introduces multiple personal Nods with separate work and shared memory.",
+      "status": "released",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.0",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "nod:nod-v0.11.4",
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "date": "2026-12-24",
+      "version": "nod-v0.11.4",
+      "title": "Nod nod-v0.11.4",
+      "summary": "New model discovery, optional desktop Chrome connection, and task failure reporting.",
+      "status": "released",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "nanoclaw:v2.4.0",
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "date": "2026-09-23",
+      "version": "v2.4.0",
+      "title": "NanoClaw v2.4.0",
+      "summary": "Credential gateways, model settings, managed setup and safer updates.",
+      "status": "released",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2.4.0",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "nanoclaw:v2026.10.0",
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "date": "2026-10-09",
+      "version": "v2026.10.0",
+      "title": "NanoClaw v2026.10.0",
+      "summary": "Calendar release scheme, release-channel update control, model gateway and error visibility.",
+      "status": "released",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "nanoclaw:v2026.11.0",
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "date": "2026-11-20",
+      "version": "v2026.11.0",
+      "title": "NanoClaw v2026.11.0",
+      "summary": "Stable release improves credential scoping, agent creation, Cursor support and chat cards.",
+      "status": "released",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "nanoclaw:v2026.12.0-beta.1",
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "date": "2026-12-23",
+      "version": "v2026.12.0-beta.1",
+      "title": "NanoClaw v2026.12.0-beta.1",
+      "summary": "Beta test build, stable remains 2026.11.0; scheduled thread reply and idle agent fixes.",
+      "status": "prerelease",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.12.0-beta.1",
+      "checkedAt": "2026-12-25"
+    }
+  ],
+  "releaseAnalyses": [
+    {
+      "releaseId": "nod:research-preview",
+      "status": "partial",
+      "summary": "n8n Labs released an early open-source personal assistant preview as a separate desktop app.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://blog.n8n.io/meet-nod/"
+    },
+    {
+      "releaseId": "nod:nod-v0.10.17",
+      "status": "partial",
+      "summary": "Desktop release improves visibility of open tasks and follow-up scheduling.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.17"
+    },
+    {
+      "releaseId": "nod:nod-v0.11.0",
+      "status": "partial",
+      "summary": "Desktop release introduces multiple personal Nods with separate work and shared memory.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.0"
+    },
+    {
+      "releaseId": "nod:nod-v0.11.4",
+      "status": "partial",
+      "summary": "New model discovery, optional desktop Chrome connection, and task failure reporting.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4"
+    },
+    {
+      "releaseId": "khoj:github-97081761",
+      "status": "partial",
+      "summary": "Khoj Chat leaves beta with document references and more client access.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/0.5.0"
+    },
+    {
+      "releaseId": "khoj:github-114072727",
+      "status": "partial",
+      "summary": "Offline model choice added with editor configuration.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/0.10.0"
+    },
+    {
+      "releaseId": "khoj:github-130225903",
+      "status": "partial",
+      "summary": "Major release enables multi-user deployment and simplifies client setup.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.0.0"
+    },
+    {
+      "releaseId": "khoj:github-152790238",
+      "status": "partial",
+      "summary": "Search configuration and model choices expand.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.11.0"
+    },
+    {
+      "releaseId": "khoj:github-168690276",
+      "status": "partial",
+      "summary": "Web client redesign adds guided navigation and mobile-friendly pages.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.20.0"
+    },
+    {
+      "releaseId": "khoj:github-177467691",
+      "status": "partial",
+      "summary": "Web chat improves navigation and conversation controls.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.24.0"
+    },
+    {
+      "releaseId": "khoj:github-185868726",
+      "status": "partial",
+      "summary": "Tool and output mode selection is improved.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.30.0"
+    },
+    {
+      "releaseId": "khoj:github-207093687",
+      "status": "partial",
+      "summary": "Code sandbox support, extended thinking and chat export.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.37.0"
+    },
+    {
+      "releaseId": "khoj:github-222323669",
+      "status": "partial",
+      "summary": "Editor interaction and steerable research expand; computer operation remains experimental.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.42.0"
+    },
+    {
+      "releaseId": "khoj:github-489779230",
+      "status": "partial",
+      "summary": "Major release adds persistent memory, parallel steerable research, MCP tools and sign-in; several older local features removed. Project in maintenance mode.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0"
+    },
+    {
+      "releaseId": "open-interpreter:github-392279186",
+      "status": "partial",
+      "summary": "Model picker adds DeepSeek choices.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.45"
+    },
+    {
+      "releaseId": "open-interpreter:github-405347506",
+      "status": "partial",
+      "summary": "Model catalog expands and eligible idle threads can resume shell values under policy.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.56"
+    },
+    {
+      "releaseId": "open-interpreter:github-430539611",
+      "status": "partial",
+      "summary": "Release validates Codex compatibility and maintains feedback delivery.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.58"
+    },
+    {
+      "releaseId": "open-interpreter:github-438704065",
+      "status": "partial",
+      "summary": "App server introduces durable managed Goal creation.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.60"
+    },
+    {
+      "releaseId": "open-interpreter:github-459439008",
+      "status": "partial",
+      "summary": "Code-mode cell yielding can be bounded.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64"
+    },
+    {
+      "releaseId": "open-interpreter:github-461382947",
+      "status": "partial",
+      "summary": "Provider catalog and Goal updates improve alongside caller policy attestation.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65"
+    },
+    {
+      "releaseId": "open-interpreter:github-468551452",
+      "status": "partial",
+      "summary": "Runtime recovery preserves claimed admission after response loss.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70"
+    },
+    {
+      "releaseId": "open-interpreter:github-472108372",
+      "status": "partial",
+      "summary": "Codex profile updates and local model engine packaging changes.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71"
+    },
+    {
+      "releaseId": "nanoclaw:v2.4.0",
+      "status": "partial",
+      "summary": "Credential gateways, model settings, managed setup and safer updates.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2.4.0"
+    },
+    {
+      "releaseId": "nanoclaw:v2026.10.0",
+      "status": "partial",
+      "summary": "Calendar release scheme, release-channel update control, model gateway and error visibility.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0"
+    },
+    {
+      "releaseId": "nanoclaw:v2026.11.0",
+      "status": "partial",
+      "summary": "Stable release improves credential scoping, agent creation, Cursor support and chat cards.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0"
+    },
+    {
+      "releaseId": "nanoclaw:v2026.12.0-beta.1",
+      "status": "partial",
+      "summary": "Beta test build, stable remains 2026.11.0; scheduled thread reply and idle agent fixes.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.12.0-beta.1"
+    }
+  ],
+  "changes": [
+    {
+      "id": "nod:research-preview:workspace",
+      "releaseId": "nod:research-preview",
+      "title": "Local browser and workspace",
+      "summary": "Preview can work on connected websites within a local isolated computing environment.",
+      "kind": "added",
+      "sourceUrl": "https://blog.n8n.io/meet-nod/",
+      "evidenceNote": "Nov 10 introduction, What Nod does"
+    },
+    {
+      "id": "nod:research-preview:apps",
+      "releaseId": "nod:research-preview",
+      "title": "Connected account actions",
+      "summary": "Preview uses connected services such as email, calendars and chat applications.",
+      "kind": "added",
+      "sourceUrl": "https://blog.n8n.io/meet-nod/",
+      "evidenceNote": "Nov 10 introduction, What Nod does"
+    },
+    {
+      "id": "nod:research-preview:provider",
+      "releaseId": "nod:research-preview",
+      "title": "Provider choice",
+      "summary": "Preview permits the user's selected AI provider; Mac and Windows downloads were offered.",
+      "kind": "added",
+      "sourceUrl": "https://blog.n8n.io/meet-nod/",
+      "evidenceNote": "Nov 10 introduction, opening paragraphs"
+    },
+    {
+      "id": "nod:nod-v0.10.17:activity",
+      "releaseId": "nod:nod-v0.10.17",
+      "title": "Open task indicator",
+      "summary": "Chat shows an active task's current step and prioritizes tasks awaiting an answer.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.17",
+      "evidenceNote": "See what Nod is working on"
+    },
+    {
+      "id": "nod:nod-v0.10.17:followup",
+      "releaseId": "nod:nod-v0.10.17",
+      "title": "Follow-up without hard deadline",
+      "summary": "A delegated follow-up can schedule a check even if the user gives no exact date.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.17",
+      "evidenceNote": "Also in this release; #2267"
+    },
+    {
+      "id": "nod:nod-v0.10.17:choice",
+      "releaseId": "nod:nod-v0.10.17",
+      "title": "One-click replies",
+      "summary": "Single-choice task questions send the selected response immediately.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.17",
+      "evidenceNote": "Answer in one click"
+    },
+    {
+      "id": "nod:nod-v0.11.0:crew",
+      "releaseId": "nod:nod-v0.11.0",
+      "title": "Specialized Nods",
+      "summary": "Users can configure separate assistants with their own instructions, model, tasks and schedules, and manually pass output between them.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.0",
+      "evidenceNote": "Build your team of Nods; Send to is a manual handoff"
+    },
+    {
+      "id": "nod:nod-v0.11.0:shared-memory",
+      "releaseId": "nod:nod-v0.11.0",
+      "title": "Shared memory",
+      "summary": "The product describes common memory between Nods, separate notes and files.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.0",
+      "evidenceNote": "Tell one, they all know"
+    },
+    {
+      "id": "nod:nod-v0.11.0:approval",
+      "releaseId": "nod:nod-v0.11.0",
+      "title": "Approval per chat",
+      "summary": "Apps and vault are connected once, but approvals are tied to separate conversations.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.0",
+      "evidenceNote": "Each one still asks first"
+    },
+    {
+      "id": "nod:nod-v0.11.4:models",
+      "releaseId": "nod:nod-v0.11.4",
+      "title": "Daily model discovery",
+      "summary": "Connected providers refresh available models at startup and daily; custom address endpoints still require manual reload.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4",
+      "evidenceNote": "New AI models without waiting for an update"
+    },
+    {
+      "id": "nod:nod-v0.11.4:chrome",
+      "releaseId": "nod:nod-v0.11.4",
+      "title": "Chrome connection",
+      "summary": "Desktop distribution adds optional Chrome extension connection; Chrome developer mode is required.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4",
+      "evidenceNote": "Connect Nod to your own Chrome"
+    },
+    {
+      "id": "nod:nod-v0.11.4:stopped",
+      "releaseId": "nod:nod-v0.11.4",
+      "title": "Stopped task explanations",
+      "summary": "Stopped tasks expose the reason on the card and activity.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4",
+      "evidenceNote": "Also in this release"
+    },
+    {
+      "id": "nod:nod-v0.11.4:schedule",
+      "releaseId": "nod:nod-v0.11.4",
+      "title": "Skip disconnected schedule",
+      "summary": "Recurring schedules pause attempts until an invalid provider connection is restored.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4",
+      "evidenceNote": "Fixed in this release"
+    },
+    {
+      "id": "khoj:github-97081761:chat",
+      "releaseId": "khoj:github-97081761",
+      "title": "Chat client launch",
+      "summary": "Khoj Chat becomes non-beta and available through Emacs and a progressive web client.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/0.5.0",
+      "evidenceNote": "New and Improve sections"
+    },
+    {
+      "id": "khoj:github-97081761:refs",
+      "releaseId": "khoj:github-97081761",
+      "title": "Reference notes",
+      "summary": "The web and Emacs clients expose the notes used for a response.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/0.5.0",
+      "evidenceNote": "Improve: references shown in chat"
+    },
+    {
+      "id": "khoj:github-97081761:rubric",
+      "releaseId": "khoj:github-97081761",
+      "title": "Chat-quality rubric",
+      "summary": "Project adds a rubric for evaluating chat quality and capabilities.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/0.5.0",
+      "evidenceNote": "Improve: #186"
+    },
+    {
+      "id": "khoj:github-114072727:llama",
+      "releaseId": "khoj:github-114072727",
+      "title": "Offline Llama 2",
+      "summary": "Offline chat gains Llama 2 and setup in Emacs and Obsidian.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/0.10.0",
+      "evidenceNote": "New: offline chat; #330 #352 #361 #359"
+    },
+    {
+      "id": "khoj:github-130225903:multiuser",
+      "releaseId": "khoj:github-130225903",
+      "title": "Multi-user hosting",
+      "summary": "Postgres-backed shared hosting supports multiple users.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.0.0",
+      "evidenceNote": "New: #549; no role granularity claim"
+    },
+    {
+      "id": "khoj:github-130225903:references",
+      "releaseId": "khoj:github-130225903",
+      "title": "Richer references",
+      "summary": "Chat interface improves display of supporting references.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.0.0",
+      "evidenceNote": "Improve: #536"
+    },
+    {
+      "id": "khoj:github-152790238:search",
+      "releaseId": "khoj:github-152790238",
+      "title": "Configurable search models",
+      "summary": "Search model configuration becomes more flexible alongside a default cross-encoder upgrade.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.11.0",
+      "evidenceNote": "New: #722"
+    },
+    {
+      "id": "khoj:github-152790238:llama3",
+      "releaseId": "khoj:github-152790238",
+      "title": "Llama 3 support",
+      "summary": "Offline chat gains Llama 3 support and actor improvements.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.11.0",
+      "evidenceNote": "Improve: #724"
+    },
+    {
+      "id": "khoj:github-152790238:connectivity",
+      "releaseId": "khoj:github-152790238",
+      "title": "Desktop connection state",
+      "summary": "Desktop interface now indicates backend connectivity.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.11.0",
+      "evidenceNote": "New: #711"
+    },
+    {
+      "id": "khoj:github-168690276:webui",
+      "releaseId": "khoj:github-168690276",
+      "title": "Modernized web client",
+      "summary": "Home, chat, settings, search, automations and agent pages receive new layouts with mobile and dark-mode support.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.20.0",
+      "evidenceNote": "New: #878"
+    },
+    {
+      "id": "khoj:github-177467691:titles",
+      "releaseId": "khoj:github-177467691",
+      "title": "Conversation controls",
+      "summary": "Title menu permits editing, sharing and deleting a conversation.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.24.0",
+      "evidenceNote": "Improve: #918 and 676ff5f"
+    },
+    {
+      "id": "khoj:github-185868726:tools",
+      "releaseId": "khoj:github-185868726",
+      "title": "Tool selection process",
+      "summary": "Release improves the process for choosing tools and output modes.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.30.0",
+      "evidenceNote": "Improve: #977"
+    },
+    {
+      "id": "khoj:github-207093687:e2b",
+      "releaseId": "khoj:github-207093687",
+      "title": "E2B sandbox integration",
+      "summary": "E2B becomes supported as a code sandbox provider.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.37.0",
+      "evidenceNote": "New: #1120"
+    },
+    {
+      "id": "khoj:github-207093687:export",
+      "releaseId": "khoj:github-207093687",
+      "title": "Conversation export",
+      "summary": "Web app adds conversation export and account deletion.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.37.0",
+      "evidenceNote": "Improve: a3c4347"
+    },
+    {
+      "id": "khoj:github-207093687:thinking",
+      "releaseId": "khoj:github-207093687",
+      "title": "Extended thinking",
+      "summary": "Research mode supports Claude 3.7 extended-thinking mode.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.37.0",
+      "evidenceNote": "Improve: 50f71be"
+    },
+    {
+      "id": "khoj:github-207093687:sync",
+      "releaseId": "khoj:github-207093687",
+      "title": "Large vault sync",
+      "summary": "Obsidian synchronization improves for larger vaults.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.37.0",
+      "evidenceNote": "Improve: #1078"
+    },
+    {
+      "id": "khoj:github-222323669:edit",
+      "releaseId": "khoj:github-222323669",
+      "title": "Obsidian note editing",
+      "summary": "Obsidian client supports discussion and editing of notes.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.42.0",
+      "evidenceNote": "New: #1109"
+    },
+    {
+      "id": "khoj:github-222323669:operate",
+      "releaseId": "khoj:github-222323669",
+      "title": "Experimental computer operation",
+      "summary": "Self-hosted operator can browse visually, edit files and use a terminal; experimental and requires setup.",
+      "kind": "other",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.42.0",
+      "evidenceNote": "New: experimental operator, #1174 #1190"
+    },
+    {
+      "id": "khoj:github-222323669:steer",
+      "releaseId": "khoj:github-222323669",
+      "title": "Steer ongoing research",
+      "summary": "Follow-up suggestions can influence an ongoing research session.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/1.42.0",
+      "evidenceNote": "Improve: guide ongoing research"
+    },
+    {
+      "id": "khoj:github-489779230:memory",
+      "releaseId": "khoj:github-489779230",
+      "title": "Long-term memory",
+      "summary": "Remembers useful context between conversations with settings to review or disable it.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "evidenceNote": "New: Long-Term Memory"
+    },
+    {
+      "id": "khoj:github-489779230:research",
+      "releaseId": "khoj:github-489779230",
+      "title": "Parallel research",
+      "summary": "Research uses parallel notes, web and code tools; follow-ups can redirect the live run.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "evidenceNote": "New: Faster Research"
+    },
+    {
+      "id": "khoj:github-489779230:mcp",
+      "releaseId": "khoj:github-489779230",
+      "title": "MCP tools",
+      "summary": "Administrator can configure MCP servers for use during research.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "evidenceNote": "New: Connect External Tools"
+    },
+    {
+      "id": "khoj:github-489779230:auth",
+      "releaseId": "khoj:github-489779230",
+      "title": "Self-hosted sign-in",
+      "summary": "Self-hosted teams can configure SMTP magic links and OIDC login or Google sign-in.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "evidenceNote": "New: Self-Hosted Multi-User Sign-In"
+    },
+    {
+      "id": "khoj:github-489779230:fallback",
+      "releaseId": "khoj:github-489779230",
+      "title": "Model fallback",
+      "summary": "Separate fast and deep models, configurable reasoning and admin fallback choices.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "evidenceNote": "New: Reasoning Models & Automatic Fallbacks"
+    },
+    {
+      "id": "khoj:github-489779230:search",
+      "releaseId": "khoj:github-489779230",
+      "title": "Web retrieval",
+      "summary": "Exa search and page reading added; web search and code execution require configuration.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "evidenceNote": "New: Richer Search; Before You Upgrade"
+    },
+    {
+      "id": "khoj:github-489779230:offline-remove",
+      "releaseId": "khoj:github-489779230",
+      "title": "Built-in offline chat removed",
+      "summary": "Built-in offline chat and local Whisper were removed; external local model servers remain an alternative.",
+      "kind": "removed",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "evidenceNote": "Before You Upgrade"
+    },
+    {
+      "id": "khoj:github-489779230:local-index-remove",
+      "releaseId": "khoj:github-489779230",
+      "title": "Local server folder index removed",
+      "summary": "Server-side local folder indexing removed; web and editor clients are the replacement synchronization paths.",
+      "kind": "removed",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "evidenceNote": "Before You Upgrade"
+    },
+    {
+      "id": "khoj:github-489779230:desktop-remove",
+      "releaseId": "khoj:github-489779230",
+      "title": "Desktop application absent",
+      "summary": "The 2.0 release has no desktop application; use browser or supported editors.",
+      "kind": "removed",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "evidenceNote": "Before You Upgrade"
+    },
+    {
+      "id": "open-interpreter:github-392279186:deepseek",
+      "releaseId": "open-interpreter:github-392279186",
+      "title": "DeepSeek choices",
+      "summary": "Provider picker includes DeepSeek Flash and V4 Pro.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.45",
+      "evidenceNote": "Models section"
+    },
+    {
+      "id": "open-interpreter:github-405347506:catalog",
+      "releaseId": "open-interpreter:github-405347506",
+      "title": "Provider catalog refresh",
+      "summary": "Adds newer GPT and Claude entries with provider availability restrictions.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.56",
+      "evidenceNote": "Models section"
+    },
+    {
+      "id": "open-interpreter:github-405347506:shell",
+      "releaseId": "open-interpreter:github-405347506",
+      "title": "Resume shell environment",
+      "summary": "Eligible idle thread resumes existing shell state while validating policy and protecting environment values.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.56",
+      "evidenceNote": "Fixes section"
+    },
+    {
+      "id": "open-interpreter:github-430539611:profile",
+      "releaseId": "open-interpreter:github-430539611",
+      "title": "Codex compatibility validation",
+      "summary": "Maintained Codex profile is checked for model discovery and admission.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.58",
+      "evidenceNote": "Models section"
+    },
+    {
+      "id": "open-interpreter:github-430539611:feedback",
+      "releaseId": "open-interpreter:github-430539611",
+      "title": "Feedback attachments",
+      "summary": "Existing feedback delivery retained with optional signed attachment uploads.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.58",
+      "evidenceNote": "Feedback section"
+    },
+    {
+      "id": "open-interpreter:github-438704065:goal",
+      "releaseId": "open-interpreter:github-438704065",
+      "title": "Durable Goal creation records",
+      "summary": "Goal creation IDs remain durable after lost responses or restart, with conflict handling.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.60",
+      "evidenceNote": "App server section"
+    },
+    {
+      "id": "open-interpreter:github-459439008:yield",
+      "releaseId": "open-interpreter:github-459439008",
+      "title": "Maximum yield setting",
+      "summary": "Code-mode cells receive a maximum yield-time configuration.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64",
+      "evidenceNote": "Release section"
+    },
+    {
+      "id": "open-interpreter:github-461382947:minimax",
+      "releaseId": "open-interpreter:github-461382947",
+      "title": "MiniMax model",
+      "summary": "Provider catalogs add MiniMax M3.1 Flash.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65",
+      "evidenceNote": "Models section"
+    },
+    {
+      "id": "open-interpreter:github-461382947:goalid",
+      "releaseId": "open-interpreter:github-461382947",
+      "title": "Goal update identifiers",
+      "summary": "Notifications include immutable Goal identifiers to distinguish replaced goals.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65",
+      "evidenceNote": "Goal notifications section"
+    },
+    {
+      "id": "open-interpreter:github-461382947:attestation",
+      "releaseId": "open-interpreter:github-461382947",
+      "title": "Caller policy attestation",
+      "summary": "Execution propagates caller policy and returns its attestation.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65",
+      "evidenceNote": "Agent policy section"
+    },
+    {
+      "id": "open-interpreter:github-468551452:admission",
+      "releaseId": "open-interpreter:github-468551452",
+      "title": "Admission recovery",
+      "summary": "Native client receipt reconciles an already claimed action without repeating the effect; claim persists across runtime restart.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70",
+      "evidenceNote": "Reliability section"
+    },
+    {
+      "id": "open-interpreter:github-472108372:newmodels",
+      "releaseId": "open-interpreter:github-472108372",
+      "title": "Model eligibility expansion",
+      "summary": "Codex compatibility profile enables newer model choices for eligible accounts.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71",
+      "evidenceNote": "Models section"
+    },
+    {
+      "id": "open-interpreter:github-472108372:localengine",
+      "releaseId": "open-interpreter:github-472108372",
+      "title": "Local engine not bundled",
+      "summary": "Standard archives omit local engine and GGUF models; compatible user-supplied server required.",
+      "kind": "removed",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71",
+      "evidenceNote": "Models section"
+    },
+    {
+      "id": "nanoclaw:v2.4.0:gateway",
+      "releaseId": "nanoclaw:v2.4.0",
+      "title": "Credential gateway skills",
+      "summary": "Optional Iron Proxy and default OneCLI install through gateway skills with a common approval contract.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2.4.0",
+      "evidenceNote": "Before you update; New"
+    },
+    {
+      "id": "nanoclaw:v2.4.0:models",
+      "releaseId": "nanoclaw:v2.4.0",
+      "title": "Model settings",
+      "summary": "Install-level default model and serving speed plus per-group overrides support runtime customization.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2.4.0",
+      "evidenceNote": "New: Two install-wide model knobs"
+    },
+    {
+      "id": "nanoclaw:v2.4.0:teams",
+      "releaseId": "nanoclaw:v2.4.0",
+      "title": "Channel integration",
+      "summary": "Adds Mattermost channel and manages Slack through the optional community portal.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2.4.0",
+      "evidenceNote": "Opening release summary; New"
+    },
+    {
+      "id": "nanoclaw:v2.4.0:restart",
+      "releaseId": "nanoclaw:v2.4.0",
+      "title": "Update cutover",
+      "summary": "Update controller stops agent containers before cutover to prevent idle agents blocking updates.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2.4.0",
+      "evidenceNote": "Before you update"
+    },
+    {
+      "id": "nanoclaw:v2026.10.0:channels",
+      "releaseId": "nanoclaw:v2026.10.0",
+      "title": "Release channel selection",
+      "summary": "Default tracks stable published versions, with beta and edge options per install.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0",
+      "evidenceNote": "New: Updates follow release channels"
+    },
+    {
+      "id": "nanoclaw:v2026.10.0:local",
+      "releaseId": "nanoclaw:v2026.10.0",
+      "title": "Local models through Iron",
+      "summary": "Iron Proxy supports a keyless local model endpoint with bounded endpoint access.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0",
+      "evidenceNote": "New: keyless model"
+    },
+    {
+      "id": "nanoclaw:v2026.10.0:failure",
+      "releaseId": "nanoclaw:v2026.10.0",
+      "title": "Run failure explanation",
+      "summary": "Known Claude failures display a cause and identify who can resolve it.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0",
+      "evidenceNote": "New: A failed Claude run tells you why"
+    },
+    {
+      "id": "nanoclaw:v2026.10.0:rollback",
+      "releaseId": "nanoclaw:v2026.10.0",
+      "title": "Safer rollback",
+      "summary": "Failed update recovery preserves prior data and improves restoration transaction.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0",
+      "evidenceNote": "Fixes: updater"
+    },
+    {
+      "id": "nanoclaw:v2026.11.0:keys",
+      "releaseId": "nanoclaw:v2026.11.0",
+      "title": "Per-agent grants",
+      "summary": "OneCLI 1.45 limits new groups to their model key and permits explicit grants for other credentials; upgrade steps required.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+      "evidenceNote": "Opening summary; Before you update"
+    },
+    {
+      "id": "nanoclaw:v2026.11.0:templates",
+      "releaseId": "nanoclaw:v2026.11.0",
+      "title": "Agent creation from templates",
+      "summary": "A user can ask an agent in chat to create another agent using templates.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+      "evidenceNote": "Opening summary: #4112"
+    },
+    {
+      "id": "nanoclaw:v2026.11.0:cursor",
+      "releaseId": "nanoclaw:v2026.11.0",
+      "title": "Cursor provider",
+      "summary": "The optional Cursor provider uses its Agent SDK.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+      "evidenceNote": "Opening summary: #4107"
+    },
+    {
+      "id": "nanoclaw:v2026.11.0:cards",
+      "releaseId": "nanoclaw:v2026.11.0",
+      "title": "Structured Slack cards",
+      "summary": "Agent cards can represent KPI fields, tables and charts in Slack.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+      "evidenceNote": "Opening summary: #4292"
+    },
+    {
+      "id": "nanoclaw:v2026.12.0-beta.1:reply",
+      "releaseId": "nanoclaw:v2026.12.0-beta.1",
+      "title": "Scheduled reply routing",
+      "summary": "Beta routes scheduled task replies to the originating thread.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.12.0-beta.1",
+      "evidenceNote": "Release opening summary; beta only"
+    },
+    {
+      "id": "nanoclaw:v2026.12.0-beta.1:idle",
+      "releaseId": "nanoclaw:v2026.12.0-beta.1",
+      "title": "Idle-agent response recovery",
+      "summary": "Beta restores response on a message after roughly 30 minutes of idle time.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.12.0-beta.1",
+      "evidenceNote": "Release opening summary; beta only"
+    }
+  ],
+  "mappings": [
+    {
+      "changeId": "nod:research-preview:workspace",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Preview can work on connected websites within a local isolated computing environment."
+    },
+    {
+      "changeId": "nod:research-preview:workspace",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Preview can work on connected websites within a local isolated computing environment."
+    },
+    {
+      "changeId": "nod:research-preview:apps",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Preview uses connected services such as email, calendars and chat applications."
+    },
+    {
+      "changeId": "nod:research-preview:provider",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Preview permits the user's selected AI provider; Mac and Windows downloads were offered."
+    },
+    {
+      "changeId": "nod:research-preview:provider",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Preview permits the user's selected AI provider; Mac and Windows downloads were offered."
+    },
+    {
+      "changeId": "nod:nod-v0.10.17:activity",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Chat shows an active task's current step and prioritizes tasks awaiting an answer."
+    },
+    {
+      "changeId": "nod:nod-v0.10.17:followup",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "A delegated follow-up can schedule a check even if the user gives no exact date."
+    },
+    {
+      "changeId": "nod:nod-v0.10.17:choice",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Single-choice task questions send the selected response immediately."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:crew",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Users can configure separate assistants with their own instructions, model, tasks and schedules, and manually pass output between them."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:crew",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "Users can configure separate assistants with their own instructions, model, tasks and schedules, and manually pass output between them."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:shared-memory",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "The product describes common memory between Nods, separate notes and files."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:shared-memory",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "The product describes common memory between Nods, separate notes and files."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Apps and vault are connected once, but approvals are tied to separate conversations."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:approval",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Apps and vault are connected once, but approvals are tied to separate conversations."
+    },
+    {
+      "changeId": "nod:nod-v0.11.4:models",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Connected providers refresh available models at startup and daily; custom address endpoints still require manual reload."
+    },
+    {
+      "changeId": "nod:nod-v0.11.4:chrome",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Desktop distribution adds optional Chrome extension connection; Chrome developer mode is required."
+    },
+    {
+      "changeId": "nod:nod-v0.11.4:stopped",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Stopped tasks expose the reason on the card and activity."
+    },
+    {
+      "changeId": "nod:nod-v0.11.4:schedule",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "Recurring schedules pause attempts until an invalid provider connection is restored."
+    },
+    {
+      "changeId": "khoj:github-97081761:chat",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Khoj Chat becomes non-beta and available through Emacs and a progressive web client."
+    },
+    {
+      "changeId": "khoj:github-97081761:refs",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "The web and Emacs clients expose the notes used for a response."
+    },
+    {
+      "changeId": "khoj:github-97081761:rubric",
+      "capabilityId": "evaluation-review",
+      "relevance": "direct",
+      "rationale": "Project adds a rubric for evaluating chat quality and capabilities."
+    },
+    {
+      "changeId": "khoj:github-114072727:llama",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Offline chat gains Llama 2 and setup in Emacs and Obsidian."
+    },
+    {
+      "changeId": "khoj:github-114072727:llama",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Offline chat gains Llama 2 and setup in Emacs and Obsidian."
+    },
+    {
+      "changeId": "khoj:github-130225903:multiuser",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Postgres-backed shared hosting supports multiple users."
+    },
+    {
+      "changeId": "khoj:github-130225903:references",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Chat interface improves display of supporting references."
+    },
+    {
+      "changeId": "khoj:github-152790238:search",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Search model configuration becomes more flexible alongside a default cross-encoder upgrade."
+    },
+    {
+      "changeId": "khoj:github-152790238:llama3",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Offline chat gains Llama 3 support and actor improvements."
+    },
+    {
+      "changeId": "khoj:github-152790238:connectivity",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Desktop interface now indicates backend connectivity."
+    },
+    {
+      "changeId": "khoj:github-168690276:webui",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Home, chat, settings, search, automations and agent pages receive new layouts with mobile and dark-mode support."
+    },
+    {
+      "changeId": "khoj:github-177467691:titles",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Title menu permits editing, sharing and deleting a conversation."
+    },
+    {
+      "changeId": "khoj:github-177467691:titles",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Title menu permits editing, sharing and deleting a conversation."
+    },
+    {
+      "changeId": "khoj:github-185868726:tools",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Release improves the process for choosing tools and output modes."
+    },
+    {
+      "changeId": "khoj:github-207093687:e2b",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "E2B becomes supported as a code sandbox provider."
+    },
+    {
+      "changeId": "khoj:github-207093687:e2b",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "E2B becomes supported as a code sandbox provider."
+    },
+    {
+      "changeId": "khoj:github-207093687:export",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Web app adds conversation export and account deletion."
+    },
+    {
+      "changeId": "khoj:github-207093687:thinking",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Research mode supports Claude 3.7 extended-thinking mode."
+    },
+    {
+      "changeId": "khoj:github-207093687:sync",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Obsidian synchronization improves for larger vaults."
+    },
+    {
+      "changeId": "khoj:github-222323669:edit",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Obsidian client supports discussion and editing of notes."
+    },
+    {
+      "changeId": "khoj:github-222323669:operate",
+      "capabilityId": "tool-execution",
+      "relevance": "inferred",
+      "rationale": "Self-hosted operator can browse visually, edit files and use a terminal; experimental and requires setup."
+    },
+    {
+      "changeId": "khoj:github-222323669:steer",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Follow-up suggestions can influence an ongoing research session."
+    },
+    {
+      "changeId": "khoj:github-489779230:memory",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "Remembers useful context between conversations with settings to review or disable it."
+    },
+    {
+      "changeId": "khoj:github-489779230:research",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Research uses parallel notes, web and code tools; follow-ups can redirect the live run."
+    },
+    {
+      "changeId": "khoj:github-489779230:research",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Research uses parallel notes, web and code tools; follow-ups can redirect the live run."
+    },
+    {
+      "changeId": "khoj:github-489779230:mcp",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Administrator can configure MCP servers for use during research."
+    },
+    {
+      "changeId": "khoj:github-489779230:mcp",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Administrator can configure MCP servers for use during research."
+    },
+    {
+      "changeId": "khoj:github-489779230:auth",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Self-hosted teams can configure SMTP magic links and OIDC login or Google sign-in."
+    },
+    {
+      "changeId": "khoj:github-489779230:fallback",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Separate fast and deep models, configurable reasoning and admin fallback choices."
+    },
+    {
+      "changeId": "khoj:github-489779230:search",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Exa search and page reading added; web search and code execution require configuration."
+    },
+    {
+      "changeId": "khoj:github-489779230:offline-remove",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Built-in offline chat and local Whisper were removed; external local model servers remain an alternative."
+    },
+    {
+      "changeId": "khoj:github-489779230:local-index-remove",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Server-side local folder indexing removed; web and editor clients are the replacement synchronization paths."
+    },
+    {
+      "changeId": "khoj:github-489779230:desktop-remove",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "The 2.0 release has no desktop application; use browser or supported editors."
+    },
+    {
+      "changeId": "open-interpreter:github-392279186:deepseek",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Provider picker includes DeepSeek Flash and V4 Pro."
+    },
+    {
+      "changeId": "open-interpreter:github-405347506:catalog",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Adds newer GPT and Claude entries with provider availability restrictions."
+    },
+    {
+      "changeId": "open-interpreter:github-405347506:shell",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Eligible idle thread resumes existing shell state while validating policy and protecting environment values."
+    },
+    {
+      "changeId": "open-interpreter:github-405347506:shell",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Eligible idle thread resumes existing shell state while validating policy and protecting environment values."
+    },
+    {
+      "changeId": "open-interpreter:github-430539611:profile",
+      "capabilityId": "evaluation-review",
+      "relevance": "direct",
+      "rationale": "Maintained Codex profile is checked for model discovery and admission."
+    },
+    {
+      "changeId": "open-interpreter:github-430539611:feedback",
+      "capabilityId": "notifications",
+      "relevance": "inferred",
+      "rationale": "Existing feedback delivery retained with optional signed attachment uploads."
+    },
+    {
+      "changeId": "open-interpreter:github-438704065:goal",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Goal creation IDs remain durable after lost responses or restart, with conflict handling."
+    },
+    {
+      "changeId": "open-interpreter:github-459439008:yield",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Code-mode cells receive a maximum yield-time configuration."
+    },
+    {
+      "changeId": "open-interpreter:github-461382947:minimax",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Provider catalogs add MiniMax M3.1 Flash."
+    },
+    {
+      "changeId": "open-interpreter:github-461382947:goalid",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Notifications include immutable Goal identifiers to distinguish replaced goals."
+    },
+    {
+      "changeId": "open-interpreter:github-461382947:goalid",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Notifications include immutable Goal identifiers to distinguish replaced goals."
+    },
+    {
+      "changeId": "open-interpreter:github-461382947:attestation",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Execution propagates caller policy and returns its attestation."
+    },
+    {
+      "changeId": "open-interpreter:github-461382947:attestation",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Execution propagates caller policy and returns its attestation."
+    },
+    {
+      "changeId": "open-interpreter:github-468551452:admission",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Native client receipt reconciles an already claimed action without repeating the effect; claim persists across runtime restart."
+    },
+    {
+      "changeId": "open-interpreter:github-472108372:newmodels",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Codex compatibility profile enables newer model choices for eligible accounts."
+    },
+    {
+      "changeId": "open-interpreter:github-472108372:localengine",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Standard archives omit local engine and GGUF models; compatible user-supplied server required."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:gateway",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Optional Iron Proxy and default OneCLI install through gateway skills with a common approval contract."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:gateway",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Optional Iron Proxy and default OneCLI install through gateway skills with a common approval contract."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:models",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Install-level default model and serving speed plus per-group overrides support runtime customization."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:teams",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Adds Mattermost channel and manages Slack through the optional community portal."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:teams",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Adds Mattermost channel and manages Slack through the optional community portal."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:restart",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Update controller stops agent containers before cutover to prevent idle agents blocking updates."
+    },
+    {
+      "changeId": "nanoclaw:v2026.10.0:channels",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Default tracks stable published versions, with beta and edge options per install."
+    },
+    {
+      "changeId": "nanoclaw:v2026.10.0:local",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Iron Proxy supports a keyless local model endpoint with bounded endpoint access."
+    },
+    {
+      "changeId": "nanoclaw:v2026.10.0:local",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Iron Proxy supports a keyless local model endpoint with bounded endpoint access."
+    },
+    {
+      "changeId": "nanoclaw:v2026.10.0:failure",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Known Claude failures display a cause and identify who can resolve it."
+    },
+    {
+      "changeId": "nanoclaw:v2026.10.0:rollback",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Failed update recovery preserves prior data and improves restoration transaction."
+    },
+    {
+      "changeId": "nanoclaw:v2026.11.0:keys",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "OneCLI 1.45 limits new groups to their model key and permits explicit grants for other credentials; upgrade steps required."
+    },
+    {
+      "changeId": "nanoclaw:v2026.11.0:templates",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "A user can ask an agent in chat to create another agent using templates."
+    },
+    {
+      "changeId": "nanoclaw:v2026.11.0:cursor",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The optional Cursor provider uses its Agent SDK."
+    },
+    {
+      "changeId": "nanoclaw:v2026.11.0:cards",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Agent cards can represent KPI fields, tables and charts in Slack."
+    },
+    {
+      "changeId": "nanoclaw:v2026.11.0:cards",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Agent cards can represent KPI fields, tables and charts in Slack."
+    },
+    {
+      "changeId": "nanoclaw:v2026.12.0-beta.1:reply",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Beta routes scheduled task replies to the originating thread."
+    },
+    {
+      "changeId": "nanoclaw:v2026.12.0-beta.1:idle",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Beta restores response on a message after roughly 30 minutes of idle time."
+    }
+  ],
+  "marketCoverage": [
+    {
+      "agentId": "nod",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified n8n Labs standalone personal assistant; November research preview plus three December desktop releases.",
+      "limitations": "Early preview, not a mature generally available service; host must stay awake or be self-hosted on server. Four selected milestones, release feed not fully traversed. Connector permissions and actual workflow execution untested.",
+      "sourceChecks": [
+        {
+          "url": "https://blog.n8n.io/meet-nod/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Original n8n Labs launch dated 2026-11-10."
+        },
+        {
+          "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation describes architecture, operation, examples and limitations."
+        },
+        {
+          "url": "https://github.com/n8n-io/nod/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official GitHub release page confirms published desktop releases; representative subset reviewed."
+        }
+      ],
+      "observations": [
+        {
+          "id": "nod:obs:workspace",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Linux workspace and browser",
+          "summary": "Runs commands and files in an isolated Linux workspace and a separate browser; browser can be handed to user.",
+          "evidenceNote": "How Nod fits together",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:apps",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Connected apps",
+          "summary": "Documentation names Gmail, Calendar, Slack, Notion and Linear; requires app authorization.",
+          "evidenceNote": "How Nod fits together",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:schedule",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Scheduled runs",
+          "summary": "Tasks can run on a schedule while the local host is awake or remote server running.",
+          "evidenceNote": "Where Nod runs; What Nod can do",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:activity",
+          "capabilityId": "event-triggers",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "App activity monitoring",
+          "summary": "Documentation describes checking new email or app activity on request.",
+          "evidenceNote": "How Nod fits together",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:approval",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Action boundary",
+          "summary": "The system is designed to check unauthorized sending, posting or deletion; model can make incorrect judgments.",
+          "evidenceNote": "What Nod can do",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:chat",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Cross-device chat",
+          "summary": "Desktop, browser, Telegram and WhatsApp use the same main conversation.",
+          "evidenceNote": "How Nod fits together",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Remember preferences",
+          "summary": "Official example asks Nod to remember a dietary preference.",
+          "evidenceNote": "What Nod can do",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:files",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "User file processing",
+          "summary": "Documentation gives an example converting an uploaded CSV to charts and PDF.",
+          "evidenceNote": "What Nod can do",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:models",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Bring a model provider",
+          "summary": "Runs against chosen supported model service or local OpenAI-compatible server.",
+          "evidenceNote": "Where Nod runs",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "khoj",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified Khoj open-source personal knowledge assistant. Ten stable releases reviewed across 2023–2026; 2.0 explicitly moves project into maintenance mode.",
+      "limitations": "147 upstream records marked released (including some beta-version names) and 27 prereleases were previously collected. Ten selected records analyzed; 164 remain unanalyzed. Current overview appears to retain older desktop references, superseded by 2.0's no-desktop notice. No end-to-end workflows tested.",
+      "sourceChecks": [
+        {
+          "url": "https://github.com/khoj-ai/khoj/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official release feed and selected release bodies."
+        },
+        {
+          "url": "https://docs.khoj.dev/contributing/development/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Development page explicitly states maintenance mode."
+        },
+        {
+          "url": "https://docs.khoj.dev/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official documentation; desktop reference may reflect earlier release."
+        },
+        {
+          "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Specific 2.0 release note establishes additions, removals and maintenance status."
+        }
+      ],
+      "observations": [
+        {
+          "id": "khoj:obs:search",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://docs.khoj.dev/",
+          "title": "Search shared notes",
+          "summary": "Searches shared documents with natural language; documented file types include PDF, Markdown and Org.",
+          "evidenceNote": "Introduction",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:web",
+          "capabilityId": "web-research",
+          "sourceUrl": "https://docs.khoj.dev/",
+          "title": "Public information retrieval",
+          "summary": "Overview describes retrieving public internet information; 2.0 requires web search configuration.",
+          "evidenceNote": "Introduction; 2.0 Before You Upgrade",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "title": "Durable conversation memory",
+          "summary": "Cross-conversation memory can be reviewed or turned off in settings.",
+          "evidenceNote": "New: Long-Term Memory",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:mcp",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "title": "MCP tools",
+          "summary": "Self-hosted administrators configure external tool servers.",
+          "evidenceNote": "New: Connect External Tools",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:models",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "title": "Model choices",
+          "summary": "Supports fast and deep configuration and fallback; local model server required instead of bundled offline chat.",
+          "evidenceNote": "New and Before You Upgrade",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:clients",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "title": "Supported clients",
+          "summary": "2.0 supports browser, Obsidian and Emacs, not desktop app.",
+          "evidenceNote": "Before You Upgrade",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:signin",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "title": "Self-hosted login options",
+          "summary": "SMTP links, OIDC and Google login supported under administrator setup.",
+          "evidenceNote": "New: Self-Hosted Multi-User Sign-In",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "open-interpreter",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified official Open Interpreter repository now positions it as a coding agent for economical models; analyzed eight 2026 releases.",
+      "limitations": "34 released and 48 prerelease records exist; eight selected records analyzed and 74 remain. Earlier tags often include only a commit message, not meaningful feature notes. Current README documents capabilities, not past dates or workflow validation.",
+      "sourceChecks": [
+        {
+          "url": "https://github.com/openinterpreter/openinterpreter/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official GitHub release feed; selected exact release pages reviewed."
+        },
+        {
+          "url": "https://github.com/openinterpreter/openinterpreter",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Current official repository identifies the product as a Codex-derived coding agent."
+        }
+      ],
+      "observations": [
+        {
+          "id": "open-interpreter:obs:sandbox",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "Sandboxed command execution",
+          "summary": "README documents native command sandboxing across macOS, Linux and Windows.",
+          "evidenceNote": "Features",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "open-interpreter:obs:provider",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "Model and harness controls",
+          "summary": "TUI permits switching providers/models and native harness profiles; OpenAI-compatible provider path available.",
+          "evidenceNote": "Harness Emulation and Features",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "open-interpreter:obs:qa",
+          "capabilityId": "evaluation-review",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "QA skill",
+          "summary": "Built-in QA skill can test browser and native interfaces using configured tooling.",
+          "evidenceNote": "Computer Use",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "open-interpreter:obs:mcp",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "Tool interoperability",
+          "summary": "README lists MCP and ACP integration alongside hooks and skills.",
+          "evidenceNote": "Portable by default; Features",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "open-interpreter:obs:acp",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "Terminal and ACP clients",
+          "summary": "Launch via terminal; ACP-compatible editors can configure Interpreter as their agent.",
+          "evidenceNote": "Installation; ACP compatible",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "open-interpreter:obs:policy",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "Sandboxing and permissions",
+          "summary": "Native sandbox execution and permission controls documented; not an independent security audit.",
+          "evidenceNote": "Features",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "nanoclaw",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified NanoCo official NanoClaw self-hosted agent project. Three stable releases and one beta analyzed.",
+      "limitations": "Release feed not fully enumerated; beta remains test build, stable November version remains separate. Self-hosted setup and optional gateways/providers differ by installation. No tested workflow outcomes.",
+      "sourceChecks": [
+        {
+          "url": "https://github.com/nanocoai/nanoclaw/blob/main/CHANGELOG.md",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Actual changelog visible; Unreleased section distinguished from published releases."
+        },
+        {
+          "url": "https://github.com/nanocoai/nanoclaw",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official README documents host, channels, scheduled tasks, portal and optional perks."
+        },
+        {
+          "url": "https://github.com/nanocoai/nanoclaw/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "GitHub release list and selected stable/prerelease notes verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "nanoclaw:obs:schedules",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Chat-scheduled tasks",
+          "summary": "README examples describe weekly briefings and managing scheduled work in chat.",
+          "evidenceNote": "Usage",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nanoclaw:obs:chat",
+          "capabilityId": "notifications",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Scheduled delivery",
+          "summary": "README examples describe sending results to the connected chat.",
+          "evidenceNote": "Usage",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nanoclaw:obs:channels",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Chat channels",
+          "summary": "Official repository identifies Slack, WhatsApp, Telegram and Discord as supported interfaces; install adapters as needed.",
+          "evidenceNote": "Repository header; Usage",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nanoclaw:obs:portal",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Optional portal setup",
+          "summary": "Optional perk setup requires terminal/browser approval and user choice.",
+          "evidenceNote": "Perks",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nanoclaw:obs:harness",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Selectable harness",
+          "summary": "Official README describes per-agent runtime on Claude Code, Codex, Cursor and OpenCode.",
+          "evidenceNote": "Repository header",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nanoclaw:obs:container",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Agent isolation",
+          "summary": "README describes separate agent containers on user-controlled host.",
+          "evidenceNote": "Repository header",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    }
+  ]
+}
