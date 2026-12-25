@@ -31,7 +31,7 @@
       "source": {
         "id": "muse-launch",
         "label": "Introducing Muse",
-        "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/?_sp=5a490831-82f5-4e5b-abb7-1cd78b4dd9a8.1789611829471",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
         "method": "research"
       }
     },
@@ -257,7 +257,7 @@
       "title": "Meta introduces Muse",
       "summary": "Initial launch introduces a dedicated secure virtual computer, background autonomy and a messaging interface.",
       "status": "released",
-      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/?_sp=5a490831-82f5-4e5b-abb7-1cd78b4dd9a8.1789611829471",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "checkedAt": "2026-12-25"
     },
     {
@@ -378,7 +378,7 @@
       "status": "partial",
       "summary": "Initial launch introduces a dedicated secure virtual computer, background autonomy and a messaging interface.",
       "checkedAt": "2026-12-25",
-      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/?_sp=5a490831-82f5-4e5b-abb7-1cd78b4dd9a8.1789611829471"
+      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
     },
     {
       "releaseId": "muse:control-rollout",
@@ -556,7 +556,7 @@
       "title": "Dedicated hosted execution",
       "summary": "A separate virtual computer can browse and carry out tasks while users step away.",
       "kind": "added",
-      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/?_sp=5a490831-82f5-4e5b-abb7-1cd78b4dd9a8.1789611829471",
+      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "evidenceNote": "Initial September announcement; How It Works section."
     },
     {
@@ -565,7 +565,7 @@
       "title": "Messaging channel",
       "summary": "Users communicate with the agent through its app or WhatsApp.",
       "kind": "added",
-      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/?_sp=5a490831-82f5-4e5b-abb7-1cd78b4dd9a8.1789611829471",
+      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "evidenceNote": "Initial announcement describes communication surfaces."
     },
     {
@@ -574,7 +574,7 @@
       "title": "Background check-ins",
       "summary": "Longer tasks progress away from the app; the agent returns when circumstances change or approval is needed.",
       "kind": "added",
-      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/?_sp=5a490831-82f5-4e5b-abb7-1cd78b4dd9a8.1789611829471",
+      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "evidenceNote": "How It Works section distinguishes background progress and consent."
     },
     {
@@ -1207,7 +1207,7 @@
           "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
         },
         {
-          "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/?_sp=5a490831-82f5-4e5b-abb7-1cd78b4dd9a8.1789611829471",
+          "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
           "status": "verified",
           "checkedAt": "2026-12-25",
           "note": "Official product documentation or announcement reviewed; selected claims below."
