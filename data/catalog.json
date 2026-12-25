@@ -38,6 +38,12 @@
           "label": "Introducing dots",
           "url": "https://openai.com/index/introducing-dots/",
           "method": "research"
+        },
+        {
+          "id": "dots-help",
+          "label": "Getting started with your dot",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "method": "research"
         }
       ],
       "roadmapStatus": "not-established"
@@ -60,6 +66,12 @@
           "id": "duet-announce",
           "label": "Duet introduction",
           "url": "https://claude.com/resources/articles/claude-duet",
+          "method": "research"
+        },
+        {
+          "id": "duet-help",
+          "label": "Get started with Claude Duet",
+          "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
           "method": "research"
         }
       ],
@@ -84,6 +96,24 @@
           "label": "Muse Network",
           "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
           "method": "research"
+        },
+        {
+          "id": "muse-launch",
+          "label": "Introducing Muse",
+          "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "method": "research"
+        },
+        {
+          "id": "muse-control",
+          "label": "Muse rollout and controls",
+          "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+          "method": "research"
+        },
+        {
+          "id": "muse-eu",
+          "label": "Muse EU release",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "method": "research"
         }
       ],
       "roadmapStatus": "not-established"
@@ -106,6 +136,24 @@
           "id": "spark-news",
           "label": "Gemini product news",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+          "method": "research"
+        },
+        {
+          "id": "spark-june",
+          "label": "Gemini Spark June updates",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+          "method": "research"
+        },
+        {
+          "id": "spark-july",
+          "label": "Gemini Spark Chrome updates",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+          "method": "research"
+        },
+        {
+          "id": "spark-task-help",
+          "label": "Gemini task and workflow documentation",
+          "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
           "method": "research"
         }
       ],
@@ -169,6 +217,12 @@
           "id": "manus-cue-help",
           "label": "Manus 2.0 help",
           "url": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
+          "method": "research"
+        },
+        {
+          "id": "cue-help",
+          "label": "Official Cue help",
+          "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
           "method": "research"
         }
       ],
@@ -235,6 +289,12 @@
           "url": "https://github.com/NousResearch/hermes-agent/releases",
           "method": "github",
           "repository": "NousResearch/hermes-agent"
+        },
+        {
+          "id": "hermes-docs",
+          "label": "Official Hermes Agent documentation",
+          "url": "https://hermesagent.com/docs",
+          "method": "research"
         }
       ],
       "roadmapStatus": "not-established"
@@ -258,6 +318,13 @@
           "label": "Nod documentation",
           "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
           "method": "research"
+        },
+        {
+          "id": "nod-github",
+          "label": "Nod GitHub releases",
+          "url": "https://github.com/n8n-io/nod/releases",
+          "method": "github",
+          "repository": "n8n-io/nod"
         }
       ],
       "roadmapStatus": "not-established"
@@ -300,6 +367,12 @@
           "url": "https://github.com/openinterpreter/openinterpreter/releases",
           "method": "github",
           "repository": "openinterpreter/openinterpreter"
+        },
+        {
+          "id": "open-interpreter-repo",
+          "label": "Open Interpreter official repository",
+          "url": "https://github.com/openinterpreter/openinterpreter",
+          "method": "research"
         }
       ],
       "roadmapStatus": "not-established"
@@ -323,6 +396,13 @@
           "label": "Official repository",
           "url": "https://github.com/nanocoai/nanoclaw",
           "method": "research"
+        },
+        {
+          "id": "nanoclaw-github",
+          "label": "NanoClaw GitHub releases",
+          "url": "https://github.com/nanocoai/nanoclaw/releases",
+          "method": "github",
+          "repository": "nanocoai/nanoclaw"
         }
       ],
       "roadmapStatus": "not-established"
@@ -339,6 +419,12 @@
           "id": "instinct-home",
           "label": "Official product site",
           "url": "https://instinct.com/",
+          "method": "research"
+        },
+        {
+          "id": "instinct-blog",
+          "label": "Official blog; no posts at check",
+          "url": "https://instinct.com/blog",
           "method": "research"
         }
       ],
@@ -381,11 +467,30 @@
     {
       "id": "fo",
       "name": "Fo",
-      "provider": "Unverified",
+      "provider": "Wajo",
       "categoryId": "emerging",
-      "positioning": "Concierge with human fallback (seed hypothesis)",
+      "positioning": "Personal task assistant with human fallback",
       "classification": "seed",
-      "sources": [],
+      "sources": [
+        {
+          "id": "fo-wajo-home",
+          "label": "Wajo official Fo product site",
+          "url": "https://wajo.ai/",
+          "method": "research"
+        },
+        {
+          "id": "fo-wajo-blog",
+          "label": "Wajo official launch article",
+          "url": "https://wajo.ai/blog/unveiling-wajo/",
+          "method": "research"
+        },
+        {
+          "id": "fo-wajo-trust",
+          "label": "Wajo official evaluation research",
+          "url": "https://wajo.ai/blog/trust-and-task-completion/",
+          "method": "research"
+        }
+      ],
       "roadmapStatus": "not-established"
     },
     {
@@ -400,6 +505,12 @@
           "id": "town-docs",
           "label": "Town documentation",
           "url": "https://www.town.com/docs/getting-started",
+          "method": "research"
+        },
+        {
+          "id": "town-updates",
+          "label": "Official Town changelog",
+          "url": "https://www.town.com/updates",
           "method": "research"
         }
       ],
@@ -434,6 +545,18 @@
           "id": "tomo-announce",
           "label": "Introducing Tomo",
           "url": "https://www.tomo.ai/blog/introducing-tomo",
+          "method": "research"
+        },
+        {
+          "id": "tomo-link",
+          "label": "Official Link announcement",
+          "url": "https://www.tomo.ai/blog/tomo-x-link",
+          "method": "research"
+        },
+        {
+          "id": "tomo-dachi",
+          "label": "Official Dachi model technical article",
+          "url": "https://www.tomo.ai/blog/dachi-1-0",
           "method": "research"
         }
       ],

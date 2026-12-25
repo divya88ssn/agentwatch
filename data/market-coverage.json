@@ -1,0 +1,1739 @@
+{
+  "schemaVersion": 1,
+  "assessedAt": "2026-12-25",
+  "agents": [
+    {
+      "agentId": "alien",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Cloud-hosted personal agent with an encrypted per-user machine and user-controlled credentials.",
+      "limitations": "November privacy article describes architecture and availability; upcoming per-item permissions and private model inference explicitly not yet live in that article. No dated feature rollout history verified.",
+      "sourceChecks": [
+        {
+          "url": "https://alien.org/blog/agent-privacy",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official privacy architecture article; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "alien:obs-approval",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Sensitive action approvals",
+          "summary": "Vendor says payment, messages and tool writes wait for user confirmation.",
+          "evidenceNote": "Scams aimed at your agent section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-background",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Background work with opt-in",
+          "summary": "Optional background work enables a key keeper to authorize scheduled tasks when phone is offline.",
+          "evidenceNote": "While you sleep section.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-encrypted",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Encrypted agent machine",
+          "summary": "Provider describes phone-derived keys and attestation before unlocking the user machine.",
+          "evidenceNote": "Your key encrypts everything; provider architecture claim, not independent security audit.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-evaluation",
+          "capabilityId": "evaluation-review",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Provider-reported privacy tests",
+          "summary": "Product team reports simulated privacy stress tests and residual issues.",
+          "evidenceNote": "Scams aimed at your agent section; provider test not independent adoption proof.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-files",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Encrypted files",
+          "summary": "Files and agent outputs reside in a user-specific machine.",
+          "evidenceNote": "Your key encrypts everything section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Encrypted memory",
+          "summary": "Architecture retains memory in the user's encrypted machine.",
+          "evidenceNote": "Your key encrypts everything section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-tools",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "External MCP approvals",
+          "summary": "First version of external tool approval already live; granular vault permissions described as future.",
+          "evidenceNote": "The vault section.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-vault",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Credential vault acts on behalf",
+          "summary": "Vault fills website credentials and adds API tokens without exposing values to the model.",
+          "evidenceNote": "The vault section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "dots",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified OpenAI personal agent; representative introduction, model expansion, availability, email and meetings milestones with product-help observations.",
+      "limitations": "Plan, geography and desktop feature restrictions vary. Historical release selection is partial; no independently executed workflows or future commitments inferred.",
+      "sourceChecks": [
+        {
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        },
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "dots:obs:coding",
+          "capabilityId": "coding-delegation",
+          "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "title": "Codex task initiation",
+          "summary": "A dot can launch Codex tasks locally or in a pre-created Codex cloud environment; local computer access requires consent.",
+          "evidenceNote": "Getting started: Can my dot use my own computer? and Codex cloud environments.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "dots:obs:connect",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "title": "User-selected app connections",
+          "summary": "Users choose app permissions and may disconnect services.",
+          "evidenceNote": "Connected apps section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "dots:obs:context",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "title": "Cross-conversation context",
+          "summary": "The agent retains context for ongoing responsibilities.",
+          "evidenceNote": "Working with your dot section explains memory and context.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "dots:obs:progress",
+          "capabilityId": "observability",
+          "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "title": "Activity timeline",
+          "summary": "The profile Activity view displays work and requests for input.",
+          "evidenceNote": "Getting started: How do I give my dot a task and follow its progress?",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "dots:workflow:delegate",
+          "workflowId": "coding-delegation",
+          "stepId": "scope-delegate",
+          "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "summary": "The help center documents creating Codex tasks when local access is enabled or a cloud environment exists.",
+          "evidenceNote": "Can my dot use my own computer / Codex cloud environments. Does not certify PR review or merge.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "duet",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified Anthropic proactive agent; preview, approved payments, general availability, model controls and current support documentation.",
+      "limitations": "Regional/organization permissions and usage limits apply; selected milestone coverage only and no execution tests.",
+      "sourceChecks": [
+        {
+          "url": "https://claude.com/changelog?product=claude-duet",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://claude.com/resources/articles/claude-duet",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        }
+      ],
+      "observations": [
+        {
+          "id": "duet:obs:access",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "title": "Authorized connections",
+          "summary": "Users initiate app connections and can disconnect them.",
+          "evidenceNote": "Get started guide discusses connections; disconnect prevents future access.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "duet:obs:delegate",
+          "capabilityId": "coding-delegation",
+          "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "title": "Claude Code session delegation",
+          "summary": "Duet can start a Claude Code session or message an existing task with permission.",
+          "evidenceNote": "Work with projects, Claude Code, and Cowork section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "duet:obs:memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "title": "Past-chat retrieval",
+          "summary": "Duet can look up earlier conversations for ongoing context.",
+          "evidenceNote": "Get started help describes past chat search.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "duet:obs:schedule",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "title": "Recurring routines",
+          "summary": "Duet can repeat tasks on a specified schedule and stop them via settings.",
+          "evidenceNote": "Get started with Claude Duet: recurring routines and scheduled tasks.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "duet:workflow:delegate",
+          "workflowId": "coding-delegation",
+          "stepId": "scope-delegate",
+          "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "summary": "Duet can initiate a Claude Code session and pass work to it; permission may be requested.",
+          "evidenceNote": "Work with projects, Claude Code, and Cowork section. No independent review or merge evidence.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "fo",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Fo is verified as Wajo’s personal task assistant, explicitly named in official product site and dated launch article.",
+      "limitations": "Catalog provider was unverified; Wajo identity is confirmed here. Product launch and official current documentation are verified; no ongoing release changelog found. Research benchmark is not real-world execution evidence.",
+      "sourceChecks": [
+        {
+          "url": "https://wajo.ai/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Wajo official Fo product site; public provider page verified."
+        },
+        {
+          "url": "https://wajo.ai/blog/trust-and-task-completion/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Wajo official evaluation research; public provider page verified."
+        },
+        {
+          "url": "https://wajo.ai/blog/unveiling-wajo/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Wajo official launch article; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "fo:obs-channels",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://wajo.ai/",
+          "title": "Communication across channels",
+          "summary": "Fo handles group chats, calls and email conversations.",
+          "evidenceNote": "An agent you can count on section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "fo:obs-eval",
+          "capabilityId": "evaluation-review",
+          "sourceUrl": "https://wajo.ai/blog/trust-and-task-completion/",
+          "title": "Task completion and trust evaluation",
+          "summary": "Wajo measures simulated errands against goal and approval criteria; no claim of real-user success rate.",
+          "evidenceNote": "September 26 research article, How we measure it and What this does not show.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "fo:obs-human",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://wajo.ai/",
+          "title": "Human-assisted errands",
+          "summary": "Provider documents trained executive assistants stepping in when automation stalls.",
+          "evidenceNote": "Meet Fo and human assistance section; vendor describes handoff to trained human assistants, not autonomous tool execution.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "fo:obs-secrets",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://wajo.ai/",
+          "title": "Credential and payment separation",
+          "summary": "Fo uses single-use payment cards and signs into websites while keeping passwords outside its model.",
+          "evidenceNote": "One-time payment cards and website credentials sections.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "grok-bot",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "xAI's Bot-specific changelog documents Slack/Teams communication, personal and team Bots, persistent background materials, direct cloud agent starts, and controls for connected services.",
+      "limitations": "Selected December milestones only; changelog reports 69 updates; earlier updates unreviewed. Platform/version and admin permissions apply. PR cards show metadata, not independent review or merge approval.",
+      "sourceChecks": [
+        {
+          "url": "https://grok.com/product/bot/changelog",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Bot-specific filter; dated December 2026 notes, not generic Grok."
+        }
+      ],
+      "observations": [
+        {
+          "id": "grok-bot:obs:skill-files",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://grok.com/product/bot/changelog",
+          "title": "Reusable background",
+          "summary": "User-directed skills and contextual notes may be retained across chats.",
+          "evidenceNote": "Dec 18 Bot release notes: saved skills and background.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "grok-bot:obs:slack",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://grok.com/product/bot/changelog",
+          "title": "Slack Bot interface",
+          "summary": "Personal Bots can respond in Slack threads and DMs.",
+          "evidenceNote": "Dec 20 Bot release notes; desktop 1.14.0+.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "hermes",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Official project identity and public release history verified; 10 additional representative stable releases examined alongside 5 pilot analyses. Current documentation observations are separate from release chronology.",
+      "limitations": "Catalog contains 85 release records (64 released and 21 prerelease). 49 stable releases remain unreviewed; sampled analyses are partial selections, not exhaustive notes or tested deployments. All 21 prerelease records are outside this sample. Workflow evidence describes documented prerequisites, not actual execution.",
+      "sourceChecks": [
+        {
+          "url": "https://github.com/NousResearch/hermes-agent/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official repository release API verified release IDs, publication dates, and stable status for sampled releases."
+        },
+        {
+          "url": "https://hermesagent.com/docs",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Nous Research documentation overview links to project repository"
+        },
+        {
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official cron guide: delivery, continuity, project-directory example"
+        },
+        {
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official delegation guide: isolated child context and optional worktrees"
+        }
+      ],
+      "observations": [
+        {
+          "id": "hermes:observation-cron",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://hermesagent.com/docs/user-guide/features/cron",
+          "title": "Recurring and one-time jobs",
+          "summary": "Cron supports repeated tasks, editing, pausing, and explicit result destinations.",
+          "evidenceNote": "What cron can do now.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "hermes:observation-delegate",
+          "capabilityId": "coding-delegation",
+          "sourceUrl": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "title": "Optional isolated worktrees",
+          "summary": "Child agents can receive separate local git worktrees and return commits for the parent to review; local terminal/git prerequisite applies.",
+          "evidenceNote": "Worktree Isolation section.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "hermes:observation-memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://hermesagent.com/docs",
+          "title": "Cross-session memory",
+          "summary": "Documentation describes durable memory and reusable skills that can develop over successive sessions.",
+          "evidenceNote": "Quick links: Memory and Skills systems.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "hermes:observation-webhook",
+          "capabilityId": "event-triggers",
+          "sourceUrl": "https://hermesagent.com/docs/user-guide/features/cron",
+          "title": "External event-triggered scheduled jobs",
+          "summary": "Configured webhook routes can initiate cron jobs when an event arrives.",
+          "evidenceNote": "What cron can do now, event-triggered cron jobs.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "hermes:workflow-repo",
+          "workflowId": "research-monitoring",
+          "stepId": "access-authorized-repo",
+          "sourceUrl": "https://hermesagent.com/docs/user-guide/features/cron",
+          "summary": "A cron job can run with an existing absolute project directory, exposing project-scoped file and terminal tools; actual repository access still requires user configuration.",
+          "evidenceNote": "Running a job inside a project directory; example audits open PRs and CI health.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "hermes:workflow-scope",
+          "workflowId": "coding-delegation",
+          "stepId": "scope-delegate",
+          "sourceUrl": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "summary": "Opt-in worktree isolation places children on separate local git branches for parallel changes; parent can review the returned commits.",
+          "evidenceNote": "Worktree Isolation; only local git backend, fallback to shared workspace.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "instinct",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Messaging-based assistant that can perform errands in connected apps.",
+      "limitations": "Public home page documents capabilities; official blog displayed no posts, so dates and release history are not established.",
+      "sourceChecks": [
+        {
+          "url": "https://instinct.com/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Instinct product site; public provider page verified."
+        },
+        {
+          "url": "https://instinct.com/blog",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official blog; no posts at check; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "instinct:obs-access",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Revocable account access",
+          "summary": "User selects and can revoke connected access.",
+          "evidenceNote": "Private and secure by design section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "instinct:obs-alerts",
+          "capabilityId": "notifications",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Flight disruption notices",
+          "summary": "Can notify about delays and rearrange airport transportation.",
+          "evidenceNote": "Flight delay example; actual reliability not tested.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "instinct:obs-approval",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Purchase approval",
+          "summary": "Asks the user before buying things.",
+          "evidenceNote": "Private and secure by design section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "instinct:obs-apps",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Connected personal applications",
+          "summary": "Connects email, calendar and documents after account authorization.",
+          "evidenceNote": "Works with everything you already use section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "instinct:obs-channels",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Text and phone access",
+          "summary": "Supports calls, text, Signal, Telegram, RCS and mobile apps.",
+          "evidenceNote": "Use it wherever you are section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "instinct:obs-execute",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Delegated errands",
+          "summary": "Uses computer and phone to reschedule bookings or arrange services.",
+          "evidenceNote": "Hand off the things on your to-do list examples.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "khoj",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified Khoj open-source personal knowledge assistant. Ten stable releases reviewed across 2023–2026; 2.0 explicitly moves project into maintenance mode.",
+      "limitations": "147 upstream records marked released (including some beta-version names) and 27 prereleases were previously collected. Ten selected records analyzed; 164 remain unanalyzed. Current overview appears to retain older desktop references, superseded by 2.0's no-desktop notice. No end-to-end workflows tested.",
+      "sourceChecks": [
+        {
+          "url": "https://docs.khoj.dev/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official documentation; desktop reference may reflect earlier release."
+        },
+        {
+          "url": "https://docs.khoj.dev/contributing/development/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Development page explicitly states maintenance mode."
+        },
+        {
+          "url": "https://github.com/khoj-ai/khoj/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official release feed and selected release bodies."
+        },
+        {
+          "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Specific 2.0 release note establishes additions, removals and maintenance status."
+        }
+      ],
+      "observations": [
+        {
+          "id": "khoj:obs:clients",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "title": "Supported clients",
+          "summary": "2.0 supports browser, Obsidian and Emacs, not desktop app.",
+          "evidenceNote": "Before You Upgrade",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:mcp",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "title": "MCP tools",
+          "summary": "Self-hosted administrators configure external tool servers.",
+          "evidenceNote": "New: Connect External Tools",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "title": "Durable conversation memory",
+          "summary": "Cross-conversation memory can be reviewed or turned off in settings.",
+          "evidenceNote": "New: Long-Term Memory",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:models",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "title": "Model choices",
+          "summary": "Supports fast and deep configuration and fallback; local model server required instead of bundled offline chat.",
+          "evidenceNote": "New and Before You Upgrade",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:search",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://docs.khoj.dev/",
+          "title": "Search shared notes",
+          "summary": "Searches shared documents with natural language; documented file types include PDF, Markdown and Org.",
+          "evidenceNote": "Introduction",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:signin",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+          "title": "Self-hosted login options",
+          "summary": "SMTP links, OIDC and Google login supported under administrator setup.",
+          "evidenceNote": "New: Self-Hosted Multi-User Sign-In",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "khoj:obs:web",
+          "capabilityId": "web-research",
+          "sourceUrl": "https://docs.khoj.dev/",
+          "title": "Public information retrieval",
+          "summary": "Overview describes retrieving public internet information; 2.0 requires web search configuration.",
+          "evidenceNote": "Introduction; 2.0 Before You Upgrade",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "lindy",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Cross-application agent with Teams/MCP interfaces, web actions, integrations and routines.",
+      "limitations": "Representative portions of official changelog verified, preserving two existing release IDs; November 20 browser and MCP co-dated features share one historical record.",
+      "sourceChecks": [
+        {
+          "url": "https://www.lindy.ai/changelog",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Lindy changelog; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "lindy:obs-approvals",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://www.lindy.ai/changelog",
+          "title": "Approvals retained across clients",
+          "summary": "MCP connection authorization and approvals remain within Lindy.",
+          "evidenceNote": "November 20, Connect your AI apps to Lindy.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "lindy:obs-webhooks",
+          "capabilityId": "event-triggers",
+          "sourceUrl": "https://www.lindy.ai/changelog",
+          "title": "Event-based app updates",
+          "summary": "Configured webhooks update Lindy apps in response to external events.",
+          "evidenceNote": "October 29, Webhooks for Lindy Apps.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "manus-cue",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Cue is a standalone Manus personal-agent app, with distinct agent identities, team handoffs, scheduled automations and connected accounts.",
+      "limitations": "Official September announcement says early access; current Cue help states registrations no longer require invitations, but transition date unknown. No standalone release log located in reviewed sources; do not attribute general Manus Studio/Cascade features to Cue.",
+      "sourceChecks": [
+        {
+          "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Cue getting-started help; Nov 16 documentation, not a release."
+        },
+        {
+          "url": "https://help.cue.im/en/articles/18457236-how-are-cue-and-manus-accounts-and-subscriptions-related",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Current Cue help confirms new registration without invitation; no dated release transition."
+        },
+        {
+          "url": "https://help.cue.im/en/articles/18457305-how-can-i-create-and-manage-scheduled-automations-in-cue",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Cue scheduled automation procedure, current documentation."
+        },
+        {
+          "url": "https://help.cue.im/en/articles/18457320-how-can-i-connect-and-manage-apps-in-cue",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Cue connected-account setup and limitations."
+        },
+        {
+          "url": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Manus help, Cue-specific section only; older invitation language."
+        },
+        {
+          "url": "https://manus.im/en/blog/introducing-manus-2-0",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Manus announcement, Cue-specific section and availability."
+        }
+      ],
+      "observations": [
+        {
+          "id": "manus-cue:obs:connectors",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://help.cue.im/en/articles/18457320-how-can-i-connect-and-manage-apps-in-cue",
+          "title": "Authorized connected apps",
+          "summary": "Cue supports account-specific app authorization, reconnect and disconnect; supported actions vary by connector.",
+          "evidenceNote": "Connect an app and Check what a connector supports.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "manus-cue:obs:context",
+          "capabilityId": "session-context",
+          "sourceUrl": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+          "title": "Per-agent instructions",
+          "summary": "Users can define ongoing directions for an agent and supply task-specific files or links.",
+          "evidenceNote": "Give your Agent a useful first task.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "manus-cue:obs:github",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://help.cue.im/en/articles/18457320-how-can-i-connect-and-manage-apps-in-cue",
+          "title": "GitHub connector scope",
+          "summary": "Cue help suggests verifying read-only repository listing after connecting the intended account; this is not proof of repository writes.",
+          "evidenceNote": "Troubleshoot an app connection: GitHub management.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "manus-cue:obs:registration",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://help.cue.im/en/articles/18457236-how-are-cue-and-manus-accounts-and-subscriptions-related",
+          "title": "Direct registration",
+          "summary": "Current help says new users can sign up without an invitation; Cue subscription is independent of Manus.",
+          "evidenceNote": "Cue access and subscriptions table.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "manus-cue:obs:review",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+          "title": "Permission review and takeover",
+          "summary": "Users follow chat and review permission requests before continuing or taking over the machine.",
+          "evidenceNote": "Follow the work.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "manus-cue:obs:schedule",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://help.cue.im/en/articles/18457305-how-can-i-create-and-manage-scheduled-automations-in-cue",
+          "title": "Scheduled automations",
+          "summary": "Users can specify time, timezone, source data and output, then review the saved automation.",
+          "evidenceNote": "Create a Scheduled Automation and Check or change saved automation.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "manus-cue:workflow:repo",
+          "workflowId": "research-monitoring",
+          "stepId": "access-authorized-repo",
+          "sourceUrl": "https://help.cue.im/en/articles/18457320-how-can-i-connect-and-manage-apps-in-cue",
+          "summary": "Official guidance documents an authorized GitHub read-only repository-list check, not contents access or diff monitoring.",
+          "evidenceNote": "Troubleshoot an app connection: GitHub management.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "muse",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified Meta personal agent; initial rollout, access controls, EU availability and announced network collaboration.",
+      "limitations": "Launch article has later update metadata; original publication date used. Network availability not independently verified; no exhaustive release history.",
+      "sourceChecks": [
+        {
+          "url": "https://about.fb.com/news/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "muse:obs:connect",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "title": "Connected apps and websites",
+          "summary": "Muse works through connected services and websites, with user consent.",
+          "evidenceNote": "EU launch describes app access and account connections.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "muse:obs:network",
+          "capabilityId": "multi-agent-coordination",
+          "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "title": "Network collaboration",
+          "summary": "Vendor announced a trusted-agent network; rollout availability not independently verified.",
+          "evidenceNote": "December 21 network announcement.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "muse:obs:remember",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "title": "User-controlled memory",
+          "summary": "People may ask Muse to retain or forget information.",
+          "evidenceNote": "EU launch describes memory control.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "muse:obs:review",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+          "title": "Sensitive action approval",
+          "summary": "Muse shows what it proposes to send or buy before proceeding.",
+          "evidenceNote": "Muse Asks You to Approve Anything Important section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "muse:obs:visibility",
+          "capabilityId": "observability",
+          "sourceUrl": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+          "title": "Execution visibility",
+          "summary": "Users can watch browser work and take over; output is reviewable.",
+          "evidenceNote": "Rollout announcement describes oversight and control.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "nanoclaw",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified NanoCo official NanoClaw self-hosted agent project. Three stable releases and one beta analyzed.",
+      "limitations": "Release feed not fully enumerated; beta remains test build, stable November version remains separate. Self-hosted setup and optional gateways/providers differ by installation. No tested workflow outcomes.",
+      "sourceChecks": [
+        {
+          "url": "https://github.com/nanocoai/nanoclaw",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official README documents host, channels, scheduled tasks, portal and optional perks."
+        },
+        {
+          "url": "https://github.com/nanocoai/nanoclaw/blob/main/CHANGELOG.md",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Actual changelog visible; Unreleased section distinguished from published releases."
+        },
+        {
+          "url": "https://github.com/nanocoai/nanoclaw/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "GitHub release list and selected stable/prerelease notes verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "nanoclaw:obs:channels",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Chat channels",
+          "summary": "Official repository identifies Slack, WhatsApp, Telegram and Discord as supported interfaces; install adapters as needed.",
+          "evidenceNote": "Repository header; Usage",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nanoclaw:obs:chat",
+          "capabilityId": "notifications",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Scheduled delivery",
+          "summary": "README examples describe sending results to the connected chat.",
+          "evidenceNote": "Usage",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nanoclaw:obs:container",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Agent isolation",
+          "summary": "README describes separate agent containers on user-controlled host.",
+          "evidenceNote": "Repository header",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nanoclaw:obs:harness",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Selectable harness",
+          "summary": "Official README describes per-agent runtime on Claude Code, Codex, Cursor and OpenCode.",
+          "evidenceNote": "Repository header",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nanoclaw:obs:portal",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Optional portal setup",
+          "summary": "Optional perk setup requires terminal/browser approval and user choice.",
+          "evidenceNote": "Perks",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nanoclaw:obs:schedules",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+          "title": "Chat-scheduled tasks",
+          "summary": "README examples describe weekly briefings and managing scheduled work in chat.",
+          "evidenceNote": "Usage",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "nod",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified n8n Labs standalone personal assistant; November research preview plus three December desktop releases.",
+      "limitations": "Early preview, not a mature generally available service; host must stay awake or be self-hosted on server. Four selected milestones, release feed not fully traversed. Connector permissions and actual workflow execution untested.",
+      "sourceChecks": [
+        {
+          "url": "https://blog.n8n.io/meet-nod/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Original n8n Labs launch dated 2026-11-10."
+        },
+        {
+          "url": "https://github.com/n8n-io/nod/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official GitHub release page confirms published desktop releases; representative subset reviewed."
+        },
+        {
+          "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation describes architecture, operation, examples and limitations."
+        }
+      ],
+      "observations": [
+        {
+          "id": "nod:obs:approval",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Action boundary",
+          "summary": "The system is designed to check unauthorized sending, posting or deletion; model can make incorrect judgments.",
+          "evidenceNote": "What Nod can do",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:apps",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Connected apps",
+          "summary": "Documentation names Gmail, Calendar, Slack, Notion and Linear; requires app authorization.",
+          "evidenceNote": "How Nod fits together",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:chat",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Cross-device chat",
+          "summary": "Desktop, browser, Telegram and WhatsApp use the same main conversation.",
+          "evidenceNote": "How Nod fits together",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:files",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "User file processing",
+          "summary": "Documentation gives an example converting an uploaded CSV to charts and PDF.",
+          "evidenceNote": "What Nod can do",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Remember preferences",
+          "summary": "Official example asks Nod to remember a dietary preference.",
+          "evidenceNote": "What Nod can do",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:models",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Bring a model provider",
+          "summary": "Runs against chosen supported model service or local OpenAI-compatible server.",
+          "evidenceNote": "Where Nod runs",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:schedule",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Scheduled runs",
+          "summary": "Tasks can run on a schedule while the local host is awake or remote server running.",
+          "evidenceNote": "Where Nod runs; What Nod can do",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "nod:obs:workspace",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "title": "Linux workspace and browser",
+          "summary": "Runs commands and files in an isolated Linux workspace and a separate browser; browser can be handed to user.",
+          "evidenceNote": "How Nod fits together",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "open-interpreter",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified official Open Interpreter repository now positions it as a coding agent for economical models; analyzed eight 2026 releases.",
+      "limitations": "34 released and 48 prerelease records exist; eight selected records analyzed and 74 remain. Earlier tags often include only a commit message, not meaningful feature notes. Current README documents capabilities, not past dates or workflow validation.",
+      "sourceChecks": [
+        {
+          "url": "https://github.com/openinterpreter/openinterpreter",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Current official repository identifies the product as a Codex-derived coding agent."
+        },
+        {
+          "url": "https://github.com/openinterpreter/openinterpreter/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official GitHub release feed; selected exact release pages reviewed."
+        }
+      ],
+      "observations": [
+        {
+          "id": "open-interpreter:obs:acp",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "Terminal and ACP clients",
+          "summary": "Launch via terminal; ACP-compatible editors can configure Interpreter as their agent.",
+          "evidenceNote": "Installation; ACP compatible",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "open-interpreter:obs:mcp",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "Tool interoperability",
+          "summary": "README lists MCP and ACP integration alongside hooks and skills.",
+          "evidenceNote": "Portable by default; Features",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "open-interpreter:obs:policy",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "Sandboxing and permissions",
+          "summary": "Native sandbox execution and permission controls documented; not an independent security audit.",
+          "evidenceNote": "Features",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "open-interpreter:obs:provider",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "Model and harness controls",
+          "summary": "TUI permits switching providers/models and native harness profiles; OpenAI-compatible provider path available.",
+          "evidenceNote": "Harness Emulation and Features",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "open-interpreter:obs:qa",
+          "capabilityId": "evaluation-review",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "QA skill",
+          "summary": "Built-in QA skill can test browser and native interfaces using configured tooling.",
+          "evidenceNote": "Computer Use",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "open-interpreter:obs:sandbox",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+          "title": "Sandboxed command execution",
+          "summary": "README documents native command sandboxing across macOS, Linux and Windows.",
+          "evidenceNote": "Features",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "openclaw",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Official project identity and public release history verified; 10 additional representative stable releases examined alongside 4 pilot analyses. Current documentation observations are separate from release chronology.",
+      "limitations": "Catalog contains 346 release records (179 released and 167 prerelease). 165 stable releases remain unreviewed; sampled analyses are partial selections, not exhaustive notes or tested deployments. All 167 prerelease records are outside this sample. Workflow evidence describes documented prerequisites, not actual execution.",
+      "sourceChecks": [
+        {
+          "url": "https://docs.openclaw.ai/automation/cron-jobs",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official automation guide, read scheduler and delivery sections"
+        },
+        {
+          "url": "https://docs.openclaw.ai/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official release index"
+        },
+        {
+          "url": "https://docs.openclaw.ai/tools/subagents",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official subagent delegation guide"
+        },
+        {
+          "url": "https://github.com/openclaw/openclaw/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official repository release API verified release IDs, publication dates, and stable status for sampled releases."
+        }
+      ],
+      "observations": [
+        {
+          "id": "openclaw:observation-cron",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://docs.openclaw.ai/automation/cron-jobs",
+          "title": "Built-in job scheduler",
+          "summary": "One-shot reminders and recurring schedules can wake an agent at the specified time.",
+          "evidenceNote": "Automation guide, scheduler and schedule sections.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "openclaw:observation-delegate",
+          "capabilityId": "multi-agent-coordination",
+          "sourceUrl": "https://docs.openclaw.ai/tools/subagents",
+          "title": "Delegate discrete tasks",
+          "summary": "A parent agent can assign separate tasks to child agents and receives their results for consideration.",
+          "evidenceNote": "Sub-agents, Delegate a task.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "openclaw:observation-delivery",
+          "capabilityId": "notifications",
+          "sourceUrl": "https://docs.openclaw.ai/automation/cron-jobs",
+          "title": "Automation result delivery",
+          "summary": "Jobs can direct their output to a configured chat or webhook.",
+          "evidenceNote": "Automation guide, Delivery sections.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "openclaw:workflow-coding-scope",
+          "workflowId": "coding-delegation",
+          "stepId": "scope-delegate",
+          "sourceUrl": "https://docs.openclaw.ai/tools/subagents",
+          "summary": "Delegate distinct work with a separate child context and receive its result; actual coding harness and branch boundaries require configuration.",
+          "evidenceNote": "Sub-agents guide, delegate a task and child context.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "perplexity",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Perplexity Personal Computer is the desktop extension of Computer, with authorized local files, native application access on Mac, cloud or on-device execution, and remote task control.",
+      "limitations": "Selected Personal Computer-specific milestones. Local mode has hardware, subscription and admin constraints; current help says installed-app control not yet on Windows. Broader Computer changelog features not automatically attributed as desktop releases.",
+      "sourceChecks": [
+        {
+          "url": "https://www.perplexity.ai/changelog",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product changelog index; scoped to relevant desktop milestones."
+        },
+        {
+          "url": "https://www.perplexity.ai/changelog/personal-computer-for-all-users-on-mac",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "May 10 broad Mac rollout."
+        },
+        {
+          "url": "https://www.perplexity.ai/changelog/personal-computer-on-mac-launch-and-computer-updates---april-17-2026",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "April 16 page date (slug differs); explicit Mac launch."
+        },
+        {
+          "url": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Aug 4 Personal Computer Windows section."
+        },
+        {
+          "url": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Nov 6 fully local Computer for Mac section."
+        },
+        {
+          "url": "https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "March 12 page date (slug differs); explicit announcement and waitlist."
+        },
+        {
+          "url": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Current Personal Computer help, last modified Dec 17; check date only."
+        }
+      ],
+      "observations": [
+        {
+          "id": "perplexity:obs:approval",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "title": "On-device sensitive-step authorization",
+          "summary": "Sandboxed actions use on-device authorization for sensitive steps.",
+          "evidenceNote": "How does Personal Computer handle security?",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "perplexity:obs:files",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "title": "Authorized folders",
+          "summary": "Personal Computer reads, writes and searches linked local folders.",
+          "evidenceNote": "Why use Personal Computer? local file access.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "perplexity:obs:local",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "title": "Local models",
+          "summary": "Supported Mac, Windows and Linux hardware can run eligible models on-device, with platform-specific modes and subscription requirements.",
+          "evidenceNote": "Can I run tasks on my own Mac, AMD, or NVIDIA hardware?",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "perplexity:obs:native",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "title": "Native app control",
+          "summary": "Mac app control includes Mail, Finder, Notes and other supported native apps; not available on Windows.",
+          "evidenceNote": "Why use Personal Computer? App control.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "perplexity:obs:remote",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "title": "Remote desktop task control",
+          "summary": "Users can start, pause or adjust a Mac mini task from another device.",
+          "evidenceNote": "Can I control Personal Computer remotely?",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "poke",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Text-first agent with recipes, human assistance and Devin Bot integration.",
+      "limitations": "Major release notes only since March 2026; subscription and channel limits differ. No exhaustive historical audit.",
+      "sourceChecks": [
+        {
+          "url": "https://poke.com/docs/release-notes",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Poke release notes; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "poke:obs-coding",
+          "capabilityId": "coding-delegation",
+          "sourceUrl": "https://poke.com/docs/release-notes",
+          "title": "Devin coding teams",
+          "summary": "Coordinates multiple agents to implement and test software, according to product release notes.",
+          "evidenceNote": "November 17 Devin Bots entry.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "poke:wf-scope",
+          "workflowId": "coding-delegation",
+          "stepId": "scope-delegate",
+          "sourceUrl": "https://poke.com/docs/release-notes",
+          "summary": "Devin Bot breaks a software task into parallel agent assignments.",
+          "evidenceNote": "November 17, Devin Bots entry; no independent execution test.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "siri",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Apple's Siri AI was announced June 8, rolled out in beta September 14, and expanded in October and December software updates. It uses app actions, contextual retrieval and cross-device conversations.",
+      "limitations": "Apple still describes Siri AI as beta as of the 27.3 update; requires compatible devices/language and availability varies by region. Existing September seed mislabels as released; request explicit correction to beta. Future announcements are not shipped evidence; no workflow execution verified. Correction proposal: existing `siri:siri-release` status `released` should become `beta`, preserving ID, date, and URL; the Sept 14 article says Siri AI begins rolling out today in beta in English (introductory availability paragraph). December 14 pricing/availability explicitly confirms beta.",
+      "sourceChecks": [
+        {
+          "url": "https://www.apple.com/newsroom/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Apple Newsroom index."
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "June 8 announcement, future beta."
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Sept 14 beta rollout official release article."
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Oct 26 27.2 beta language expansion."
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Dec 14 27.3 update, Siri AI capability section."
+        }
+      ],
+      "observations": [
+        {
+          "id": "siri:obs:beta-actions",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+          "title": "Complex app actions in beta",
+          "summary": "Apple describes organizing photo albums and moving messages to a selected folder.",
+          "evidenceNote": "Dec 14 Siri AI capabilities section.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "siri:obs:beta-context",
+          "capabilityId": "session-context",
+          "sourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+          "title": "Conversation continuity",
+          "summary": "Siri app uses iCloud to sync conversations across supported devices; Siri AI rollout is beta.",
+          "evidenceNote": "An Entirely New Siri, iCloud conversation history; availability footnote.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "siri:obs:privacy",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+          "title": "Privacy architecture",
+          "summary": "On-device processing and Private Cloud Compute are described as protecting personal data.",
+          "evidenceNote": "A Bold Architecture, Built Privacy-First.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "spark",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified Google agent introduced as Spark, now called Task in official help; selected May–July rollout milestones and current task documentation.",
+      "limitations": "New Gemini-wide announcements are not treated as Spark changes without explicit linkage. Renaming is current documentation, not a dated milestone; rollout by plan/region varies.",
+      "sourceChecks": [
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        }
+      ],
+      "observations": [
+        {
+          "id": "spark:obs:approval",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "title": "Approval for shared document edits",
+          "summary": "Gemini presents planned shared-document edits for confirmation.",
+          "evidenceNote": "Workspace actions: Docs, Sheets, Slides, and Drive.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "spark:obs:docs",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "title": "Workspace file operations",
+          "summary": "Connected Workspace supports search, read, and edit of Drive files and documents; shared edits require confirmation.",
+          "evidenceNote": "Workspace actions section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "spark:obs:event",
+          "capabilityId": "event-triggers",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "title": "Event-based schedules",
+          "summary": "Task triggers can respond to a condition such as a flight delay.",
+          "evidenceNote": "Common questions describes event schedules.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "spark:obs:renamed",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "title": "Spark renamed to Task",
+          "summary": "Official help explains Spark beta evolved into the Task interface, preserving existing tasks and schedules.",
+          "evidenceNote": "Common questions: Where did Spark go? No date of rename given.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "spark:obs:timed",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "title": "Schedules for background tasks",
+          "summary": "A task may execute at a selected time or recur; access limits apply.",
+          "evidenceNote": "Common questions distinguishes schedules from chat scheduled actions.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "tomo",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Text-first personal assistant launched June 2026 with reminders and connected calendar and email.",
+      "limitations": "Launch and payment integration dated; separate Dachi model article has no exact publication date displayed and is captured as a current observation. Fae acquisition is not proof that all Fae features migrated.",
+      "sourceChecks": [
+        {
+          "url": "https://www.tomo.ai/blog/dachi-1-0",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Dachi model technical article; public provider page verified."
+        },
+        {
+          "url": "https://www.tomo.ai/blog/introducing-tomo",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Tomo launch announcement; public provider page verified."
+        },
+        {
+          "url": "https://www.tomo.ai/blog/tomo-acquires-fae",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official October 21 acquisition announcement; migration planned for November 2, no claim of migrated features."
+        },
+        {
+          "url": "https://www.tomo.ai/blog/tomo-x-link",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Link announcement; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "tomo:obs-eval",
+          "capabilityId": "evaluation-review",
+          "sourceUrl": "https://www.tomo.ai/blog/dachi-1-0",
+          "title": "Conversation and subagent evaluation",
+          "summary": "Tomo describes internal evaluation suites for conversation, timing and subagent routing.",
+          "evidenceNote": "TomoBench description; vendor testing not independent.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "tomo:obs-model",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://www.tomo.ai/blog/dachi-1-0",
+          "title": "Task-based model routing",
+          "summary": "Tomo routes conversational turns to models suited for the work; Dachi handles everyday conversation.",
+          "evidenceNote": "No regressions in core capabilities; provider model routing, not user model choice.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "tomo:obs-multi",
+          "capabilityId": "multi-agent-coordination",
+          "sourceUrl": "https://www.tomo.ai/blog/dachi-1-0",
+          "title": "Task routing across subagents",
+          "summary": "Tomo describes dispatching tasks to a set of twelve subagents.",
+          "evidenceNote": "Subagent Routing section; no independent execution test.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "town",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Townie assistant connects work tools; dated changelog covers collaborative routines, access and integrations.",
+      "limitations": "Only representative milestones analyzed; enterprise plans, admin consent and integrations constrain access.",
+      "sourceChecks": [
+        {
+          "url": "https://www.town.com/docs/getting-started",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Town product documentation; public provider page verified."
+        },
+        {
+          "url": "https://www.town.com/updates",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Town changelog; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "town:obs-devin",
+          "capabilityId": "observability",
+          "sourceUrl": "https://www.town.com/updates",
+          "title": "Devin coding session tracking",
+          "summary": "Connect Devin account to inspect past sessions and draft handoffs on updates.",
+          "evidenceNote": "November 25, Devin Integration.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "town:obs-files",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://www.town.com/docs/getting-started",
+          "title": "Google Drive documents",
+          "summary": "Docs identify Google Drive file and document access.",
+          "evidenceNote": "What it connects to section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "town:obs-integrations",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://www.town.com/docs/getting-started",
+          "title": "Work integrations",
+          "summary": "Lists GitHub, Slack, CRM and Google Workspace among supported connectors.",
+          "evidenceNote": "What it connects to section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "town:obs-memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://www.town.com/updates",
+          "title": "Town Wiki",
+          "summary": "Wiki updates nightly with user and project context and permits edits.",
+          "evidenceNote": "July 29, Introducing the Town Wiki.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "town:obs-routines",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://www.town.com/docs/getting-started",
+          "title": "Automatic routines",
+          "summary": "Townie runs user-configured routines in the background.",
+          "evidenceNote": "What it connects to section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    }
+  ]
+}

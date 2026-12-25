@@ -2,166 +2,652 @@
   "schemaVersion": 1,
   "mappings": [
     {
-      "changeId": "openclaw:github-496066762:incognito-child-lifetime",
-      "capabilityId": "multi-agent-coordination",
-      "relevance": "direct",
-      "rationale": "Child agents can finish after parent turn: In private/incognito conversations, a spawned agent continues after its launch turn completes and can return its result to the parent."
-    },
-    {
-      "changeId": "openclaw:github-496066762:recovery-route",
-      "capabilityId": "state-recovery",
-      "relevance": "direct",
-      "rationale": "Recovered replies stay in web conversation: After a gateway restart, recovered browser-chat messages and notices do not also go to a messaging chat previously used by the agent."
-    },
-    {
-      "changeId": "openclaw:github-496066762:recovery-route",
-      "capabilityId": "notifications",
-      "relevance": "direct",
-      "rationale": "Recovered replies stay in web conversation: After a gateway restart, recovered browser-chat messages and notices do not also go to a messaging chat previously used by the agent."
-    },
-    {
-      "changeId": "openclaw:github-496066762:protected-config-lists",
-      "capabilityId": "access-security",
-      "relevance": "direct",
-      "rationale": "Guard protected configuration lists: Configuration edits that would implicitly remove agents’ models, channel accounts, MCP servers, or secret providers are rejected unless the replacement is intentional."
-    },
-    {
-      "changeId": "openclaw:github-496066762:mcp-backup-import",
-      "capabilityId": "external-connectors",
-      "relevance": "direct",
-      "rationale": "Import MCP server configuration from selected backup: Migration selects Claude Code user MCP servers from the chosen backup rather than the computer’s active configuration."
-    },
-    {
-      "changeId": "openclaw:github-496066762:rollback-compatibility",
-      "capabilityId": "state-recovery",
-      "relevance": "direct",
-      "rationale": "Block known incompatible downgrade: Extended-stable update checks prevent choosing a release known to be unable to open the current database; unknown compatibility prompts a backup recommendation."
-    },
-    {
-      "changeId": "openclaw:github-491004898:side-chat",
-      "capabilityId": "session-context",
-      "relevance": "direct",
-      "rationale": "Saved side conversations with shared history: A side chat now includes the conversation history and a full composer, and can be saved outside Incognito. It does not automatically send its findings back to the original thread."
-    },
-    {
-      "changeId": "openclaw:github-491004898:side-chat",
-      "capabilityId": "interface-access",
-      "relevance": "direct",
-      "rationale": "Saved side conversations with shared history: A side chat now includes the conversation history and a full composer, and can be saved outside Incognito. It does not automatically send its findings back to the original thread."
-    },
-    {
-      "changeId": "openclaw:github-491004898:approval-stop",
-      "capabilityId": "human-approval",
-      "relevance": "direct",
-      "rationale": "Stop retains an unsent approval: Stopping while a model selection is saving no longer sends a pending approval; the approval stays in the composer for review."
-    },
-    {
-      "changeId": "openclaw:github-491004898:partial-reply-context",
-      "capabilityId": "session-context",
-      "relevance": "direct",
-      "rationale": "Keep context after stopping a partial response: When a stopped response is saved, following turns preserve earlier context and queued corrections remain unless canceled."
-    },
-    {
-      "changeId": "openclaw:github-491004898:partial-reply-context",
-      "capabilityId": "state-recovery",
-      "relevance": "direct",
-      "rationale": "Keep context after stopping a partial response: When a stopped response is saved, following turns preserve earlier context and queued corrections remain unless canceled."
-    },
-    {
-      "changeId": "openclaw:github-491004898:update-observer",
-      "capabilityId": "observability",
-      "relevance": "direct",
-      "rationale": "Continue observing interrupted updates: The CLI continues following an existing update when a gateway restart interrupts its status request, without launching another update or extending the deadline."
-    },
-    {
-      "changeId": "openclaw:github-491004898:update-observer",
-      "capabilityId": "state-recovery",
-      "relevance": "direct",
-      "rationale": "Continue observing interrupted updates: The CLI continues following an existing update when a gateway restart interrupts its status request, without launching another update or extending the deadline."
-    },
-    {
-      "changeId": "openclaw:github-487556868:live-steering",
-      "capabilityId": "coding-delegation",
-      "relevance": "direct",
-      "rationale": "Redirect a compatible coding agent during work: A user can send a textual course correction to a supported coding agent without waiting for its current work to finish. Prior edits are not undone and unsupported agents queue the message."
-    },
-    {
-      "changeId": "openclaw:github-487556868:coding-agent-tools",
-      "capabilityId": "tool-execution",
-      "relevance": "direct",
-      "rationale": "Compatible coding agents can call OpenClaw tools: Supported external coding agents may use OpenClaw’s messaging and other tools when ordinary tool permissions approve them, retaining their own model account."
-    },
-    {
-      "changeId": "openclaw:github-487556868:timed-chat-retry",
-      "capabilityId": "state-recovery",
-      "relevance": "direct",
-      "rationale": "One timed retry after quota reset: If a provider gives a quota reset time, an interrupted chat can request one retry; it must remain open and connected, and several user actions cancel the timer."
-    },
-    {
-      "changeId": "openclaw:github-487556868:pull-local-model",
-      "capabilityId": "model-provider",
-      "relevance": "direct",
-      "rationale": "Download a supported local model through Settings: Administrators can request a model download from reachable Ollama or llmman servers that permit keyless downloads, then select the installed model."
-    },
-    {
-      "changeId": "openclaw:github-487556868:pull-local-model",
-      "capabilityId": "interface-access",
-      "relevance": "direct",
-      "rationale": "Download a supported local model through Settings: Administrators can request a model download from reachable Ollama or llmman servers that permit keyless downloads, then select the installed model."
-    },
-    {
-      "changeId": "openclaw:github-487556868:setup-review-service",
-      "capabilityId": "human-approval",
-      "relevance": "direct",
-      "rationale": "Choose whether setup installs a background gateway: The guided Custom setup asks whether to install its supported background service instead of assuming that choice; users can run the gateway in the foreground instead."
-    },
-    {
-      "changeId": "openclaw:github-491142438:gemini-plan-search",
-      "capabilityId": "web-research",
-      "relevance": "inferred",
-      "rationale": "The release directly describes an eligible pilot and an extended-stable channel; broader availability is not established."
-    },
-    {
-      "changeId": "openclaw:github-491142438:gemini-plan-search",
-      "capabilityId": "model-provider",
-      "relevance": "inferred",
-      "rationale": "The release directly describes an eligible pilot and an extended-stable channel; broader availability is not established."
-    },
-    {
-      "changeId": "openclaw:github-491142438:isolated-muse-sessions",
-      "capabilityId": "session-context",
-      "relevance": "direct",
-      "rationale": "Separate native Muse session hosts: Sibling OpenClaw sessions use distinct native Muse hosts to isolate failures; subsequent turns in one session can still reuse a warm host."
-    },
-    {
-      "changeId": "openclaw:github-491142438:isolated-muse-sessions",
-      "capabilityId": "state-recovery",
-      "relevance": "direct",
-      "rationale": "Separate native Muse session hosts: Sibling OpenClaw sessions use distinct native Muse hosts to isolate failures; subsequent turns in one session can still reuse a warm host."
-    },
-    {
-      "changeId": "openclaw:github-491142438:queue-delivery",
-      "capabilityId": "notifications",
-      "relevance": "direct",
-      "rationale": "Queued follow-ups retain original destination: Follow-up messages keep the inbound reply target; a failed required start check leaves an outbound item pending rather than completing it before delivery."
-    },
-    {
-      "changeId": "openclaw:github-491142438:queue-delivery",
-      "capabilityId": "state-recovery",
-      "relevance": "direct",
-      "rationale": "Queued follow-ups retain original destination: Follow-up messages keep the inbound reply target; a failed required start check leaves an outbound item pending rather than completing it before delivery."
-    },
-    {
-      "changeId": "openclaw:github-491142438:safe-resets",
-      "capabilityId": "access-security",
-      "relevance": "direct",
-      "rationale": "Protect workspace data during resets: Configuration-only and credential/session resets protect agent databases and workspace files even when their paths overlap cleared files."
-    },
-    {
-      "changeId": "openclaw:github-491142438:safe-resets",
+      "changeId": "dots:email-plus:email",
       "capabilityId": "file-access",
       "relevance": "direct",
-      "rationale": "Protect workspace data during resets: Configuration-only and credential/session resets protect agent databases and workspace files even when their paths overlap cleared files."
+      "rationale": "Documented change relates to file-access: Users gaining access can forward threads or attachments, send instructions and receive emailed updates."
+    },
+    {
+      "changeId": "dots:email-plus:email",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: Users gaining access can forward threads or attachments, send instructions and receive emailed updates."
+    },
+    {
+      "changeId": "dots:email-plus:email",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Documented change relates to notifications: Users gaining access can forward threads or attachments, send instructions and receive emailed updates."
+    },
+    {
+      "changeId": "dots:global-access:activity",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Documented change relates to observability: Users can inspect ongoing between-chat work via the profile."
+    },
+    {
+      "changeId": "dots:global-access:availability",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: The dated update expands supported regions and plans and enables dots by default in Enterprise."
+    },
+    {
+      "changeId": "dots:launch:background",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Documented change relates to notifications: The assistant can work between conversations on its cloud environment and surface progress."
+    },
+    {
+      "changeId": "dots:launch:background",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: The assistant can work between conversations on its cloud environment and surface progress."
+    },
+    {
+      "changeId": "dots:launch:context",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "Documented change relates to persistent-memory: The assistant learns preferences and carries context across communication channels."
+    },
+    {
+      "changeId": "dots:launch:context",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Documented change relates to session-context: The assistant learns preferences and carries context across communication channels."
+    },
+    {
+      "changeId": "dots:launch:permissions",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: Connected apps are user-selected; rule-based action reviews govern consequential actions."
+    },
+    {
+      "changeId": "dots:launch:permissions",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Connected apps are user-selected; rule-based action reviews govern consequential actions."
+    },
+    {
+      "changeId": "dots:meetings:notes",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to file-access: After consent and recording, notes and follow-ups are saved to Space on eligible Business/Enterprise macOS accounts."
+    },
+    {
+      "changeId": "dots:meetings:notes",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: After consent and recording, notes and follow-ups are saved to Space on eligible Business/Enterprise macOS accounts."
+    },
+    {
+      "changeId": "dots:terra:models",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Documented change relates to model-provider: The service can use different available models for separate work segments."
+    },
+    {
+      "changeId": "duet:intro:background",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Documented change relates to notifications: A hosted browser handles tasks while the user is away and sends completion or review notifications."
+    },
+    {
+      "changeId": "duet:intro:background",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: A hosted browser handles tasks while the user is away and sends completion or review notifications."
+    },
+    {
+      "changeId": "duet:intro:gate",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Important external actions such as email or purchases require confirmation; scheduled routines can differ."
+    },
+    {
+      "changeId": "duet:intro:memory",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Documented change relates to external-connectors: Duet inherits Claude account memory, skills, and selected integrations."
+    },
+    {
+      "changeId": "duet:intro:memory",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "Documented change relates to persistent-memory: Duet inherits Claude account memory, skills, and selected integrations."
+    },
+    {
+      "changeId": "duet:link:payments",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Documented change relates to external-connectors: Users connect the digital wallet and authorize purchases before Duet pays."
+    },
+    {
+      "changeId": "duet:link:payments",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Users connect the digital wallet and authorize purchases before Duet pays."
+    },
+    {
+      "changeId": "duet:model-effort:selection",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Documented change relates to model-provider: Users can choose model and reasoning effort on listed plans subject to organization permissions."
+    },
+    {
+      "changeId": "duet:preview-exit:availability",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: The Dec 10 update names Pro, Max, Ultra and Team in supported countries."
+    },
+    {
+      "changeId": "fo:launch:controls",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Dedicated identities and distinct action channels provide accountability."
+    },
+    {
+      "changeId": "fo:launch:human",
+      "capabilityId": "tool-execution",
+      "relevance": "inferred",
+      "rationale": "Human assistance is a service fallback, not evidence of autonomous tool execution."
+    },
+    {
+      "changeId": "fo:launch:identity",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Wajo describes agents with their own inbox, number and voice."
+    },
+    {
+      "changeId": "grok-bot:2026-12-10:checkins",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "A user can guide the topics, timing and tone of messages started by the Bot."
+    },
+    {
+      "changeId": "grok-bot:2026-12-10:org-sharing",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Team Bots can be made available to another team or the organization."
+    },
+    {
+      "changeId": "grok-bot:2026-12-10:progress",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "The Bot posts a progress message while a helper continues running."
+    },
+    {
+      "changeId": "grok-bot:2026-12-10:progress",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "The Bot posts a progress message while a helper continues running."
+    },
+    {
+      "changeId": "grok-bot:2026-12-16:cloud",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "The Bot can start cloud agents on Ubuntu or a blank machine; the approval card identifies the platform."
+    },
+    {
+      "changeId": "grok-bot:2026-12-16:cloud",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "The Bot can start cloud agents on Ubuntu or a blank machine; the approval card identifies the platform."
+    },
+    {
+      "changeId": "grok-bot:2026-12-16:connectors",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "A connector using account sign-in can be explicitly disconnected."
+    },
+    {
+      "changeId": "grok-bot:2026-12-16:connectors",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "A connector using account sign-in can be explicitly disconnected."
+    },
+    {
+      "changeId": "grok-bot:2026-12-16:pr-card",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Chat displays PR details such as status, branches and change size; this does not review the code."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:background",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Users can store background links, files or text and remove them later; saved skills can carry associated files."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:background",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "Users can store background links, files or text and remove them later; saved skills can carry associated files."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:recover",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "A Grok routine running within 15 minutes can continue from its preceding run."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:skill-review",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Pending skill changes list their files for approval."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:teams",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "An installed Bot can react to channel posts without mention after owner/admin approval."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:teams",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "An installed Bot can react to channel posts without mention after owner/admin approval."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:teams",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "An installed Bot can react to channel posts without mention after owner/admin approval."
+    },
+    {
+      "changeId": "grok-bot:2026-12-20:handoff",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "A Bot can use context from its owner's other Bots and hand off suitable tasks."
+    },
+    {
+      "changeId": "grok-bot:2026-12-20:reconnect",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "A Bot warns of an approaching key expiry and offers reconnection."
+    },
+    {
+      "changeId": "grok-bot:2026-12-20:reconnect",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "A Bot warns of an approaching key expiry and offers reconnection."
+    },
+    {
+      "changeId": "grok-bot:2026-12-20:slack",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Users can invoke their own Bot in a Slack thread or direct conversation; each person receives their own Bot."
+    },
+    {
+      "changeId": "grok-bot:2026-12-20:slack",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Users can invoke their own Bot in a Slack thread or direct conversation; each person receives their own Bot."
+    },
+    {
+      "changeId": "hermes:github-303253350:fallback",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding model provider area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-303253350:mcp",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding external connectors area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-303253350:profiles",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding access security area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-315983809:curator",
+      "capabilityId": "evaluation-review",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding evaluation review area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-315983809:learn",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding persistent memory area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-315983809:lmstudio",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding model provider area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-319048283:goal",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-319048283:kanban",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-319048283:restart",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-331020350:notify",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding notifications area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-331020350:search",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-331020350:swarm",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-342102548:async",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-342102548:batch-memory",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding persistent memory area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-342102548:blueprint",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding scheduled tasks area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-342102548:raft",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding event triggers area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-347692471:contract",
+      "capabilityId": "evaluation-review",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding evaluation review area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-347692471:fanout",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-347692471:learn",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding persistent memory area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-379999964:bot",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-379999964:cron",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding scheduled tasks area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-379999964:steer",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-412226006:connectors",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding external connectors area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-412226006:local",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding model provider area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-412226006:replay",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-435665175:gateway",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-435665175:group",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-435665175:webapp",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding interface access area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-473443844:mcp",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding external connectors area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-473443844:remote",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding human approval area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-473443844:resume",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-485493233:crash-notice",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Report crash recovery in Desktop: Desktop informs the user when it has recovered following a crash."
+    },
+    {
+      "changeId": "hermes:github-485493233:oversize-request",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Protect chat state from oversized requests: Inline images are reduced in size and rejected oversized provider requests no longer needlessly reset the session."
+    },
+    {
+      "changeId": "hermes:github-485493233:oversize-request",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Protect chat state from oversized requests: Inline images are reduced in size and rejected oversized provider requests no longer needlessly reset the session."
+    },
+    {
+      "changeId": "hermes:github-485493233:relay-push",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Preserve mobile push through gateway relay: Push delivery remains enabled in relay mode after mobile pairing, and the gateway preserves restart results when a replacement process takes over."
+    },
+    {
+      "changeId": "hermes:github-485493233:relay-push",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Preserve mobile push through gateway relay: Push delivery remains enabled in relay mode after mobile pairing, and the gateway preserves restart results when a replacement process takes over."
+    },
+    {
+      "changeId": "hermes:github-487427098:portal-plugin-provider",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Credentialed provider calls from plugins: Plugins can invoke Nous Portal via a request that uses provider credentials, rather than a generic claim that arbitrary services are connected."
+    },
+    {
+      "changeId": "hermes:github-487427098:portal-plugin-provider",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Credentialed provider calls from plugins: Plugins can invoke Nous Portal via a request that uses provider credentials, rather than a generic claim that arbitrary services are connected."
+    },
+    {
+      "changeId": "hermes:github-487427098:suggested-prompts",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Optional Desktop next-prompt suggestions: The Desktop composer can display predicted next prompts as unobtrusive text; users can turn suggestions off."
+    },
+    {
+      "changeId": "hermes:github-489774028:cloud-transfer-additive",
+      "capabilityId": "state-recovery",
+      "relevance": "inferred",
+      "rationale": "Additive transfer may preserve continuity across machines, but the notes do not establish backup recovery."
+    },
+    {
+      "changeId": "hermes:github-489774028:shared-projects",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "inferred",
+      "rationale": "Shared project access can aid coordination, but the release does not show coordinated execution."
+    },
+    {
+      "changeId": "hermes:github-489774028:staggered-schedules",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "Stagger scheduled job starts: Scheduled jobs can opt into staggered start times, which distributes starts rather than requiring all jobs to run at once."
+    },
+    {
+      "changeId": "hermes:github-489774028:webhook-queues",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "Queue distinct webhook events in one run: Webhook handling can queue separate events for processing in a single execution; shell hooks can also wake otherwise idle sessions."
+    },
+    {
+      "changeId": "hermes:github-495104602:approve-suggested-jobs",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Approve proactive scheduled-job suggestions: Hermes can propose scheduled jobs inferred from a conversation, but their suggestions are not saved until a person accepts the card. The suggestion feature defaults on."
+    },
+    {
+      "changeId": "hermes:github-495104602:approve-suggested-jobs",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "Approve proactive scheduled-job suggestions: Hermes can propose scheduled jobs inferred from a conversation, but their suggestions are not saved until a person accepts the card. The suggestion feature defaults on."
+    },
+    {
+      "changeId": "hermes:github-495104602:background-compaction",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Prepare chat compaction in the background: Hermes prepares a long-conversation summary before context is exhausted, avoiding most compaction waits when that summary is ready; this is distinct from persistent personal memory."
+    },
+    {
+      "changeId": "hermes:github-495104602:computer-use-batching",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Multi-step computer use: Enabled computer use can plan a sequence of clicks and keystrokes, inspect a target before clicking, and accommodate slower screens, reducing model round trips in the vendor’s matched tests."
+    },
+    {
+      "changeId": "hermes:github-495104602:granular-tool-controls",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Per-agent tool and recipient permissions: Agents can be granted, denied, or required to ask for specific tools, actions, and recipients, keeping separate agent scopes distinct."
+    },
+    {
+      "changeId": "hermes:github-495104602:granular-tool-controls",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Per-agent tool and recipient permissions: Agents can be granted, denied, or required to ask for specific tools, actions, and recipients, keeping separate agent scopes distinct."
+    },
+    {
+      "changeId": "hermes:github-495104602:network-continuity",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Resume work after network loss: A turn interrupted by lost connectivity can wait and continue its existing request after reconnection for up to six hours."
+    },
+    {
+      "changeId": "hermes:github-495104602:plugin-permission-updates",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Plugin updates respect changed permissions: Plugins can update automatically, while updates that add permissions wait for approval except for certain previously used official plugins; automatic updates can be turned off."
+    },
+    {
+      "changeId": "hermes:github-495104602:plugin-permission-updates",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Plugin updates respect changed permissions: Plugins can update automatically, while updates that add permissions wait for approval except for certain previously used official plugins; automatic updates can be turned off."
+    },
+    {
+      "changeId": "hermes:github-495104602:plugin-sdk-beta",
+      "capabilityId": "external-connectors",
+      "relevance": "inferred",
+      "rationale": "The beta SDK enables extension integrations; this is conditional preview evidence, not proof of general availability."
+    },
+    {
+      "changeId": "hermes:github-495104602:plugin-sdk-beta",
+      "capabilityId": "tool-execution",
+      "relevance": "inferred",
+      "rationale": "The beta plugin SDK can define tools; it is not stable availability evidence."
+    },
+    {
+      "changeId": "hermes:github-495104602:remote-machine-access",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Named SSH machines accessible from chat: A chat can run commands and edit files on a named SSH machine; first access to the computer in front of the user by a remote or cloud agent requests approval."
+    },
+    {
+      "changeId": "hermes:github-495104602:remote-machine-access",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Named SSH machines accessible from chat: A chat can run commands and edit files on a named SSH machine; first access to the computer in front of the user by a remote or cloud agent requests approval."
+    },
+    {
+      "changeId": "hermes:github-495104602:remote-machine-access",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Named SSH machines accessible from chat: A chat can run commands and edit files on a named SSH machine; first access to the computer in front of the user by a remote or cloud agent requests approval."
+    },
+    {
+      "changeId": "hermes:github-496539876:browser-profile",
+      "capabilityId": "web-research",
+      "relevance": "inferred",
+      "rationale": "Browser profile selection can support authenticated browsing workflows; it does not establish search or research quality."
+    },
+    {
+      "changeId": "hermes:github-496539876:cache-diagnostics",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Inspect prompt-cache misses: Desktop includes an explanation view for prompt-cache misses, making cache behavior easier to inspect."
+    },
+    {
+      "changeId": "hermes:github-496539876:media-context",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Retain audio and video files for later turns: Previously supplied audio and video remain available when the same conversation continues into later turns."
+    },
+    {
+      "changeId": "hermes:github-496539876:media-context",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Retain audio and video files for later turns: Previously supplied audio and video remain available when the same conversation continues into later turns."
     },
     {
       "changeId": "hermes:github-496539876:mobile-auth",
@@ -182,184 +668,1456 @@
       "rationale": "Budgeted rolling subagent fan-out: A large group of delegated child agents can be queued and admitted in a rolling window under a spending limit."
     },
     {
-      "changeId": "hermes:github-496539876:browser-profile",
-      "capabilityId": "web-research",
-      "relevance": "inferred",
-      "rationale": "Browser profile selection can support authenticated browsing workflows; it does not establish search or research quality."
-    },
-    {
-      "changeId": "hermes:github-496539876:media-context",
-      "capabilityId": "session-context",
-      "relevance": "direct",
-      "rationale": "Retain audio and video files for later turns: Previously supplied audio and video remain available when the same conversation continues into later turns."
-    },
-    {
-      "changeId": "hermes:github-496539876:media-context",
-      "capabilityId": "file-access",
-      "relevance": "direct",
-      "rationale": "Retain audio and video files for later turns: Previously supplied audio and video remain available when the same conversation continues into later turns."
-    },
-    {
-      "changeId": "hermes:github-496539876:cache-diagnostics",
-      "capabilityId": "observability",
-      "relevance": "direct",
-      "rationale": "Inspect prompt-cache misses: Desktop includes an explanation view for prompt-cache misses, making cache behavior easier to inspect."
-    },
-    {
-      "changeId": "hermes:github-495104602:computer-use-batching",
-      "capabilityId": "tool-execution",
-      "relevance": "direct",
-      "rationale": "Multi-step computer use: Enabled computer use can plan a sequence of clicks and keystrokes, inspect a target before clicking, and accommodate slower screens, reducing model round trips in the vendor’s matched tests."
-    },
-    {
-      "changeId": "hermes:github-495104602:background-compaction",
-      "capabilityId": "session-context",
-      "relevance": "direct",
-      "rationale": "Prepare chat compaction in the background: Hermes prepares a long-conversation summary before context is exhausted, avoiding most compaction waits when that summary is ready; this is distinct from persistent personal memory."
-    },
-    {
-      "changeId": "hermes:github-495104602:network-continuity",
-      "capabilityId": "state-recovery",
-      "relevance": "direct",
-      "rationale": "Resume work after network loss: A turn interrupted by lost connectivity can wait and continue its existing request after reconnection for up to six hours."
-    },
-    {
-      "changeId": "hermes:github-495104602:remote-machine-access",
-      "capabilityId": "tool-execution",
-      "relevance": "direct",
-      "rationale": "Named SSH machines accessible from chat: A chat can run commands and edit files on a named SSH machine; first access to the computer in front of the user by a remote or cloud agent requests approval."
-    },
-    {
-      "changeId": "hermes:github-495104602:remote-machine-access",
-      "capabilityId": "file-access",
-      "relevance": "direct",
-      "rationale": "Named SSH machines accessible from chat: A chat can run commands and edit files on a named SSH machine; first access to the computer in front of the user by a remote or cloud agent requests approval."
-    },
-    {
-      "changeId": "hermes:github-495104602:remote-machine-access",
-      "capabilityId": "human-approval",
-      "relevance": "direct",
-      "rationale": "Named SSH machines accessible from chat: A chat can run commands and edit files on a named SSH machine; first access to the computer in front of the user by a remote or cloud agent requests approval."
-    },
-    {
-      "changeId": "hermes:github-495104602:granular-tool-controls",
-      "capabilityId": "access-security",
-      "relevance": "direct",
-      "rationale": "Per-agent tool and recipient permissions: Agents can be granted, denied, or required to ask for specific tools, actions, and recipients, keeping separate agent scopes distinct."
-    },
-    {
-      "changeId": "hermes:github-495104602:granular-tool-controls",
-      "capabilityId": "human-approval",
-      "relevance": "direct",
-      "rationale": "Per-agent tool and recipient permissions: Agents can be granted, denied, or required to ask for specific tools, actions, and recipients, keeping separate agent scopes distinct."
-    },
-    {
-      "changeId": "hermes:github-495104602:approve-suggested-jobs",
-      "capabilityId": "scheduled-tasks",
-      "relevance": "direct",
-      "rationale": "Approve proactive scheduled-job suggestions: Hermes can propose scheduled jobs inferred from a conversation, but their suggestions are not saved until a person accepts the card. The suggestion feature defaults on."
-    },
-    {
-      "changeId": "hermes:github-495104602:approve-suggested-jobs",
-      "capabilityId": "human-approval",
-      "relevance": "direct",
-      "rationale": "Approve proactive scheduled-job suggestions: Hermes can propose scheduled jobs inferred from a conversation, but their suggestions are not saved until a person accepts the card. The suggestion feature defaults on."
-    },
-    {
-      "changeId": "hermes:github-495104602:plugin-sdk-beta",
-      "capabilityId": "external-connectors",
-      "relevance": "inferred",
-      "rationale": "The beta SDK enables extension integrations; this is conditional preview evidence, not proof of general availability."
-    },
-    {
-      "changeId": "hermes:github-495104602:plugin-sdk-beta",
-      "capabilityId": "tool-execution",
-      "relevance": "inferred",
-      "rationale": "The beta plugin SDK can define tools; it is not stable availability evidence."
-    },
-    {
-      "changeId": "hermes:github-495104602:plugin-permission-updates",
-      "capabilityId": "access-security",
-      "relevance": "direct",
-      "rationale": "Plugin updates respect changed permissions: Plugins can update automatically, while updates that add permissions wait for approval except for certain previously used official plugins; automatic updates can be turned off."
-    },
-    {
-      "changeId": "hermes:github-495104602:plugin-permission-updates",
-      "capabilityId": "human-approval",
-      "relevance": "direct",
-      "rationale": "Plugin updates respect changed permissions: Plugins can update automatically, while updates that add permissions wait for approval except for certain previously used official plugins; automatic updates can be turned off."
-    },
-    {
-      "changeId": "hermes:github-489774028:shared-projects",
-      "capabilityId": "multi-agent-coordination",
-      "relevance": "inferred",
-      "rationale": "Shared project access can aid coordination, but the release does not show coordinated execution."
-    },
-    {
-      "changeId": "hermes:github-489774028:cloud-transfer-additive",
-      "capabilityId": "state-recovery",
-      "relevance": "inferred",
-      "rationale": "Additive transfer may preserve continuity across machines, but the notes do not establish backup recovery."
-    },
-    {
-      "changeId": "hermes:github-489774028:staggered-schedules",
-      "capabilityId": "scheduled-tasks",
-      "relevance": "direct",
-      "rationale": "Stagger scheduled job starts: Scheduled jobs can opt into staggered start times, which distributes starts rather than requiring all jobs to run at once."
-    },
-    {
-      "changeId": "hermes:github-489774028:webhook-queues",
-      "capabilityId": "event-triggers",
-      "relevance": "direct",
-      "rationale": "Queue distinct webhook events in one run: Webhook handling can queue separate events for processing in a single execution; shell hooks can also wake otherwise idle sessions."
-    },
-    {
-      "changeId": "hermes:github-487427098:suggested-prompts",
+      "changeId": "khoj:github-114072727:llama",
       "capabilityId": "interface-access",
       "relevance": "direct",
-      "rationale": "Optional Desktop next-prompt suggestions: The Desktop composer can display predicted next prompts as unobtrusive text; users can turn suggestions off."
+      "rationale": "Offline chat gains Llama 2 and setup in Emacs and Obsidian."
     },
     {
-      "changeId": "hermes:github-487427098:portal-plugin-provider",
+      "changeId": "khoj:github-114072727:llama",
       "capabilityId": "model-provider",
       "relevance": "direct",
-      "rationale": "Credentialed provider calls from plugins: Plugins can invoke Nous Portal via a request that uses provider credentials, rather than a generic claim that arbitrary services are connected."
+      "rationale": "Offline chat gains Llama 2 and setup in Emacs and Obsidian."
     },
     {
-      "changeId": "hermes:github-487427098:portal-plugin-provider",
-      "capabilityId": "tool-execution",
+      "changeId": "khoj:github-130225903:multiuser",
+      "capabilityId": "access-security",
       "relevance": "direct",
-      "rationale": "Credentialed provider calls from plugins: Plugins can invoke Nous Portal via a request that uses provider credentials, rather than a generic claim that arbitrary services are connected."
+      "rationale": "Postgres-backed shared hosting supports multiple users."
     },
     {
-      "changeId": "hermes:github-485493233:relay-push",
-      "capabilityId": "notifications",
+      "changeId": "khoj:github-130225903:references",
+      "capabilityId": "file-access",
       "relevance": "direct",
-      "rationale": "Preserve mobile push through gateway relay: Push delivery remains enabled in relay mode after mobile pairing, and the gateway preserves restart results when a replacement process takes over."
+      "rationale": "Chat interface improves display of supporting references."
     },
     {
-      "changeId": "hermes:github-485493233:relay-push",
-      "capabilityId": "state-recovery",
-      "relevance": "direct",
-      "rationale": "Preserve mobile push through gateway relay: Push delivery remains enabled in relay mode after mobile pairing, and the gateway preserves restart results when a replacement process takes over."
-    },
-    {
-      "changeId": "hermes:github-485493233:oversize-request",
-      "capabilityId": "session-context",
-      "relevance": "direct",
-      "rationale": "Protect chat state from oversized requests: Inline images are reduced in size and rejected oversized provider requests no longer needlessly reset the session."
-    },
-    {
-      "changeId": "hermes:github-485493233:oversize-request",
-      "capabilityId": "state-recovery",
-      "relevance": "direct",
-      "rationale": "Protect chat state from oversized requests: Inline images are reduced in size and rejected oversized provider requests no longer needlessly reset the session."
-    },
-    {
-      "changeId": "hermes:github-485493233:crash-notice",
+      "changeId": "khoj:github-152790238:connectivity",
       "capabilityId": "observability",
       "relevance": "direct",
-      "rationale": "Report crash recovery in Desktop: Desktop informs the user when it has recovered following a crash."
+      "rationale": "Desktop interface now indicates backend connectivity."
+    },
+    {
+      "changeId": "khoj:github-152790238:llama3",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Offline chat gains Llama 3 support and actor improvements."
+    },
+    {
+      "changeId": "khoj:github-152790238:search",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Search model configuration becomes more flexible alongside a default cross-encoder upgrade."
+    },
+    {
+      "changeId": "khoj:github-168690276:webui",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Home, chat, settings, search, automations and agent pages receive new layouts with mobile and dark-mode support."
+    },
+    {
+      "changeId": "khoj:github-177467691:titles",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Title menu permits editing, sharing and deleting a conversation."
+    },
+    {
+      "changeId": "khoj:github-177467691:titles",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Title menu permits editing, sharing and deleting a conversation."
+    },
+    {
+      "changeId": "khoj:github-185868726:tools",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Release improves the process for choosing tools and output modes."
+    },
+    {
+      "changeId": "khoj:github-207093687:e2b",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "E2B becomes supported as a code sandbox provider."
+    },
+    {
+      "changeId": "khoj:github-207093687:e2b",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "E2B becomes supported as a code sandbox provider."
+    },
+    {
+      "changeId": "khoj:github-207093687:export",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Web app adds conversation export and account deletion."
+    },
+    {
+      "changeId": "khoj:github-207093687:sync",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Obsidian synchronization improves for larger vaults."
+    },
+    {
+      "changeId": "khoj:github-207093687:thinking",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Research mode supports Claude 3.7 extended-thinking mode."
+    },
+    {
+      "changeId": "khoj:github-222323669:edit",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Obsidian client supports discussion and editing of notes."
+    },
+    {
+      "changeId": "khoj:github-222323669:operate",
+      "capabilityId": "tool-execution",
+      "relevance": "inferred",
+      "rationale": "Self-hosted operator can browse visually, edit files and use a terminal; experimental and requires setup."
+    },
+    {
+      "changeId": "khoj:github-222323669:steer",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Follow-up suggestions can influence an ongoing research session."
+    },
+    {
+      "changeId": "khoj:github-489779230:auth",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Self-hosted teams can configure SMTP magic links and OIDC login or Google sign-in."
+    },
+    {
+      "changeId": "khoj:github-489779230:desktop-remove",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "The 2.0 release has no desktop application; use browser or supported editors."
+    },
+    {
+      "changeId": "khoj:github-489779230:fallback",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Separate fast and deep models, configurable reasoning and admin fallback choices."
+    },
+    {
+      "changeId": "khoj:github-489779230:local-index-remove",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Server-side local folder indexing removed; web and editor clients are the replacement synchronization paths."
+    },
+    {
+      "changeId": "khoj:github-489779230:mcp",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Administrator can configure MCP servers for use during research."
+    },
+    {
+      "changeId": "khoj:github-489779230:mcp",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Administrator can configure MCP servers for use during research."
+    },
+    {
+      "changeId": "khoj:github-489779230:memory",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "Remembers useful context between conversations with settings to review or disable it."
+    },
+    {
+      "changeId": "khoj:github-489779230:offline-remove",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Built-in offline chat and local Whisper were removed; external local model servers remain an alternative."
+    },
+    {
+      "changeId": "khoj:github-489779230:research",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Research uses parallel notes, web and code tools; follow-ups can redirect the live run."
+    },
+    {
+      "changeId": "khoj:github-489779230:research",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Research uses parallel notes, web and code tools; follow-ups can redirect the live run."
+    },
+    {
+      "changeId": "khoj:github-489779230:search",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Exa search and page reading added; web search and code execution require configuration."
+    },
+    {
+      "changeId": "khoj:github-97081761:chat",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Khoj Chat becomes non-beta and available through Emacs and a progressive web client."
+    },
+    {
+      "changeId": "khoj:github-97081761:refs",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "The web and Emacs clients expose the notes used for a response."
+    },
+    {
+      "changeId": "lindy:apps:connect",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Composio adds numerous applications including Word and PowerPoint; connection requires approval."
+    },
+    {
+      "changeId": "lindy:apps:connect",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Composio adds numerous applications including Word and PowerPoint; connection requires approval."
+    },
+    {
+      "changeId": "lindy:browser:browser",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Navigates sites, clicks and enters form information."
+    },
+    {
+      "changeId": "lindy:browser:mcp",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Connect compatible AI apps to start tasks, see progress and locate files."
+    },
+    {
+      "changeId": "lindy:browser:mcp",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Connect compatible AI apps to start tasks, see progress and locate files."
+    },
+    {
+      "changeId": "lindy:browser:mcp",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Connect compatible AI apps to start tasks, see progress and locate files."
+    },
+    {
+      "changeId": "lindy:controls:share",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Share files and skills with chosen teammates rather than the whole workspace."
+    },
+    {
+      "changeId": "lindy:controls:usage",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Usage charts and thread drilldowns adjust to user-selected time ranges."
+    },
+    {
+      "changeId": "lindy:teams:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Users can approve drafts in Teams chat."
+    },
+    {
+      "changeId": "lindy:teams:interface",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Users can mention Lindy in channels and group chats or send DMs."
+    },
+    {
+      "changeId": "lindy:teams:interface",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Users can mention Lindy in channels and group chats or send DMs."
+    },
+    {
+      "changeId": "lindy:teams:routine",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Configured routines send briefings through Teams."
+    },
+    {
+      "changeId": "lindy:webhooks:events",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "Stripe, Slack and configured custom webhooks can trigger app updates."
+    },
+    {
+      "changeId": "manus-cue:2026-09-28:contact",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "An agent can receive calls and leave the user a summary in Cue."
+    },
+    {
+      "changeId": "manus-cue:2026-09-28:identity",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Each agent can have its own communication identity and computer, subject to access and budget."
+    },
+    {
+      "changeId": "manus-cue:2026-09-28:identity",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Each agent can have its own communication identity and computer, subject to access and budget."
+    },
+    {
+      "changeId": "manus-cue:2026-09-28:team",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Several agents in a shared conversation can pass work among roles while a person sets direction and decides."
+    },
+    {
+      "changeId": "muse:control-rollout:access",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: Users decide what services are accessible and can limit or withdraw permissions."
+    },
+    {
+      "changeId": "muse:control-rollout:access",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Documented change relates to external-connectors: Users decide what services are accessible and can limit or withdraw permissions."
+    },
+    {
+      "changeId": "muse:control-rollout:review",
+      "capabilityId": "evaluation-review",
+      "relevance": "direct",
+      "rationale": "Documented change relates to evaluation-review: A separate security agent checks proposed actions against granted permissions."
+    },
+    {
+      "changeId": "muse:control-rollout:review",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: A separate security agent checks proposed actions against granted permissions."
+    },
+    {
+      "changeId": "muse:eu-launch:eu",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: The official release reports access in the European Union, free with optional paid usage plans."
+    },
+    {
+      "changeId": "muse:launch:checkin",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Longer tasks progress away from the app; the agent returns when circumstances change or approval is needed."
+    },
+    {
+      "changeId": "muse:launch:checkin",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Documented change relates to notifications: Longer tasks progress away from the app; the agent returns when circumstances change or approval is needed."
+    },
+    {
+      "changeId": "muse:launch:message",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: Users communicate with the agent through its app or WhatsApp."
+    },
+    {
+      "changeId": "muse:launch:vm",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: A separate virtual computer can browse and carry out tasks while users step away."
+    },
+    {
+      "changeId": "muse:launch:vm",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: A separate virtual computer can browse and carry out tasks while users step away."
+    },
+    {
+      "changeId": "muse:network:controls",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: Users choose connections and information-sharing limits; conversations are visible and agents ask before sharing beyond permission."
+    },
+    {
+      "changeId": "muse:network:controls",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Users choose connections and information-sharing limits; conversations are visible and agents ask before sharing beyond permission."
+    },
+    {
+      "changeId": "muse:network:controls",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Documented change relates to observability: Users choose connections and information-sharing limits; conversations are visible and agents ask before sharing beyond permission."
+    },
+    {
+      "changeId": "muse:network:network",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Documented change relates to multi-agent-coordination: Connected Muses can coordinate plans and handle follow-up with separate individual contexts."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:gateway",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Optional Iron Proxy and default OneCLI install through gateway skills with a common approval contract."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:gateway",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Optional Iron Proxy and default OneCLI install through gateway skills with a common approval contract."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:models",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Install-level default model and serving speed plus per-group overrides support runtime customization."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:restart",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Update controller stops agent containers before cutover to prevent idle agents blocking updates."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:teams",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Adds Mattermost channel and manages Slack through the optional community portal."
+    },
+    {
+      "changeId": "nanoclaw:v2.4.0:teams",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Adds Mattermost channel and manages Slack through the optional community portal."
+    },
+    {
+      "changeId": "nanoclaw:v2026.10.0:channels",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Default tracks stable published versions, with beta and edge options per install."
+    },
+    {
+      "changeId": "nanoclaw:v2026.10.0:failure",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Known Claude failures display a cause and identify who can resolve it."
+    },
+    {
+      "changeId": "nanoclaw:v2026.10.0:local",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Iron Proxy supports a keyless local model endpoint with bounded endpoint access."
+    },
+    {
+      "changeId": "nanoclaw:v2026.10.0:local",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Iron Proxy supports a keyless local model endpoint with bounded endpoint access."
+    },
+    {
+      "changeId": "nanoclaw:v2026.10.0:rollback",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Failed update recovery preserves prior data and improves restoration transaction."
+    },
+    {
+      "changeId": "nanoclaw:v2026.11.0:cards",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Agent cards can represent KPI fields, tables and charts in Slack."
+    },
+    {
+      "changeId": "nanoclaw:v2026.11.0:cards",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Agent cards can represent KPI fields, tables and charts in Slack."
+    },
+    {
+      "changeId": "nanoclaw:v2026.11.0:cursor",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The optional Cursor provider uses its Agent SDK."
+    },
+    {
+      "changeId": "nanoclaw:v2026.11.0:keys",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "OneCLI 1.45 limits new groups to their model key and permits explicit grants for other credentials; upgrade steps required."
+    },
+    {
+      "changeId": "nanoclaw:v2026.12.0-beta.1:idle",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Beta restores response on a message after roughly 30 minutes of idle time."
+    },
+    {
+      "changeId": "nanoclaw:v2026.12.0-beta.1:reply",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Beta routes scheduled task replies to the originating thread."
+    },
+    {
+      "changeId": "nod:nod-v0.10.17:activity",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Chat shows an active task's current step and prioritizes tasks awaiting an answer."
+    },
+    {
+      "changeId": "nod:nod-v0.10.17:choice",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Single-choice task questions send the selected response immediately."
+    },
+    {
+      "changeId": "nod:nod-v0.10.17:followup",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "A delegated follow-up can schedule a check even if the user gives no exact date."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:approval",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Apps and vault are connected once, but approvals are tied to separate conversations."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Apps and vault are connected once, but approvals are tied to separate conversations."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:crew",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "inferred",
+      "rationale": "Multiple assistants can run separately and users manually pass outputs; autonomous coordination not established."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:crew",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "Users can configure separate assistants with their own instructions, model, tasks and schedules, and manually pass output between them."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:shared-memory",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "The product describes common memory between Nods, separate notes and files."
+    },
+    {
+      "changeId": "nod:nod-v0.11.0:shared-memory",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "The product describes common memory between Nods, separate notes and files."
+    },
+    {
+      "changeId": "nod:nod-v0.11.4:chrome",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Desktop distribution adds optional Chrome extension connection; Chrome developer mode is required."
+    },
+    {
+      "changeId": "nod:nod-v0.11.4:models",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Connected providers refresh available models at startup and daily; custom address endpoints still require manual reload."
+    },
+    {
+      "changeId": "nod:nod-v0.11.4:schedule",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "Recurring schedules pause attempts until an invalid provider connection is restored."
+    },
+    {
+      "changeId": "nod:nod-v0.11.4:stopped",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Stopped tasks expose the reason on the card and activity."
+    },
+    {
+      "changeId": "nod:research-preview:apps",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Preview uses connected services such as email, calendars and chat applications."
+    },
+    {
+      "changeId": "nod:research-preview:provider",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Preview permits the user's selected AI provider; Mac and Windows downloads were offered."
+    },
+    {
+      "changeId": "nod:research-preview:provider",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Preview permits the user's selected AI provider; Mac and Windows downloads were offered."
+    },
+    {
+      "changeId": "nod:research-preview:workspace",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Preview can work on connected websites within a local isolated computing environment."
+    },
+    {
+      "changeId": "nod:research-preview:workspace",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Preview can work on connected websites within a local isolated computing environment."
+    },
+    {
+      "changeId": "open-interpreter:github-392279186:deepseek",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Provider picker includes DeepSeek Flash and V4 Pro."
+    },
+    {
+      "changeId": "open-interpreter:github-405347506:catalog",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Adds newer GPT and Claude entries with provider availability restrictions."
+    },
+    {
+      "changeId": "open-interpreter:github-405347506:shell",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Eligible idle thread resumes existing shell state while validating policy and protecting environment values."
+    },
+    {
+      "changeId": "open-interpreter:github-405347506:shell",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Eligible idle thread resumes existing shell state while validating policy and protecting environment values."
+    },
+    {
+      "changeId": "open-interpreter:github-430539611:feedback",
+      "capabilityId": "notifications",
+      "relevance": "inferred",
+      "rationale": "Existing feedback delivery retained with optional signed attachment uploads."
+    },
+    {
+      "changeId": "open-interpreter:github-438704065:goal",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Goal creation IDs remain durable after lost responses or restart, with conflict handling."
+    },
+    {
+      "changeId": "open-interpreter:github-459439008:yield",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Code-mode cells receive a maximum yield-time configuration."
+    },
+    {
+      "changeId": "open-interpreter:github-461382947:attestation",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Execution propagates caller policy and returns its attestation."
+    },
+    {
+      "changeId": "open-interpreter:github-461382947:attestation",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Execution propagates caller policy and returns its attestation."
+    },
+    {
+      "changeId": "open-interpreter:github-461382947:goalid",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Notifications include immutable Goal identifiers to distinguish replaced goals."
+    },
+    {
+      "changeId": "open-interpreter:github-461382947:goalid",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Notifications include immutable Goal identifiers to distinguish replaced goals."
+    },
+    {
+      "changeId": "open-interpreter:github-461382947:minimax",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Provider catalogs add MiniMax M3.1 Flash."
+    },
+    {
+      "changeId": "open-interpreter:github-468551452:admission",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Native client receipt reconciles an already claimed action without repeating the effect; claim persists across runtime restart."
+    },
+    {
+      "changeId": "open-interpreter:github-472108372:localengine",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Standard archives omit local engine and GGUF models; compatible user-supplied server required."
+    },
+    {
+      "changeId": "open-interpreter:github-472108372:newmodels",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Codex compatibility profile enables newer model choices for eligible accounts."
+    },
+    {
+      "changeId": "openclaw:github-266718921:agents",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding model provider area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-266718921:continuity",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-291156681:acp",
+      "capabilityId": "coding-delegation",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding coding delegation area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-291156681:secrets",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding access security area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-303901621:pair",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding human approval area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-303901621:scan",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding access security area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-316120478:diagnostic",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding observability area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-316120478:memory",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding persistent memory area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-316120478:steer",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-331999116:codex",
+      "capabilityId": "coding-delegation",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding coding delegation area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-331999116:pdf",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding file access area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-331999116:recovery",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-346952441:deliver",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding notifications area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-346952441:message",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding interface access area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-353347359:delegate",
+      "capabilityId": "coding-delegation",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding coding delegation area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-353347359:recover",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-353347359:ui",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding interface access area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-379473485:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding human approval area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-379473485:progress",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding observability area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-379473485:remote",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding tool execution area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-379473485:search",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-428030713:full-disk",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-428030713:rollback",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-428030713:workspace-limits",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding access security area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-487556868:coding-agent-tools",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Compatible coding agents can call OpenClaw tools: Supported external coding agents may use OpenClaw’s messaging and other tools when ordinary tool permissions approve them, retaining their own model account."
+    },
+    {
+      "changeId": "openclaw:github-487556868:live-steering",
+      "capabilityId": "coding-delegation",
+      "relevance": "direct",
+      "rationale": "Redirect a compatible coding agent during work: A user can send a textual course correction to a supported coding agent without waiting for its current work to finish. Prior edits are not undone and unsupported agents queue the message."
+    },
+    {
+      "changeId": "openclaw:github-487556868:pull-local-model",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Download a supported local model through Settings: Administrators can request a model download from reachable Ollama or llmman servers that permit keyless downloads, then select the installed model."
+    },
+    {
+      "changeId": "openclaw:github-487556868:pull-local-model",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Download a supported local model through Settings: Administrators can request a model download from reachable Ollama or llmman servers that permit keyless downloads, then select the installed model."
+    },
+    {
+      "changeId": "openclaw:github-487556868:setup-review-service",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Choose whether setup installs a background gateway: The guided Custom setup asks whether to install its supported background service instead of assuming that choice; users can run the gateway in the foreground instead."
+    },
+    {
+      "changeId": "openclaw:github-487556868:timed-chat-retry",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "One timed retry after quota reset: If a provider gives a quota reset time, an interrupted chat can request one retry; it must remain open and connected, and several user actions cancel the timer."
+    },
+    {
+      "changeId": "openclaw:github-488884092:mcp-preview",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding human approval area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-488884092:model-filter",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding model provider area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-491004898:approval-stop",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Stop retains an unsent approval: Stopping while a model selection is saving no longer sends a pending approval; the approval stays in the composer for review."
+    },
+    {
+      "changeId": "openclaw:github-491004898:partial-reply-context",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Keep context after stopping a partial response: When a stopped response is saved, following turns preserve earlier context and queued corrections remain unless canceled."
+    },
+    {
+      "changeId": "openclaw:github-491004898:partial-reply-context",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Keep context after stopping a partial response: When a stopped response is saved, following turns preserve earlier context and queued corrections remain unless canceled."
+    },
+    {
+      "changeId": "openclaw:github-491004898:side-chat",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Saved side conversations with shared history: A side chat now includes the conversation history and a full composer, and can be saved outside Incognito. It does not automatically send its findings back to the original thread."
+    },
+    {
+      "changeId": "openclaw:github-491004898:side-chat",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Saved side conversations with shared history: A side chat now includes the conversation history and a full composer, and can be saved outside Incognito. It does not automatically send its findings back to the original thread."
+    },
+    {
+      "changeId": "openclaw:github-491004898:update-observer",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Continue observing interrupted updates: The CLI continues following an existing update when a gateway restart interrupts its status request, without launching another update or extending the deadline."
+    },
+    {
+      "changeId": "openclaw:github-491004898:update-observer",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Continue observing interrupted updates: The CLI continues following an existing update when a gateway restart interrupts its status request, without launching another update or extending the deadline."
+    },
+    {
+      "changeId": "openclaw:github-491142438:gemini-plan-search",
+      "capabilityId": "model-provider",
+      "relevance": "inferred",
+      "rationale": "The release directly describes an eligible pilot and an extended-stable channel; broader availability is not established."
+    },
+    {
+      "changeId": "openclaw:github-491142438:gemini-plan-search",
+      "capabilityId": "web-research",
+      "relevance": "inferred",
+      "rationale": "The release directly describes an eligible pilot and an extended-stable channel; broader availability is not established."
+    },
+    {
+      "changeId": "openclaw:github-491142438:isolated-muse-sessions",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Separate native Muse session hosts: Sibling OpenClaw sessions use distinct native Muse hosts to isolate failures; subsequent turns in one session can still reuse a warm host."
+    },
+    {
+      "changeId": "openclaw:github-491142438:isolated-muse-sessions",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Separate native Muse session hosts: Sibling OpenClaw sessions use distinct native Muse hosts to isolate failures; subsequent turns in one session can still reuse a warm host."
+    },
+    {
+      "changeId": "openclaw:github-491142438:queue-delivery",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Queued follow-ups retain original destination: Follow-up messages keep the inbound reply target; a failed required start check leaves an outbound item pending rather than completing it before delivery."
+    },
+    {
+      "changeId": "openclaw:github-491142438:queue-delivery",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Queued follow-ups retain original destination: Follow-up messages keep the inbound reply target; a failed required start check leaves an outbound item pending rather than completing it before delivery."
+    },
+    {
+      "changeId": "openclaw:github-491142438:safe-resets",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Protect workspace data during resets: Configuration-only and credential/session resets protect agent databases and workspace files even when their paths overlap cleared files."
+    },
+    {
+      "changeId": "openclaw:github-491142438:safe-resets",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Protect workspace data during resets: Configuration-only and credential/session resets protect agent databases and workspace files even when their paths overlap cleared files."
+    },
+    {
+      "changeId": "openclaw:github-496066762:incognito-child-lifetime",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Child agents can finish after parent turn: In private/incognito conversations, a spawned agent continues after its launch turn completes and can return its result to the parent."
+    },
+    {
+      "changeId": "openclaw:github-496066762:mcp-backup-import",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Import MCP server configuration from selected backup: Migration selects Claude Code user MCP servers from the chosen backup rather than the computer’s active configuration."
+    },
+    {
+      "changeId": "openclaw:github-496066762:protected-config-lists",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Guard protected configuration lists: Configuration edits that would implicitly remove agents’ models, channel accounts, MCP servers, or secret providers are rejected unless the replacement is intentional."
+    },
+    {
+      "changeId": "openclaw:github-496066762:recovery-route",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Recovered replies stay in web conversation: After a gateway restart, recovered browser-chat messages and notices do not also go to a messaging chat previously used by the agent."
+    },
+    {
+      "changeId": "openclaw:github-496066762:recovery-route",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Recovered replies stay in web conversation: After a gateway restart, recovered browser-chat messages and notices do not also go to a messaging chat previously used by the agent."
+    },
+    {
+      "changeId": "openclaw:github-496066762:rollback-compatibility",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Block known incompatible downgrade: Extended-stable update checks prevent choosing a release known to be unable to open the current database; unknown compatibility prompts a backup recommendation."
+    },
+    {
+      "changeId": "perplexity:2026-03-12:approval",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Announced controls include approval for sensitive steps, audit trail and stop switch."
+    },
+    {
+      "changeId": "perplexity:2026-03-12:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Announced controls include approval for sensitive steps, audit trail and stop switch."
+    },
+    {
+      "changeId": "perplexity:2026-03-12:approval",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Announced controls include approval for sensitive steps, audit trail and stop switch."
+    },
+    {
+      "changeId": "perplexity:2026-03-12:triggers",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "Announced desktop agent would monitor triggers and work continuously."
+    },
+    {
+      "changeId": "perplexity:2026-03-12:triggers",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Announced desktop agent would monitor triggers and work continuously."
+    },
+    {
+      "changeId": "perplexity:2026-04-16:comet",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Comet browsing and voice orchestration are included in the Mac desktop product."
+    },
+    {
+      "changeId": "perplexity:2026-04-16:comet",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Comet browsing and voice orchestration are included in the Mac desktop product."
+    },
+    {
+      "changeId": "perplexity:2026-04-16:files",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "The desktop app adds local editing and computer use, including organizing files and drafting messages."
+    },
+    {
+      "changeId": "perplexity:2026-04-16:files",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "The desktop app adds local editing and computer use, including organizing files and drafting messages."
+    },
+    {
+      "changeId": "perplexity:2026-05-10:mac-access",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Perplexity says availability expands to everyone on Mac, including laptop and desktop form factors."
+    },
+    {
+      "changeId": "perplexity:2026-05-10:permissions",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Users determine which local files, apps and Comet browser context the product can access."
+    },
+    {
+      "changeId": "perplexity:2026-08-04:background",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Users can maintain background sessions and resume work between web and desktop."
+    },
+    {
+      "changeId": "perplexity:2026-08-04:file-edit",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Users can edit local documents in place and combine local files with public web research."
+    },
+    {
+      "changeId": "perplexity:2026-08-04:file-edit",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Users can edit local documents in place and combine local files with public web research."
+    },
+    {
+      "changeId": "perplexity:2026-08-04:windows",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Windows users gain desktop access to Computer's web, app and coding workflows."
+    },
+    {
+      "changeId": "perplexity:2026-11-06:hybrid",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "On eligible Macs, users select fully local or cloud-assisted hybrid computation."
+    },
+    {
+      "changeId": "perplexity:2026-11-06:local",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Local mode runs the model, harness and execution on supported Macs with local file and app permission."
+    },
+    {
+      "changeId": "perplexity:2026-11-06:local",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Local mode runs the model, harness and execution on supported Macs with local file and app permission."
+    },
+    {
+      "changeId": "perplexity:2026-11-06:local",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Local mode runs the model, harness and execution on supported Macs with local file and app permission."
+    },
+    {
+      "changeId": "poke:devin-bots:delegate",
+      "capabilityId": "coding-delegation",
+      "relevance": "direct",
+      "rationale": "Bot divides software work and coordinates agents on separate cloud machines."
+    },
+    {
+      "changeId": "poke:devin-bots:delegate",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Bot divides software work and coordinates agents on separate cloud machines."
+    },
+    {
+      "changeId": "poke:human:human",
+      "capabilityId": "tool-execution",
+      "relevance": "inferred",
+      "rationale": "Human assistance is a service fallback, not evidence of autonomous tool execution."
+    },
+    {
+      "changeId": "poke:messages:messages",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Users can reach Poke through Apple Messages."
+    },
+    {
+      "changeId": "poke:recipes:recipes",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Users configure and share automation/integration setups."
+    },
+    {
+      "changeId": "poke:recipes:recipes",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Users configure and share automation/integration setups."
+    },
+    {
+      "changeId": "poke:website-build:web",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Agent creates a hosted website on its provider subdomain."
+    },
+    {
+      "changeId": "siri:2026-06-08:context",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Apple describes a planned assistant able to retrieve relevant personal messages, email and photos."
+    },
+    {
+      "changeId": "siri:2026-06-08:context",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Apple describes a planned assistant able to retrieve relevant personal messages, email and photos."
+    },
+    {
+      "changeId": "siri:2026-06-08:web",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Apple describes answering broad questions using web information."
+    },
+    {
+      "changeId": "siri:2026-10-26:languages",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "French, Japanese, Korean, Portuguese and Spanish become supported alongside English."
+    },
+    {
+      "changeId": "siri:2026-12-14:app-task",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "The assistant can organize trip photos and move selected emails into a folder on supported devices."
+    },
+    {
+      "changeId": "siri:2026-12-14:app-task",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "The assistant can organize trip photos and move selected emails into a folder on supported devices."
+    },
+    {
+      "changeId": "siri:2026-12-14:ipad",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Siri mode in Camera and Pencil-based visual interaction let users ask about visible items and add events."
+    },
+    {
+      "changeId": "siri:2026-12-14:ipad",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Siri mode in Camera and Pencil-based visual interaction let users ask about visible items and add events."
+    },
+    {
+      "changeId": "siri:2026-12-14:language",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "The update expands Siri AI to HomePod mini 2 via connected iPhone and four additional languages on supported platforms."
+    },
+    {
+      "changeId": "siri:siri-release:actions",
+      "capabilityId": "file-access",
+      "relevance": "inferred",
+      "rationale": "Siri AI can retrieve information from personal apps and compose emails or perform supported app actions."
+    },
+    {
+      "changeId": "siri:siri-release:actions",
+      "capabilityId": "tool-execution",
+      "relevance": "inferred",
+      "rationale": "Siri AI can retrieve information from personal apps and compose emails or perform supported app actions."
+    },
+    {
+      "changeId": "siri:siri-release:history",
+      "capabilityId": "session-context",
+      "relevance": "inferred",
+      "rationale": "A dedicated Siri app syncs conversation history using iCloud across supported devices."
+    },
+    {
+      "changeId": "siri:siri-release:privacy",
+      "capabilityId": "access-security",
+      "relevance": "inferred",
+      "rationale": "Apple describes on-device processing and Private Cloud Compute as protecting personal data."
+    },
+    {
+      "changeId": "spark:july:browser",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: With permission, Spark can operate in logged-in accounts for web errands and hand sensitive actions back to the user."
+    },
+    {
+      "changeId": "spark:july:browser",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: With permission, Spark can operate in logged-in accounts for web errands and hand sensitive actions back to the user."
+    },
+    {
+      "changeId": "spark:july:browser",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: With permission, Spark can operate in logged-in accounts for web errands and hand sensitive actions back to the user."
+    },
+    {
+      "changeId": "spark:july:regions",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: The July update reports rollout to Google AI Pro subscribers in more than 160 additional countries."
+    },
+    {
+      "changeId": "spark:june:apps",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Documented change relates to external-connectors: Google Tasks, Keep and selected third-party integrations roll out; custom MCP support also announced."
+    },
+    {
+      "changeId": "spark:june:desktop",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to file-access: US Ultra adult beta may automate permitted desktop files and apps; remote phone-to-Mac execution described as coming soon, not included here."
+    },
+    {
+      "changeId": "spark:june:desktop",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: US Ultra adult beta may automate permitted desktop files and apps; remote phone-to-Mac execution described as coming soon, not included here."
+    },
+    {
+      "changeId": "spark:june:monitoring",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "Documented change relates to event-triggers: Spark can track specified web topics and react to events with relevant updates."
+    },
+    {
+      "changeId": "spark:june:monitoring",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Documented change relates to notifications: Spark can track specified web topics and react to events with relevant updates."
+    },
+    {
+      "changeId": "spark:june:monitoring",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Documented change relates to web-research: Spark can track specified web topics and react to events with relevant updates."
+    },
+    {
+      "changeId": "spark:spark-announcement:approval",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: Google says users choose app connections and approval is requested before high-impact actions."
+    },
+    {
+      "changeId": "spark:spark-announcement:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Google says users choose app connections and approval is requested before high-impact actions."
+    },
+    {
+      "changeId": "spark:spark-announcement:schedules",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "Documented change relates to event-triggers: Announced recurring tasks and event triggers for monitoring or processing updates."
+    },
+    {
+      "changeId": "spark:spark-announcement:schedules",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "Documented change relates to scheduled-tasks: Announced recurring tasks and event triggers for monitoring or processing updates."
+    },
+    {
+      "changeId": "spark:spark-announcement:workspace",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Documented change relates to external-connectors: The announcement describes connecting Gmail, Docs and Slides in multi-step workflows."
+    },
+    {
+      "changeId": "spark:spark-announcement:workspace",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to file-access: The announcement describes connecting Gmail, Docs and Slides in multi-step workflows."
+    },
+    {
+      "changeId": "spark:spark-announcement:workspace",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: The announcement describes connecting Gmail, Docs and Slides in multi-step workflows."
+    },
+    {
+      "changeId": "tomo:intro:apps",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Assistant can connect to users' calendar and email."
+    },
+    {
+      "changeId": "tomo:intro:reminders",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Can send reminders to users."
+    },
+    {
+      "changeId": "tomo:intro:text",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Personal agent lives in texts and can join group conversations."
+    },
+    {
+      "changeId": "tomo:link:approval",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Users can confirm purchases through Link."
+    },
+    {
+      "changeId": "tomo:link:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Users can confirm purchases through Link."
+    },
+    {
+      "changeId": "town:browser-groups:browser",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Townie can navigate authenticated websites on a user's behalf."
+    },
+    {
+      "changeId": "town:browser-groups:group",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Townies can join group chats to coordinate schedules and resources."
+    },
+    {
+      "changeId": "town:browser-groups:group",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Townies can join group chats to coordinate schedules and resources."
+    },
+    {
+      "changeId": "town:business:governance",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Admins choose action approvals, sharing and editing permissions."
+    },
+    {
+      "changeId": "town:business:governance",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Admins choose action approvals, sharing and editing permissions."
+    },
+    {
+      "changeId": "town:business:teams",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Group threads bring people and their Townies together."
+    },
+    {
+      "changeId": "town:business:usage",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Paid plans show per-person and per-routine spending and caps."
+    },
+    {
+      "changeId": "town:mcp:connect",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "External compatible AI tools can ask Townie questions or give work."
+    },
+    {
+      "changeId": "town:mcp:connect",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "External compatible AI tools can ask Townie questions or give work."
+    },
+    {
+      "changeId": "town:mcp:thread",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Requests create labeled Town threads that users can resume."
+    },
+    {
+      "changeId": "town:microsoft-files:files",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Townie can find and create documents and search SharePoint content if account permissions allow."
+    },
+    {
+      "changeId": "town:microsoft-files:files",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Townie can find and create documents and search SharePoint content if account permissions allow."
+    },
+    {
+      "changeId": "town:microsoft-files:sso",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Paid team accounts can use SAML or OIDC providers."
+    },
+    {
+      "changeId": "town:proactive:alerts",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Text or email surfaces urgent items and suggested actions."
+    },
+    {
+      "changeId": "town:proactive:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Reply affirmatively to authorize proposed action."
     }
   ]
 }
