@@ -758,8 +758,8 @@
     {
       "changeId": "poke:human:human",
       "capabilityId": "tool-execution",
-      "relevance": "direct",
-      "rationale": "A trained person can handle calls, bookings or orders when asked; requires Ultra."
+      "relevance": "inferred",
+      "rationale": "Human assistance is a service fallback, not evidence of autonomous tool execution."
     },
     {
       "changeId": "poke:website-build:web",
@@ -794,8 +794,8 @@
     {
       "changeId": "fo:launch:human",
       "capabilityId": "tool-execution",
-      "relevance": "direct",
-      "rationale": "Fo can turn to human experts when a task requires real-world intervention."
+      "relevance": "inferred",
+      "rationale": "Human assistance is a service fallback, not evidence of autonomous tool execution."
     },
     {
       "changeId": "fo:launch:controls",
@@ -1271,8 +1271,8 @@
           "sourceUrl": "https://wajo.ai/",
           "title": "Human-assisted errands",
           "summary": "Provider documents trained executive assistants stepping in when automation stalls.",
-          "evidenceNote": "Meet Fo and human assistance section.",
-          "availability": "documented",
+          "evidenceNote": "Meet Fo and human assistance section; vendor describes handoff to trained human assistants, not autonomous tool execution.",
+          "availability": "conditional",
           "checkedAt": "2026-12-25"
         },
         {
