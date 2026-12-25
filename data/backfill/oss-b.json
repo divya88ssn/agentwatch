@@ -1040,8 +1040,8 @@
     {
       "changeId": "nod:nod-v0.11.0:crew",
       "capabilityId": "multi-agent-coordination",
-      "relevance": "direct",
-      "rationale": "Users can configure separate assistants with their own instructions, model, tasks and schedules, and manually pass output between them."
+      "relevance": "inferred",
+      "rationale": "Multiple assistants can run separately and users manually pass outputs; autonomous coordination not established."
     },
     {
       "changeId": "nod:nod-v0.11.0:crew",
@@ -1108,12 +1108,6 @@
       "capabilityId": "file-access",
       "relevance": "direct",
       "rationale": "The web and Emacs clients expose the notes used for a response."
-    },
-    {
-      "changeId": "khoj:github-97081761:rubric",
-      "capabilityId": "evaluation-review",
-      "relevance": "direct",
-      "rationale": "Project adds a rubric for evaluating chat quality and capabilities."
     },
     {
       "changeId": "khoj:github-114072727:llama",
@@ -1320,12 +1314,6 @@
       "rationale": "Eligible idle thread resumes existing shell state while validating policy and protecting environment values."
     },
     {
-      "changeId": "open-interpreter:github-430539611:profile",
-      "capabilityId": "evaluation-review",
-      "relevance": "direct",
-      "rationale": "Maintained Codex profile is checked for model discovery and admission."
-    },
-    {
       "changeId": "open-interpreter:github-430539611:feedback",
       "capabilityId": "notifications",
       "relevance": "inferred",
@@ -1464,12 +1452,6 @@
       "rationale": "OneCLI 1.45 limits new groups to their model key and permits explicit grants for other credentials; upgrade steps required."
     },
     {
-      "changeId": "nanoclaw:v2026.11.0:templates",
-      "capabilityId": "multi-agent-coordination",
-      "relevance": "direct",
-      "rationale": "A user can ask an agent in chat to create another agent using templates."
-    },
-    {
       "changeId": "nanoclaw:v2026.11.0:cursor",
       "capabilityId": "model-provider",
       "relevance": "direct",
@@ -1556,16 +1538,6 @@
           "title": "Scheduled runs",
           "summary": "Tasks can run on a schedule while the local host is awake or remote server running.",
           "evidenceNote": "Where Nod runs; What Nod can do",
-          "availability": "conditional",
-          "checkedAt": "2026-12-25"
-        },
-        {
-          "id": "nod:obs:activity",
-          "capabilityId": "event-triggers",
-          "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
-          "title": "App activity monitoring",
-          "summary": "Documentation describes checking new email or app activity on request.",
-          "evidenceNote": "How Nod fits together",
           "availability": "conditional",
           "checkedAt": "2026-12-25"
         },
