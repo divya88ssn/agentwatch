@@ -1,0 +1,1483 @@
+{
+  "schemaVersion": 1,
+  "lane": "emerging",
+  "agentIds": [
+    "instinct",
+    "poke",
+    "alien",
+    "fo",
+    "town",
+    "lindy",
+    "tomo"
+  ],
+  "sources": [
+    {
+      "agentId": "instinct",
+      "source": {
+        "id": "instinct-blog",
+        "label": "Official blog; no posts at check",
+        "url": "https://instinct.com/blog",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "fo",
+      "source": {
+        "id": "fo-wajo-home",
+        "label": "Wajo official Fo product site",
+        "url": "https://wajo.ai/",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "fo",
+      "source": {
+        "id": "fo-wajo-blog",
+        "label": "Wajo official launch article",
+        "url": "https://wajo.ai/blog/unveiling-wajo/",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "fo",
+      "source": {
+        "id": "fo-wajo-trust",
+        "label": "Wajo official evaluation research",
+        "url": "https://wajo.ai/blog/trust-and-task-completion/",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "town",
+      "source": {
+        "id": "town-updates",
+        "label": "Official Town changelog",
+        "url": "https://www.town.com/updates",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "tomo",
+      "source": {
+        "id": "tomo-link",
+        "label": "Official Link announcement",
+        "url": "https://www.tomo.ai/blog/tomo-x-link",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "tomo",
+      "source": {
+        "id": "tomo-dachi",
+        "label": "Official Dachi model technical article",
+        "url": "https://www.tomo.ai/blog/dachi-1-0",
+        "method": "research"
+      }
+    }
+  ],
+  "coverage": {
+    "instinct-home": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "instinct-blog": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "poke-notes": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "alien-privacy": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "fo-wajo-home": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "fo-wajo-blog": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "fo-wajo-trust": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "town-docs": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "town-updates": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "lindy-notes": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "tomo-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "tomo-link": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "tomo-dachi": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    }
+  },
+  "entries": [
+    {
+      "id": "poke:devin-bots",
+      "agentId": "poke",
+      "sourceId": "poke-notes",
+      "date": "2026-11-17",
+      "version": null,
+      "title": "Devin Bots",
+      "summary": "Devin Bot coordinates multiple coding agents in parallel.",
+      "status": "released",
+      "url": "https://poke.com/docs/release-notes",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "poke:human",
+      "agentId": "poke",
+      "sourceId": "poke-notes",
+      "date": "2026-06-25",
+      "version": null,
+      "title": "Poke Human",
+      "summary": "Ultra plan offers human task assistance.",
+      "status": "released",
+      "url": "https://poke.com/docs/release-notes",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "poke:website-build",
+      "agentId": "poke",
+      "sourceId": "poke-notes",
+      "date": "2026-06-18",
+      "version": null,
+      "title": "Website creation",
+      "summary": "Poke can create and deploy sites on poke.com.",
+      "status": "released",
+      "url": "https://poke.com/docs/release-notes",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "poke:messages",
+      "agentId": "poke",
+      "sourceId": "poke-notes",
+      "date": "2026-06-04",
+      "version": null,
+      "title": "Apple Messages",
+      "summary": "Poke became available on Apple Messages.",
+      "status": "released",
+      "url": "https://poke.com/docs/release-notes",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "poke:recipes",
+      "agentId": "poke",
+      "sourceId": "poke-notes",
+      "date": "2026-03-19",
+      "version": null,
+      "title": "Recipes and general access",
+      "summary": "Poke opened general access and introduced shareable recipes.",
+      "status": "released",
+      "url": "https://poke.com/docs/release-notes",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "fo:launch",
+      "agentId": "fo",
+      "sourceId": "fo-wajo-blog",
+      "date": "2026-08-25",
+      "version": null,
+      "title": "Wajo introduces Fo",
+      "summary": "Wajo launched Fo with dedicated communication and payment tooling and human fallback.",
+      "status": "announced",
+      "url": "https://wajo.ai/blog/unveiling-wajo/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "town:microsoft-files",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-12-15",
+      "version": null,
+      "title": "Microsoft libraries and single sign-on",
+      "summary": "Town added Microsoft document-library access and team SSO.",
+      "status": "released",
+      "url": "https://www.town.com/updates",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "town:proactive",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-12-10",
+      "version": null,
+      "title": "Proactive alerts",
+      "summary": "Townie can text or email urgent updates and request plan approval.",
+      "status": "released",
+      "url": "https://www.town.com/updates",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "town:mcp",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-12-07",
+      "version": null,
+      "title": "Town MCP",
+      "summary": "Connect Townie from supported AI tools on paid plans.",
+      "status": "released",
+      "url": "https://www.town.com/updates",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "town:business",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-12-01",
+      "version": null,
+      "title": "Town for Business",
+      "summary": "Business launch adds multi-agent group threads and administrative controls.",
+      "status": "released",
+      "url": "https://www.town.com/updates",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "town:browser-groups",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-09-03",
+      "version": null,
+      "title": "Group chats and web operation",
+      "summary": "Townies can collaborate in group chats and navigate websites.",
+      "status": "released",
+      "url": "https://www.town.com/updates",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "lindy:apps",
+      "agentId": "lindy",
+      "sourceId": "lindy-notes",
+      "date": "2026-12-11",
+      "version": null,
+      "title": "Composio integration",
+      "summary": "The integration expansion connects hundreds of additional apps.",
+      "status": "released",
+      "url": "https://www.lindy.ai/changelog",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "lindy:controls",
+      "agentId": "lindy",
+      "sourceId": "lindy-notes",
+      "date": "2026-12-04",
+      "version": null,
+      "title": "Workspace permission and usage changes",
+      "summary": "Lindy added targeted file sharing and usage date selection.",
+      "status": "released",
+      "url": "https://www.lindy.ai/changelog",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "lindy:webhooks",
+      "agentId": "lindy",
+      "sourceId": "lindy-notes",
+      "date": "2026-10-29",
+      "version": null,
+      "title": "Webhook-driven apps",
+      "summary": "Lindy apps can react to outside service events.",
+      "status": "released",
+      "url": "https://www.lindy.ai/changelog",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "tomo:link",
+      "agentId": "tomo",
+      "sourceId": "tomo-link",
+      "date": "2026-09-09",
+      "version": null,
+      "title": "Stripe Link partnership",
+      "summary": "Tomo announced direct purchase approval via Stripe Link.",
+      "status": "announced",
+      "url": "https://www.tomo.ai/blog/tomo-x-link",
+      "checkedAt": "2026-12-25"
+    }
+  ],
+  "releaseAnalyses": [
+    {
+      "releaseId": "poke:devin-bots",
+      "status": "partial",
+      "summary": "Devin Bot coordinates multiple coding agents in parallel.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://poke.com/docs/release-notes"
+    },
+    {
+      "releaseId": "poke:human",
+      "status": "partial",
+      "summary": "Ultra plan offers human task assistance.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://poke.com/docs/release-notes"
+    },
+    {
+      "releaseId": "poke:website-build",
+      "status": "partial",
+      "summary": "Poke can create and deploy sites on poke.com.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://poke.com/docs/release-notes"
+    },
+    {
+      "releaseId": "poke:messages",
+      "status": "partial",
+      "summary": "Poke became available on Apple Messages.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://poke.com/docs/release-notes"
+    },
+    {
+      "releaseId": "poke:recipes",
+      "status": "partial",
+      "summary": "Poke opened general access and introduced shareable recipes.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://poke.com/docs/release-notes"
+    },
+    {
+      "releaseId": "fo:launch",
+      "status": "partial",
+      "summary": "Wajo launched Fo with dedicated communication and payment tooling and human fallback.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://wajo.ai/blog/unveiling-wajo/"
+    },
+    {
+      "releaseId": "town:microsoft-files",
+      "status": "partial",
+      "summary": "Town added Microsoft document-library access and team SSO.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.town.com/updates"
+    },
+    {
+      "releaseId": "town:proactive",
+      "status": "partial",
+      "summary": "Townie can text or email urgent updates and request plan approval.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.town.com/updates"
+    },
+    {
+      "releaseId": "town:mcp",
+      "status": "partial",
+      "summary": "Connect Townie from supported AI tools on paid plans.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.town.com/updates"
+    },
+    {
+      "releaseId": "town:business",
+      "status": "partial",
+      "summary": "Business launch adds multi-agent group threads and administrative controls.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.town.com/updates"
+    },
+    {
+      "releaseId": "town:browser-groups",
+      "status": "partial",
+      "summary": "Townies can collaborate in group chats and navigate websites.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.town.com/updates"
+    },
+    {
+      "releaseId": "lindy:teams",
+      "status": "partial",
+      "summary": "Lindy accepts tasks in Teams, offers approvals and routine delivery after admin setup.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.lindy.ai/changelog"
+    },
+    {
+      "releaseId": "lindy:browser",
+      "status": "partial",
+      "summary": "Lindy can operate websites and expose tasks inside MCP-compatible AI tools.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.lindy.ai/changelog"
+    },
+    {
+      "releaseId": "lindy:apps",
+      "status": "partial",
+      "summary": "The integration expansion connects hundreds of additional apps.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.lindy.ai/changelog"
+    },
+    {
+      "releaseId": "lindy:controls",
+      "status": "partial",
+      "summary": "Lindy added targeted file sharing and usage date selection.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.lindy.ai/changelog"
+    },
+    {
+      "releaseId": "lindy:webhooks",
+      "status": "partial",
+      "summary": "Lindy apps can react to outside service events.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.lindy.ai/changelog"
+    },
+    {
+      "releaseId": "tomo:intro",
+      "status": "partial",
+      "summary": "Tomo introduced text-based personal assistance, group chats, reminders and account integrations.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.tomo.ai/blog/introducing-tomo"
+    },
+    {
+      "releaseId": "tomo:link",
+      "status": "partial",
+      "summary": "Tomo announced direct purchase approval via Stripe Link.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.tomo.ai/blog/tomo-x-link"
+    }
+  ],
+  "changes": [
+    {
+      "id": "poke:devin-bots:delegate",
+      "releaseId": "poke:devin-bots",
+      "title": "Coding agent delegation",
+      "summary": "Bot divides software work and coordinates agents on separate cloud machines.",
+      "kind": "added",
+      "sourceUrl": "https://poke.com/docs/release-notes",
+      "evidenceNote": "November 17, Devin Bots entry."
+    },
+    {
+      "id": "poke:human:human",
+      "releaseId": "poke:human",
+      "title": "Human task fallback",
+      "summary": "A trained person can handle calls, bookings or orders when asked; requires Ultra.",
+      "kind": "added",
+      "sourceUrl": "https://poke.com/docs/release-notes",
+      "evidenceNote": "June 25, Poke Human entry."
+    },
+    {
+      "id": "poke:website-build:web",
+      "releaseId": "poke:website-build",
+      "title": "Build and deploy sites",
+      "summary": "Agent creates a hosted website on its provider subdomain.",
+      "kind": "added",
+      "sourceUrl": "https://poke.com/docs/release-notes",
+      "evidenceNote": "June 18, Website building entry."
+    },
+    {
+      "id": "poke:messages:messages",
+      "releaseId": "poke:messages",
+      "title": "Apple Messages access",
+      "summary": "Users can reach Poke through Apple Messages.",
+      "kind": "added",
+      "sourceUrl": "https://poke.com/docs/release-notes",
+      "evidenceNote": "June 4, Apple Messages entry."
+    },
+    {
+      "id": "poke:recipes:recipes",
+      "releaseId": "poke:recipes",
+      "title": "Automation and integration recipes",
+      "summary": "Users configure and share automation/integration setups.",
+      "kind": "added",
+      "sourceUrl": "https://poke.com/docs/release-notes",
+      "evidenceNote": "March 19, Poke Recipes entry."
+    },
+    {
+      "id": "fo:launch:identity",
+      "releaseId": "fo:launch",
+      "title": "Agent-specific contact channels",
+      "summary": "Wajo describes agents with their own inbox, number and voice.",
+      "kind": "added",
+      "sourceUrl": "https://wajo.ai/blog/unveiling-wajo/",
+      "evidenceNote": "Unveiling Wajo, launch paragraph and identity pillar."
+    },
+    {
+      "id": "fo:launch:human",
+      "releaseId": "fo:launch",
+      "title": "Human-assisted completion",
+      "summary": "Fo can turn to human experts when a task requires real-world intervention.",
+      "kind": "added",
+      "sourceUrl": "https://wajo.ai/blog/unveiling-wajo/",
+      "evidenceNote": "Unveiling Wajo, introspection and collaboration pillar."
+    },
+    {
+      "id": "fo:launch:controls",
+      "releaseId": "fo:launch",
+      "title": "Agent identity and access",
+      "summary": "Dedicated identities and distinct action channels provide accountability.",
+      "kind": "added",
+      "sourceUrl": "https://wajo.ai/blog/unveiling-wajo/",
+      "evidenceNote": "Unveiling Wajo, identity and access control pillar."
+    },
+    {
+      "id": "town:microsoft-files:files",
+      "releaseId": "town:microsoft-files",
+      "title": "OneDrive and SharePoint access",
+      "summary": "Townie can find and create documents and search SharePoint content if account permissions allow.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "December 15, Microsoft OneDrive and SharePoint Integration."
+    },
+    {
+      "id": "town:microsoft-files:sso",
+      "releaseId": "town:microsoft-files",
+      "title": "Team single sign-on",
+      "summary": "Paid team accounts can use SAML or OIDC providers.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "December 15, SSO New."
+    },
+    {
+      "id": "town:proactive:alerts",
+      "releaseId": "town:proactive",
+      "title": "Urgent updates",
+      "summary": "Text or email surfaces urgent items and suggested actions.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "December 10, Townies will text you."
+    },
+    {
+      "id": "town:proactive:approval",
+      "releaseId": "town:proactive",
+      "title": "Approve from alert",
+      "summary": "Reply affirmatively to authorize proposed action.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "December 10, Townies will text you."
+    },
+    {
+      "id": "town:mcp:connect",
+      "releaseId": "town:mcp",
+      "title": "Cross-tool MCP access",
+      "summary": "External compatible AI tools can ask Townie questions or give work.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "December 7, Town MCP."
+    },
+    {
+      "id": "town:mcp:thread",
+      "releaseId": "town:mcp",
+      "title": "Cross-tool thread continuity",
+      "summary": "Requests create labeled Town threads that users can resume.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "December 7, Town MCP."
+    },
+    {
+      "id": "town:business:teams",
+      "releaseId": "town:business",
+      "title": "Collaborative Townies",
+      "summary": "Group threads bring people and their Townies together.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "December 1, Town for Business."
+    },
+    {
+      "id": "town:business:governance",
+      "releaseId": "town:business",
+      "title": "Administrative approval controls",
+      "summary": "Admins choose action approvals, sharing and editing permissions.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "December 1, Town for Business, owners and admins."
+    },
+    {
+      "id": "town:business:usage",
+      "releaseId": "town:business",
+      "title": "Routine spending visibility",
+      "summary": "Paid plans show per-person and per-routine spending and caps.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "December 1, Town for Business, owners and admins."
+    },
+    {
+      "id": "town:browser-groups:group",
+      "releaseId": "town:browser-groups",
+      "title": "Group chat coordination",
+      "summary": "Townies can join group chats to coordinate schedules and resources.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "September 3, Introduce your Townie in group chats."
+    },
+    {
+      "id": "town:browser-groups:browser",
+      "releaseId": "town:browser-groups",
+      "title": "Interactive browser",
+      "summary": "Townie can navigate authenticated websites on a user's behalf.",
+      "kind": "added",
+      "sourceUrl": "https://www.town.com/updates",
+      "evidenceNote": "September 3, Townies can surf the web."
+    },
+    {
+      "id": "lindy:teams:interface",
+      "releaseId": "lindy:teams",
+      "title": "Teams messaging",
+      "summary": "Users can mention Lindy in channels and group chats or send DMs.",
+      "kind": "added",
+      "sourceUrl": "https://www.lindy.ai/changelog",
+      "evidenceNote": "December 22, Hand Lindy work in Teams."
+    },
+    {
+      "id": "lindy:teams:approval",
+      "releaseId": "lindy:teams",
+      "title": "Teams draft approvals",
+      "summary": "Users can approve drafts in Teams chat.",
+      "kind": "added",
+      "sourceUrl": "https://www.lindy.ai/changelog",
+      "evidenceNote": "December 22, Approvals and routines."
+    },
+    {
+      "id": "lindy:teams:routine",
+      "releaseId": "lindy:teams",
+      "title": "Teams daily brief",
+      "summary": "Configured routines send briefings through Teams.",
+      "kind": "added",
+      "sourceUrl": "https://www.lindy.ai/changelog",
+      "evidenceNote": "December 22, Approvals and routines."
+    },
+    {
+      "id": "lindy:browser:browser",
+      "releaseId": "lindy:browser",
+      "title": "Browser actions",
+      "summary": "Navigates sites, clicks and enters form information.",
+      "kind": "added",
+      "sourceUrl": "https://www.lindy.ai/changelog",
+      "evidenceNote": "November 20, Let Lindy handle browser tasks."
+    },
+    {
+      "id": "lindy:browser:mcp",
+      "releaseId": "lindy:browser",
+      "title": "MCP client integration",
+      "summary": "Connect compatible AI apps to start tasks, see progress and locate files.",
+      "kind": "added",
+      "sourceUrl": "https://www.lindy.ai/changelog",
+      "evidenceNote": "November 20, Connect your AI apps to Lindy."
+    },
+    {
+      "id": "lindy:apps:connect",
+      "releaseId": "lindy:apps",
+      "title": "Additional integrations",
+      "summary": "Composio adds numerous applications including Word and PowerPoint; connection requires approval.",
+      "kind": "added",
+      "sourceUrl": "https://www.lindy.ai/changelog",
+      "evidenceNote": "December 11, 500+ new integrations."
+    },
+    {
+      "id": "lindy:controls:share",
+      "releaseId": "lindy:controls",
+      "title": "Targeted sharing",
+      "summary": "Share files and skills with chosen teammates rather than the whole workspace.",
+      "kind": "improved",
+      "sourceUrl": "https://www.lindy.ai/changelog",
+      "evidenceNote": "December 4, Share skills and files with specific teammates."
+    },
+    {
+      "id": "lindy:controls:usage",
+      "releaseId": "lindy:controls",
+      "title": "Usage date selection",
+      "summary": "Usage charts and thread drilldowns adjust to user-selected time ranges.",
+      "kind": "improved",
+      "sourceUrl": "https://www.lindy.ai/changelog",
+      "evidenceNote": "December 4, Custom date ranges on Usage."
+    },
+    {
+      "id": "lindy:webhooks:events",
+      "releaseId": "lindy:webhooks",
+      "title": "Webhook triggers",
+      "summary": "Stripe, Slack and configured custom webhooks can trigger app updates.",
+      "kind": "improved",
+      "sourceUrl": "https://www.lindy.ai/changelog",
+      "evidenceNote": "October 29, Webhooks for Lindy Apps; custom source behavior configurable."
+    },
+    {
+      "id": "tomo:intro:text",
+      "releaseId": "tomo:intro",
+      "title": "Messaging and group chats",
+      "summary": "Personal agent lives in texts and can join group conversations.",
+      "kind": "added",
+      "sourceUrl": "https://www.tomo.ai/blog/introducing-tomo",
+      "evidenceNote": "June 25 introduction, product capability paragraph."
+    },
+    {
+      "id": "tomo:intro:reminders",
+      "releaseId": "tomo:intro",
+      "title": "Reminders",
+      "summary": "Can send reminders to users.",
+      "kind": "added",
+      "sourceUrl": "https://www.tomo.ai/blog/introducing-tomo",
+      "evidenceNote": "June 25 introduction, product capability paragraph."
+    },
+    {
+      "id": "tomo:intro:apps",
+      "releaseId": "tomo:intro",
+      "title": "Calendar and email connectors",
+      "summary": "Assistant can connect to users' calendar and email.",
+      "kind": "added",
+      "sourceUrl": "https://www.tomo.ai/blog/introducing-tomo",
+      "evidenceNote": "June 25 introduction, product capability paragraph."
+    },
+    {
+      "id": "tomo:link:approval",
+      "releaseId": "tomo:link",
+      "title": "Purchase approval via Link",
+      "summary": "Users can confirm purchases through Link.",
+      "kind": "added",
+      "sourceUrl": "https://www.tomo.ai/blog/tomo-x-link",
+      "evidenceNote": "September 9, Partnering with Link."
+    }
+  ],
+  "mappings": [
+    {
+      "changeId": "poke:devin-bots:delegate",
+      "capabilityId": "coding-delegation",
+      "relevance": "direct",
+      "rationale": "Bot divides software work and coordinates agents on separate cloud machines."
+    },
+    {
+      "changeId": "poke:devin-bots:delegate",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Bot divides software work and coordinates agents on separate cloud machines."
+    },
+    {
+      "changeId": "poke:human:human",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "A trained person can handle calls, bookings or orders when asked; requires Ultra."
+    },
+    {
+      "changeId": "poke:website-build:web",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Agent creates a hosted website on its provider subdomain."
+    },
+    {
+      "changeId": "poke:messages:messages",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Users can reach Poke through Apple Messages."
+    },
+    {
+      "changeId": "poke:recipes:recipes",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Users configure and share automation/integration setups."
+    },
+    {
+      "changeId": "poke:recipes:recipes",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Users configure and share automation/integration setups."
+    },
+    {
+      "changeId": "fo:launch:identity",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Wajo describes agents with their own inbox, number and voice."
+    },
+    {
+      "changeId": "fo:launch:human",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Fo can turn to human experts when a task requires real-world intervention."
+    },
+    {
+      "changeId": "fo:launch:controls",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Dedicated identities and distinct action channels provide accountability."
+    },
+    {
+      "changeId": "town:microsoft-files:files",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Townie can find and create documents and search SharePoint content if account permissions allow."
+    },
+    {
+      "changeId": "town:microsoft-files:files",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Townie can find and create documents and search SharePoint content if account permissions allow."
+    },
+    {
+      "changeId": "town:microsoft-files:sso",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Paid team accounts can use SAML or OIDC providers."
+    },
+    {
+      "changeId": "town:proactive:alerts",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Text or email surfaces urgent items and suggested actions."
+    },
+    {
+      "changeId": "town:proactive:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Reply affirmatively to authorize proposed action."
+    },
+    {
+      "changeId": "town:mcp:connect",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "External compatible AI tools can ask Townie questions or give work."
+    },
+    {
+      "changeId": "town:mcp:connect",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "External compatible AI tools can ask Townie questions or give work."
+    },
+    {
+      "changeId": "town:mcp:thread",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Requests create labeled Town threads that users can resume."
+    },
+    {
+      "changeId": "town:business:teams",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Group threads bring people and their Townies together."
+    },
+    {
+      "changeId": "town:business:governance",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Admins choose action approvals, sharing and editing permissions."
+    },
+    {
+      "changeId": "town:business:governance",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Admins choose action approvals, sharing and editing permissions."
+    },
+    {
+      "changeId": "town:business:usage",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Paid plans show per-person and per-routine spending and caps."
+    },
+    {
+      "changeId": "town:browser-groups:group",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Townies can join group chats to coordinate schedules and resources."
+    },
+    {
+      "changeId": "town:browser-groups:group",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Townies can join group chats to coordinate schedules and resources."
+    },
+    {
+      "changeId": "town:browser-groups:browser",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Townie can navigate authenticated websites on a user's behalf."
+    },
+    {
+      "changeId": "lindy:teams:interface",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Users can mention Lindy in channels and group chats or send DMs."
+    },
+    {
+      "changeId": "lindy:teams:interface",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Users can mention Lindy in channels and group chats or send DMs."
+    },
+    {
+      "changeId": "lindy:teams:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Users can approve drafts in Teams chat."
+    },
+    {
+      "changeId": "lindy:teams:routine",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Configured routines send briefings through Teams."
+    },
+    {
+      "changeId": "lindy:browser:browser",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Navigates sites, clicks and enters form information."
+    },
+    {
+      "changeId": "lindy:browser:mcp",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Connect compatible AI apps to start tasks, see progress and locate files."
+    },
+    {
+      "changeId": "lindy:browser:mcp",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Connect compatible AI apps to start tasks, see progress and locate files."
+    },
+    {
+      "changeId": "lindy:browser:mcp",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Connect compatible AI apps to start tasks, see progress and locate files."
+    },
+    {
+      "changeId": "lindy:apps:connect",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Composio adds numerous applications including Word and PowerPoint; connection requires approval."
+    },
+    {
+      "changeId": "lindy:apps:connect",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Composio adds numerous applications including Word and PowerPoint; connection requires approval."
+    },
+    {
+      "changeId": "lindy:controls:share",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Share files and skills with chosen teammates rather than the whole workspace."
+    },
+    {
+      "changeId": "lindy:controls:usage",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Usage charts and thread drilldowns adjust to user-selected time ranges."
+    },
+    {
+      "changeId": "lindy:webhooks:events",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "Stripe, Slack and configured custom webhooks can trigger app updates."
+    },
+    {
+      "changeId": "tomo:intro:text",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Personal agent lives in texts and can join group conversations."
+    },
+    {
+      "changeId": "tomo:intro:reminders",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Can send reminders to users."
+    },
+    {
+      "changeId": "tomo:intro:apps",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Assistant can connect to users' calendar and email."
+    },
+    {
+      "changeId": "tomo:link:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Users can confirm purchases through Link."
+    },
+    {
+      "changeId": "tomo:link:approval",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Users can confirm purchases through Link."
+    }
+  ],
+  "marketCoverage": [
+    {
+      "agentId": "instinct",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Messaging-based assistant that can perform errands in connected apps.",
+      "limitations": "Public home page documents capabilities; official blog displayed no posts, so dates and release history are not established.",
+      "sourceChecks": [
+        {
+          "url": "https://instinct.com/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Instinct product site; public provider page verified."
+        },
+        {
+          "url": "https://instinct.com/blog",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official blog; no posts at check; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "instinct:obs-channels",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Text and phone access",
+          "summary": "Supports calls, text, Signal, Telegram, RCS and mobile apps.",
+          "evidenceNote": "Use it wherever you are section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "instinct:obs-apps",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Connected personal applications",
+          "summary": "Connects email, calendar and documents after account authorization.",
+          "evidenceNote": "Works with everything you already use section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "instinct:obs-execute",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Delegated errands",
+          "summary": "Uses computer and phone to reschedule bookings or arrange services.",
+          "evidenceNote": "Hand off the things on your to-do list examples.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "instinct:obs-approval",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Purchase approval",
+          "summary": "Asks the user before buying things.",
+          "evidenceNote": "Private and secure by design section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "instinct:obs-access",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Revocable account access",
+          "summary": "User selects and can revoke connected access.",
+          "evidenceNote": "Private and secure by design section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "instinct:obs-alerts",
+          "capabilityId": "notifications",
+          "sourceUrl": "https://instinct.com/",
+          "title": "Flight disruption notices",
+          "summary": "Can notify about delays and rearrange airport transportation.",
+          "evidenceNote": "Flight delay example; actual reliability not tested.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "poke",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Text-first agent with recipes, human assistance and Devin Bot integration.",
+      "limitations": "Major release notes only since March 2026; subscription and channel limits differ. No exhaustive historical audit.",
+      "sourceChecks": [
+        {
+          "url": "https://poke.com/docs/release-notes",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Poke release notes; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "poke:obs-coding",
+          "capabilityId": "coding-delegation",
+          "sourceUrl": "https://poke.com/docs/release-notes",
+          "title": "Devin coding teams",
+          "summary": "Coordinates multiple agents to implement and test software, according to product release notes.",
+          "evidenceNote": "November 17 Devin Bots entry.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "poke:wf-scope",
+          "workflowId": "coding-delegation",
+          "stepId": "scope-delegate",
+          "sourceUrl": "https://poke.com/docs/release-notes",
+          "summary": "Devin Bot breaks a software task into parallel agent assignments.",
+          "evidenceNote": "November 17, Devin Bots entry; no independent execution test.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "alien",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Cloud-hosted personal agent with an encrypted per-user machine and user-controlled credentials.",
+      "limitations": "November privacy article describes architecture and availability; upcoming per-item permissions and private model inference explicitly not yet live in that article. No dated feature rollout history verified.",
+      "sourceChecks": [
+        {
+          "url": "https://alien.org/blog/agent-privacy",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official privacy architecture article; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "alien:obs-encrypted",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Encrypted agent machine",
+          "summary": "Provider describes phone-derived keys and attestation before unlocking the user machine.",
+          "evidenceNote": "Your key encrypts everything; provider architecture claim, not independent security audit.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-background",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Background work with opt-in",
+          "summary": "Optional background work enables a key keeper to authorize scheduled tasks when phone is offline.",
+          "evidenceNote": "While you sleep section.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-vault",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Credential vault acts on behalf",
+          "summary": "Vault fills website credentials and adds API tokens without exposing values to the model.",
+          "evidenceNote": "The vault section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-approval",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Sensitive action approvals",
+          "summary": "Vendor says payment, messages and tool writes wait for user confirmation.",
+          "evidenceNote": "Scams aimed at your agent section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Encrypted memory",
+          "summary": "Architecture retains memory in the user's encrypted machine.",
+          "evidenceNote": "Your key encrypts everything section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-files",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Encrypted files",
+          "summary": "Files and agent outputs reside in a user-specific machine.",
+          "evidenceNote": "Your key encrypts everything section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-tools",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "External MCP approvals",
+          "summary": "First version of external tool approval already live; granular vault permissions described as future.",
+          "evidenceNote": "The vault section.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "alien:obs-evaluation",
+          "capabilityId": "evaluation-review",
+          "sourceUrl": "https://alien.org/blog/agent-privacy",
+          "title": "Provider-reported privacy tests",
+          "summary": "Product team reports simulated privacy stress tests and residual issues.",
+          "evidenceNote": "Scams aimed at your agent section; provider test not independent adoption proof.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "fo",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Fo is verified as Wajo’s personal task assistant, explicitly named in official product site and dated launch article.",
+      "limitations": "Catalog provider was unverified; Wajo identity is confirmed here. Product launch and official current documentation are verified; no ongoing release changelog found. Research benchmark is not real-world execution evidence.",
+      "sourceChecks": [
+        {
+          "url": "https://wajo.ai/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Wajo official Fo product site; public provider page verified."
+        },
+        {
+          "url": "https://wajo.ai/blog/unveiling-wajo/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Wajo official launch article; public provider page verified."
+        },
+        {
+          "url": "https://wajo.ai/blog/trust-and-task-completion/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Wajo official evaluation research; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "fo:obs-channels",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://wajo.ai/",
+          "title": "Communication across channels",
+          "summary": "Fo handles group chats, calls and email conversations.",
+          "evidenceNote": "An agent you can count on section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "fo:obs-human",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://wajo.ai/",
+          "title": "Human-assisted errands",
+          "summary": "Provider documents trained executive assistants stepping in when automation stalls.",
+          "evidenceNote": "Meet Fo and human assistance section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "fo:obs-secrets",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://wajo.ai/",
+          "title": "Credential and payment separation",
+          "summary": "Fo uses single-use payment cards and signs into websites while keeping passwords outside its model.",
+          "evidenceNote": "One-time payment cards and website credentials sections.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "fo:obs-eval",
+          "capabilityId": "evaluation-review",
+          "sourceUrl": "https://wajo.ai/blog/trust-and-task-completion/",
+          "title": "Task completion and trust evaluation",
+          "summary": "Wajo measures simulated errands against goal and approval criteria; no claim of real-user success rate.",
+          "evidenceNote": "September 26 research article, How we measure it and What this does not show.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "town",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Townie assistant connects work tools; dated changelog covers collaborative routines, access and integrations.",
+      "limitations": "Only representative milestones analyzed; enterprise plans, admin consent and integrations constrain access.",
+      "sourceChecks": [
+        {
+          "url": "https://www.town.com/docs/getting-started",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Town product documentation; public provider page verified."
+        },
+        {
+          "url": "https://www.town.com/updates",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Town changelog; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "town:obs-files",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://www.town.com/docs/getting-started",
+          "title": "Google Drive documents",
+          "summary": "Docs identify Google Drive file and document access.",
+          "evidenceNote": "What it connects to section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "town:obs-integrations",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://www.town.com/docs/getting-started",
+          "title": "Work integrations",
+          "summary": "Lists GitHub, Slack, CRM and Google Workspace among supported connectors.",
+          "evidenceNote": "What it connects to section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "town:obs-routines",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://www.town.com/docs/getting-started",
+          "title": "Automatic routines",
+          "summary": "Townie runs user-configured routines in the background.",
+          "evidenceNote": "What it connects to section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "town:obs-memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://www.town.com/updates",
+          "title": "Town Wiki",
+          "summary": "Wiki updates nightly with user and project context and permits edits.",
+          "evidenceNote": "July 29, Introducing the Town Wiki.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "town:obs-devin",
+          "capabilityId": "observability",
+          "sourceUrl": "https://www.town.com/updates",
+          "title": "Devin coding session tracking",
+          "summary": "Connect Devin account to inspect past sessions and draft handoffs on updates.",
+          "evidenceNote": "November 25, Devin Integration.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "lindy",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Cross-application agent with Teams/MCP interfaces, web actions, integrations and routines.",
+      "limitations": "Representative portions of official changelog verified, preserving two existing release IDs; November 20 browser and MCP co-dated features share one historical record.",
+      "sourceChecks": [
+        {
+          "url": "https://www.lindy.ai/changelog",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Lindy changelog; public provider page verified."
+        }
+      ],
+      "observations": [
+        {
+          "id": "lindy:obs-webhooks",
+          "capabilityId": "event-triggers",
+          "sourceUrl": "https://www.lindy.ai/changelog",
+          "title": "Event-based app updates",
+          "summary": "Configured webhooks update Lindy apps in response to external events.",
+          "evidenceNote": "October 29, Webhooks for Lindy Apps.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "lindy:obs-approvals",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://www.lindy.ai/changelog",
+          "title": "Approvals retained across clients",
+          "summary": "MCP connection authorization and approvals remain within Lindy.",
+          "evidenceNote": "November 20, Connect your AI apps to Lindy.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "tomo",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Text-first personal assistant launched June 2026 with reminders and connected calendar and email.",
+      "limitations": "Launch and payment integration dated; separate Dachi model article has no exact publication date displayed and is captured as a current observation. Fae acquisition is not proof that all Fae features migrated.",
+      "sourceChecks": [
+        {
+          "url": "https://www.tomo.ai/blog/introducing-tomo",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Tomo launch announcement; public provider page verified."
+        },
+        {
+          "url": "https://www.tomo.ai/blog/tomo-x-link",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Link announcement; public provider page verified."
+        },
+        {
+          "url": "https://www.tomo.ai/blog/dachi-1-0",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Dachi model technical article; public provider page verified."
+        },
+        {
+          "url": "https://www.tomo.ai/blog/tomo-acquires-fae",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official October 21 acquisition announcement; migration planned for November 2, no claim of migrated features."
+        }
+      ],
+      "observations": [
+        {
+          "id": "tomo:obs-model",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://www.tomo.ai/blog/dachi-1-0",
+          "title": "Task-based model routing",
+          "summary": "Tomo routes conversational turns to models suited for the work; Dachi handles everyday conversation.",
+          "evidenceNote": "No regressions in core capabilities; provider model routing, not user model choice.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "tomo:obs-eval",
+          "capabilityId": "evaluation-review",
+          "sourceUrl": "https://www.tomo.ai/blog/dachi-1-0",
+          "title": "Conversation and subagent evaluation",
+          "summary": "Tomo describes internal evaluation suites for conversation, timing and subagent routing.",
+          "evidenceNote": "TomoBench description; vendor testing not independent.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "tomo:obs-multi",
+          "capabilityId": "multi-agent-coordination",
+          "sourceUrl": "https://www.tomo.ai/blog/dachi-1-0",
+          "title": "Task routing across subagents",
+          "summary": "Tomo describes dispatching tasks to a set of twelve subagents.",
+          "evidenceNote": "Subagent Routing section; no independent execution test.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    }
+  ]
+}
