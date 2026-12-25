@@ -48,7 +48,7 @@
       "summary": "Approval preview and model selection refinements",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
-      "sourceFingerprint": "ae998f359f2fe52c0c5fcb02a250d5efccde80f8fea754f22803a0563897833c"
+      "sourceFingerprint": "sha256:ae998f359f2fe52c0c5fcb02a250d5efccde80f8fea754f22803a0563897833c"
     },
     {
       "releaseId": "openclaw:github-428030713",
@@ -56,7 +56,7 @@
       "summary": "Workspace confinement and recovery improvements",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.9",
-      "sourceFingerprint": "5fd96dd8f776ef4c953a3516c9ca1c7fe1356012b1bb491602a906f41750532c"
+      "sourceFingerprint": "sha256:5fd96dd8f776ef4c953a3516c9ca1c7fe1356012b1bb491602a906f41750532c"
     },
     {
       "releaseId": "openclaw:github-379473485",
@@ -64,7 +64,7 @@
       "summary": "Conversation search, remote work, approval grants and visible subagent progress",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.8.1",
-      "sourceFingerprint": "1a1dcc50a1f562bd30a287c91a6861bc3cbbff8ae74a898698f62944aae5669f"
+      "sourceFingerprint": "sha256:1a1dcc50a1f562bd30a287c91a6861bc3cbbff8ae74a898698f62944aae5669f"
     },
     {
       "releaseId": "openclaw:github-353347359",
@@ -72,7 +72,7 @@
       "summary": "Control UI and coding agent task recovery",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.7.1",
-      "sourceFingerprint": "66945fe91cae1574ae5af7b6a67a3f7cb3348f1586be70353763d91517167329"
+      "sourceFingerprint": "sha256:66945fe91cae1574ae5af7b6a67a3f7cb3348f1586be70353763d91517167329"
     },
     {
       "releaseId": "openclaw:github-346952441",
@@ -80,7 +80,7 @@
       "summary": "Messaging delivery consistency",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.6.11",
-      "sourceFingerprint": "7c4b9503723a1e9d30a8d5d8b32c64841fb6599a18bd92110ea5d6fe255017ae"
+      "sourceFingerprint": "sha256:7c4b9503723a1e9d30a8d5d8b32c64841fb6599a18bd92110ea5d6fe255017ae"
     },
     {
       "releaseId": "openclaw:github-331999116",
@@ -88,7 +88,7 @@
       "summary": "Expanded provider support and safer agent recovery",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.5.28",
-      "sourceFingerprint": "1eb6e55e6d7e97d917d92a68b2fde4edc7a74b27edfcc650e4bde22da4279a58"
+      "sourceFingerprint": "sha256:1eb6e55e6d7e97d917d92a68b2fde4edc7a74b27edfcc650e4bde22da4279a58"
     },
     {
       "releaseId": "openclaw:github-316120478",
@@ -96,7 +96,7 @@
       "summary": "Memory provenance and active-run steering",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.4.29",
-      "sourceFingerprint": "29d99cf7c6c16738dfa6c3f93cb4cb973a055e90f06d7e2f52893c8feee5eacf"
+      "sourceFingerprint": "sha256:29d99cf7c6c16738dfa6c3f93cb4cb973a055e90f06d7e2f52893c8feee5eacf"
     },
     {
       "releaseId": "openclaw:github-303901621",
@@ -104,7 +104,7 @@
       "summary": "Node authority and installation safeguards",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.3.31",
-      "sourceFingerprint": "a49693a15d19f8494932ba16ba24c39f01214786a375be7d097f0f300bf87e9f"
+      "sourceFingerprint": "sha256:a49693a15d19f8494932ba16ba24c39f01214786a375be7d097f0f300bf87e9f"
     },
     {
       "releaseId": "openclaw:github-291156681",
@@ -112,7 +112,7 @@
       "summary": "Explicit secret workflows and ACP threaded agents",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.2.26",
-      "sourceFingerprint": "49c57423d8f04a8dd3c45e01301000ec5ae6f0576b6f7e54ddc7d05bc7225f0f"
+      "sourceFingerprint": "sha256:49c57423d8f04a8dd3c45e01301000ec5ae6f0576b6f7e54ddc7d05bc7225f0f"
     },
     {
       "releaseId": "openclaw:github-266718921",
@@ -120,7 +120,7 @@
       "summary": "Early command reply agent selection and limited continuity",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v1.3.0",
-      "sourceFingerprint": "e5cd1b40a496b3b486e1c32ddd6238005ca7dcdced9bbe0966fee2670822feb0"
+      "sourceFingerprint": "sha256:e5cd1b40a496b3b486e1c32ddd6238005ca7dcdced9bbe0966fee2670822feb0"
     },
     {
       "releaseId": "hermes:github-473443844",
@@ -128,7 +128,7 @@
       "summary": "Olympus release: desktop permissions and resilient delegated work",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
-      "sourceFingerprint": "e3fbe8dacc120e18af60e24e7698add252458af7ce8a9c2e2d9218baa0dce2e6"
+      "sourceFingerprint": "sha256:e3fbe8dacc120e18af60e24e7698add252458af7ce8a9c2e2d9218baa0dce2e6"
     },
     {
       "releaseId": "hermes:github-435665175",
@@ -136,7 +136,7 @@
       "summary": "Shared gateway sessions and coordinated group conversations",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0",
-      "sourceFingerprint": "e8eb5ed745d5af45dce5ecd60560e2408b582d0d702accf15f74683aaddaf478"
+      "sourceFingerprint": "sha256:e8eb5ed745d5af45dce5ecd60560e2408b582d0d702accf15f74683aaddaf478"
     },
     {
       "releaseId": "hermes:github-412226006",
@@ -144,7 +144,7 @@
       "summary": "Hosted connectors and user-controlled local inference",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0",
-      "sourceFingerprint": "5e840e9c6908816d384d7bf25a0e5c611b4f5fea89c9ad932772efd4f83a7578"
+      "sourceFingerprint": "sha256:5e840e9c6908816d384d7bf25a0e5c611b4f5fea89c9ad932772efd4f83a7578"
     },
     {
       "releaseId": "hermes:github-379999964",
@@ -152,7 +152,7 @@
       "summary": "Bot coordination, continuous cron state and live task steering",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.31",
-      "sourceFingerprint": "71f322c45124d4f249f93cd4879bb8ef10b9fd1620f876d2ef0c01837e962502"
+      "sourceFingerprint": "sha256:71f322c45124d4f249f93cd4879bb8ef10b9fd1620f876d2ef0c01837e962502"
     },
     {
       "releaseId": "hermes:github-347692471",
@@ -160,7 +160,7 @@
       "summary": "Goal verification, reusable skills and parallel delegation",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.7.1",
-      "sourceFingerprint": "5f5b860b4df8957ba5e694d00bcdf3ef749c53afdd7060c4311277adba37f539"
+      "sourceFingerprint": "sha256:5f5b860b4df8957ba5e694d00bcdf3ef749c53afdd7060c4311277adba37f539"
     },
     {
       "releaseId": "hermes:github-342102548",
@@ -168,7 +168,7 @@
       "summary": "Event-triggered Raft adapter, asynchronous delegation and scheduling blueprints",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.6.19",
-      "sourceFingerprint": "a80b07578be4edaa91cb0183e23eb56cfb08b076573d0ffb0d717841be477fe5"
+      "sourceFingerprint": "sha256:a80b07578be4edaa91cb0183e23eb56cfb08b076573d0ffb0d717841be477fe5"
     },
     {
       "releaseId": "hermes:github-331020350",
@@ -176,7 +176,7 @@
       "summary": "Kanban swarm and notification platform",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.28",
-      "sourceFingerprint": "ef06f131ed5b1dda4bdc0743b57a185d8a4a7b5028292b443eed9279b492e3f5"
+      "sourceFingerprint": "sha256:ef06f131ed5b1dda4bdc0743b57a185d8a4a7b5028292b443eed9279b492e3f5"
     },
     {
       "releaseId": "hermes:github-319048283",
@@ -184,7 +184,7 @@
       "summary": "Durable multi-agent boards and recovery",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.7",
-      "sourceFingerprint": "df889a520a4750f13ffb9451938bcb2e6f4544365b4f57a9a45192150d5efc33"
+      "sourceFingerprint": "sha256:df889a520a4750f13ffb9451938bcb2e6f4544365b4f57a9a45192150d5efc33"
     },
     {
       "releaseId": "hermes:github-315983809",
@@ -192,7 +192,7 @@
       "summary": "Skill curator and structured learning loop",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.4.30",
-      "sourceFingerprint": "4c79c20daa87dec873d05db05d3be24770bd36c075b1078760959b08b3764075"
+      "sourceFingerprint": "sha256:4c79c20daa87dec873d05db05d3be24770bd36c075b1078760959b08b3764075"
     },
     {
       "releaseId": "hermes:github-303253350",
@@ -200,7 +200,7 @@
       "summary": "Profile isolation, session MCP access and model fallback",
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.3.30",
-      "sourceFingerprint": "1f9b888274f1c868654c852bbdff37a638f9ced648323ef78b1cd4031a2d29f0"
+      "sourceFingerprint": "sha256:1f9b888274f1c868654c852bbdff37a638f9ced648323ef78b1cd4031a2d29f0"
     }
   ],
   "changes": [
