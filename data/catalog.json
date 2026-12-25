@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "seedDate": "2026-12-24",
+  "categories": [
+    {
+      "id": "managed",
+      "name": "Managed personal agents",
+      "description": "Provider-operated execution infrastructure."
+    },
+    {
+      "id": "self-hosted",
+      "name": "Open-source and self-hosted agents",
+      "description": "User-controlled runtime, models and integrations."
+    },
+    {
+      "id": "emerging",
+      "name": "Emerging personal agent startups",
+      "description": "New personal assistance and delegation offerings."
+    }
+  ],
+  "agents": [
+    {
+      "id": "dots",
+      "name": "ChatGPT dots",
+      "provider": "OpenAI",
+      "categoryId": "managed",
+      "positioning": "Persistent goals and background execution",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "dots-release",
+          "label": "ChatGPT release notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "method": "research"
+        },
+        {
+          "id": "dots-announce",
+          "label": "Introducing dots",
+          "url": "https://openai.com/index/introducing-dots/",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "duet",
+      "name": "Claude Duet",
+      "provider": "Anthropic",
+      "categoryId": "managed",
+      "positioning": "Proactive assistance and knowledge work",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "duet-changelog",
+          "label": "Claude Duet changelog",
+          "url": "https://claude.com/changelog?product=claude-duet",
+          "method": "research"
+        },
+        {
+          "id": "duet-announce",
+          "label": "Duet introduction",
+          "url": "https://claude.com/resources/articles/claude-duet",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "muse",
+      "name": "Muse",
+      "provider": "Meta",
+      "categoryId": "managed",
+      "positioning": "Personal assistance and coordination",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "muse-news",
+          "label": "Meta product newsroom",
+          "url": "https://about.fb.com/news/",
+          "method": "research"
+        },
+        {
+          "id": "muse-network",
+          "label": "Muse Network",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "spark",
+      "name": "Gemini Spark",
+      "provider": "Google",
+      "categoryId": "managed",
+      "positioning": "Personal autonomy within the Gemini ecosystem",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "spark-announce",
+          "label": "Gemini Spark announcement",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+          "method": "research"
+        },
+        {
+          "id": "spark-news",
+          "label": "Gemini product news",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "grok-bot",
+      "name": "Grok Bot",
+      "provider": "xAI",
+      "categoryId": "managed",
+      "positioning": "Dedicated agent workspace and execution",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "grok-bot-changelog",
+          "label": "Grok Bot changelog",
+          "url": "https://grok.com/product/bot/changelog",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "perplexity",
+      "name": "Personal Computer",
+      "provider": "Perplexity",
+      "categoryId": "managed",
+      "positioning": "Research and computer-based execution",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "perplexity-changelog",
+          "label": "Perplexity changelog",
+          "url": "https://www.perplexity.ai/changelog",
+          "method": "research"
+        },
+        {
+          "id": "perplexity-announce",
+          "label": "Personal Computer for Windows announcement",
+          "url": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "manus-cue",
+      "name": "Manus Cue",
+      "provider": "Manus",
+      "categoryId": "managed",
+      "positioning": "Delegated tasks and personal agent teams",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "manus-cue-announce",
+          "label": "Manus 2.0 introduction",
+          "url": "https://manus.im/en/blog/introducing-manus-2-0",
+          "method": "research"
+        },
+        {
+          "id": "manus-cue-help",
+          "label": "Manus 2.0 help",
+          "url": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "siri",
+      "name": "Siri AI",
+      "provider": "Apple",
+      "categoryId": "managed",
+      "positioning": "Device-level personal assistance",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "siri-news",
+          "label": "Siri AI release",
+          "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+          "method": "research"
+        },
+        {
+          "id": "siri-newsroom",
+          "label": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "provider": "OpenClaw",
+      "categoryId": "self-hosted",
+      "positioning": "Extensible personal agent runtime",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "openclaw-github",
+          "label": "OpenClaw GitHub releases",
+          "url": "https://github.com/openclaw/openclaw/releases",
+          "method": "github",
+          "repository": "openclaw/openclaw"
+        },
+        {
+          "id": "openclaw-notes",
+          "label": "OpenClaw release notes",
+          "url": "https://docs.openclaw.ai/releases",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes Agent",
+      "provider": "Nous Research",
+      "categoryId": "self-hosted",
+      "positioning": "Reusable skills and accumulated experience",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "hermes-github",
+          "label": "Hermes Agent GitHub releases",
+          "url": "https://github.com/NousResearch/hermes-agent/releases",
+          "method": "github",
+          "repository": "NousResearch/hermes-agent"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "nod",
+      "name": "Nod",
+      "provider": "n8n Labs",
+      "categoryId": "self-hosted",
+      "positioning": "Local computer and workflow execution",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "nod-announce",
+          "label": "Nod introduction",
+          "url": "https://blog.n8n.io/meet-nod/",
+          "method": "research"
+        },
+        {
+          "id": "nod-docs",
+          "label": "Nod documentation",
+          "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "khoj",
+      "name": "Khoj",
+      "provider": "Khoj",
+      "categoryId": "self-hosted",
+      "positioning": "Personal knowledge and self-hosted assistance",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "khoj-github",
+          "label": "Khoj GitHub releases",
+          "url": "https://github.com/khoj-ai/khoj/releases",
+          "method": "github",
+          "repository": "khoj-ai/khoj"
+        },
+        {
+          "id": "khoj-dev",
+          "label": "Khoj development status",
+          "url": "https://docs.khoj.dev/contributing/development/",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "open-interpreter",
+      "name": "Open Interpreter",
+      "provider": "Open Interpreter",
+      "categoryId": "self-hosted",
+      "positioning": "Natural-language computer control",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "open-interpreter-github",
+          "label": "Open Interpreter GitHub releases",
+          "url": "https://github.com/openinterpreter/openinterpreter/releases",
+          "method": "github",
+          "repository": "openinterpreter/openinterpreter"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "nanoclaw",
+      "name": "NanoClaw",
+      "provider": "NanoCo",
+      "categoryId": "self-hosted",
+      "positioning": "Lightweight isolated agent infrastructure",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "nanoclaw-notes",
+          "label": "NanoClaw changelog",
+          "url": "https://github.com/nanocoai/nanoclaw/blob/main/CHANGELOG.md",
+          "method": "research"
+        },
+        {
+          "id": "nanoclaw-repo",
+          "label": "Official repository",
+          "url": "https://github.com/nanocoai/nanoclaw",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "instinct",
+      "name": "Instinct",
+      "provider": "Instinct",
+      "categoryId": "emerging",
+      "positioning": "Messaging and calling assistant",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "instinct-home",
+          "label": "Official product site",
+          "url": "https://instinct.com/",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "poke",
+      "name": "Poke",
+      "provider": "Poke / Cognition",
+      "categoryId": "emerging",
+      "positioning": "Text-first personal assistance",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "poke-notes",
+          "label": "Poke release notes",
+          "url": "https://poke.com/docs/release-notes",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "alien",
+      "name": "Alien Agent",
+      "provider": "Alien",
+      "categoryId": "emerging",
+      "positioning": "Privacy and user-controlled execution",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "alien-privacy",
+          "label": "Agent privacy approach",
+          "url": "https://alien.org/blog/agent-privacy",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "fo",
+      "name": "Fo",
+      "provider": "Unverified",
+      "categoryId": "emerging",
+      "positioning": "Concierge with human fallback (seed hypothesis)",
+      "classification": "seed",
+      "sources": [],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "town",
+      "name": "Town",
+      "provider": "Town",
+      "categoryId": "emerging",
+      "positioning": "Persistent assistants for work",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "town-docs",
+          "label": "Town documentation",
+          "url": "https://www.town.com/docs/getting-started",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "lindy",
+      "name": "Lindy",
+      "provider": "Lindy",
+      "categoryId": "emerging",
+      "positioning": "Cross-application assistance",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "lindy-notes",
+          "label": "Lindy changelog",
+          "url": "https://www.lindy.ai/changelog",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    },
+    {
+      "id": "tomo",
+      "name": "Tomo",
+      "provider": "Tomo",
+      "categoryId": "emerging",
+      "positioning": "Personal goals and proactive check-ins",
+      "classification": "seed",
+      "sources": [
+        {
+          "id": "tomo-announce",
+          "label": "Introducing Tomo",
+          "url": "https://www.tomo.ai/blog/introducing-tomo",
+          "method": "research"
+        }
+      ],
+      "roadmapStatus": "not-established"
+    }
+  ]
+}

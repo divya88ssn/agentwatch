@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "lastRun": null,
+  "coverage": {},
+  "entries": [
+    {
+      "id": "dots:global-access",
+      "agentId": "dots",
+      "sourceId": "dots-announce",
+      "date": "2026-12-14",
+      "version": null,
+      "title": "Broader dots availability",
+      "summary": "OpenAI announced availability on Plus, Pro and Business plans across additional regions.",
+      "status": "released",
+      "url": "https://openai.com/index/introducing-dots/",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "duet:preview-exit",
+      "agentId": "duet",
+      "sourceId": "duet-announce",
+      "date": "2026-12-10",
+      "version": null,
+      "title": "Duet exits research preview",
+      "summary": "Anthropic announced that Duet was leaving the preview stage; availability depends on plan and region.",
+      "status": "released",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "muse:network",
+      "agentId": "muse",
+      "sourceId": "muse-network",
+      "date": "2026-12-21",
+      "version": null,
+      "title": "Muse Network and shared spaces",
+      "summary": "Meta announced inter-agent coordination and shareable spaces with user-controlled sharing.",
+      "status": "announced",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "spark:spark-announcement",
+      "agentId": "spark",
+      "sourceId": "spark-announce",
+      "date": "2026-05-19",
+      "version": null,
+      "title": "Gemini Spark announced",
+      "summary": "Google announced its background task agent and outlined a phased tester and beta rollout.",
+      "status": "announced",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "siri:siri-release",
+      "agentId": "siri",
+      "sourceId": "siri-news",
+      "date": "2026-09-14",
+      "version": null,
+      "title": "Siri AI released",
+      "summary": "Apple announced its next generation of Apple Intelligence powering the redesigned Siri experience.",
+      "status": "released",
+      "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "openclaw:v2026.12.19",
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "date": "2026-12-19",
+      "version": "v2026.12.19",
+      "title": "OpenClaw v2026.12.19",
+      "summary": "Release notes describe setup and update reliability improvements, messaging fixes and expanded chat model choices.",
+      "status": "released",
+      "url": "https://docs.openclaw.ai/releases",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "openclaw:v2026.12.18",
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "date": "2026-12-18",
+      "version": "v2026.12.18",
+      "title": "OpenClaw v2026.12.18",
+      "summary": "Release notes describe model support, conversation features and automation suggestions.",
+      "status": "released",
+      "url": "https://docs.openclaw.ai/releases",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "lindy:teams",
+      "agentId": "lindy",
+      "sourceId": "lindy-notes",
+      "date": "2026-12-22",
+      "version": null,
+      "title": "Microsoft Teams integration",
+      "summary": "Lindy announced it can be mentioned in Teams conversations and given tasks there.",
+      "status": "released",
+      "url": "https://www.lindy.ai/changelog",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "lindy:browser",
+      "agentId": "lindy",
+      "sourceId": "lindy-notes",
+      "date": "2026-11-20",
+      "version": null,
+      "title": "Browser-based tasks",
+      "summary": "Lindy announced browser task execution and new connections to other AI applications.",
+      "status": "released",
+      "url": "https://www.lindy.ai/changelog",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "tomo:intro",
+      "agentId": "tomo",
+      "sourceId": "tomo-announce",
+      "date": "2026-06-25",
+      "version": null,
+      "title": "Tomo introduction",
+      "summary": "The provider introduced a text-based personal assistant oriented around goals and organization.",
+      "status": "announced",
+      "url": "https://www.tomo.ai/blog/introducing-tomo",
+      "checkedAt": "2026-12-24"
+    }
+  ]
+}
