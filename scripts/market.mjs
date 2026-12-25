@@ -81,14 +81,23 @@ export function validateMarket(data,{requireAll=true}={}){
  }
  return rows;
 }
+function refreshEvidence(records,e,label){
+ const prior=records.get(e.id);
+ if(!prior){records.set(e.id,e);return;}
+ const {checkedAt:oldDate,...oldFacts}=prior;
+ const {checkedAt:newDate,...newFacts}=e;
+ ok(newDate>=oldDate,label+' recheck date regressed: '+e.id);
+ ok(equal(oldFacts,newFacts),label+' semantic conflict; separate reviewed correction required: '+e.id);
+ records.set(e.id,e);
+}
 function mergeMarketRow(previous,next){
  if(!previous)return next;
  ok(next.checkedAt>=previous.checkedAt,'Out-of-order coverage '+next.agentId);
  const checks=unique(previous.sourceChecks,checkKey,'Prior checks');
  for(const s of next.sourceChecks)add(checks,checkKey(s),s,'Source check');
  const obs=unique(previous.observations,e=>e.id,'Prior observations'), wf=unique(previous.workflowEvidence,e=>e.id,'Prior workflow evidence');
- for(const e of next.observations)add(obs,e.id,e,'Observation');
- for(const e of next.workflowEvidence)add(wf,e.id,e,'Workflow evidence');
+ for(const e of next.observations)refreshEvidence(obs,e,'Observation');
+ for(const e of next.workflowEvidence)refreshEvidence(wf,e,'Workflow evidence');
  // Retain verified history for temporary failure; latest outcome remains explicit.
  if(previous.identityStatus==='verified'&&next.identityStatus!=='verified'&&(obs.size||wf.size))throw Error('Identity change needs reviewed correction: '+next.agentId);
  return {...next,sourceChecks:ordered(checks),observations:ordered(obs),workflowEvidence:ordered(wf)};
@@ -127,9 +136,10 @@ export function integrateMarket(previous,batches,{requireAll=true}={}){
    const old=next.releases.coverage[id];
    ok(!old||c.checkedAt>=old.checkedAt,'Out-of-order source coverage: '+id);
    const priorSuccess=old?.lastSuccessAt??(old?.status==='checked'?old.checkedAt:undefined);
-   if(c.lastSuccessAt&&priorSuccess)ok(c.lastSuccessAt>=priorSuccess,'Source success timestamp regressed');
-   const lastSuccessAt=c.lastSuccessAt??(c.status==='checked'?c.checkedAt:priorSuccess);
-   next.releases.coverage[id]={...c,...(lastSuccessAt?{lastSuccessAt}:{})};
+   const lastSuccessAt=c.status==='checked'?c.checkedAt:priorSuccess;
+   if(c.lastSuccessAt!==undefined)ok(c.lastSuccessAt===lastSuccessAt,'Source lastSuccessAt must equal actual successful check, or preserve prior success on partial/failed/pending: '+id);
+   const {lastSuccessAt:_incomingSuccess,...attempt}=c;
+   next.releases.coverage[id]={...attempt,...(lastSuccessAt?{lastSuccessAt}:{})};
   }
   for(const e of unique(b.entries,e=>e.id,'Lane entries').values()){
    inScope(e.agentId);ok(laneRows.get(e.agentId).identityStatus==='verified','New release requires verified identity: '+e.agentId);add(releases,e.id,e,'Release');const k=versionKey(e);if(k)add(versions,k,e,'Release version');
