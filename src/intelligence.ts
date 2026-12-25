@@ -96,3 +96,15 @@ export function assessWorkflow(index:IntelligenceIndex,agentId:string,workflowId
   }));
   return {requirements,direct:requirements.filter(r=>r.assessment.state==='direct').length,conditional:requirements.filter(r=>r.assessment.state==='conditional').length,unknown:requirements.filter(r=>r.assessment.state==='unknown').length};
 }
+
+// Count each distinct workflow step once; a documented source takes precedence over conditional evidence.
+export function workflowProofCounts(steps:{id:string}[],proofs:{stepId:string;availability:'documented'|'conditional'}[]) {
+ const counts={documented:0,conditional:0,unknown:0};
+ for(const {id} of steps){
+  const records=proofs.filter(p=>p.stepId===id);
+  if(records.some(p=>p.availability==='documented'))counts.documented++;
+  else if(records.some(p=>p.availability==='conditional'))counts.conditional++;
+  else counts.unknown++;
+ }
+ return counts;
+}

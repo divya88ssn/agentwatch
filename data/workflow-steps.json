@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "steps": [
+    {
+      "workflowId": "career-scout",
+      "id": "discover-live-roles",
+      "label": "Discover live roles",
+      "criterion": "Find a dated employer listing; verify the direct application path is accepting applications."
+    },
+    {
+      "workflowId": "career-scout",
+      "id": "match-deduplicate",
+      "label": "Match and deduplicate",
+      "criterion": "Compare listings to authorized criteria/resume and previous reports; exclude weak or repeated roles."
+    },
+    {
+      "workflowId": "career-scout",
+      "id": "deliver-report",
+      "label": "Deliver report",
+      "criterion": "Confirm authorized destination and successful delivery; do not apply on behalf of user."
+    },
+    {
+      "workflowId": "market-watch",
+      "id": "collect-official-changes",
+      "label": "Collect official changes",
+      "criterion": "Retrieve dated official source evidence; distinguish released, planned and preview states."
+    },
+    {
+      "workflowId": "market-watch",
+      "id": "classify-retain-history",
+      "label": "Classify and retain history",
+      "criterion": "Map evidence to taxonomy, deduplicate and preserve prior verified entries on source failure."
+    },
+    {
+      "workflowId": "market-watch",
+      "id": "publish-report",
+      "label": "Publish report",
+      "criterion": "Review cited changes and confirm delivery or publication; collection alone is not publication."
+    },
+    {
+      "workflowId": "research-monitoring",
+      "id": "access-authorized-repo",
+      "label": "Access authorized repository",
+      "criterion": "Verify authorized read access, intended branch/ref and fresh baseline."
+    },
+    {
+      "workflowId": "research-monitoring",
+      "id": "identify-material-diffs",
+      "label": "Identify material differences",
+      "criterion": "Compare revisions; tie meaningful changes to exact refs and evidence."
+    },
+    {
+      "workflowId": "research-monitoring",
+      "id": "report-decision-evidence",
+      "label": "Report decision evidence",
+      "criterion": "Deliver attributable changes and decision needs; human interpretation remains separate."
+    },
+    {
+      "workflowId": "coding-delegation",
+      "id": "scope-delegate",
+      "label": "Scope and delegate",
+      "criterion": "Assign coding task with clear branch, boundaries and requirements."
+    },
+    {
+      "workflowId": "coding-delegation",
+      "id": "test-independent-review",
+      "label": "Test and independently review",
+      "criterion": "Obtain test outputs and separate reviewer evidence tied to exact commit."
+    },
+    {
+      "workflowId": "coding-delegation",
+      "id": "human-merge-gate",
+      "label": "Human merge gate",
+      "criterion": "Pause for authorized approval and verify accepted commit; shared identity is not independent approval."
+    },
+    {
+      "workflowId": "knowledge-curation",
+      "id": "collect-attributable-sources",
+      "label": "Collect attributable sources",
+      "criterion": "Retrieve lawful source material and record source, attribution and date."
+    },
+    {
+      "workflowId": "knowledge-curation",
+      "id": "classify-connect",
+      "label": "Classify and connect",
+      "criterion": "Organize material by concepts and distinguish direct source evidence from inference."
+    },
+    {
+      "workflowId": "knowledge-curation",
+      "id": "persist-archive",
+      "label": "Persist archive",
+      "criterion": "Write only to authorized archive and verify saved artifact; maintain history and distinguish manual handoff."
+    }
+  ]
+}
