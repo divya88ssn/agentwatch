@@ -3,28 +3,263 @@
   "lastRun": "2026-12-25T00:27:58.218Z",
   "coverage": {
     "openclaw-github": {
-      "status": "checked",
+      "status": "partial",
       "checkedAt": "2026-12-25",
-      "detail": "Reached end of public GitHub releases (346 records read).",
+      "detail": "Sampled 10 official stable release bodies and linked changelogs where present; retained all existing release records. Not a complete feed refresh.",
       "lastSuccessAt": "2026-12-25"
     },
     "hermes-github": {
-      "status": "checked",
+      "status": "partial",
       "checkedAt": "2026-12-25",
-      "detail": "Reached end of public GitHub releases (85 records read).",
+      "detail": "Sampled 10 official stable release bodies and linked changelogs where present; retained all existing release records. Not a complete feed refresh.",
       "lastSuccessAt": "2026-12-25"
     },
     "khoj-github": {
-      "status": "checked",
+      "status": "partial",
       "checkedAt": "2026-12-25",
-      "detail": "Reached end of public GitHub releases (174 records read).",
+      "detail": "Ten exact historical release pages reviewed; previous complete feed check retained.",
       "lastSuccessAt": "2026-12-25"
     },
     "open-interpreter-github": {
-      "status": "checked",
+      "status": "partial",
       "checkedAt": "2026-12-25",
-      "detail": "Reached end of public GitHub releases (82 records read).",
+      "detail": "Eight selected release pages analyzed; four earlier pages examined had minimal or no descriptive release notes, previous feed check retained.",
       "lastSuccessAt": "2026-12-25"
+    },
+    "instinct-home": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "instinct-blog": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "poke-notes": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "alien-privacy": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "fo-wajo-home": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "fo-wajo-blog": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "fo-wajo-trust": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "town-docs": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "town-updates": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "lindy-notes": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "tomo-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "tomo-link": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "tomo-dachi": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+    },
+    "dots-release": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "dots-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "duet-changelog": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "duet-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "muse-news": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "muse-network": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "spark-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "spark-news": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "dots-help": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "duet-help": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "muse-launch": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "muse-control": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "muse-eu": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "spark-june": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "spark-july": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "spark-task-help": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "grok-bot-changelog": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Sampled four dated Bot release notes; remaining historic notes not yet classified."
+    },
+    "perplexity-changelog": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Five representative Personal Computer milestones sampled; product-wide changelog not exhaustively analyzed."
+    },
+    "perplexity-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed Windows-specific section of Aug 4 changelog."
+    },
+    "manus-cue-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed dated Cue release announcement only."
+    },
+    "manus-cue-help": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed Cue section; invitation statement superseded by newer Cue Help."
+    },
+    "cue-help": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed four Cue help pages without treating documentation dates as releases."
+    },
+    "siri-news": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed Sept 14 official article; seed status needs audited correction to beta."
+    },
+    "siri-newsroom": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed June, October and December Siri AI-specific milestones; not all Apple Intelligence announcements."
+    },
+    "openclaw-notes": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official release index checked; linked documented changelog content retrieved for sampled notes."
+    },
+    "hermes-docs": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official documentation overview, cron and delegation guides checked; not every feature guide or workflow tested."
+    },
+    "nod-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Launch publication read and analyzed; preview."
+    },
+    "nod-docs": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Read overview; linked pages not exhaustively reviewed."
+    },
+    "nod-github": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Selected three published release pages checked; feed not exhaustively enumerated."
+    },
+    "khoj-dev": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Verified development status and maintenance mode."
+    },
+    "open-interpreter-repo": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Read official repository README."
+    },
+    "nanoclaw-notes": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Changelog read; unreleased section not treated as shipped."
+    },
+    "nanoclaw-repo": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official README inspected."
+    },
+    "nanoclaw-github": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Three stable milestones and one separately labeled beta reviewed; feed not exhaustive."
     }
   },
   "entries": [
@@ -62,6 +297,18 @@
       "summary": "Official GitHub prerelease canary.20261224T205128Z-v1.1.1. See linked release notes for details.",
       "status": "prerelease",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T205128Z-v1.1.1",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "nod:nod-v0.11.4",
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "date": "2026-12-24",
+      "version": "nod-v0.11.4",
+      "title": "Nod nod-v0.11.4",
+      "summary": "New model discovery, optional desktop Chrome connection, and task failure reporting.",
+      "status": "released",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4",
       "checkedAt": "2026-12-25"
     },
     {
@@ -113,6 +360,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "nanoclaw:v2026.12.0-beta.1",
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "date": "2026-12-23",
+      "version": "v2026.12.0-beta.1",
+      "title": "NanoClaw v2026.12.0-beta.1",
+      "summary": "Beta test build, stable remains 2026.11.0; scheduled thread reply and idle agent fixes.",
+      "status": "prerelease",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.12.0-beta.1",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-494602136",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -122,6 +381,18 @@
       "summary": "Official GitHub prerelease v2026.12.21-beta.2. See linked release notes for details.",
       "status": "prerelease",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.2",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "dots:meetings",
+      "agentId": "dots",
+      "sourceId": "dots-release",
+      "date": "2026-12-22",
+      "version": null,
+      "title": "Meeting notes",
+      "summary": "A limited desktop rollout offers meeting transcription with participant permission and saved actions.",
+      "status": "released",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "checkedAt": "2026-12-25"
     },
     {
@@ -158,6 +429,18 @@
       "summary": "Official GitHub prerelease v2026.12.21-beta.1. See linked release notes for details.",
       "status": "prerelease",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.1",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "duet:model-effort",
+      "agentId": "duet",
+      "sourceId": "duet-changelog",
+      "date": "2026-12-21",
+      "version": null,
+      "title": "Duet model and effort controls",
+      "summary": "Changelog adds choice of model and effort level on personal paid plans and eligible Team workspaces.",
+      "status": "released",
+      "url": "https://claude.com/changelog?product=claude-duet",
       "checkedAt": "2026-12-25"
     },
     {
@@ -218,6 +501,18 @@
       "summary": "Official GitHub release v2026.11.34. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "grok-bot:2026-12-20",
+      "agentId": "grok-bot",
+      "sourceId": "grok-bot-changelog",
+      "date": "2026-12-20",
+      "version": null,
+      "title": "Slack delegation and reconnect guidance",
+      "summary": "December 20 notes add personal Bots in Slack threads and DMs, delegation based on other Bots' work, and connector discovery.",
+      "status": "released",
+      "url": "https://grok.com/product/bot/changelog",
       "checkedAt": "2026-12-25"
     },
     {
@@ -315,6 +610,18 @@
       "status": "released",
       "url": "https://docs.openclaw.ai/releases",
       "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "grok-bot:2026-12-18",
+      "agentId": "grok-bot",
+      "sourceId": "grok-bot-changelog",
+      "date": "2026-12-18",
+      "version": null,
+      "title": "Reusable skills, background and Teams routines",
+      "summary": "December 18 notes add retained background, skill file assets and approved Teams channel routines.",
+      "status": "released",
+      "url": "https://grok.com/product/bot/changelog",
+      "checkedAt": "2026-12-25"
     },
     {
       "id": "hermes:github-487427098",
@@ -425,6 +732,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "grok-bot:2026-12-16",
+      "agentId": "grok-bot",
+      "sourceId": "grok-bot-changelog",
+      "date": "2026-12-16",
+      "version": null,
+      "title": "Cloud agents and identity controls",
+      "summary": "December 16 notes add cloud-agent platform choices, connector disconnect and enterprise control settings.",
+      "status": "released",
+      "url": "https://grok.com/product/bot/changelog",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "hermes:github-484371660",
       "agentId": "hermes",
       "sourceId": "hermes-github",
@@ -461,6 +780,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "nod:nod-v0.11.0",
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "date": "2026-12-16",
+      "version": "nod-v0.11.0",
+      "title": "Nod nod-v0.11.0",
+      "summary": "Desktop release introduces multiple personal Nods with separate work and shared memory.",
+      "status": "released",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.0",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-484256080",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -485,6 +816,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "dots:email-plus",
+      "agentId": "dots",
+      "sourceId": "dots-release",
+      "date": "2026-12-15",
+      "version": null,
+      "title": "Dot email on Plus",
+      "summary": "The release note describes gradual email-address access for eligible Plus users.",
+      "status": "released",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "hermes:github-482795918",
       "agentId": "hermes",
       "sourceId": "hermes-github",
@@ -494,6 +837,18 @@
       "summary": "Official GitHub prerelease canary.20261215T065603Z-v1.0.4. See linked release notes for details.",
       "status": "prerelease",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261215T065603Z-v1.0.4",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "nod:nod-v0.10.17",
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "date": "2026-12-15",
+      "version": "nod-v0.10.17",
+      "title": "Nod nod-v0.10.17",
+      "summary": "Desktop release improves visibility of open tasks and follow-up scheduling.",
+      "status": "released",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.17",
       "checkedAt": "2026-12-25"
     },
     {
@@ -518,6 +873,18 @@
       "summary": "Official GitHub prerelease v2026.12.15-beta.1. See linked release notes for details.",
       "status": "prerelease",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "town:microsoft-files",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-12-15",
+      "version": null,
+      "title": "Microsoft libraries and single sign-on",
+      "summary": "Town added Microsoft document-library access and team SSO.",
+      "status": "released",
+      "url": "https://www.town.com/updates",
       "checkedAt": "2026-12-25"
     },
     {
@@ -602,6 +969,18 @@
       "summary": "Official GitHub release v2026.12.11. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.11",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "siri:2026-12-14",
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "date": "2026-12-14",
+      "version": null,
+      "title": "Siri AI expands app actions and access",
+      "summary": "27.3 software brings further complex app tasks, iPad camera access, HomePod mini 2 and more languages. Still beta.",
+      "status": "beta",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
       "checkedAt": "2026-12-25"
     },
     {
@@ -725,6 +1104,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "lindy:apps",
+      "agentId": "lindy",
+      "sourceId": "lindy-notes",
+      "date": "2026-12-11",
+      "version": null,
+      "title": "Composio integration",
+      "summary": "The integration expansion connects hundreds of additional apps.",
+      "status": "released",
+      "url": "https://www.lindy.ai/changelog",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-474707259",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -759,6 +1150,18 @@
       "status": "released",
       "url": "https://claude.com/resources/articles/claude-duet",
       "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "grok-bot:2026-12-10",
+      "agentId": "grok-bot",
+      "sourceId": "grok-bot-changelog",
+      "date": "2026-12-10",
+      "version": null,
+      "title": "Proactive check-ins and team controls",
+      "summary": "December 10 notes introduce organization-wide sharing, standing check-in instructions and background progress updates.",
+      "status": "released",
+      "url": "https://grok.com/product/bot/changelog",
+      "checkedAt": "2026-12-25"
     },
     {
       "id": "hermes:github-476085726",
@@ -806,6 +1209,18 @@
       "summary": "Official GitHub release v2026.12.8. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "town:proactive",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-12-10",
+      "version": null,
+      "title": "Proactive alerts",
+      "summary": "Townie can text or email urgent updates and request plan approval.",
+      "status": "released",
+      "url": "https://www.town.com/updates",
       "checkedAt": "2026-12-25"
     },
     {
@@ -893,6 +1308,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "muse:eu-launch",
+      "agentId": "muse",
+      "sourceId": "muse-eu",
+      "date": "2026-12-07",
+      "version": null,
+      "title": "Muse available in the EU",
+      "summary": "Meta announces EU launch with app or WhatsApp access.",
+      "status": "released",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "open-interpreter:github-472108372",
       "agentId": "open-interpreter",
       "sourceId": "open-interpreter-github",
@@ -914,6 +1341,18 @@
       "summary": "Official GitHub release v2026.12.4. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "town:mcp",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-12-07",
+      "version": null,
+      "title": "Town MCP",
+      "summary": "Connect Townie from supported AI tools on paid plans.",
+      "status": "released",
+      "url": "https://www.town.com/updates",
       "checkedAt": "2026-12-25"
     },
     {
@@ -950,6 +1389,18 @@
       "summary": "Official GitHub release v2026.12.3. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "lindy:controls",
+      "agentId": "lindy",
+      "sourceId": "lindy-notes",
+      "date": "2026-12-04",
+      "version": null,
+      "title": "Workspace permission and usage changes",
+      "summary": "Lindy added targeted file sharing and usage date selection.",
+      "status": "released",
+      "url": "https://www.lindy.ai/changelog",
       "checkedAt": "2026-12-25"
     },
     {
@@ -1022,6 +1473,18 @@
       "summary": "Official GitHub release v2026.11.13. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.13",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "town:business",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-12-01",
+      "version": null,
+      "title": "Town for Business",
+      "summary": "Business launch adds multi-agent group threads and administrative controls.",
+      "status": "released",
+      "url": "https://www.town.com/updates",
       "checkedAt": "2026-12-25"
     },
     {
@@ -1193,6 +1656,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "muse:control-rollout",
+      "agentId": "muse",
+      "sourceId": "muse-control",
+      "date": "2026-11-23",
+      "version": null,
+      "title": "Broader rollout and controls",
+      "summary": "Vendor details rollout to additional users and explains permissions.",
+      "status": "released",
+      "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-454859631",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -1241,6 +1716,18 @@
       "checkedAt": "2026-12-24"
     },
     {
+      "id": "nanoclaw:v2026.11.0",
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "date": "2026-11-20",
+      "version": "v2026.11.0",
+      "title": "NanoClaw v2026.11.0",
+      "summary": "Stable release improves credential scoping, agent creation, Cursor support and chat cards.",
+      "status": "released",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-451373022",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -1286,6 +1773,18 @@
       "summary": "Official GitHub release v2026.11.5. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.5",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "poke:devin-bots",
+      "agentId": "poke",
+      "sourceId": "poke-notes",
+      "date": "2026-11-17",
+      "version": null,
+      "title": "Devin Bots",
+      "summary": "Devin Bot coordinates multiple coding agents in parallel.",
+      "status": "released",
+      "url": "https://poke.com/docs/release-notes",
       "checkedAt": "2026-12-25"
     },
     {
@@ -1373,6 +1872,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "nod:research-preview",
+      "agentId": "nod",
+      "sourceId": "nod-announce",
+      "date": "2026-11-10",
+      "version": null,
+      "title": "Nod research preview",
+      "summary": "n8n Labs released an early open-source personal assistant preview as a separate desktop app.",
+      "status": "beta",
+      "url": "https://blog.n8n.io/meet-nod/",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-440627284",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -1421,6 +1932,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "perplexity:2026-11-06",
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "date": "2026-11-06",
+      "version": null,
+      "title": "Fully local Mac execution",
+      "summary": "Supported Apple-silicon Macs gain a fully on-device execution mode; eligible paid tiers and app/hardware requirements apply.",
+      "status": "released",
+      "url": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "hermes:github-435665175",
       "agentId": "hermes",
       "sourceId": "hermes-github",
@@ -1466,6 +1989,18 @@
       "summary": "Official GitHub prerelease v2026.11.5-beta.1. See linked release notes for details.",
       "status": "prerelease",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.5-beta.1",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "dots:terra",
+      "agentId": "dots",
+      "sourceId": "dots-announce",
+      "date": "2026-11-03",
+      "version": null,
+      "title": "Additional model for dots",
+      "summary": "The dated November update adds GPT-6.1 Terra to the pool that powers dots.",
+      "status": "released",
+      "url": "https://openai.com/index/introducing-dots/",
       "checkedAt": "2026-12-25"
     },
     {
@@ -1541,6 +2076,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "lindy:webhooks",
+      "agentId": "lindy",
+      "sourceId": "lindy-notes",
+      "date": "2026-10-29",
+      "version": null,
+      "title": "Webhook-driven apps",
+      "summary": "Lindy apps can react to outside service events.",
+      "status": "released",
+      "url": "https://www.lindy.ai/changelog",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-428030713",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -1601,6 +2148,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "siri:2026-10-26",
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "date": "2026-10-26",
+      "version": null,
+      "title": "Siri AI language expansion in 27.2",
+      "summary": "Siri AI beta expands to five additional languages; device and regional constraints remain.",
+      "status": "beta",
+      "url": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-422577435",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -1646,6 +2205,30 @@
       "summary": "Official GitHub release v2026.10.6. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.6",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "duet:intro",
+      "agentId": "duet",
+      "sourceId": "duet-announce",
+      "date": "2026-10-21",
+      "version": null,
+      "title": "Duet research preview",
+      "summary": "Anthropic announces a proactive agent with ongoing chat context and cloud execution in limited research preview.",
+      "status": "beta",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "duet:link",
+      "agentId": "duet",
+      "sourceId": "duet-changelog",
+      "date": "2026-10-21",
+      "version": null,
+      "title": "Approved Link payments",
+      "summary": "Changelog announces Stripe Link payments in beta with user authorization.",
+      "status": "beta",
+      "url": "https://claude.com/changelog?product=claude-duet",
       "checkedAt": "2026-12-25"
     },
     {
@@ -1877,6 +2460,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "nanoclaw:v2026.10.0",
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "date": "2026-10-09",
+      "version": "v2026.10.0",
+      "title": "NanoClaw v2026.10.0",
+      "summary": "Calendar release scheme, release-channel update control, model gateway and error visibility.",
+      "status": "released",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "hermes:github-406714323",
       "agentId": "hermes",
       "sourceId": "hermes-github",
@@ -2009,6 +2604,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "dots:launch",
+      "agentId": "dots",
+      "sourceId": "dots-announce",
+      "date": "2026-09-29",
+      "version": null,
+      "title": "Dots introduced",
+      "summary": "OpenAI introduces proactive personal agents operating on a cloud computer; capabilities and access described in the initial announcement.",
+      "status": "announced",
+      "url": "https://openai.com/index/introducing-dots/",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-398673323",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -2021,6 +2628,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "manus-cue:2026-09-28",
+      "agentId": "manus-cue",
+      "sourceId": "manus-cue-announce",
+      "date": "2026-09-28",
+      "version": null,
+      "title": "Cue standalone early access",
+      "summary": "Manus introduces Cue as an invitation-limited standalone app for personal agents; iOS availability then pending approval.",
+      "status": "beta",
+      "url": "https://manus.im/en/blog/introducing-manus-2-0",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "hermes:github-395553114",
       "agentId": "hermes",
       "sourceId": "hermes-github",
@@ -2030,6 +2649,18 @@
       "summary": "Official GitHub release v2026.9.24. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.9.24",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "nanoclaw:v2.4.0",
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "date": "2026-09-23",
+      "version": "v2.4.0",
+      "title": "NanoClaw v2.4.0",
+      "summary": "Credential gateways, model settings, managed setup and safer updates.",
+      "status": "released",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2.4.0",
       "checkedAt": "2026-12-25"
     },
     {
@@ -2146,9 +2777,9 @@
       "sourceId": "siri-news",
       "date": "2026-09-14",
       "version": null,
-      "title": "Siri AI released",
-      "summary": "Apple announced its next generation of Apple Intelligence powering the redesigned Siri experience.",
-      "status": "released",
+      "title": "Siri AI beta rollout",
+      "summary": "Apple announced that the redesigned Siri AI experience began rolling out in beta on September 14; availability is limited to supported devices, languages and markets.",
+      "status": "beta",
       "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
       "checkedAt": "2026-12-24"
     },
@@ -2186,6 +2817,30 @@
       "summary": "Official GitHub release v2026.6.35. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.6.35",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "tomo:link",
+      "agentId": "tomo",
+      "sourceId": "tomo-link",
+      "date": "2026-09-09",
+      "version": null,
+      "title": "Stripe Link partnership",
+      "summary": "Tomo announced direct purchase approval via Stripe Link.",
+      "status": "announced",
+      "url": "https://www.tomo.ai/blog/tomo-x-link",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "muse:launch",
+      "agentId": "muse",
+      "sourceId": "muse-launch",
+      "date": "2026-09-08",
+      "version": null,
+      "title": "Meta introduces Muse",
+      "summary": "Initial launch introduces a dedicated secure virtual computer, background autonomy and a messaging interface.",
+      "status": "released",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "checkedAt": "2026-12-25"
     },
     {
@@ -2261,6 +2916,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "town:browser-groups",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-09-03",
+      "version": null,
+      "title": "Group chats and web operation",
+      "summary": "Townies can collaborate in group chats and navigate websites.",
+      "status": "released",
+      "url": "https://www.town.com/updates",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-380626214",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -2318,6 +2985,18 @@
       "summary": "Official GitHub release v2026.8.27. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.27",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "fo:launch",
+      "agentId": "fo",
+      "sourceId": "fo-wajo-blog",
+      "date": "2026-08-25",
+      "version": null,
+      "title": "Wajo introduces Fo",
+      "summary": "Wajo launched Fo with dedicated communication and payment tooling and human fallback.",
+      "status": "announced",
+      "url": "https://wajo.ai/blog/unveiling-wajo/",
       "checkedAt": "2026-12-25"
     },
     {
@@ -2489,6 +3168,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "perplexity:2026-08-04",
+      "agentId": "perplexity",
+      "sourceId": "perplexity-announce",
+      "date": "2026-08-04",
+      "version": null,
+      "title": "Personal Computer launches on Windows",
+      "summary": "Windows desktop brings Computer to local files, background sessions and desktop workflows.",
+      "status": "released",
+      "url": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "hermes:github-364368160",
       "agentId": "hermes",
       "sourceId": "hermes-github",
@@ -2534,6 +3225,18 @@
       "summary": "Official GitHub release v2026.7.30. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.7.30",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "spark:july",
+      "agentId": "spark",
+      "sourceId": "spark-july",
+      "date": "2026-07-30",
+      "version": null,
+      "title": "Spark Chrome and international access",
+      "summary": "Google reports Chrome integration initially rolling out in the US and access expansion for Pro across additional countries.",
+      "status": "released",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
       "checkedAt": "2026-12-25"
     },
     {
@@ -2849,6 +3552,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "spark:june",
+      "agentId": "spark",
+      "sourceId": "spark-june",
+      "date": "2026-06-30",
+      "version": null,
+      "title": "Spark macOS beta and expanded integrations",
+      "summary": "Google starts rollout of macOS beta, new connected services and event-driven topic tracking.",
+      "status": "beta",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-346008953",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -2858,6 +3573,18 @@
       "summary": "Official GitHub prerelease v2026.6.11-beta.2. See linked release notes for details.",
       "status": "prerelease",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.6.11-beta.2",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "poke:human",
+      "agentId": "poke",
+      "sourceId": "poke-notes",
+      "date": "2026-06-25",
+      "version": null,
+      "title": "Poke Human",
+      "summary": "Ultra plan offers human task assistance.",
+      "status": "released",
+      "url": "https://poke.com/docs/release-notes",
       "checkedAt": "2026-12-25"
     },
     {
@@ -2978,6 +3705,18 @@
       "summary": "Official GitHub prerelease v2026.6.9-beta.1. See linked release notes for details.",
       "status": "prerelease",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.6.9-beta.1",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "poke:website-build",
+      "agentId": "poke",
+      "sourceId": "poke-notes",
+      "date": "2026-06-18",
+      "version": null,
+      "title": "Website creation",
+      "summary": "Poke can create and deploy sites on poke.com.",
+      "status": "released",
+      "url": "https://poke.com/docs/release-notes",
       "checkedAt": "2026-12-25"
     },
     {
@@ -3113,6 +3852,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "siri:2026-06-08",
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "date": "2026-06-08",
+      "version": null,
+      "title": "Siri AI announced",
+      "summary": "Apple introduces next-generation Siri AI, with beta promised later in the year.",
+      "status": "announced",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-335503331",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -3146,6 +3897,18 @@
       "summary": "Official GitHub prerelease v2026.6.5-beta.1. See linked release notes for details.",
       "status": "prerelease",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.6.5-beta.1",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "poke:messages",
+      "agentId": "poke",
+      "sourceId": "poke-notes",
+      "date": "2026-06-04",
+      "version": null,
+      "title": "Apple Messages",
+      "summary": "Poke became available on Apple Messages.",
+      "status": "released",
+      "url": "https://poke.com/docs/release-notes",
       "checkedAt": "2026-12-25"
     },
     {
@@ -3893,6 +4656,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "perplexity:2026-05-10",
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "date": "2026-05-10",
+      "version": null,
+      "title": "Broader Mac availability",
+      "summary": "Personal Computer on Mac expands access to all users, with governed access to local files, apps and browser context.",
+      "status": "released",
+      "url": "https://www.perplexity.ai/changelog/personal-computer-for-all-users-on-mac",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-319943752",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -4493,6 +5268,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "perplexity:2026-04-16",
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "date": "2026-04-16",
+      "version": null,
+      "title": "Personal Computer launches on Mac",
+      "summary": "Mac desktop access launches for Max; Pro rollout underway and Windows remains waitlisted.",
+      "status": "released",
+      "url": "https://www.perplexity.ai/changelog/personal-computer-on-mac-launch-and-computer-updates---april-17-2026",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "openclaw:github-309531527",
       "agentId": "openclaw",
       "sourceId": "openclaw-github",
@@ -4913,6 +5700,18 @@
       "checkedAt": "2026-12-25"
     },
     {
+      "id": "poke:recipes",
+      "agentId": "poke",
+      "sourceId": "poke-notes",
+      "date": "2026-03-19",
+      "version": null,
+      "title": "Recipes and general access",
+      "summary": "Poke opened general access and introduced shareable recipes.",
+      "status": "released",
+      "url": "https://poke.com/docs/release-notes",
+      "checkedAt": "2026-12-25"
+    },
+    {
       "id": "hermes:github-297815533",
       "agentId": "hermes",
       "sourceId": "hermes-github",
@@ -4994,6 +5793,18 @@
       "summary": "Official GitHub release v2026.3.11. See linked release notes for details.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.3.11",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "perplexity:2026-03-12",
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "date": "2026-03-12",
+      "version": null,
+      "title": "Personal Computer announced",
+      "summary": "Perplexity announces a dedicated Mac mini agent with remote control and waitlist; launch not yet confirmed.",
+      "status": "announced",
+      "url": "https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026",
       "checkedAt": "2026-12-25"
     },
     {

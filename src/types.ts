@@ -14,3 +14,10 @@ export type ChangesDataset={schemaVersion:1;releaseAnalyses:ReleaseAnalysis[];ch
 export type CapabilitiesDataset={schemaVersion:1;themes:{id:string;name:string;description:string}[];capabilities:{id:string;themeId:string;name:string;description:string}[]};
 export type WorkflowsDataset={schemaVersion:1;workflows:{id:string;name:string;description:string;requiredCapabilityIds:string[];limitations:string}[]};
 export type MappingsDataset={schemaVersion:1;mappings:{changeId:string;capabilityId:string;relevance:'direct'|'inferred';rationale:string}[]};
+
+export type MarketSourceCheck={url:string;status:'verified'|'unavailable'|'irrelevant';checkedAt:string;note:string};
+export type MarketObservation={id:string;capabilityId:string;sourceUrl:string;title:string;summary:string;evidenceNote:string;availability:'documented'|'conditional';checkedAt:string};
+export type WorkflowProof={id:string;workflowId:string;stepId:string;sourceUrl:string;summary:string;evidenceNote:string;availability:'documented'|'conditional';checkedAt:string};
+export type AgentCoverage={agentId:string;identityStatus:'verified'|'ambiguous'|'unresolved';coverageStatus:'partial'|'no-public-evidence'|'unavailable';checkedAt:string;summary:string;limitations:string;sourceChecks:MarketSourceCheck[];observations:MarketObservation[];workflowEvidence:WorkflowProof[]};
+export type MarketCoverage={schemaVersion:1;assessedAt:string;agents:AgentCoverage[]};
+export type WorkflowSteps={schemaVersion:1;steps:{workflowId:string;id:string;label:string;criterion:string}[]};

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {assessEvidence,buildIntelligence,coverageFor,assessCapability,assessWorkflow,groupChanges} from '../src/intelligence.ts';
+import {assessEvidence,buildIntelligence,coverageFor,assessCapability,assessWorkflow,groupChanges,workflowProofCounts} from '../src/intelligence.ts';
 
 const release=(id,date,status='released',agentId='test-agent')=>({id,date,status,agentId,sourceId:'test-source',url:'https://example.invalid/'+id,checkedAt:date,summary:'Fixture',title:id,version:id});
 const change=(id,releaseId,kind)=>({id,releaseId,kind,title:id,summary:'Fixture',sourceUrl:'https://example.invalid/'+releaseId,evidenceNote:'Synthetic test evidence'});
@@ -45,4 +45,9 @@ test('derived joins, coverage, grouping and workflow requirements preserve expli
   const summary=assessWorkflow(idx,'test-agent','wf');
   assert.deepEqual([summary.direct,summary.conditional,summary.unknown],[1,1,1]);
   assert.deepEqual(summary.requirements.map(r=>r.assessment.state),['direct','conditional','unknown']);
+});
+
+test('workflow proof summary counts documented, conditional and unknown exactly once per step',()=>{
+ const steps=['capture','classify','deliver'].map(id=>({id}));const proofs=[{stepId:'capture',availability:'conditional'},{stepId:'capture',availability:'documented'},{stepId:'classify',availability:'conditional'},{stepId:'classify',availability:'conditional'}];
+ assert.deepEqual(workflowProofCounts(steps,proofs),{documented:1,conditional:1,unknown:1});
 });

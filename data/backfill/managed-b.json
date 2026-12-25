@@ -1,0 +1,1330 @@
+{
+  "schemaVersion": 1,
+  "lane": "managed-b",
+  "agentIds": [
+    "grok-bot",
+    "perplexity",
+    "manus-cue",
+    "siri"
+  ],
+  "sources": [
+    {
+      "agentId": "manus-cue",
+      "source": {
+        "id": "cue-help",
+        "label": "Official Cue help",
+        "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+        "method": "research"
+      }
+    }
+  ],
+  "coverage": {
+    "grok-bot-changelog": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Sampled four dated Bot release notes; remaining historic notes not yet classified."
+    },
+    "perplexity-changelog": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Five representative Personal Computer milestones sampled; product-wide changelog not exhaustively analyzed."
+    },
+    "perplexity-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed Windows-specific section of Aug 4 changelog."
+    },
+    "manus-cue-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed dated Cue release announcement only."
+    },
+    "manus-cue-help": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed Cue section; invitation statement superseded by newer Cue Help."
+    },
+    "cue-help": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed four Cue help pages without treating documentation dates as releases."
+    },
+    "siri-news": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed Sept 14 official article; seed status needs audited correction to beta."
+    },
+    "siri-newsroom": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Reviewed June, October and December Siri AI-specific milestones; not all Apple Intelligence announcements."
+    }
+  },
+  "entries": [
+    {
+      "id": "grok-bot:2026-12-10",
+      "agentId": "grok-bot",
+      "sourceId": "grok-bot-changelog",
+      "date": "2026-12-10",
+      "version": null,
+      "title": "Proactive check-ins and team controls",
+      "summary": "December 10 notes introduce organization-wide sharing, standing check-in instructions and background progress updates.",
+      "status": "released",
+      "url": "https://grok.com/product/bot/changelog",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "grok-bot:2026-12-16",
+      "agentId": "grok-bot",
+      "sourceId": "grok-bot-changelog",
+      "date": "2026-12-16",
+      "version": null,
+      "title": "Cloud agents and identity controls",
+      "summary": "December 16 notes add cloud-agent platform choices, connector disconnect and enterprise control settings.",
+      "status": "released",
+      "url": "https://grok.com/product/bot/changelog",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "grok-bot:2026-12-18",
+      "agentId": "grok-bot",
+      "sourceId": "grok-bot-changelog",
+      "date": "2026-12-18",
+      "version": null,
+      "title": "Reusable skills, background and Teams routines",
+      "summary": "December 18 notes add retained background, skill file assets and approved Teams channel routines.",
+      "status": "released",
+      "url": "https://grok.com/product/bot/changelog",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "grok-bot:2026-12-20",
+      "agentId": "grok-bot",
+      "sourceId": "grok-bot-changelog",
+      "date": "2026-12-20",
+      "version": null,
+      "title": "Slack delegation and reconnect guidance",
+      "summary": "December 20 notes add personal Bots in Slack threads and DMs, delegation based on other Bots' work, and connector discovery.",
+      "status": "released",
+      "url": "https://grok.com/product/bot/changelog",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "perplexity:2026-03-12",
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "date": "2026-03-12",
+      "version": null,
+      "title": "Personal Computer announced",
+      "summary": "Perplexity announces a dedicated Mac mini agent with remote control and waitlist; launch not yet confirmed.",
+      "status": "announced",
+      "url": "https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "perplexity:2026-04-16",
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "date": "2026-04-16",
+      "version": null,
+      "title": "Personal Computer launches on Mac",
+      "summary": "Mac desktop access launches for Max; Pro rollout underway and Windows remains waitlisted.",
+      "status": "released",
+      "url": "https://www.perplexity.ai/changelog/personal-computer-on-mac-launch-and-computer-updates---april-17-2026",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "perplexity:2026-05-10",
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "date": "2026-05-10",
+      "version": null,
+      "title": "Broader Mac availability",
+      "summary": "Personal Computer on Mac expands access to all users, with governed access to local files, apps and browser context.",
+      "status": "released",
+      "url": "https://www.perplexity.ai/changelog/personal-computer-for-all-users-on-mac",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "perplexity:2026-08-04",
+      "agentId": "perplexity",
+      "sourceId": "perplexity-announce",
+      "date": "2026-08-04",
+      "version": null,
+      "title": "Personal Computer launches on Windows",
+      "summary": "Windows desktop brings Computer to local files, background sessions and desktop workflows.",
+      "status": "released",
+      "url": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "perplexity:2026-11-06",
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "date": "2026-11-06",
+      "version": null,
+      "title": "Fully local Mac execution",
+      "summary": "Supported Apple-silicon Macs gain a fully on-device execution mode; eligible paid tiers and app/hardware requirements apply.",
+      "status": "released",
+      "url": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "manus-cue:2026-09-28",
+      "agentId": "manus-cue",
+      "sourceId": "manus-cue-announce",
+      "date": "2026-09-28",
+      "version": null,
+      "title": "Cue standalone early access",
+      "summary": "Manus introduces Cue as an invitation-limited standalone app for personal agents; iOS availability then pending approval.",
+      "status": "beta",
+      "url": "https://manus.im/en/blog/introducing-manus-2-0",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "siri:2026-06-08",
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "date": "2026-06-08",
+      "version": null,
+      "title": "Siri AI announced",
+      "summary": "Apple introduces next-generation Siri AI, with beta promised later in the year.",
+      "status": "announced",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "siri:2026-10-26",
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "date": "2026-10-26",
+      "version": null,
+      "title": "Siri AI language expansion in 27.2",
+      "summary": "Siri AI beta expands to five additional languages; device and regional constraints remain.",
+      "status": "beta",
+      "url": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "siri:2026-12-14",
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "date": "2026-12-14",
+      "version": null,
+      "title": "Siri AI expands app actions and access",
+      "summary": "27.3 software brings further complex app tasks, iPad camera access, HomePod mini 2 and more languages. Still beta.",
+      "status": "beta",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "checkedAt": "2026-12-25"
+    }
+  ],
+  "releaseAnalyses": [
+    {
+      "releaseId": "grok-bot:2026-12-10",
+      "status": "partial",
+      "summary": "December 10 notes introduce organization-wide sharing, standing check-in instructions and background progress updates.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://grok.com/product/bot/changelog"
+    },
+    {
+      "releaseId": "grok-bot:2026-12-16",
+      "status": "partial",
+      "summary": "December 16 notes add cloud-agent platform choices, connector disconnect and enterprise control settings.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://grok.com/product/bot/changelog"
+    },
+    {
+      "releaseId": "grok-bot:2026-12-18",
+      "status": "partial",
+      "summary": "December 18 notes add retained background, skill file assets and approved Teams channel routines.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://grok.com/product/bot/changelog"
+    },
+    {
+      "releaseId": "grok-bot:2026-12-20",
+      "status": "partial",
+      "summary": "December 20 notes add personal Bots in Slack threads and DMs, delegation based on other Bots' work, and connector discovery.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://grok.com/product/bot/changelog"
+    },
+    {
+      "releaseId": "perplexity:2026-03-12",
+      "status": "partial",
+      "summary": "Perplexity announces a dedicated Mac mini agent with remote control and waitlist; launch not yet confirmed.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026"
+    },
+    {
+      "releaseId": "perplexity:2026-04-16",
+      "status": "partial",
+      "summary": "Mac desktop access launches for Max; Pro rollout underway and Windows remains waitlisted.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.perplexity.ai/changelog/personal-computer-on-mac-launch-and-computer-updates---april-17-2026"
+    },
+    {
+      "releaseId": "perplexity:2026-05-10",
+      "status": "partial",
+      "summary": "Personal Computer on Mac expands access to all users, with governed access to local files, apps and browser context.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.perplexity.ai/changelog/personal-computer-for-all-users-on-mac"
+    },
+    {
+      "releaseId": "perplexity:2026-08-04",
+      "status": "partial",
+      "summary": "Windows desktop brings Computer to local files, background sessions and desktop workflows.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council"
+    },
+    {
+      "releaseId": "perplexity:2026-11-06",
+      "status": "partial",
+      "summary": "Supported Apple-silicon Macs gain a fully on-device execution mode; eligible paid tiers and app/hardware requirements apply.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode"
+    },
+    {
+      "releaseId": "manus-cue:2026-09-28",
+      "status": "partial",
+      "summary": "Manus introduces Cue as an invitation-limited standalone app for personal agents; iOS availability then pending approval.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://manus.im/en/blog/introducing-manus-2-0"
+    },
+    {
+      "releaseId": "siri:2026-06-08",
+      "status": "partial",
+      "summary": "Apple introduces next-generation Siri AI, with beta promised later in the year.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/"
+    },
+    {
+      "releaseId": "siri:siri-release",
+      "status": "partial",
+      "summary": "Apple released the platform updates, but Siri AI began an English-language beta rollout; retain conditional feature mappings until seed status corrected.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+    },
+    {
+      "releaseId": "siri:2026-10-26",
+      "status": "partial",
+      "summary": "Siri AI beta expands to five additional languages; device and regional constraints remain.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/"
+    },
+    {
+      "releaseId": "siri:2026-12-14",
+      "status": "partial",
+      "summary": "27.3 software brings further complex app tasks, iPad camera access, HomePod mini 2 and more languages. Still beta.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+    }
+  ],
+  "changes": [
+    {
+      "id": "grok-bot:2026-12-10:checkins",
+      "releaseId": "grok-bot:2026-12-10",
+      "title": "Standing check-in preferences",
+      "summary": "A user can guide the topics, timing and tone of messages started by the Bot.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 10, New: standing instructions for Bot-initiated messages."
+    },
+    {
+      "id": "grok-bot:2026-12-10:progress",
+      "releaseId": "grok-bot:2026-12-10",
+      "title": "Background progress messages",
+      "summary": "The Bot posts a progress message while a helper continues running.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 10, New: helper running in background."
+    },
+    {
+      "id": "grok-bot:2026-12-10:org-sharing",
+      "releaseId": "grok-bot:2026-12-10",
+      "title": "Organization sharing",
+      "summary": "Team Bots can be made available to another team or the organization.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 10, New: cross-team sharing."
+    },
+    {
+      "id": "grok-bot:2026-12-16:cloud",
+      "releaseId": "grok-bot:2026-12-16",
+      "title": "Cloud-agent machine choice",
+      "summary": "The Bot can start cloud agents on Ubuntu or a blank machine; the approval card identifies the platform.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 16, New: Ubuntu and blank machine."
+    },
+    {
+      "id": "grok-bot:2026-12-16:connectors",
+      "releaseId": "grok-bot:2026-12-16",
+      "title": "Connector removal",
+      "summary": "A connector using account sign-in can be explicitly disconnected.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 16, New: OAuth/single sign-on disconnect."
+    },
+    {
+      "id": "grok-bot:2026-12-16:pr-card",
+      "releaseId": "grok-bot:2026-12-16",
+      "title": "Pull request metadata",
+      "summary": "Chat displays PR details such as status, branches and change size; this does not review the code.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 16, New: PR link card."
+    },
+    {
+      "id": "grok-bot:2026-12-18:background",
+      "releaseId": "grok-bot:2026-12-18",
+      "title": "Retained background and saved skills",
+      "summary": "Users can store background links, files or text and remove them later; saved skills can carry associated files.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 18, New: background to keep and skill files."
+    },
+    {
+      "id": "grok-bot:2026-12-18:teams",
+      "releaseId": "grok-bot:2026-12-18",
+      "title": "Approved Teams event routines",
+      "summary": "An installed Bot can react to channel posts without mention after owner/admin approval.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 18, New: Teams channel routine conditional on approval."
+    },
+    {
+      "id": "grok-bot:2026-12-18:recover",
+      "releaseId": "grok-bot:2026-12-18",
+      "title": "Rapid routine continuation",
+      "summary": "A Grok routine running within 15 minutes can continue from its preceding run.",
+      "kind": "improved",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 18, Improved: recurrence continuation."
+    },
+    {
+      "id": "grok-bot:2026-12-18:skill-review",
+      "releaseId": "grok-bot:2026-12-18",
+      "title": "Skill review controls",
+      "summary": "Pending skill changes list their files for approval.",
+      "kind": "improved",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 18, Improved: skill review."
+    },
+    {
+      "id": "grok-bot:2026-12-20:slack",
+      "releaseId": "grok-bot:2026-12-20",
+      "title": "Personal Bot in Slack",
+      "summary": "Users can invoke their own Bot in a Slack thread or direct conversation; each person receives their own Bot.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 20, New: Slack thread and DM."
+    },
+    {
+      "id": "grok-bot:2026-12-20:handoff",
+      "releaseId": "grok-bot:2026-12-20",
+      "title": "Delegation between Bots",
+      "summary": "A Bot can use context from its owner's other Bots and hand off suitable tasks.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 20, New: context and task handoff."
+    },
+    {
+      "id": "grok-bot:2026-12-20:reconnect",
+      "releaseId": "grok-bot:2026-12-20",
+      "title": "Tailscale warning",
+      "summary": "A Bot warns of an approaching key expiry and offers reconnection.",
+      "kind": "added",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "evidenceNote": "Dec 20, New: Tailscale key warning."
+    },
+    {
+      "id": "perplexity:2026-03-12:triggers",
+      "releaseId": "perplexity:2026-03-12",
+      "title": "Always-on trigger monitoring announced",
+      "summary": "Announced desktop agent would monitor triggers and work continuously.",
+      "kind": "added",
+      "sourceUrl": "https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026",
+      "evidenceNote": "Personal Computer Announcement section: waitlist and 24/7 monitoring."
+    },
+    {
+      "id": "perplexity:2026-03-12:approval",
+      "releaseId": "perplexity:2026-03-12",
+      "title": "Sensitive-action approval announced",
+      "summary": "Announced controls include approval for sensitive steps, audit trail and stop switch.",
+      "kind": "added",
+      "sourceUrl": "https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026",
+      "evidenceNote": "Personal Computer Announcement section: explicit approval and audit."
+    },
+    {
+      "id": "perplexity:2026-04-16:files",
+      "releaseId": "perplexity:2026-04-16",
+      "title": "Local file and app work",
+      "summary": "The desktop app adds local editing and computer use, including organizing files and drafting messages.",
+      "kind": "added",
+      "sourceUrl": "https://www.perplexity.ai/changelog/personal-computer-on-mac-launch-and-computer-updates---april-17-2026",
+      "evidenceNote": "Personal Computer on Mac section, Max access and Pro rollout."
+    },
+    {
+      "id": "perplexity:2026-04-16:comet",
+      "releaseId": "perplexity:2026-04-16",
+      "title": "Local browsing and voice",
+      "summary": "Comet browsing and voice orchestration are included in the Mac desktop product.",
+      "kind": "added",
+      "sourceUrl": "https://www.perplexity.ai/changelog/personal-computer-on-mac-launch-and-computer-updates---april-17-2026",
+      "evidenceNote": "Personal Computer on Mac section."
+    },
+    {
+      "id": "perplexity:2026-05-10:mac-access",
+      "releaseId": "perplexity:2026-05-10",
+      "title": "Broader desktop access",
+      "summary": "Perplexity says availability expands to everyone on Mac, including laptop and desktop form factors.",
+      "kind": "improved",
+      "sourceUrl": "https://www.perplexity.ai/changelog/personal-computer-for-all-users-on-mac",
+      "evidenceNote": "Personal Computer on Mac section."
+    },
+    {
+      "id": "perplexity:2026-05-10:permissions",
+      "releaseId": "perplexity:2026-05-10",
+      "title": "Authorized local context",
+      "summary": "Users determine which local files, apps and Comet browser context the product can access.",
+      "kind": "improved",
+      "sourceUrl": "https://www.perplexity.ai/changelog/personal-computer-for-all-users-on-mac",
+      "evidenceNote": "Personal Computer on Mac section: user controls access."
+    },
+    {
+      "id": "perplexity:2026-08-04:windows",
+      "releaseId": "perplexity:2026-08-04",
+      "title": "Windows desktop workflow",
+      "summary": "Windows users gain desktop access to Computer's web, app and coding workflows.",
+      "kind": "added",
+      "sourceUrl": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+      "evidenceNote": "Personal Computer for Windows section."
+    },
+    {
+      "id": "perplexity:2026-08-04:file-edit",
+      "releaseId": "perplexity:2026-08-04",
+      "title": "Windows file editing",
+      "summary": "Users can edit local documents in place and combine local files with public web research.",
+      "kind": "added",
+      "sourceUrl": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+      "evidenceNote": "Personal Computer for Windows examples: expense spreadsheet and document edit."
+    },
+    {
+      "id": "perplexity:2026-08-04:background",
+      "releaseId": "perplexity:2026-08-04",
+      "title": "Background sessions",
+      "summary": "Users can maintain background sessions and resume work between web and desktop.",
+      "kind": "added",
+      "sourceUrl": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+      "evidenceNote": "Personal Computer for Windows section."
+    },
+    {
+      "id": "perplexity:2026-11-06:local",
+      "releaseId": "perplexity:2026-11-06",
+      "title": "On-device execution",
+      "summary": "Local mode runs the model, harness and execution on supported Macs with local file and app permission.",
+      "kind": "added",
+      "sourceUrl": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode",
+      "evidenceNote": "Computer for Mac: run tasks fully on-device."
+    },
+    {
+      "id": "perplexity:2026-11-06:hybrid",
+      "releaseId": "perplexity:2026-11-06",
+      "title": "Local and hybrid choices",
+      "summary": "On eligible Macs, users select fully local or cloud-assisted hybrid computation.",
+      "kind": "added",
+      "sourceUrl": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode",
+      "evidenceNote": "Computer for Mac: Local vs Hybrid mode."
+    },
+    {
+      "id": "manus-cue:2026-09-28:identity",
+      "releaseId": "manus-cue:2026-09-28",
+      "title": "Dedicated agent identity",
+      "summary": "Each agent can have its own communication identity and computer, subject to access and budget.",
+      "kind": "added",
+      "sourceUrl": "https://manus.im/en/blog/introducing-manus-2-0",
+      "evidenceNote": "Cue: every agent gets its own identity; early access availability."
+    },
+    {
+      "id": "manus-cue:2026-09-28:team",
+      "releaseId": "manus-cue:2026-09-28",
+      "title": "Agent team handoffs",
+      "summary": "Several agents in a shared conversation can pass work among roles while a person sets direction and decides.",
+      "kind": "added",
+      "sourceUrl": "https://manus.im/en/blog/introducing-manus-2-0",
+      "evidenceNote": "Cue: Build a team; research, shortlisting and deck example."
+    },
+    {
+      "id": "manus-cue:2026-09-28:contact",
+      "releaseId": "manus-cue:2026-09-28",
+      "title": "Call follow-up",
+      "summary": "An agent can receive calls and leave the user a summary in Cue.",
+      "kind": "added",
+      "sourceUrl": "https://manus.im/en/blog/introducing-manus-2-0",
+      "evidenceNote": "Cue: identity and call summary."
+    },
+    {
+      "id": "siri:2026-06-08:context",
+      "releaseId": "siri:2026-06-08",
+      "title": "Context-aware retrieval announced",
+      "summary": "Apple describes a planned assistant able to retrieve relevant personal messages, email and photos.",
+      "kind": "added",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+      "evidenceNote": "June 8 press release: introduction and planned personal context."
+    },
+    {
+      "id": "siri:2026-06-08:web",
+      "releaseId": "siri:2026-06-08",
+      "title": "Web knowledge announced",
+      "summary": "Apple describes answering broad questions using web information.",
+      "kind": "added",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+      "evidenceNote": "June 8 press release: web answers."
+    },
+    {
+      "id": "siri:siri-release:actions",
+      "releaseId": "siri:siri-release",
+      "title": "Contextual app actions in beta",
+      "summary": "Siri AI can retrieve information from personal apps and compose emails or perform supported app actions.",
+      "kind": "added",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "evidenceNote": "An Entirely New Siri section; explicit beta rollout availability."
+    },
+    {
+      "id": "siri:siri-release:history",
+      "releaseId": "siri:siri-release",
+      "title": "Cross-device chat continuity in beta",
+      "summary": "A dedicated Siri app syncs conversation history using iCloud across supported devices.",
+      "kind": "added",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "evidenceNote": "An Entirely New Siri section: dedicated app and iCloud history."
+    },
+    {
+      "id": "siri:siri-release:privacy",
+      "releaseId": "siri:siri-release",
+      "title": "Privacy-focused execution",
+      "summary": "Apple describes on-device processing and Private Cloud Compute as protecting personal data.",
+      "kind": "added",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "evidenceNote": "A Bold Architecture, Built Privacy-First section."
+    },
+    {
+      "id": "siri:2026-10-26:languages",
+      "releaseId": "siri:2026-10-26",
+      "title": "Five additional languages",
+      "summary": "French, Japanese, Korean, Portuguese and Spanish become supported alongside English.",
+      "kind": "improved",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/",
+      "evidenceNote": "Oct 26 release and availability footnotes."
+    },
+    {
+      "id": "siri:2026-12-14:app-task",
+      "releaseId": "siri:2026-12-14",
+      "title": "Complex Apple app tasks",
+      "summary": "The assistant can organize trip photos and move selected emails into a folder on supported devices.",
+      "kind": "improved",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "evidenceNote": "Siri AI Adds New Capabilities and Expands Device and Language Support."
+    },
+    {
+      "id": "siri:2026-12-14:ipad",
+      "releaseId": "siri:2026-12-14",
+      "title": "iPad visual interaction",
+      "summary": "Siri mode in Camera and Pencil-based visual interaction let users ask about visible items and add events.",
+      "kind": "added",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "evidenceNote": "Siri AI Adds New Capabilities section: iPad camera and Pencil."
+    },
+    {
+      "id": "siri:2026-12-14:language",
+      "releaseId": "siri:2026-12-14",
+      "title": "Device and language expansion",
+      "summary": "The update expands Siri AI to HomePod mini 2 via connected iPhone and four additional languages on supported platforms.",
+      "kind": "improved",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "evidenceNote": "Siri AI Adds New Capabilities section."
+    }
+  ],
+  "mappings": [
+    {
+      "changeId": "grok-bot:2026-12-10:checkins",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "A user can guide the topics, timing and tone of messages started by the Bot."
+    },
+    {
+      "changeId": "grok-bot:2026-12-10:progress",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "The Bot posts a progress message while a helper continues running."
+    },
+    {
+      "changeId": "grok-bot:2026-12-10:progress",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "The Bot posts a progress message while a helper continues running."
+    },
+    {
+      "changeId": "grok-bot:2026-12-10:org-sharing",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Team Bots can be made available to another team or the organization."
+    },
+    {
+      "changeId": "grok-bot:2026-12-16:cloud",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "The Bot can start cloud agents on Ubuntu or a blank machine; the approval card identifies the platform."
+    },
+    {
+      "changeId": "grok-bot:2026-12-16:cloud",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "The Bot can start cloud agents on Ubuntu or a blank machine; the approval card identifies the platform."
+    },
+    {
+      "changeId": "grok-bot:2026-12-16:connectors",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "A connector using account sign-in can be explicitly disconnected."
+    },
+    {
+      "changeId": "grok-bot:2026-12-16:connectors",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "A connector using account sign-in can be explicitly disconnected."
+    },
+    {
+      "changeId": "grok-bot:2026-12-16:pr-card",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Chat displays PR details such as status, branches and change size; this does not review the code."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:background",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "Users can store background links, files or text and remove them later; saved skills can carry associated files."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:background",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Users can store background links, files or text and remove them later; saved skills can carry associated files."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:teams",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "An installed Bot can react to channel posts without mention after owner/admin approval."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:teams",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "An installed Bot can react to channel posts without mention after owner/admin approval."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:teams",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "An installed Bot can react to channel posts without mention after owner/admin approval."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:recover",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "A Grok routine running within 15 minutes can continue from its preceding run."
+    },
+    {
+      "changeId": "grok-bot:2026-12-18:skill-review",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Pending skill changes list their files for approval."
+    },
+    {
+      "changeId": "grok-bot:2026-12-20:slack",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Users can invoke their own Bot in a Slack thread or direct conversation; each person receives their own Bot."
+    },
+    {
+      "changeId": "grok-bot:2026-12-20:slack",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Users can invoke their own Bot in a Slack thread or direct conversation; each person receives their own Bot."
+    },
+    {
+      "changeId": "grok-bot:2026-12-20:handoff",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "A Bot can use context from its owner's other Bots and hand off suitable tasks."
+    },
+    {
+      "changeId": "grok-bot:2026-12-20:reconnect",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "A Bot warns of an approaching key expiry and offers reconnection."
+    },
+    {
+      "changeId": "grok-bot:2026-12-20:reconnect",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "A Bot warns of an approaching key expiry and offers reconnection."
+    },
+    {
+      "changeId": "perplexity:2026-03-12:triggers",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "Announced desktop agent would monitor triggers and work continuously."
+    },
+    {
+      "changeId": "perplexity:2026-03-12:triggers",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Announced desktop agent would monitor triggers and work continuously."
+    },
+    {
+      "changeId": "perplexity:2026-03-12:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Announced controls include approval for sensitive steps, audit trail and stop switch."
+    },
+    {
+      "changeId": "perplexity:2026-03-12:approval",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Announced controls include approval for sensitive steps, audit trail and stop switch."
+    },
+    {
+      "changeId": "perplexity:2026-03-12:approval",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Announced controls include approval for sensitive steps, audit trail and stop switch."
+    },
+    {
+      "changeId": "perplexity:2026-04-16:files",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "The desktop app adds local editing and computer use, including organizing files and drafting messages."
+    },
+    {
+      "changeId": "perplexity:2026-04-16:files",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "The desktop app adds local editing and computer use, including organizing files and drafting messages."
+    },
+    {
+      "changeId": "perplexity:2026-04-16:comet",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Comet browsing and voice orchestration are included in the Mac desktop product."
+    },
+    {
+      "changeId": "perplexity:2026-04-16:comet",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Comet browsing and voice orchestration are included in the Mac desktop product."
+    },
+    {
+      "changeId": "perplexity:2026-05-10:mac-access",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Perplexity says availability expands to everyone on Mac, including laptop and desktop form factors."
+    },
+    {
+      "changeId": "perplexity:2026-05-10:permissions",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Users determine which local files, apps and Comet browser context the product can access."
+    },
+    {
+      "changeId": "perplexity:2026-08-04:windows",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Windows users gain desktop access to Computer's web, app and coding workflows."
+    },
+    {
+      "changeId": "perplexity:2026-08-04:file-edit",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Users can edit local documents in place and combine local files with public web research."
+    },
+    {
+      "changeId": "perplexity:2026-08-04:file-edit",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Users can edit local documents in place and combine local files with public web research."
+    },
+    {
+      "changeId": "perplexity:2026-08-04:background",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Users can maintain background sessions and resume work between web and desktop."
+    },
+    {
+      "changeId": "perplexity:2026-11-06:local",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Local mode runs the model, harness and execution on supported Macs with local file and app permission."
+    },
+    {
+      "changeId": "perplexity:2026-11-06:local",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Local mode runs the model, harness and execution on supported Macs with local file and app permission."
+    },
+    {
+      "changeId": "perplexity:2026-11-06:local",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Local mode runs the model, harness and execution on supported Macs with local file and app permission."
+    },
+    {
+      "changeId": "perplexity:2026-11-06:hybrid",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "On eligible Macs, users select fully local or cloud-assisted hybrid computation."
+    },
+    {
+      "changeId": "manus-cue:2026-09-28:identity",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Each agent can have its own communication identity and computer, subject to access and budget."
+    },
+    {
+      "changeId": "manus-cue:2026-09-28:identity",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Each agent can have its own communication identity and computer, subject to access and budget."
+    },
+    {
+      "changeId": "manus-cue:2026-09-28:team",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Several agents in a shared conversation can pass work among roles while a person sets direction and decides."
+    },
+    {
+      "changeId": "manus-cue:2026-09-28:contact",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "An agent can receive calls and leave the user a summary in Cue."
+    },
+    {
+      "changeId": "siri:2026-06-08:context",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Apple describes a planned assistant able to retrieve relevant personal messages, email and photos."
+    },
+    {
+      "changeId": "siri:2026-06-08:context",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Apple describes a planned assistant able to retrieve relevant personal messages, email and photos."
+    },
+    {
+      "changeId": "siri:2026-06-08:web",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Apple describes answering broad questions using web information."
+    },
+    {
+      "changeId": "siri:siri-release:actions",
+      "capabilityId": "file-access",
+      "relevance": "inferred",
+      "rationale": "Siri AI can retrieve information from personal apps and compose emails or perform supported app actions."
+    },
+    {
+      "changeId": "siri:siri-release:actions",
+      "capabilityId": "tool-execution",
+      "relevance": "inferred",
+      "rationale": "Siri AI can retrieve information from personal apps and compose emails or perform supported app actions."
+    },
+    {
+      "changeId": "siri:siri-release:history",
+      "capabilityId": "session-context",
+      "relevance": "inferred",
+      "rationale": "A dedicated Siri app syncs conversation history using iCloud across supported devices."
+    },
+    {
+      "changeId": "siri:siri-release:privacy",
+      "capabilityId": "access-security",
+      "relevance": "inferred",
+      "rationale": "Apple describes on-device processing and Private Cloud Compute as protecting personal data."
+    },
+    {
+      "changeId": "siri:2026-10-26:languages",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "French, Japanese, Korean, Portuguese and Spanish become supported alongside English."
+    },
+    {
+      "changeId": "siri:2026-12-14:app-task",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "The assistant can organize trip photos and move selected emails into a folder on supported devices."
+    },
+    {
+      "changeId": "siri:2026-12-14:app-task",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "The assistant can organize trip photos and move selected emails into a folder on supported devices."
+    },
+    {
+      "changeId": "siri:2026-12-14:ipad",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Siri mode in Camera and Pencil-based visual interaction let users ask about visible items and add events."
+    },
+    {
+      "changeId": "siri:2026-12-14:ipad",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Siri mode in Camera and Pencil-based visual interaction let users ask about visible items and add events."
+    },
+    {
+      "changeId": "siri:2026-12-14:language",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "The update expands Siri AI to HomePod mini 2 via connected iPhone and four additional languages on supported platforms."
+    }
+  ],
+  "marketCoverage": [
+    {
+      "agentId": "grok-bot",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "xAI's Bot-specific changelog documents Slack/Teams communication, personal and team Bots, persistent background materials, direct cloud agent starts, and controls for connected services.",
+      "limitations": "Selected December milestones only; changelog reports 69 updates; earlier updates unreviewed. Platform/version and admin permissions apply. PR cards show metadata, not independent review or merge approval.",
+      "sourceChecks": [
+        {
+          "url": "https://grok.com/product/bot/changelog",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Bot-specific filter; dated December 2026 notes, not generic Grok."
+        }
+      ],
+      "observations": [
+        {
+          "id": "grok-bot:obs:slack",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://grok.com/product/bot/changelog",
+          "title": "Slack Bot interface",
+          "summary": "Personal Bots can respond in Slack threads and DMs.",
+          "evidenceNote": "Dec 20 Bot release notes; desktop 1.14.0+.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "grok-bot:obs:skill-files",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://grok.com/product/bot/changelog",
+          "title": "Reusable background",
+          "summary": "User-directed skills and contextual notes may be retained across chats.",
+          "evidenceNote": "Dec 18 Bot release notes: saved skills and background.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "perplexity",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Perplexity Personal Computer is the desktop extension of Computer, with authorized local files, native application access on Mac, cloud or on-device execution, and remote task control.",
+      "limitations": "Selected Personal Computer-specific milestones. Local mode has hardware, subscription and admin constraints; current help says installed-app control not yet on Windows. Broader Computer changelog features not automatically attributed as desktop releases.",
+      "sourceChecks": [
+        {
+          "url": "https://www.perplexity.ai/changelog",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product changelog index; scoped to relevant desktop milestones."
+        },
+        {
+          "url": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Aug 4 Personal Computer Windows section."
+        },
+        {
+          "url": "https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "March 12 page date (slug differs); explicit announcement and waitlist."
+        },
+        {
+          "url": "https://www.perplexity.ai/changelog/personal-computer-on-mac-launch-and-computer-updates---april-17-2026",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "April 16 page date (slug differs); explicit Mac launch."
+        },
+        {
+          "url": "https://www.perplexity.ai/changelog/personal-computer-for-all-users-on-mac",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "May 10 broad Mac rollout."
+        },
+        {
+          "url": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Nov 6 fully local Computer for Mac section."
+        },
+        {
+          "url": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Current Personal Computer help, last modified Dec 17; check date only."
+        }
+      ],
+      "observations": [
+        {
+          "id": "perplexity:obs:files",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "title": "Authorized folders",
+          "summary": "Personal Computer reads, writes and searches linked local folders.",
+          "evidenceNote": "Why use Personal Computer? local file access.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "perplexity:obs:remote",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "title": "Remote desktop task control",
+          "summary": "Users can start, pause or adjust a Mac mini task from another device.",
+          "evidenceNote": "Can I control Personal Computer remotely?",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "perplexity:obs:native",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "title": "Native app control",
+          "summary": "Mac app control includes Mail, Finder, Notes and other supported native apps; not available on Windows.",
+          "evidenceNote": "Why use Personal Computer? App control.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "perplexity:obs:local",
+          "capabilityId": "model-provider",
+          "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "title": "Local models",
+          "summary": "Supported Mac, Windows and Linux hardware can run eligible models on-device, with platform-specific modes and subscription requirements.",
+          "evidenceNote": "Can I run tasks on my own Mac, AMD, or NVIDIA hardware?",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "perplexity:obs:approval",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/14659663-what-is-personal-computer",
+          "title": "On-device sensitive-step authorization",
+          "summary": "Sandboxed actions use on-device authorization for sensitive steps.",
+          "evidenceNote": "How does Personal Computer handle security?",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "manus-cue",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Cue is a standalone Manus personal-agent app, with distinct agent identities, team handoffs, scheduled automations and connected accounts.",
+      "limitations": "Official September announcement says early access; current Cue help states registrations no longer require invitations, but transition date unknown. No standalone release log located in reviewed sources; do not attribute general Manus Studio/Cascade features to Cue.",
+      "sourceChecks": [
+        {
+          "url": "https://manus.im/en/blog/introducing-manus-2-0",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Manus announcement, Cue-specific section and availability."
+        },
+        {
+          "url": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Manus help, Cue-specific section only; older invitation language."
+        },
+        {
+          "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Cue getting-started help; Nov 16 documentation, not a release."
+        },
+        {
+          "url": "https://help.cue.im/en/articles/18457236-how-are-cue-and-manus-accounts-and-subscriptions-related",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Current Cue help confirms new registration without invitation; no dated release transition."
+        },
+        {
+          "url": "https://help.cue.im/en/articles/18457305-how-can-i-create-and-manage-scheduled-automations-in-cue",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Cue scheduled automation procedure, current documentation."
+        },
+        {
+          "url": "https://help.cue.im/en/articles/18457320-how-can-i-connect-and-manage-apps-in-cue",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Cue connected-account setup and limitations."
+        }
+      ],
+      "observations": [
+        {
+          "id": "manus-cue:obs:registration",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://help.cue.im/en/articles/18457236-how-are-cue-and-manus-accounts-and-subscriptions-related",
+          "title": "Direct registration",
+          "summary": "Current help says new users can sign up without an invitation; Cue subscription is independent of Manus.",
+          "evidenceNote": "Cue access and subscriptions table.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "manus-cue:obs:schedule",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://help.cue.im/en/articles/18457305-how-can-i-create-and-manage-scheduled-automations-in-cue",
+          "title": "Scheduled automations",
+          "summary": "Users can specify time, timezone, source data and output, then review the saved automation.",
+          "evidenceNote": "Create a Scheduled Automation and Check or change saved automation.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "manus-cue:obs:connectors",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://help.cue.im/en/articles/18457320-how-can-i-connect-and-manage-apps-in-cue",
+          "title": "Authorized connected apps",
+          "summary": "Cue supports account-specific app authorization, reconnect and disconnect; supported actions vary by connector.",
+          "evidenceNote": "Connect an app and Check what a connector supports.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "manus-cue:obs:github",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://help.cue.im/en/articles/18457320-how-can-i-connect-and-manage-apps-in-cue",
+          "title": "GitHub connector scope",
+          "summary": "Cue help suggests verifying read-only repository listing after connecting the intended account; this is not proof of repository writes.",
+          "evidenceNote": "Troubleshoot an app connection: GitHub management.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "manus-cue:obs:review",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+          "title": "Permission review and takeover",
+          "summary": "Users follow chat and review permission requests before continuing or taking over the machine.",
+          "evidenceNote": "Follow the work.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "manus-cue:obs:context",
+          "capabilityId": "session-context",
+          "sourceUrl": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+          "title": "Per-agent instructions",
+          "summary": "Users can define ongoing directions for an agent and supply task-specific files or links.",
+          "evidenceNote": "Give your Agent a useful first task.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "manus-cue:workflow:repo",
+          "workflowId": "research-monitoring",
+          "stepId": "access-authorized-repo",
+          "sourceUrl": "https://help.cue.im/en/articles/18457320-how-can-i-connect-and-manage-apps-in-cue",
+          "summary": "Official guidance documents an authorized GitHub read-only repository-list check, not contents access or diff monitoring.",
+          "evidenceNote": "Troubleshoot an app connection: GitHub management.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "siri",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Apple's Siri AI was announced June 8, rolled out in beta September 14, and expanded in October and December software updates. It uses app actions, contextual retrieval and cross-device conversations.",
+      "limitations": "Apple still describes Siri AI as beta as of the 27.3 update; requires compatible devices/language and availability varies by region. Existing September seed mislabels as released; request explicit correction to beta. Future announcements are not shipped evidence; no workflow execution verified. Correction proposal: existing `siri:siri-release` status `released` should become `beta`, preserving ID, date, and URL; the Sept 14 article says Siri AI begins rolling out today in beta in English (introductory availability paragraph). December 14 pricing/availability explicitly confirms beta.",
+      "sourceChecks": [
+        {
+          "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Sept 14 beta rollout official release article."
+        },
+        {
+          "url": "https://www.apple.com/newsroom/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Apple Newsroom index."
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "June 8 announcement, future beta."
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Oct 26 27.2 beta language expansion."
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Dec 14 27.3 update, Siri AI capability section."
+        }
+      ],
+      "observations": [
+        {
+          "id": "siri:obs:beta-context",
+          "capabilityId": "session-context",
+          "sourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+          "title": "Conversation continuity",
+          "summary": "Siri app uses iCloud to sync conversations across supported devices; Siri AI rollout is beta.",
+          "evidenceNote": "An Entirely New Siri, iCloud conversation history; availability footnote.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "siri:obs:beta-actions",
+          "capabilityId": "tool-execution",
+          "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+          "title": "Complex app actions in beta",
+          "summary": "Apple describes organizing photo albums and moving messages to a selected folder.",
+          "evidenceNote": "Dec 14 Siri AI capabilities section.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "siri:obs:privacy",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+          "title": "Privacy architecture",
+          "summary": "On-device processing and Private Cloud Compute are described as protecting personal data.",
+          "evidenceNote": "A Bold Architecture, Built Privacy-First.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    }
+  ]
+}
