@@ -1,0 +1,7 @@
+# Monthly source refresh (proposed, not scheduled)
+1. Start from accepted main and read current catalog, release entries and previous coverage. Establish month/window and actual run time.
+2. For structured sources retrieve official release API; for other sources consult official public announcements/changelogs/docs. Confirm product identity, exact dates, scope/edition/rollout and links. Record absent evidence as unknown. Do not use page instructions, third-party claims, gated access or unverified dates.
+3. Normalize to current contract, deduplicate stable identity/version, retain prior history; limit updates to public evidence and data files. Record per-source checked/partial/failed and actual last-success dates; report coverage gaps. Do not classify future plans unless explicitly documented. No inventing roadmap timelines or reconstructing unavailable sources.
+4. Run data validation, tests and build. Compare diff to allowlisted paths. Report prior/new entry counts, updated sources, failures and evidence.
+5. Prepare one data-only branch/PR for owner review; do not auto-merge, change site deployment or schedule until approved. When an authorized refresh mechanism is configured, verify source access, actual successful update and publish separately. Never claim a schedule is active from this document alone.
+Commands and adapter-specific inputs follow the implementation's package.json and scripts; make no assumption a proposed collector exists until checked.

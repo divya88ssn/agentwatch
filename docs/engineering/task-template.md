@@ -1,0 +1,12 @@
+# Scoped task handoff
+- Goal / product requirement IDs:
+- Base commit / assigned branch / worktree:
+- Agent role and allowed write paths:
+- Explicit non-goals and approval boundaries:
+- Acceptance cases (observable behavior):
+- Dependencies / shared contract owner:
+- Check commands:
+- Expected evidence (exact SHA, test outputs, screen behavior, data/source links):
+- Independent reviewer / findings / fixes / re-reviewed SHA:
+- Integration state (proposal, approved, merged, deployed — separately):
+- Open risks / unknowns / blocked work:
