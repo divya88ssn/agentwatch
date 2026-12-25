@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "mappings": [
+    {
+      "changeId": "openclaw:github-496066762:incognito-child-lifetime",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Child agents can finish after parent turn: In private/incognito conversations, a spawned agent continues after its launch turn completes and can return its result to the parent."
+    },
+    {
+      "changeId": "openclaw:github-496066762:recovery-route",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Recovered replies stay in web conversation: After a gateway restart, recovered browser-chat messages and notices do not also go to a messaging chat previously used by the agent."
+    },
+    {
+      "changeId": "openclaw:github-496066762:recovery-route",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Recovered replies stay in web conversation: After a gateway restart, recovered browser-chat messages and notices do not also go to a messaging chat previously used by the agent."
+    },
+    {
+      "changeId": "openclaw:github-496066762:protected-config-lists",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Guard protected configuration lists: Configuration edits that would implicitly remove agents’ models, channel accounts, MCP servers, or secret providers are rejected unless the replacement is intentional."
+    },
+    {
+      "changeId": "openclaw:github-496066762:mcp-backup-import",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Import MCP server configuration from selected backup: Migration selects Claude Code user MCP servers from the chosen backup rather than the computer’s active configuration."
+    },
+    {
+      "changeId": "openclaw:github-496066762:rollback-compatibility",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Block known incompatible downgrade: Extended-stable update checks prevent choosing a release known to be unable to open the current database; unknown compatibility prompts a backup recommendation."
+    },
+    {
+      "changeId": "openclaw:github-491004898:side-chat",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Saved side conversations with shared history: A side chat now includes the conversation history and a full composer, and can be saved outside Incognito. It does not automatically send its findings back to the original thread."
+    },
+    {
+      "changeId": "openclaw:github-491004898:side-chat",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Saved side conversations with shared history: A side chat now includes the conversation history and a full composer, and can be saved outside Incognito. It does not automatically send its findings back to the original thread."
+    },
+    {
+      "changeId": "openclaw:github-491004898:approval-stop",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Stop retains an unsent approval: Stopping while a model selection is saving no longer sends a pending approval; the approval stays in the composer for review."
+    },
+    {
+      "changeId": "openclaw:github-491004898:partial-reply-context",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Keep context after stopping a partial response: When a stopped response is saved, following turns preserve earlier context and queued corrections remain unless canceled."
+    },
+    {
+      "changeId": "openclaw:github-491004898:partial-reply-context",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Keep context after stopping a partial response: When a stopped response is saved, following turns preserve earlier context and queued corrections remain unless canceled."
+    },
+    {
+      "changeId": "openclaw:github-491004898:update-observer",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Continue observing interrupted updates: The CLI continues following an existing update when a gateway restart interrupts its status request, without launching another update or extending the deadline."
+    },
+    {
+      "changeId": "openclaw:github-491004898:update-observer",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Continue observing interrupted updates: The CLI continues following an existing update when a gateway restart interrupts its status request, without launching another update or extending the deadline."
+    },
+    {
+      "changeId": "openclaw:github-487556868:live-steering",
+      "capabilityId": "coding-delegation",
+      "relevance": "direct",
+      "rationale": "Redirect a compatible coding agent during work: A user can send a textual course correction to a supported coding agent without waiting for its current work to finish. Prior edits are not undone and unsupported agents queue the message."
+    },
+    {
+      "changeId": "openclaw:github-487556868:coding-agent-tools",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Compatible coding agents can call OpenClaw tools: Supported external coding agents may use OpenClaw’s messaging and other tools when ordinary tool permissions approve them, retaining their own model account."
+    },
+    {
+      "changeId": "openclaw:github-487556868:timed-chat-retry",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "One timed retry after quota reset: If a provider gives a quota reset time, an interrupted chat can request one retry; it must remain open and connected, and several user actions cancel the timer."
+    },
+    {
+      "changeId": "openclaw:github-487556868:pull-local-model",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Download a supported local model through Settings: Administrators can request a model download from reachable Ollama or llmman servers that permit keyless downloads, then select the installed model."
+    },
+    {
+      "changeId": "openclaw:github-487556868:pull-local-model",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Download a supported local model through Settings: Administrators can request a model download from reachable Ollama or llmman servers that permit keyless downloads, then select the installed model."
+    },
+    {
+      "changeId": "openclaw:github-487556868:setup-review-service",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Choose whether setup installs a background gateway: The guided Custom setup asks whether to install its supported background service instead of assuming that choice; users can run the gateway in the foreground instead."
+    },
+    {
+      "changeId": "openclaw:github-491142438:gemini-plan-search",
+      "capabilityId": "web-research",
+      "relevance": "inferred",
+      "rationale": "The release directly describes an eligible pilot and an extended-stable channel; broader availability is not established."
+    },
+    {
+      "changeId": "openclaw:github-491142438:gemini-plan-search",
+      "capabilityId": "model-provider",
+      "relevance": "inferred",
+      "rationale": "The release directly describes an eligible pilot and an extended-stable channel; broader availability is not established."
+    },
+    {
+      "changeId": "openclaw:github-491142438:isolated-muse-sessions",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Separate native Muse session hosts: Sibling OpenClaw sessions use distinct native Muse hosts to isolate failures; subsequent turns in one session can still reuse a warm host."
+    },
+    {
+      "changeId": "openclaw:github-491142438:isolated-muse-sessions",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Separate native Muse session hosts: Sibling OpenClaw sessions use distinct native Muse hosts to isolate failures; subsequent turns in one session can still reuse a warm host."
+    },
+    {
+      "changeId": "openclaw:github-491142438:queue-delivery",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Queued follow-ups retain original destination: Follow-up messages keep the inbound reply target; a failed required start check leaves an outbound item pending rather than completing it before delivery."
+    },
+    {
+      "changeId": "openclaw:github-491142438:queue-delivery",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Queued follow-ups retain original destination: Follow-up messages keep the inbound reply target; a failed required start check leaves an outbound item pending rather than completing it before delivery."
+    },
+    {
+      "changeId": "openclaw:github-491142438:safe-resets",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Protect workspace data during resets: Configuration-only and credential/session resets protect agent databases and workspace files even when their paths overlap cleared files."
+    },
+    {
+      "changeId": "openclaw:github-491142438:safe-resets",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Protect workspace data during resets: Configuration-only and credential/session resets protect agent databases and workspace files even when their paths overlap cleared files."
+    },
+    {
+      "changeId": "hermes:github-496539876:mobile-auth",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Restore existing mobile app sign-in: Gateway changes restore compatibility with the released Android and iOS mobile clients without requiring an app update; the notes identify a remote proxy edge case."
+    },
+    {
+      "changeId": "hermes:github-496539876:mobile-auth",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Restore existing mobile app sign-in: Gateway changes restore compatibility with the released Android and iOS mobile clients without requiring an app update; the notes identify a remote proxy edge case."
+    },
+    {
+      "changeId": "hermes:github-496539876:subagent-window",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Budgeted rolling subagent fan-out: A large group of delegated child agents can be queued and admitted in a rolling window under a spending limit."
+    },
+    {
+      "changeId": "hermes:github-496539876:browser-profile",
+      "capabilityId": "web-research",
+      "relevance": "inferred",
+      "rationale": "Browser profile selection can support authenticated browsing workflows; it does not establish search or research quality."
+    },
+    {
+      "changeId": "hermes:github-496539876:media-context",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Retain audio and video files for later turns: Previously supplied audio and video remain available when the same conversation continues into later turns."
+    },
+    {
+      "changeId": "hermes:github-496539876:media-context",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Retain audio and video files for later turns: Previously supplied audio and video remain available when the same conversation continues into later turns."
+    },
+    {
+      "changeId": "hermes:github-496539876:cache-diagnostics",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Inspect prompt-cache misses: Desktop includes an explanation view for prompt-cache misses, making cache behavior easier to inspect."
+    },
+    {
+      "changeId": "hermes:github-495104602:computer-use-batching",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Multi-step computer use: Enabled computer use can plan a sequence of clicks and keystrokes, inspect a target before clicking, and accommodate slower screens, reducing model round trips in the vendor’s matched tests."
+    },
+    {
+      "changeId": "hermes:github-495104602:background-compaction",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Prepare chat compaction in the background: Hermes prepares a long-conversation summary before context is exhausted, avoiding most compaction waits when that summary is ready; this is distinct from persistent personal memory."
+    },
+    {
+      "changeId": "hermes:github-495104602:network-continuity",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Resume work after network loss: A turn interrupted by lost connectivity can wait and continue its existing request after reconnection for up to six hours."
+    },
+    {
+      "changeId": "hermes:github-495104602:remote-machine-access",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Named SSH machines accessible from chat: A chat can run commands and edit files on a named SSH machine; first access to the computer in front of the user by a remote or cloud agent requests approval."
+    },
+    {
+      "changeId": "hermes:github-495104602:remote-machine-access",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Named SSH machines accessible from chat: A chat can run commands and edit files on a named SSH machine; first access to the computer in front of the user by a remote or cloud agent requests approval."
+    },
+    {
+      "changeId": "hermes:github-495104602:remote-machine-access",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Named SSH machines accessible from chat: A chat can run commands and edit files on a named SSH machine; first access to the computer in front of the user by a remote or cloud agent requests approval."
+    },
+    {
+      "changeId": "hermes:github-495104602:granular-tool-controls",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Per-agent tool and recipient permissions: Agents can be granted, denied, or required to ask for specific tools, actions, and recipients, keeping separate agent scopes distinct."
+    },
+    {
+      "changeId": "hermes:github-495104602:granular-tool-controls",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Per-agent tool and recipient permissions: Agents can be granted, denied, or required to ask for specific tools, actions, and recipients, keeping separate agent scopes distinct."
+    },
+    {
+      "changeId": "hermes:github-495104602:approve-suggested-jobs",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "Approve proactive scheduled-job suggestions: Hermes can propose scheduled jobs inferred from a conversation, but their suggestions are not saved until a person accepts the card. The suggestion feature defaults on."
+    },
+    {
+      "changeId": "hermes:github-495104602:approve-suggested-jobs",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Approve proactive scheduled-job suggestions: Hermes can propose scheduled jobs inferred from a conversation, but their suggestions are not saved until a person accepts the card. The suggestion feature defaults on."
+    },
+    {
+      "changeId": "hermes:github-495104602:plugin-sdk-beta",
+      "capabilityId": "external-connectors",
+      "relevance": "inferred",
+      "rationale": "The beta SDK enables extension integrations; this is conditional preview evidence, not proof of general availability."
+    },
+    {
+      "changeId": "hermes:github-495104602:plugin-sdk-beta",
+      "capabilityId": "tool-execution",
+      "relevance": "inferred",
+      "rationale": "The beta plugin SDK can define tools; it is not stable availability evidence."
+    },
+    {
+      "changeId": "hermes:github-495104602:plugin-permission-updates",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Plugin updates respect changed permissions: Plugins can update automatically, while updates that add permissions wait for approval except for certain previously used official plugins; automatic updates can be turned off."
+    },
+    {
+      "changeId": "hermes:github-495104602:plugin-permission-updates",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Plugin updates respect changed permissions: Plugins can update automatically, while updates that add permissions wait for approval except for certain previously used official plugins; automatic updates can be turned off."
+    },
+    {
+      "changeId": "hermes:github-489774028:shared-projects",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "inferred",
+      "rationale": "Shared project access can aid coordination, but the release does not show coordinated execution."
+    },
+    {
+      "changeId": "hermes:github-489774028:cloud-transfer-additive",
+      "capabilityId": "state-recovery",
+      "relevance": "inferred",
+      "rationale": "Additive transfer may preserve continuity across machines, but the notes do not establish backup recovery."
+    },
+    {
+      "changeId": "hermes:github-489774028:staggered-schedules",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "Stagger scheduled job starts: Scheduled jobs can opt into staggered start times, which distributes starts rather than requiring all jobs to run at once."
+    },
+    {
+      "changeId": "hermes:github-489774028:webhook-queues",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "Queue distinct webhook events in one run: Webhook handling can queue separate events for processing in a single execution; shell hooks can also wake otherwise idle sessions."
+    },
+    {
+      "changeId": "hermes:github-487427098:suggested-prompts",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Optional Desktop next-prompt suggestions: The Desktop composer can display predicted next prompts as unobtrusive text; users can turn suggestions off."
+    },
+    {
+      "changeId": "hermes:github-487427098:portal-plugin-provider",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Credentialed provider calls from plugins: Plugins can invoke Nous Portal via a request that uses provider credentials, rather than a generic claim that arbitrary services are connected."
+    },
+    {
+      "changeId": "hermes:github-487427098:portal-plugin-provider",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Credentialed provider calls from plugins: Plugins can invoke Nous Portal via a request that uses provider credentials, rather than a generic claim that arbitrary services are connected."
+    },
+    {
+      "changeId": "hermes:github-485493233:relay-push",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Preserve mobile push through gateway relay: Push delivery remains enabled in relay mode after mobile pairing, and the gateway preserves restart results when a replacement process takes over."
+    },
+    {
+      "changeId": "hermes:github-485493233:relay-push",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Preserve mobile push through gateway relay: Push delivery remains enabled in relay mode after mobile pairing, and the gateway preserves restart results when a replacement process takes over."
+    },
+    {
+      "changeId": "hermes:github-485493233:oversize-request",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Protect chat state from oversized requests: Inline images are reduced in size and rejected oversized provider requests no longer needlessly reset the session."
+    },
+    {
+      "changeId": "hermes:github-485493233:oversize-request",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "Protect chat state from oversized requests: Inline images are reduced in size and rejected oversized provider requests no longer needlessly reset the session."
+    },
+    {
+      "changeId": "hermes:github-485493233:crash-notice",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Report crash recovery in Desktop: Desktop informs the user when it has recovered following a crash."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "workflows": [
+    {
+      "id": "career-scout",
+      "name": "Career scouting",
+      "description": "Discover suitable open roles, evaluate against an authorized resume and deliver a curated recurring report.",
+      "requiredCapabilityIds": [
+        "scheduled-tasks",
+        "web-research",
+        "file-access",
+        "notifications"
+      ],
+      "limitations": "Requires verified live job sources, a consented resume, matching rules, and human review of eligibility or applications; source coverage and email delivery are separate."
+    },
+    {
+      "id": "market-watch",
+      "name": "Competitive market intelligence",
+      "description": "Monitor public competitor announcements and changelogs, retain a source-linked intelligence history and send periodic findings.",
+      "requiredCapabilityIds": [
+        "scheduled-tasks",
+        "web-research",
+        "file-access",
+        "notifications"
+      ],
+      "limitations": "Official source access, taxonomy quality, deduplication and reliable citation verification must be demonstrated; release data alone does not establish market adoption."
+    },
+    {
+      "id": "research-monitoring",
+      "name": "Research repository monitoring",
+      "description": "Observe changes to an authorized research source, extract meaningful differences, and report evidence for human decisions.",
+      "requiredCapabilityIds": [
+        "scheduled-tasks",
+        "external-connectors",
+        "file-access",
+        "notifications"
+      ],
+      "limitations": "Repository/library access, branch selection, freshness, security and interpretation of material changes require specific verification. Event-based monitoring can be evaluated separately."
+    },
+    {
+      "id": "coding-delegation",
+      "name": "Coding task delegation and review",
+      "description": "Hand scoped implementation work to coding agents, collect changes and verification, and pause at a human decision gate.",
+      "requiredCapabilityIds": [
+        "coding-delegation",
+        "tool-execution",
+        "multi-agent-coordination",
+        "evaluation-review",
+        "human-approval"
+      ],
+      "limitations": "Requires compatible coding harnesses, explicit write paths, demonstrated test/review execution and approved merge permissions; no capability mapping proves native Codex support or successful merge."
+    },
+    {
+      "id": "knowledge-curation",
+      "name": "Knowledge and reading curation",
+      "description": "Collect authoritative material, classify and connect concepts, maintain a durable reading library, and deliver updates.",
+      "requiredCapabilityIds": [
+        "web-research",
+        "file-access",
+        "scheduled-tasks",
+        "notifications"
+      ],
+      "limitations": "Requires lawful access, citation and deduplication quality, a consented storage destination and evidence of successful writes; do not infer memory from a file archive."
+    }
+  ]
+}
