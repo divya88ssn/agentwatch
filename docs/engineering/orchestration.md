@@ -5,6 +5,8 @@ The owner defines intended product behavior and retains merge/publish authority.
 | frontend | UI and accessibility tests | scoped UI change, screenshots/behavior evidence |
 | backend | collection/validation/data contracts | deterministic scripts, data tests |
 | source_researcher | public source evidence and data-only proposal | official links, dates/status, gaps |
+| release_intelligence_analyst | source-linked release analyses and atomic changes | original paraphrases, evidence notes, partial/unavailable status |
+| capability_taxonomy_curator | canonical capability mapping and workflow concepts | evidence-linked direct/inferred mappings; separately scoped taxonomy/workflow revisions |
 | qa | test/preview observation | reproducible assertions, results tied to commit |
 | reviewer | independent read-only diff review | blocking findings, evidence and disposition |
 | merge_coordinator | serialized integration preparation | checked base/head/contract, review and test status |

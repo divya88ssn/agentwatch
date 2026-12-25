@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "releaseAnalyses": [
+    {
+      "releaseId": "openclaw:github-496066762",
+      "status": "partial",
+      "summary": "Patch emphasizes recovery after interruptions, data protection during configuration changes, and web-chat continuity. Selected changes from the official linked changelog.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "sourceFingerprint": "sha256:df5596a53b8870741e8a35506c035dbf0b29864ae484215d56f52dd70ba856dd"
+    },
+    {
+      "releaseId": "openclaw:github-491004898",
+      "status": "partial",
+      "summary": "Patch improves chat continuity and makes it possible to branch a discussion into a separate saved side conversation. Existing approval and context-handling behavior receives corrections.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17",
+      "sourceFingerprint": "sha256:695d3ba1e4ec3b35b28ee0442ce1bb3948968a3ba51946dc206fdc748bcd24ec"
+    },
+    {
+      "releaseId": "openclaw:github-487556868",
+      "status": "partial",
+      "summary": "Major release notes emphasize steering compatible running coding agents, permission-scoped tool integration, local model downloads, and retrying interrupted replies. These are selected highlights, not exhaustive coverage.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
+      "sourceFingerprint": "sha256:02624f4277cfd1e002100d4360c4bbea041c624b133f06d3de8e0ebfda9f1fbb"
+    },
+    {
+      "releaseId": "openclaw:github-491142438",
+      "status": "partial",
+      "summary": "Gateway-only extended-stable channel based on late-November OpenClaw, adding selected critical security, reliability, and model changes. Not the latest regular release; these observations apply to this channel.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
+      "sourceFingerprint": "sha256:cd9260a178ced6b92cc88d3387956fab834720dc87092cba131390834599adc4"
+    },
+    {
+      "releaseId": "hermes:github-496539876",
+      "status": "partial",
+      "summary": "Patch restores mobile sign-in with the upgraded gateway and reports selected improvements in subagent fan-out, browser profile selection, retained media, and diagnostics. Full curated notes are deferred to v1.2.0.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "sourceFingerprint": "sha256:866e3def8763f7f7886fea0045bdde1401f58e70b0bcfd05b3f90efafd43ee6a"
+    },
+    {
+      "releaseId": "hermes:github-495104602",
+      "status": "partial",
+      "summary": "The v1.1.0 curated release documents changes since v1.0.0, including earlier v1.0.x patches. Major themes include computer-use efficiency, session continuity, remote-machine access, granular permissions, and scheduled-job suggestions. A beta plugin SDK is also announced.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "sourceFingerprint": "sha256:9e5c985b9f371a591f78a54c601b7b8b628c4cf23f3c47924c4b40eaaa8a502a"
+    },
+    {
+      "releaseId": "hermes:github-489774028",
+      "status": "partial",
+      "summary": "Patch notes report project sharing, additive cloud migration, staggered scheduled runs, webhook queues and idle-session wakeups. The vendor says the full curated account follows in v1.1.0.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "sourceFingerprint": "sha256:772cfd0e1e808e0d9e05f3c3968b756d5470980a55fd7739d00656c937a1db99"
+    },
+    {
+      "releaseId": "hermes:github-487427098",
+      "status": "partial",
+      "summary": "Patch notes preview enhancements in Desktop conversation interaction, local model choice and credentialed provider access; complete curated notes are deferred to v1.1.0.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "sourceFingerprint": "sha256:ece38430d833b483e147c66106195d8a2bc4ebded75ee1951459545b38db8757"
+    },
+    {
+      "releaseId": "hermes:github-485493233",
+      "status": "partial",
+      "summary": "Patch addresses mobile push notification delivery through Hermes Cloud relay mode, crash-recovery visibility, protection from oversized chat requests, and clearer gateway timeout feedback. Full curated notes were deferred to v1.1.0.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+      "sourceFingerprint": "sha256:d6ebe0cad3723125bbcdaa283f0058083bbdcf1b36f77d03830c56bd0665ce70"
+    }
+  ],
+  "changes": [
+    {
+      "id": "openclaw:github-496066762:incognito-child-lifetime",
+      "releaseId": "openclaw:github-496066762",
+      "title": "Child agents can finish after parent turn",
+      "summary": "In private/incognito conversations, a spawned agent continues after its launch turn completes and can return its result to the parent.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "evidenceNote": "Official linked changelog (2026.12.20): Web UI; PR #220653 fixes child-agent lifetime in incognito. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.20.md"
+    },
+    {
+      "id": "openclaw:github-496066762:recovery-route",
+      "releaseId": "openclaw:github-496066762",
+      "title": "Recovered replies stay in web conversation",
+      "summary": "After a gateway restart, recovered browser-chat messages and notices do not also go to a messaging chat previously used by the agent.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "evidenceNote": "Official linked changelog (2026.12.20): Web UI; #231384 keeps recovered control-UI delivery local. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.20.md"
+    },
+    {
+      "id": "openclaw:github-496066762:protected-config-lists",
+      "releaseId": "openclaw:github-496066762",
+      "title": "Guard protected configuration lists",
+      "summary": "Configuration edits that would implicitly remove agents’ models, channel accounts, MCP servers, or secret providers are rejected unless the replacement is intentional.",
+      "kind": "security",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "evidenceNote": "Official linked changelog (2026.12.20): Updates and Maintenance; #221793 describes protection for direct changes to these lists. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.20.md"
+    },
+    {
+      "id": "openclaw:github-496066762:mcp-backup-import",
+      "releaseId": "openclaw:github-496066762",
+      "title": "Import MCP server configuration from selected backup",
+      "summary": "Migration selects Claude Code user MCP servers from the chosen backup rather than the computer’s active configuration.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "evidenceNote": "Official linked changelog (2026.12.20): Installation and Onboarding; #231066 ties server import to the selected source. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.20.md"
+    },
+    {
+      "id": "openclaw:github-496066762:rollback-compatibility",
+      "releaseId": "openclaw:github-496066762",
+      "title": "Block known incompatible downgrade",
+      "summary": "Extended-stable update checks prevent choosing a release known to be unable to open the current database; unknown compatibility prompts a backup recommendation.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "evidenceNote": "Official linked changelog (2026.12.20): Updates and Maintenance; #231265 and #231261 distinguish known and unknown database compatibility. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.20.md"
+    },
+    {
+      "id": "openclaw:github-491004898:side-chat",
+      "releaseId": "openclaw:github-491004898",
+      "title": "Saved side conversations with shared history",
+      "summary": "A side chat now includes the conversation history and a full composer, and can be saved outside Incognito. It does not automatically send its findings back to the original thread.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17",
+      "evidenceNote": "Official linked changelog (2026.12.17): Web UI, Side chat; #226781 replaces the read-only panel with a normal-permission conversation. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.17.md"
+    },
+    {
+      "id": "openclaw:github-491004898:approval-stop",
+      "releaseId": "openclaw:github-491004898",
+      "title": "Stop retains an unsent approval",
+      "summary": "Stopping while a model selection is saving no longer sends a pending approval; the approval stays in the composer for review.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17",
+      "evidenceNote": "Official linked changelog (2026.12.17): Web UI; #228898 addresses inadvertent approval submission after Stop. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.17.md"
+    },
+    {
+      "id": "openclaw:github-491004898:partial-reply-context",
+      "releaseId": "openclaw:github-491004898",
+      "title": "Keep context after stopping a partial response",
+      "summary": "When a stopped response is saved, following turns preserve earlier context and queued corrections remain unless canceled.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17",
+      "evidenceNote": "Official linked changelog (2026.12.17): Web UI; #224323 fixes context loss after Stop. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.17.md"
+    },
+    {
+      "id": "openclaw:github-491004898:update-observer",
+      "releaseId": "openclaw:github-491004898",
+      "title": "Continue observing interrupted updates",
+      "summary": "The CLI continues following an existing update when a gateway restart interrupts its status request, without launching another update or extending the deadline.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17",
+      "evidenceNote": "Official linked changelog (2026.12.17): Updates and Maintenance; #226873 preserves the existing update tracking. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.17.md"
+    },
+    {
+      "id": "openclaw:github-487556868:live-steering",
+      "releaseId": "openclaw:github-487556868",
+      "title": "Redirect a compatible coding agent during work",
+      "summary": "A user can send a textual course correction to a supported coding agent without waiting for its current work to finish. Prior edits are not undone and unsupported agents queue the message.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
+      "evidenceNote": "Official linked changelog (2026.12.15): Highlights, Change course without stopping your coding agent; the feature depends on live steering support. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.15.md"
+    },
+    {
+      "id": "openclaw:github-487556868:coding-agent-tools",
+      "releaseId": "openclaw:github-487556868",
+      "title": "Compatible coding agents can call OpenClaw tools",
+      "summary": "Supported external coding agents may use OpenClaw’s messaging and other tools when ordinary tool permissions approve them, retaining their own model account.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
+      "evidenceNote": "Official linked changelog (2026.12.15): Highlights, Change course without stopping your coding agent; notes distinguish steering from permission-scoped tool access. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.15.md"
+    },
+    {
+      "id": "openclaw:github-487556868:timed-chat-retry",
+      "releaseId": "openclaw:github-487556868",
+      "title": "One timed retry after quota reset",
+      "summary": "If a provider gives a quota reset time, an interrupted chat can request one retry; it must remain open and connected, and several user actions cancel the timer.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
+      "evidenceNote": "Official linked changelog (2026.12.15): Highlights, Auto-retry when your usage limit resets; Web UI #215085 describes cancellation conditions. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.15.md"
+    },
+    {
+      "id": "openclaw:github-487556868:pull-local-model",
+      "releaseId": "openclaw:github-487556868",
+      "title": "Download a supported local model through Settings",
+      "summary": "Administrators can request a model download from reachable Ollama or llmman servers that permit keyless downloads, then select the installed model.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
+      "evidenceNote": "Official linked changelog (2026.12.15): Highlights, Download a local model from Settings; server accessibility and disk capacity are prerequisites. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.15.md"
+    },
+    {
+      "id": "openclaw:github-487556868:setup-review-service",
+      "releaseId": "openclaw:github-487556868",
+      "title": "Choose whether setup installs a background gateway",
+      "summary": "The guided Custom setup asks whether to install its supported background service instead of assuming that choice; users can run the gateway in the foreground instead.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
+      "evidenceNote": "Official linked changelog (2026.12.15): Installation and Onboarding; #215217 names the explicit service-installation choice. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.15.md"
+    },
+    {
+      "id": "openclaw:github-491142438:gemini-plan-search",
+      "releaseId": "openclaw:github-491142438",
+      "title": "Gemini web search through eligible plan allowance",
+      "summary": "For eligible Google AI Ultra pilot configurations, Gemini web search can use the plan allowance without a separate API key. An explicitly configured search key takes priority.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
+      "evidenceNote": "Highlights, Google AI Ultra, and Changes, Gemini search; #208947, #217680 and #222499 limit the behavior to supported configurations."
+    },
+    {
+      "id": "openclaw:github-491142438:isolated-muse-sessions",
+      "releaseId": "openclaw:github-491142438",
+      "title": "Separate native Muse session hosts",
+      "summary": "Sibling OpenClaw sessions use distinct native Muse hosts to isolate failures; subsequent turns in one session can still reuse a warm host.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
+      "evidenceNote": "Highlights, Native Muse sessions; #195595 describes host isolation."
+    },
+    {
+      "id": "openclaw:github-491142438:queue-delivery",
+      "releaseId": "openclaw:github-491142438",
+      "title": "Queued follow-ups retain original destination",
+      "summary": "Follow-up messages keep the inbound reply target; a failed required start check leaves an outbound item pending rather than completing it before delivery.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
+      "evidenceNote": "Highlights, Queued replies; #142470 and #218885 address targeting and pending delivery."
+    },
+    {
+      "id": "openclaw:github-491142438:safe-resets",
+      "releaseId": "openclaw:github-491142438",
+      "title": "Protect workspace data during resets",
+      "summary": "Configuration-only and credential/session resets protect agent databases and workspace files even when their paths overlap cleared files.",
+      "kind": "security",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
+      "evidenceNote": "Highlights, Safer resets; #224501, #224443, #226187 and #226166 describe overlapping path guards."
+    },
+    {
+      "id": "hermes:github-496539876:mobile-auth",
+      "releaseId": "hermes:github-496539876",
+      "title": "Restore existing mobile app sign-in",
+      "summary": "Gateway changes restore compatibility with the released Android and iOS mobile clients without requiring an app update; the notes identify a remote proxy edge case.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "evidenceNote": "Mobile sign-in fix; #175946 corrects the sign-in/refresh response format."
+    },
+    {
+      "id": "hermes:github-496539876:subagent-window",
+      "releaseId": "hermes:github-496539876",
+      "title": "Budgeted rolling subagent fan-out",
+      "summary": "A large group of delegated child agents can be queued and admitted in a rolling window under a spending limit.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "evidenceNote": "About this release; lists rolling-window scheduling and a spend ceiling for large fan-outs."
+    },
+    {
+      "id": "hermes:github-496539876:browser-profile",
+      "releaseId": "hermes:github-496539876",
+      "title": "Choose a browser profile",
+      "summary": "Real-profile browsing can use a selected browser and profile rather than being tied to a single unspecified one.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "evidenceNote": "About this release; names a browser and profile choice for real-profile browsing."
+    },
+    {
+      "id": "hermes:github-496539876:media-context",
+      "releaseId": "hermes:github-496539876",
+      "title": "Retain audio and video files for later turns",
+      "summary": "Previously supplied audio and video remain available when the same conversation continues into later turns.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "evidenceNote": "About this release; reports later-turn availability of audio/video files."
+    },
+    {
+      "id": "hermes:github-496539876:cache-diagnostics",
+      "releaseId": "hermes:github-496539876",
+      "title": "Inspect prompt-cache misses",
+      "summary": "Desktop includes an explanation view for prompt-cache misses, making cache behavior easier to inspect.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "evidenceNote": "About this release; identifies a Desktop prompt-cache explanation view."
+    },
+    {
+      "id": "hermes:github-495104602:computer-use-batching",
+      "releaseId": "hermes:github-495104602",
+      "title": "Multi-step computer use",
+      "summary": "Enabled computer use can plan a sequence of clicks and keystrokes, inspect a target before clicking, and accommodate slower screens, reducing model round trips in the vendor’s matched tests.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "evidenceNote": "Highlights, Computer use in far fewer steps; #173479 and related items describe planning and target checks."
+    },
+    {
+      "id": "hermes:github-495104602:background-compaction",
+      "releaseId": "hermes:github-495104602",
+      "title": "Prepare chat compaction in the background",
+      "summary": "Hermes prepares a long-conversation summary before context is exhausted, avoiding most compaction waits when that summary is ready; this is distinct from persistent personal memory.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "evidenceNote": "Highlights, No more waiting on compaction; #168687, #168742 and #157344 cover asynchronous summarization."
+    },
+    {
+      "id": "hermes:github-495104602:network-continuity",
+      "releaseId": "hermes:github-495104602",
+      "title": "Resume work after network loss",
+      "summary": "A turn interrupted by lost connectivity can wait and continue its existing request after reconnection for up to six hours.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "evidenceNote": "Highlights, Work that outlasts bad Wi-Fi; #170408 and related items describe same-request recovery."
+    },
+    {
+      "id": "hermes:github-495104602:remote-machine-access",
+      "releaseId": "hermes:github-495104602",
+      "title": "Named SSH machines accessible from chat",
+      "summary": "A chat can run commands and edit files on a named SSH machine; first access to the computer in front of the user by a remote or cloud agent requests approval.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "evidenceNote": "Highlights, One agent, all your machines; #169734, #172397 and #169035 describe named remotes and first-access consent."
+    },
+    {
+      "id": "hermes:github-495104602:granular-tool-controls",
+      "releaseId": "hermes:github-495104602",
+      "title": "Per-agent tool and recipient permissions",
+      "summary": "Agents can be granted, denied, or required to ask for specific tools, actions, and recipients, keeping separate agent scopes distinct.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "evidenceNote": "Highlights, Decide what every agent may touch; #173731, #173749, #173705 and #169703 cover these controls."
+    },
+    {
+      "id": "hermes:github-495104602:approve-suggested-jobs",
+      "releaseId": "hermes:github-495104602",
+      "title": "Approve proactive scheduled-job suggestions",
+      "summary": "Hermes can propose scheduled jobs inferred from a conversation, but their suggestions are not saved until a person accepts the card. The suggestion feature defaults on.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "evidenceNote": "Highlights, Reminders you choose and Changed defaults; #174862 notes user approval and configurable suggestions."
+    },
+    {
+      "id": "hermes:github-495104602:plugin-sdk-beta",
+      "releaseId": "hermes:github-495104602",
+      "title": "Beta Python plugin SDK",
+      "summary": "The bundled beta SDK lets plugin developers declare tools, hooks, commands, providers and chat platforms with per-profile storage and offline testing.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "evidenceNote": "Highlights, Hermes Plugin SDK (beta); #173060, #174673, #174685 and #174777 describe preview functionality."
+    },
+    {
+      "id": "hermes:github-495104602:plugin-permission-updates",
+      "releaseId": "hermes:github-495104602",
+      "title": "Plugin updates respect changed permissions",
+      "summary": "Plugins can update automatically, while updates that add permissions wait for approval except for certain previously used official plugins; automatic updates can be turned off.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "evidenceNote": "Highlights, Plugins that keep themselves up to date; #169001 and #173766 describe the update policy."
+    },
+    {
+      "id": "hermes:github-489774028:shared-projects",
+      "releaseId": "hermes:github-489774028",
+      "title": "Share projects between agents",
+      "summary": "Projects can be shared across agents, enabling a shared project context. The notes do not establish agent-to-agent task delegation or synchronization semantics.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "evidenceNote": "About this release; explicitly lists sharing projects among agents."
+    },
+    {
+      "id": "hermes:github-489774028:cloud-transfer-additive",
+      "releaseId": "hermes:github-489774028",
+      "title": "Copy agents beside existing cloud agents",
+      "summary": "Cloud transfer adds copied agents to the existing cloud machine rather than displacing the agents already there.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "evidenceNote": "About this release; explicitly reports additive cloud copy."
+    },
+    {
+      "id": "hermes:github-489774028:staggered-schedules",
+      "releaseId": "hermes:github-489774028",
+      "title": "Stagger scheduled job starts",
+      "summary": "Scheduled jobs can opt into staggered start times, which distributes starts rather than requiring all jobs to run at once.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "evidenceNote": "About this release; specifically names staggered starts."
+    },
+    {
+      "id": "hermes:github-489774028:webhook-queues",
+      "releaseId": "hermes:github-489774028",
+      "title": "Queue distinct webhook events in one run",
+      "summary": "Webhook handling can queue separate events for processing in a single execution; shell hooks can also wake otherwise idle sessions.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "evidenceNote": "About this release; lists webhook event queues and shell-hook wakeups."
+    },
+    {
+      "id": "hermes:github-487427098:suggested-prompts",
+      "releaseId": "hermes:github-487427098",
+      "title": "Optional Desktop next-prompt suggestions",
+      "summary": "The Desktop composer can display predicted next prompts as unobtrusive text; users can turn suggestions off.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "evidenceNote": "About this release; mentions ghost-text suggestions and their disable setting."
+    },
+    {
+      "id": "hermes:github-487427098:portal-plugin-provider",
+      "releaseId": "hermes:github-487427098",
+      "title": "Credentialed provider calls from plugins",
+      "summary": "Plugins can invoke Nous Portal via a request that uses provider credentials, rather than a generic claim that arbitrary services are connected.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "evidenceNote": "About this release; identifies credentialed Nous Portal requests by plugins."
+    },
+    {
+      "id": "hermes:github-485493233:relay-push",
+      "releaseId": "hermes:github-485493233",
+      "title": "Preserve mobile push through gateway relay",
+      "summary": "Push delivery remains enabled in relay mode after mobile pairing, and the gateway preserves restart results when a replacement process takes over.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+      "evidenceNote": "Mobile push notifications on Hermes Cloud; #171223 fixes disconnected outgoing push in relay mode."
+    },
+    {
+      "id": "hermes:github-485493233:oversize-request",
+      "releaseId": "hermes:github-485493233",
+      "title": "Protect chat state from oversized requests",
+      "summary": "Inline images are reduced in size and rejected oversized provider requests no longer needlessly reset the session.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+      "evidenceNote": "Also in this patch, Chat; #167519 adds image shrinking and session protection."
+    },
+    {
+      "id": "hermes:github-485493233:crash-notice",
+      "releaseId": "hermes:github-485493233",
+      "title": "Report crash recovery in Desktop",
+      "summary": "Desktop informs the user when it has recovered following a crash.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+      "evidenceNote": "Also in this patch, Desktop; explicitly describes recovery notification."
+    }
+  ]
+}

@@ -11,7 +11,10 @@
     "validate": "node scripts/validate-data.mjs",
     "refresh": "node scripts/refresh.mjs",
     "apply-evidence": "node scripts/apply-evidence.mjs",
-    "ci": "npm run validate && npm test && npm run build"
+    "ci": "npm run validate && npm run validate-intelligence && npm test && npm run build",
+    "collect-intelligence": "node scripts/collect-intelligence.mjs",
+    "apply-intelligence": "node scripts/apply-intelligence.mjs",
+    "validate-intelligence": "node scripts/validate-intelligence.mjs"
   },
   "dependencies": {
     "react": "19.2.0",
