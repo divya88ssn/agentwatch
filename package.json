@@ -11,10 +11,12 @@
     "validate": "node scripts/validate-data.mjs",
     "refresh": "node scripts/refresh.mjs",
     "apply-evidence": "node scripts/apply-evidence.mjs",
-    "ci": "npm run validate && npm run validate-intelligence && npm test && npm run build",
+    "ci": "npm run validate && npm run validate-intelligence && npm run validate-market && npm test && npm run build",
     "collect-intelligence": "node scripts/collect-intelligence.mjs",
     "apply-intelligence": "node scripts/apply-intelligence.mjs",
-    "validate-intelligence": "node scripts/validate-intelligence.mjs"
+    "validate-intelligence": "node scripts/validate-intelligence.mjs",
+    "integrate-market": "node scripts/market.mjs integrate",
+    "validate-market": "node scripts/market.mjs validate"
   },
   "dependencies": {
     "react": "19.2.0",

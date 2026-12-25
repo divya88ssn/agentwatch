@@ -12,7 +12,7 @@ The collector treats GitHub published dates as historical release events; drafts
 
 ## Phase 2: Release intelligence pipeline
 
-The published release timeline remains the source of release identity, date, status and official URL. Intelligence lives in separate validated datasets. The initial pilot is OpenClaw and Hermes Agent, not every catalog entry.
+The published release timeline remains the source of release identity, date, status and official URL. Intelligence lives in separate validated datasets. The initial pilot targeted OpenClaw and Hermes Agent; market-wide bounded coverage is distinct from exhaustive release analysis.
 
 1. Refresh Phase 1 source metadata first if needed. For a not-yet-published release, pass its validated candidate metadata with `--releases data/releases.candidate.json`.
 2. Collect actual official GitHub release bodies into an ignored evidence packet:
@@ -57,3 +57,6 @@ The published release timeline remains the source of release identity, date, sta
    npm run apply-intelligence -- --batch .evidence/analysis-batch.json
    ```
    The result `.evidence/intelligence.candidate.json` contains complete `changes` and `mappings` datasets, without raw source bodies. To review, extract these two objects to candidate JSON files in the ignored directory and run `npm run validate-intelligence -- --changes .evidence/changes.candidate.json --mappings .evidence/mappings.candidate.json` (and pass candidate releases if applicable). Check actual sources and diffs independently; validators check structural provenance but cannot judge factual entailment or release support. Only after authorized review promote both objects as `data/changes.json` and `data/mappings.json` on a data-change branch, run `npm run ci`, and prepare a PR. No automation scheduling, merge or deploy by these scripts.
+
+## Market-wide research
+See [the verified candidate promotion and refresh workflow](../docs/engineering/refresh-runbook.md#market-wide-scoped-research-batches). The market integration command expects exact lane coverage and verifies the combined datasets before writing ignored candidates. Current documentation and workflow-specific evidence are not dated releases or execution tests.
