@@ -114,7 +114,7 @@ export function integrateMarket(previous,batches,{requireAll=true}={}){
  const mappings=unique(next.mappings.mappings,mappingKey,'Prior mappings');
  const market=unique(next.market?.agents??[],r=>r.agentId,'Prior market coverage');
  const seen=new Set(),covered=new Set();let assessedAt=next.market?.assessedAt??'0000-01-01';
- for(const b of [...batches].sort((a,b)=>a.lane.localeCompare(b.lane))){
+ for(const b of structuredClone(batches).sort((a,b)=>a.lane.localeCompare(b.lane))){
   shape(b,['schemaVersion','lane','agentIds','sources','coverage','entries','releaseAnalyses','changes','mappings','marketCoverage'],'Lane batch');
   ok(b.schemaVersion===1&&lanes[b.lane]&&!seen.has(b.lane),'Unknown or duplicate lane '+b.lane);seen.add(b.lane);
   const ids=new Set(arr(b.agentIds,'Lane agents'));
