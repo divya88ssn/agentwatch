@@ -1,0 +1,1243 @@
+{
+  "schemaVersion": 1,
+  "lane": "oss-a",
+  "agentIds": [
+    "openclaw",
+    "hermes"
+  ],
+  "sources": [
+    {
+      "agentId": "hermes",
+      "source": {
+        "id": "hermes-docs",
+        "label": "Official Hermes Agent documentation",
+        "url": "https://hermesagent.com/docs",
+        "method": "research"
+      }
+    }
+  ],
+  "coverage": {
+    "openclaw-github": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Sampled 10 official stable release bodies and linked changelogs where present; retained all existing release records. Not a complete feed refresh.",
+      "lastSuccessAt": "2026-12-25"
+    },
+    "openclaw-notes": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official release index checked; linked documented changelog content retrieved for sampled notes."
+    },
+    "hermes-github": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Sampled 10 official stable release bodies and linked changelogs where present; retained all existing release records. Not a complete feed refresh.",
+      "lastSuccessAt": "2026-12-25"
+    },
+    "hermes-docs": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official documentation overview, cron and delegation guides checked; not every feature guide or workflow tested."
+    }
+  },
+  "entries": [],
+  "releaseAnalyses": [
+    {
+      "releaseId": "openclaw:github-488884092",
+      "status": "partial",
+      "summary": "Approval preview and model selection refinements",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
+      "sourceFingerprint": "ae998f359f2fe52c0c5fcb02a250d5efccde80f8fea754f22803a0563897833c"
+    },
+    {
+      "releaseId": "openclaw:github-428030713",
+      "status": "partial",
+      "summary": "Workspace confinement and recovery improvements",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.9",
+      "sourceFingerprint": "5fd96dd8f776ef4c953a3516c9ca1c7fe1356012b1bb491602a906f41750532c"
+    },
+    {
+      "releaseId": "openclaw:github-379473485",
+      "status": "partial",
+      "summary": "Conversation search, remote work, approval grants and visible subagent progress",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.8.1",
+      "sourceFingerprint": "1a1dcc50a1f562bd30a287c91a6861bc3cbbff8ae74a898698f62944aae5669f"
+    },
+    {
+      "releaseId": "openclaw:github-353347359",
+      "status": "partial",
+      "summary": "Control UI and coding agent task recovery",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.7.1",
+      "sourceFingerprint": "66945fe91cae1574ae5af7b6a67a3f7cb3348f1586be70353763d91517167329"
+    },
+    {
+      "releaseId": "openclaw:github-346952441",
+      "status": "partial",
+      "summary": "Messaging delivery consistency",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.6.11",
+      "sourceFingerprint": "7c4b9503723a1e9d30a8d5d8b32c64841fb6599a18bd92110ea5d6fe255017ae"
+    },
+    {
+      "releaseId": "openclaw:github-331999116",
+      "status": "partial",
+      "summary": "Expanded provider support and safer agent recovery",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.5.28",
+      "sourceFingerprint": "1eb6e55e6d7e97d917d92a68b2fde4edc7a74b27edfcc650e4bde22da4279a58"
+    },
+    {
+      "releaseId": "openclaw:github-316120478",
+      "status": "partial",
+      "summary": "Memory provenance and active-run steering",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.4.29",
+      "sourceFingerprint": "29d99cf7c6c16738dfa6c3f93cb4cb973a055e90f06d7e2f52893c8feee5eacf"
+    },
+    {
+      "releaseId": "openclaw:github-303901621",
+      "status": "partial",
+      "summary": "Node authority and installation safeguards",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.3.31",
+      "sourceFingerprint": "a49693a15d19f8494932ba16ba24c39f01214786a375be7d097f0f300bf87e9f"
+    },
+    {
+      "releaseId": "openclaw:github-291156681",
+      "status": "partial",
+      "summary": "Explicit secret workflows and ACP threaded agents",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.2.26",
+      "sourceFingerprint": "49c57423d8f04a8dd3c45e01301000ec5ae6f0576b6f7e54ddc7d05bc7225f0f"
+    },
+    {
+      "releaseId": "openclaw:github-266718921",
+      "status": "partial",
+      "summary": "Early command reply agent selection and limited continuity",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v1.3.0",
+      "sourceFingerprint": "e5cd1b40a496b3b486e1c32ddd6238005ca7dcdced9bbe0966fee2670822feb0"
+    },
+    {
+      "releaseId": "hermes:github-473443844",
+      "status": "partial",
+      "summary": "Olympus release: desktop permissions and resilient delegated work",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "sourceFingerprint": "e3fbe8dacc120e18af60e24e7698add252458af7ce8a9c2e2d9218baa0dce2e6"
+    },
+    {
+      "releaseId": "hermes:github-435665175",
+      "status": "partial",
+      "summary": "Shared gateway sessions and coordinated group conversations",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0",
+      "sourceFingerprint": "e8eb5ed745d5af45dce5ecd60560e2408b582d0d702accf15f74683aaddaf478"
+    },
+    {
+      "releaseId": "hermes:github-412226006",
+      "status": "partial",
+      "summary": "Hosted connectors and user-controlled local inference",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0",
+      "sourceFingerprint": "5e840e9c6908816d384d7bf25a0e5c611b4f5fea89c9ad932772efd4f83a7578"
+    },
+    {
+      "releaseId": "hermes:github-379999964",
+      "status": "partial",
+      "summary": "Bot coordination, continuous cron state and live task steering",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.31",
+      "sourceFingerprint": "71f322c45124d4f249f93cd4879bb8ef10b9fd1620f876d2ef0c01837e962502"
+    },
+    {
+      "releaseId": "hermes:github-347692471",
+      "status": "partial",
+      "summary": "Goal verification, reusable skills and parallel delegation",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.7.1",
+      "sourceFingerprint": "5f5b860b4df8957ba5e694d00bcdf3ef749c53afdd7060c4311277adba37f539"
+    },
+    {
+      "releaseId": "hermes:github-342102548",
+      "status": "partial",
+      "summary": "Event-triggered Raft adapter, asynchronous delegation and scheduling blueprints",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.6.19",
+      "sourceFingerprint": "a80b07578be4edaa91cb0183e23eb56cfb08b076573d0ffb0d717841be477fe5"
+    },
+    {
+      "releaseId": "hermes:github-331020350",
+      "status": "partial",
+      "summary": "Kanban swarm and notification platform",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.28",
+      "sourceFingerprint": "ef06f131ed5b1dda4bdc0743b57a185d8a4a7b5028292b443eed9279b492e3f5"
+    },
+    {
+      "releaseId": "hermes:github-319048283",
+      "status": "partial",
+      "summary": "Durable multi-agent boards and recovery",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.7",
+      "sourceFingerprint": "df889a520a4750f13ffb9451938bcb2e6f4544365b4f57a9a45192150d5efc33"
+    },
+    {
+      "releaseId": "hermes:github-315983809",
+      "status": "partial",
+      "summary": "Skill curator and structured learning loop",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.4.30",
+      "sourceFingerprint": "4c79c20daa87dec873d05db05d3be24770bd36c075b1078760959b08b3764075"
+    },
+    {
+      "releaseId": "hermes:github-303253350",
+      "status": "partial",
+      "summary": "Profile isolation, session MCP access and model fallback",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.3.30",
+      "sourceFingerprint": "1f9b888274f1c868654c852bbdff37a638f9ced648323ef78b1cd4031a2d29f0"
+    }
+  ],
+  "changes": [
+    {
+      "id": "openclaw:github-488884092:mcp-preview",
+      "releaseId": "openclaw:github-488884092",
+      "title": "Review MCP app payload before approval",
+      "summary": "The web interface exposes messages, attachments, board instructions and paths before confirmation; delivery halts if conversation identity changes.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
+      "evidenceNote": "Linked official changelog https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.16.md — Web UI, approval review and active conversation check."
+    },
+    {
+      "id": "openclaw:github-488884092:model-filter",
+      "releaseId": "openclaw:github-488884092",
+      "title": "Filter default model choices",
+      "summary": "Provider setup filters disabled or non-conversational models while retaining manual identifiers.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
+      "evidenceNote": "Linked official changelog https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.16.md — Installation and Onboarding, custom provider picker."
+    },
+    {
+      "id": "openclaw:github-428030713:workspace-limits",
+      "releaseId": "openclaw:github-428030713",
+      "title": "Apply workspace boundary to gateway tools",
+      "summary": "Gateway-originated tools observe the workspace-only constraint, including approval of delegated changes.",
+      "kind": "security",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.9",
+      "evidenceNote": "Highlights, PR 185094."
+    },
+    {
+      "id": "openclaw:github-428030713:rollback",
+      "releaseId": "openclaw:github-428030713",
+      "title": "Preserve operator changes in rollback",
+      "summary": "Source-install rollback keeps user edits and npm rollback retries transient Windows errors.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.9",
+      "evidenceNote": "Highlights, PRs 185201, 184887, 185160 and 184889."
+    },
+    {
+      "id": "openclaw:github-428030713:full-disk",
+      "releaseId": "openclaw:github-428030713",
+      "title": "Recover after storage exhaustion",
+      "summary": "When disk space returns, agents can continue without restarting.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.9",
+      "evidenceNote": "Highlights, PR 176902."
+    },
+    {
+      "id": "openclaw:github-379473485:search",
+      "releaseId": "openclaw:github-379473485",
+      "title": "Search existing conversations",
+      "summary": "Find exact text in conversations and open the surrounding context.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.8.1",
+      "evidenceNote": "Highlights, PRs 105057, 105635, 105585."
+    },
+    {
+      "id": "openclaw:github-379473485:remote",
+      "releaseId": "openclaw:github-379473485",
+      "title": "Move session work to paired or cloud workers",
+      "summary": "Run a session on another device or cloud worker with its project workspace.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.8.1",
+      "evidenceNote": "Highlights, PRs 123280, 127752, 131744, 132374."
+    },
+    {
+      "id": "openclaw:github-379473485:progress",
+      "releaseId": "openclaw:github-379473485",
+      "title": "Durable delegated-work progress",
+      "summary": "A progress card persists through reload and exposes subagent activity in chat surfaces.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.8.1",
+      "evidenceNote": "Highlights, PRs 125125, 125438, 125442, 121549."
+    },
+    {
+      "id": "openclaw:github-379473485:approval",
+      "releaseId": "openclaw:github-379473485",
+      "title": "Scoped recurring permissions",
+      "summary": "Authorize a specified operation for automation with review/revoke and renewed authorization on material changes.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.8.1",
+      "evidenceNote": "Highlights, PRs 129526 and 131602."
+    },
+    {
+      "id": "openclaw:github-353347359:ui",
+      "releaseId": "openclaw:github-353347359",
+      "title": "Integrated task and session workspace",
+      "summary": "The updated control panel groups conversations, task activity, usage, health and confirmations.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.7.1",
+      "evidenceNote": "Highlights, Control UI overhaul."
+    },
+    {
+      "id": "openclaw:github-353347359:delegate",
+      "releaseId": "openclaw:github-353347359",
+      "title": "Tracked coding delegation",
+      "summary": "Claude Code can receive temporary access to an identified session; connected Codex and native subagent outputs have improved tracking.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.7.1",
+      "evidenceNote": "Highlights, Codex and connected coding agents."
+    },
+    {
+      "id": "openclaw:github-353347359:recover",
+      "releaseId": "openclaw:github-353347359",
+      "title": "Resume goals and lengthy sessions",
+      "summary": "Long-running goals and sessions can be resumed more reliably.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.7.1",
+      "evidenceNote": "Highlights, Codex and connected coding agents."
+    },
+    {
+      "id": "openclaw:github-346952441:deliver",
+      "releaseId": "openclaw:github-346952441",
+      "title": "Bind background media output to initiating chat",
+      "summary": "When an output task starts without complete routing information, the requesting conversation receives the result instead of another peer.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.6.11",
+      "evidenceNote": "Channel changes, PR 89949."
+    },
+    {
+      "id": "openclaw:github-346952441:message",
+      "releaseId": "openclaw:github-346952441",
+      "title": "Correct direct versus group chat classification",
+      "summary": "Google Chat one-to-one messages are routed separately from group or Space conversations.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.6.11",
+      "evidenceNote": "Channel changes, PR 58993."
+    },
+    {
+      "id": "openclaw:github-331999116:codex",
+      "releaseId": "openclaw:github-331999116",
+      "title": "Codex Supervisor plugin route",
+      "summary": "A plugin path is documented for delegated Codex work alongside GitHub Copilot agent runtime support.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.5.28",
+      "evidenceNote": "Highlights, provider/media/document expansion."
+    },
+    {
+      "id": "openclaw:github-331999116:recovery",
+      "releaseId": "openclaw:github-331999116",
+      "title": "Keep shared runtime when a Codex helper fails",
+      "summary": "Recovery changes protect shared runtime state when helper or app-server calls fail.",
+      "kind": "fixed",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.5.28",
+      "evidenceNote": "Highlights, agent and Codex runtime recovery."
+    },
+    {
+      "id": "openclaw:github-331999116:pdf",
+      "releaseId": "openclaw:github-331999116",
+      "title": "Encrypted PDF extraction",
+      "summary": "Document coverage includes extracting encrypted PDFs.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.5.28",
+      "evidenceNote": "Highlights, provider/media/document expansion."
+    },
+    {
+      "id": "openclaw:github-316120478:memory",
+      "releaseId": "openclaw:github-316120478",
+      "title": "People-aware memory organization",
+      "summary": "Memory includes provenance inspection and per-conversation filtering, with partial recall when a search times out.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.4.29",
+      "evidenceNote": "Highlights, memory wiki."
+    },
+    {
+      "id": "openclaw:github-316120478:steer",
+      "releaseId": "openclaw:github-316120478",
+      "title": "Steer active automation",
+      "summary": "Active-run steering is enabled by default for messaging and automation; reminders can return through heartbeat when opted in.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.4.29",
+      "evidenceNote": "Highlights, messaging and automation."
+    },
+    {
+      "id": "openclaw:github-316120478:diagnostic",
+      "releaseId": "openclaw:github-316120478",
+      "title": "Gateway readiness diagnosis",
+      "summary": "Runtime startup and readiness diagnostics help investigate stale sessions and dependency repair.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.4.29",
+      "evidenceNote": "Highlights, Gateway and packaged-plugin reliability."
+    },
+    {
+      "id": "openclaw:github-303901621:pair",
+      "releaseId": "openclaw:github-303901621",
+      "title": "Require node-level approval before commands",
+      "summary": "Device pairing alone cannot expose remote node commands; node pairing requires approval.",
+      "kind": "security",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.3.31",
+      "evidenceNote": "Breaking changes, Gateway/node commands PR 57777."
+    },
+    {
+      "id": "openclaw:github-303901621:scan",
+      "releaseId": "openclaw:github-303901621",
+      "title": "Fail closed on dangerous skill installs",
+      "summary": "Critical scan findings or scan failures block applicable installs unless an explicit override is used.",
+      "kind": "security",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.3.31",
+      "evidenceNote": "Breaking changes, skills/plugins installation."
+    },
+    {
+      "id": "openclaw:github-291156681:secrets",
+      "releaseId": "openclaw:github-291156681",
+      "title": "External secret management",
+      "summary": "Secret configurations can be audited, applied and reloaded with path validation and reference-only profiles.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.2.26",
+      "evidenceNote": "Highlights, PR 26155."
+    },
+    {
+      "id": "openclaw:github-291156681:acp",
+      "releaseId": "openclaw:github-291156681",
+      "title": "First-class ACP thread runtimes",
+      "summary": "Thread sessions can spawn or message ACP agents with lifecycle integration and consolidated replies.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.2.26",
+      "evidenceNote": "Highlights, PR 23580."
+    },
+    {
+      "id": "openclaw:github-266718921:agents",
+      "releaseId": "openclaw:github-266718921",
+      "title": "Configurable command-reply agent",
+      "summary": "The inbound reply configuration selects different CLI implementations and adapts their arguments and output streams.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v1.3.0",
+      "evidenceNote": "Pluggable agents section, Claude/Pi/Codex/Opencode."
+    },
+    {
+      "id": "openclaw:github-266718921:continuity",
+      "releaseId": "openclaw:github-266718921",
+      "title": "Recognize harness-specific continuity limits",
+      "summary": "The notes identify persistent Claude session identifiers but warn continuity can reset for other named harnesses.",
+      "kind": "other",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v1.3.0",
+      "evidenceNote": "Agent session reliability section."
+    },
+    {
+      "id": "hermes:github-473443844:remote",
+      "releaseId": "hermes:github-473443844",
+      "title": "Permission-mediated local machine access",
+      "summary": "A remote agent can perform local terminal, file and screen actions only when authorized by the desktop user.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "evidenceNote": "Highlights, remote or Cloud agent work on your own computer."
+    },
+    {
+      "id": "hermes:github-473443844:resume",
+      "releaseId": "hermes:github-473443844",
+      "title": "Resume interrupted helper agents",
+      "summary": "Background helpers interrupted by a restart, crash or limit can continue their prior conversation; automatic resume is configurable.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "evidenceNote": "Highlights, subagents that survive a crash."
+    },
+    {
+      "id": "hermes:github-473443844:mcp",
+      "releaseId": "hermes:github-473443844",
+      "title": "Manage connections at runtime",
+      "summary": "MCP servers can reconnect automatically and individual tools can be controlled from a management interface.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "evidenceNote": "Highlights, MCP from one screen."
+    },
+    {
+      "id": "hermes:github-435665175:gateway",
+      "releaseId": "hermes:github-435665175",
+      "title": "Single gateway session ownership",
+      "summary": "CLI, desktop, editors, chat and cron attach to the same gateway-owned conversation state.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0",
+      "evidenceNote": "Highlights, one gateway owns every conversation."
+    },
+    {
+      "id": "hermes:github-435665175:webapp",
+      "releaseId": "hermes:github-435665175",
+      "title": "Optional browser workspace",
+      "summary": "Desktop-like workspace can be served from a gateway; this is disabled by default.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0",
+      "evidenceNote": "Highlights, Desktop workspace in a browser tab."
+    },
+    {
+      "id": "hermes:github-435665175:group",
+      "releaseId": "hermes:github-435665175",
+      "title": "Group chat response routing",
+      "summary": "A designated lead or automatic router chooses responding bots in group chats; scheduled tasks can post there.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0",
+      "evidenceNote": "Highlights, group chats that run themselves."
+    },
+    {
+      "id": "hermes:github-412226006:connectors",
+      "releaseId": "hermes:github-412226006",
+      "title": "Hosted app connectors",
+      "summary": "Nous tool gateway offers integrations such as Linear and Notion following browser sign-in.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0",
+      "evidenceNote": "Highlights, connectors."
+    },
+    {
+      "id": "hermes:github-412226006:local",
+      "releaseId": "hermes:github-412226006",
+      "title": "Local model selection",
+      "summary": "A local inference engine can install and select a model matched to available hardware.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0",
+      "evidenceNote": "Highlights, local models in one click."
+    },
+    {
+      "id": "hermes:github-412226006:replay",
+      "releaseId": "hermes:github-412226006",
+      "title": "Replay compatible reasoning context",
+      "summary": "Supported providers replay earlier reasoning across resume, branches and compaction.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0",
+      "evidenceNote": "Highlights, model wave."
+    },
+    {
+      "id": "hermes:github-379999964:bot",
+      "releaseId": "hermes:github-379999964",
+      "title": "Group and peer bot conversations",
+      "summary": "Agent profiles can participate in shared bot conversations and exchange messages across gateways.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.31",
+      "evidenceNote": "Highlights, Bot Mode and Hermes peer."
+    },
+    {
+      "id": "hermes:github-379999964:cron",
+      "releaseId": "hermes:github-379999964",
+      "title": "Persistent scheduled-run context",
+      "summary": "Scheduled agents can update memory, retain outputs between runs when continuity is enabled, and use durable job notes.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.31",
+      "evidenceNote": "Highlights, cron jobs that remember."
+    },
+    {
+      "id": "hermes:github-379999964:steer",
+      "releaseId": "hermes:github-379999964",
+      "title": "Steer running subagents",
+      "summary": "Delegated tasks can be inspected, redirected or stopped while retaining partial results; optional structured validation is supported.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.31",
+      "evidenceNote": "Highlights, steer your subagents."
+    },
+    {
+      "id": "hermes:github-347692471:contract",
+      "releaseId": "hermes:github-347692471",
+      "title": "Evidence-based goal completion",
+      "summary": "Completion contracts allow the agent to judge completion against project check results rather than solely its own declaration.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.7.1",
+      "evidenceNote": "Highlights, agent verifies its own work."
+    },
+    {
+      "id": "hermes:github-347692471:learn",
+      "releaseId": "hermes:github-347692471",
+      "title": "Create reusable procedural skills",
+      "summary": "A learn command derives a skill from a described workflow, local directory or URL.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.7.1",
+      "evidenceNote": "Highlights, /learn."
+    },
+    {
+      "id": "hermes:github-347692471:fanout",
+      "releaseId": "hermes:github-347692471",
+      "title": "Parallel background task fan-out",
+      "summary": "Multiple subagents run asynchronously and return a consolidated result when all finish.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.7.1",
+      "evidenceNote": "Highlights, background fan-out."
+    },
+    {
+      "id": "hermes:github-342102548:raft",
+      "releaseId": "hermes:github-342102548",
+      "title": "Wake channel integration",
+      "summary": "Raft can wake Hermes via a configured bridge that sends event metadata rather than message bodies.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.6.19",
+      "evidenceNote": "Highlights, Raft; PR 48210."
+    },
+    {
+      "id": "hermes:github-342102548:async",
+      "releaseId": "hermes:github-342102548",
+      "title": "Asynchronous child tasks",
+      "summary": "Background delegation returns a handle and injects the child result when finished.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.6.19",
+      "evidenceNote": "Highlights, PRs 40946 and 46968."
+    },
+    {
+      "id": "hermes:github-342102548:blueprint",
+      "releaseId": "hermes:github-342102548",
+      "title": "Named automation setup",
+      "summary": "Automation templates request inputs through forms, commands or conversation instead of requiring cron syntax.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.6.19",
+      "evidenceNote": "Highlights, PR 41309."
+    },
+    {
+      "id": "hermes:github-342102548:batch-memory",
+      "releaseId": "hermes:github-342102548",
+      "title": "Atomic memory edits",
+      "summary": "A single batch adds, replaces or removes memory entries against the final size budget.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.6.19",
+      "evidenceNote": "Highlights, PR 48507."
+    },
+    {
+      "id": "hermes:github-331020350:swarm",
+      "releaseId": "hermes:github-331020350",
+      "title": "Multi-agent task graph",
+      "summary": "Kanban can decompose work into parallel workers, gated verification and synthesis with a shared board.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.28",
+      "evidenceNote": "Highlights, Kanban platform."
+    },
+    {
+      "id": "hermes:github-331020350:notify",
+      "releaseId": "hermes:github-331020350",
+      "title": "ntfy push notifications",
+      "summary": "Configured ntfy topics receive scheduled-task, completed-kanban or chat notifications.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.28",
+      "evidenceNote": "Highlights, ntfy messaging platform."
+    },
+    {
+      "id": "hermes:github-331020350:search",
+      "releaseId": "hermes:github-331020350",
+      "title": "Reworked past-session search",
+      "summary": "Session search uses retrieval modes for discovery, scrolling and browsing rather than auxiliary-model summaries.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.28",
+      "evidenceNote": "Highlights, session_search rebuilt."
+    },
+    {
+      "id": "hermes:github-319048283:kanban",
+      "releaseId": "hermes:github-319048283",
+      "title": "Persistent agent task boards",
+      "summary": "Multiple workers claim and hand off tasks with heartbeat, retry and reclaim controls.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.7",
+      "evidenceNote": "Highlights, multi-agent Kanban."
+    },
+    {
+      "id": "hermes:github-319048283:goal",
+      "releaseId": "hermes:github-319048283",
+      "title": "Standing goals across turns",
+      "summary": "A goal command keeps a target active through subsequent conversation turns.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.7",
+      "evidenceNote": "Highlights, /goal."
+    },
+    {
+      "id": "hermes:github-319048283:restart",
+      "releaseId": "hermes:github-319048283",
+      "title": "Resume after gateway restart",
+      "summary": "Conversations automatically continue when a gateway returns after interruption.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.7",
+      "evidenceNote": "Highlights, PR 21192."
+    },
+    {
+      "id": "hermes:github-315983809:curator",
+      "releaseId": "hermes:github-315983809",
+      "title": "Scheduled library curation",
+      "summary": "A background curator grades, consolidates or archives skills and produces a run report; bundled and hub skills have extra guards.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.4.30",
+      "evidenceNote": "Highlights, autonomous curator."
+    },
+    {
+      "id": "hermes:github-315983809:learn",
+      "releaseId": "hermes:github-315983809",
+      "title": "Structured skill and memory updating",
+      "summary": "The after-turn review uses a rubric to determine memory and skill updates and handles associated subfiles.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.4.30",
+      "evidenceNote": "Highlights, self-improvement loop."
+    },
+    {
+      "id": "hermes:github-315983809:lmstudio",
+      "releaseId": "hermes:github-315983809",
+      "title": "Native LM Studio integration",
+      "summary": "LM Studio became a first-class provider with dedicated authentication, diagnostics and live model listing.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.4.30",
+      "evidenceNote": "Highlights, PR 17102."
+    },
+    {
+      "id": "hermes:github-303253350:profiles",
+      "releaseId": "hermes:github-303253350",
+      "title": "Separate agent profiles",
+      "summary": "Profiles isolate configuration, memory, conversation history, skills and gateway services.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.3.30",
+      "evidenceNote": "Highlights, PR 3681."
+    },
+    {
+      "id": "hermes:github-303253350:mcp",
+      "releaseId": "hermes:github-303253350",
+      "title": "Expose session browsing over MCP",
+      "summary": "Compatible clients can search conversations, retrieve messages and manage attachments using the MCP server.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.3.30",
+      "evidenceNote": "Highlights, PR 3795."
+    },
+    {
+      "id": "hermes:github-303253350:fallback",
+      "releaseId": "hermes:github-303253350",
+      "title": "Ordered model-provider fallback",
+      "summary": "Inference can switch to another configured provider when the primary errors or is unreachable.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.3.30",
+      "evidenceNote": "Highlights, PR 3813."
+    }
+  ],
+  "mappings": [
+    {
+      "changeId": "openclaw:github-488884092:mcp-preview",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding human approval area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-488884092:model-filter",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding model provider area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-428030713:workspace-limits",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding access security area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-428030713:rollback",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-428030713:full-disk",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-379473485:search",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-379473485:remote",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding tool execution area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-379473485:progress",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding observability area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-379473485:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding human approval area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-353347359:ui",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding interface access area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-353347359:delegate",
+      "capabilityId": "coding-delegation",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding coding delegation area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-353347359:recover",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-346952441:deliver",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding notifications area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-346952441:message",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding interface access area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-331999116:codex",
+      "capabilityId": "coding-delegation",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding coding delegation area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-331999116:recovery",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-331999116:pdf",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding file access area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-316120478:memory",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding persistent memory area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-316120478:steer",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-316120478:diagnostic",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding observability area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-303901621:pair",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding human approval area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-303901621:scan",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding access security area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-291156681:secrets",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding access security area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-291156681:acp",
+      "capabilityId": "coding-delegation",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding coding delegation area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-266718921:agents",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding model provider area; it is not independent execution validation."
+    },
+    {
+      "changeId": "openclaw:github-266718921:continuity",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-473443844:remote",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding human approval area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-473443844:resume",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-473443844:mcp",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding external connectors area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-435665175:gateway",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-435665175:webapp",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding interface access area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-435665175:group",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-412226006:connectors",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding external connectors area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-412226006:local",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding model provider area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-412226006:replay",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-379999964:bot",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-379999964:cron",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding scheduled tasks area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-379999964:steer",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-347692471:contract",
+      "capabilityId": "evaluation-review",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding evaluation review area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-347692471:learn",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding persistent memory area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-347692471:fanout",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-342102548:raft",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding event triggers area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-342102548:async",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-342102548:blueprint",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding scheduled tasks area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-342102548:batch-memory",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding persistent memory area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-331020350:swarm",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-331020350:notify",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding notifications area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-331020350:search",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-319048283:kanban",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding multi agent coordination area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-319048283:goal",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding session context area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-319048283:restart",
+      "capabilityId": "state-recovery",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding state recovery area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-315983809:curator",
+      "capabilityId": "evaluation-review",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding evaluation review area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-315983809:learn",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding persistent memory area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-315983809:lmstudio",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding model provider area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-303253350:profiles",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding access security area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-303253350:mcp",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding external connectors area; it is not independent execution validation."
+    },
+    {
+      "changeId": "hermes:github-303253350:fallback",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "The release documentation describes this change in the corresponding model provider area; it is not independent execution validation."
+    }
+  ],
+  "marketCoverage": [
+    {
+      "agentId": "openclaw",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Official project identity and public release history verified; 10 additional representative stable releases examined alongside 4 pilot analyses. Current documentation observations are separate from release chronology.",
+      "limitations": "Catalog contains 346 release records (179 released and 167 prerelease). 165 stable releases remain unreviewed; sampled analyses are partial selections, not exhaustive notes or tested deployments. All 167 prerelease records are outside this sample. Workflow evidence describes documented prerequisites, not actual execution.",
+      "sourceChecks": [
+        {
+          "url": "https://github.com/openclaw/openclaw/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official repository release API verified release IDs, publication dates, and stable status for sampled releases."
+        },
+        {
+          "url": "https://docs.openclaw.ai/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official release index"
+        },
+        {
+          "url": "https://docs.openclaw.ai/automation/cron-jobs",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official automation guide, read scheduler and delivery sections"
+        },
+        {
+          "url": "https://docs.openclaw.ai/tools/subagents",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official subagent delegation guide"
+        }
+      ],
+      "observations": [
+        {
+          "id": "openclaw:observation-cron",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://docs.openclaw.ai/automation/cron-jobs",
+          "title": "Built-in job scheduler",
+          "summary": "One-shot reminders and recurring schedules can wake an agent at the specified time.",
+          "evidenceNote": "Automation guide, scheduler and schedule sections.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "openclaw:observation-delivery",
+          "capabilityId": "notifications",
+          "sourceUrl": "https://docs.openclaw.ai/automation/cron-jobs",
+          "title": "Automation result delivery",
+          "summary": "Jobs can direct their output to a configured chat or webhook.",
+          "evidenceNote": "Automation guide, Delivery sections.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "openclaw:observation-delegate",
+          "capabilityId": "multi-agent-coordination",
+          "sourceUrl": "https://docs.openclaw.ai/tools/subagents",
+          "title": "Delegate discrete tasks",
+          "summary": "A parent agent can assign separate tasks to child agents and receives their results for consideration.",
+          "evidenceNote": "Sub-agents, Delegate a task.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "openclaw:workflow-coding-scope",
+          "workflowId": "coding-delegation",
+          "stepId": "scope-delegate",
+          "sourceUrl": "https://docs.openclaw.ai/tools/subagents",
+          "summary": "Delegate distinct work with a separate child context and receive its result; actual coding harness and branch boundaries require configuration.",
+          "evidenceNote": "Sub-agents guide, delegate a task and child context.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "hermes",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Official project identity and public release history verified; 10 additional representative stable releases examined alongside 5 pilot analyses. Current documentation observations are separate from release chronology.",
+      "limitations": "Catalog contains 85 release records (64 released and 21 prerelease). 49 stable releases remain unreviewed; sampled analyses are partial selections, not exhaustive notes or tested deployments. All 21 prerelease records are outside this sample. Workflow evidence describes documented prerequisites, not actual execution.",
+      "sourceChecks": [
+        {
+          "url": "https://github.com/NousResearch/hermes-agent/releases",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official repository release API verified release IDs, publication dates, and stable status for sampled releases."
+        },
+        {
+          "url": "https://hermesagent.com/docs",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official Nous Research documentation overview links to project repository"
+        },
+        {
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official cron guide: delivery, continuity, project-directory example"
+        },
+        {
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official delegation guide: isolated child context and optional worktrees"
+        }
+      ],
+      "observations": [
+        {
+          "id": "hermes:observation-memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://hermesagent.com/docs",
+          "title": "Cross-session memory",
+          "summary": "Documentation describes durable memory and reusable skills that can develop over successive sessions.",
+          "evidenceNote": "Quick links: Memory and Skills systems.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "hermes:observation-cron",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://hermesagent.com/docs/user-guide/features/cron",
+          "title": "Recurring and one-time jobs",
+          "summary": "Cron supports repeated tasks, editing, pausing, and explicit result destinations.",
+          "evidenceNote": "What cron can do now.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "hermes:observation-webhook",
+          "capabilityId": "event-triggers",
+          "sourceUrl": "https://hermesagent.com/docs/user-guide/features/cron",
+          "title": "External event-triggered scheduled jobs",
+          "summary": "Configured webhook routes can initiate cron jobs when an event arrives.",
+          "evidenceNote": "What cron can do now, event-triggered cron jobs.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "hermes:observation-delegate",
+          "capabilityId": "coding-delegation",
+          "sourceUrl": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "title": "Optional isolated worktrees",
+          "summary": "Child agents can receive separate local git worktrees and return commits for the parent to review; local terminal/git prerequisite applies.",
+          "evidenceNote": "Worktree Isolation section.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "hermes:workflow-repo",
+          "workflowId": "research-monitoring",
+          "stepId": "access-authorized-repo",
+          "sourceUrl": "https://hermesagent.com/docs/user-guide/features/cron",
+          "summary": "A cron job can run with an existing absolute project directory, exposing project-scoped file and terminal tools; actual repository access still requires user configuration.",
+          "evidenceNote": "Running a job inside a project directory; example audits open PRs and CI health.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "hermes:workflow-scope",
+          "workflowId": "coding-delegation",
+          "stepId": "scope-delegate",
+          "sourceUrl": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "summary": "Opt-in worktree isolation places children on separate local git branches for parallel changes; parent can review the returned commits.",
+          "evidenceNote": "Worktree Isolation; only local git backend, fallback to shared workspace.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    }
+  ]
+}
