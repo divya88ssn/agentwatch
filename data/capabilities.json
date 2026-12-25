@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "continuity",
+      "name": "Continuity & context",
+      "description": "How an agent retains, recovers and contextualizes work over time."
+    },
+    {
+      "id": "automation",
+      "name": "Automation & triggers",
+      "description": "Ways an agent starts, schedules and communicates ongoing tasks."
+    },
+    {
+      "id": "research",
+      "name": "Research & information access",
+      "description": "Access to public information, external services and user-authorized files."
+    },
+    {
+      "id": "execution",
+      "name": "Execution & coordination",
+      "description": "How an agent invokes actions, delegates engineering work and coordinates agents."
+    },
+    {
+      "id": "governance",
+      "name": "Governance & reliability",
+      "description": "Approval, security, evaluation and observability of agent behavior."
+    },
+    {
+      "id": "experience",
+      "name": "Model & interface flexibility",
+      "description": "Model/provider choices and how people access or interact with agents."
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "persistent-memory",
+      "themeId": "continuity",
+      "name": "Persistent memory",
+      "description": "Retains useful facts or preferences across separate sessions; distinguish persistence from just longer context."
+    },
+    {
+      "id": "session-context",
+      "themeId": "continuity",
+      "name": "Session context",
+      "description": "Maintains or retrieves relevant conversation/work state within an ongoing task or session."
+    },
+    {
+      "id": "state-recovery",
+      "themeId": "continuity",
+      "name": "State recovery",
+      "description": "Resumes interrupted work, recovers checkpoints or preserves task state after failure or restart."
+    },
+    {
+      "id": "scheduled-tasks",
+      "themeId": "automation",
+      "name": "Scheduled tasks",
+      "description": "Runs tasks at a specified recurring or one-time time; distinguish a plan from actual scheduled execution."
+    },
+    {
+      "id": "event-triggers",
+      "themeId": "automation",
+      "name": "Event triggers",
+      "description": "Starts work in response to a supported external or internal event other than a clock."
+    },
+    {
+      "id": "notifications",
+      "themeId": "automation",
+      "name": "Notifications & delivery",
+      "description": "Sends status, results or alerts through a supported communication surface."
+    },
+    {
+      "id": "web-research",
+      "themeId": "research",
+      "name": "Web research",
+      "description": "Retrieves or searches public web content for evidence-based research."
+    },
+    {
+      "id": "external-connectors",
+      "themeId": "research",
+      "name": "External connectors",
+      "description": "Connects to supported third-party applications or services through authorized integrations."
+    },
+    {
+      "id": "file-access",
+      "themeId": "research",
+      "name": "File access",
+      "description": "Reads, searches or writes authorized files or documents; evidence may cover only a subset of operations."
+    },
+    {
+      "id": "tool-execution",
+      "themeId": "execution",
+      "name": "Tool execution",
+      "description": "Invokes configured tools, commands or actions; do not equate listing a tool with execution."
+    },
+    {
+      "id": "coding-delegation",
+      "themeId": "execution",
+      "name": "Coding delegation",
+      "description": "Assigns software implementation tasks to coding agents or sessions and obtains results."
+    },
+    {
+      "id": "multi-agent-coordination",
+      "themeId": "execution",
+      "name": "Multi-agent coordination",
+      "description": "Coordinates work, delegation or state among multiple distinct agents."
+    },
+    {
+      "id": "evaluation-review",
+      "themeId": "governance",
+      "name": "Evaluation & review",
+      "description": "Evaluates, verifies or independently reviews agent behavior or outputs; a generic test fix is not proof."
+    },
+    {
+      "id": "human-approval",
+      "themeId": "governance",
+      "name": "Human approval",
+      "description": "Requires or solicits a user's confirmation at a decision or action boundary."
+    },
+    {
+      "id": "access-security",
+      "themeId": "governance",
+      "name": "Access & security",
+      "description": "Controls identity, authorization, credentials, sandboxing or other security boundaries; patches alone are not proof of a new capability."
+    },
+    {
+      "id": "observability",
+      "themeId": "governance",
+      "name": "Observability",
+      "description": "Exposes logs, traces, metrics, task state or other evidence of execution and failures."
+    },
+    {
+      "id": "model-provider",
+      "themeId": "experience",
+      "name": "Model/provider flexibility",
+      "description": "Selects, changes or integrates a supported model or model provider, within documented constraints."
+    },
+    {
+      "id": "interface-access",
+      "themeId": "experience",
+      "name": "Interface access",
+      "description": "Lets people interact with the agent through a documented client, channel or user interface."
+    }
+  ]
+}
