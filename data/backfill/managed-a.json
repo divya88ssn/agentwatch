@@ -1,0 +1,1376 @@
+{
+  "schemaVersion": 1,
+  "lane": "managed-a",
+  "agentIds": [
+    "dots",
+    "duet",
+    "muse",
+    "spark"
+  ],
+  "sources": [
+    {
+      "agentId": "dots",
+      "source": {
+        "id": "dots-help",
+        "label": "Getting started with your dot",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "duet",
+      "source": {
+        "id": "duet-help",
+        "label": "Get started with Claude Duet",
+        "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "muse",
+      "source": {
+        "id": "muse-launch",
+        "label": "Introducing Muse",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "muse",
+      "source": {
+        "id": "muse-control",
+        "label": "Muse rollout and controls",
+        "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "muse",
+      "source": {
+        "id": "muse-eu",
+        "label": "Muse EU release",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "spark",
+      "source": {
+        "id": "spark-june",
+        "label": "Gemini Spark June updates",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "spark",
+      "source": {
+        "id": "spark-july",
+        "label": "Gemini Spark Chrome updates",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+        "method": "research"
+      }
+    },
+    {
+      "agentId": "spark",
+      "source": {
+        "id": "spark-task-help",
+        "label": "Gemini task and workflow documentation",
+        "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+        "method": "research"
+      }
+    }
+  ],
+  "coverage": {
+    "dots-release": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "dots-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "duet-changelog": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "duet-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "muse-news": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "muse-network": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "spark-announce": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "spark-news": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+    },
+    "dots-help": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "duet-help": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "muse-launch": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "muse-control": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "muse-eu": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "spark-june": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "spark-july": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    },
+    "spark-task-help": {
+      "status": "partial",
+      "checkedAt": "2026-12-25",
+      "detail": "Official public evidence reviewed for selected capability milestones."
+    }
+  },
+  "entries": [
+    {
+      "id": "dots:launch",
+      "agentId": "dots",
+      "sourceId": "dots-announce",
+      "date": "2026-09-29",
+      "version": null,
+      "title": "Dots introduced",
+      "summary": "OpenAI introduces proactive personal agents operating on a cloud computer; capabilities and access described in the initial announcement.",
+      "status": "announced",
+      "url": "https://openai.com/index/introducing-dots/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "dots:terra",
+      "agentId": "dots",
+      "sourceId": "dots-announce",
+      "date": "2026-11-03",
+      "version": null,
+      "title": "Additional model for dots",
+      "summary": "The dated November update adds GPT-6.1 Terra to the pool that powers dots.",
+      "status": "released",
+      "url": "https://openai.com/index/introducing-dots/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "dots:email-plus",
+      "agentId": "dots",
+      "sourceId": "dots-release",
+      "date": "2026-12-15",
+      "version": null,
+      "title": "Dot email on Plus",
+      "summary": "The release note describes gradual email-address access for eligible Plus users.",
+      "status": "released",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "dots:meetings",
+      "agentId": "dots",
+      "sourceId": "dots-release",
+      "date": "2026-12-22",
+      "version": null,
+      "title": "Meeting notes",
+      "summary": "A limited desktop rollout offers meeting transcription with participant permission and saved actions.",
+      "status": "released",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "duet:intro",
+      "agentId": "duet",
+      "sourceId": "duet-announce",
+      "date": "2026-10-21",
+      "version": null,
+      "title": "Duet research preview",
+      "summary": "Anthropic announces a proactive agent with ongoing chat context and cloud execution in limited research preview.",
+      "status": "beta",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "duet:link",
+      "agentId": "duet",
+      "sourceId": "duet-changelog",
+      "date": "2026-10-21",
+      "version": null,
+      "title": "Approved Link payments",
+      "summary": "Changelog announces Stripe Link payments in beta with user authorization.",
+      "status": "beta",
+      "url": "https://claude.com/changelog?product=claude-duet",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "duet:model-effort",
+      "agentId": "duet",
+      "sourceId": "duet-changelog",
+      "date": "2026-12-21",
+      "version": null,
+      "title": "Duet model and effort controls",
+      "summary": "Changelog adds choice of model and effort level on personal paid plans and eligible Team workspaces.",
+      "status": "released",
+      "url": "https://claude.com/changelog?product=claude-duet",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "muse:launch",
+      "agentId": "muse",
+      "sourceId": "muse-launch",
+      "date": "2026-09-08",
+      "version": null,
+      "title": "Meta introduces Muse",
+      "summary": "Initial launch introduces a dedicated secure virtual computer, background autonomy and a messaging interface.",
+      "status": "released",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "muse:control-rollout",
+      "agentId": "muse",
+      "sourceId": "muse-control",
+      "date": "2026-11-23",
+      "version": null,
+      "title": "Broader rollout and controls",
+      "summary": "Vendor details rollout to additional users and explains permissions.",
+      "status": "released",
+      "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "muse:eu-launch",
+      "agentId": "muse",
+      "sourceId": "muse-eu",
+      "date": "2026-12-07",
+      "version": null,
+      "title": "Muse available in the EU",
+      "summary": "Meta announces EU launch with app or WhatsApp access.",
+      "status": "released",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "spark:june",
+      "agentId": "spark",
+      "sourceId": "spark-june",
+      "date": "2026-06-30",
+      "version": null,
+      "title": "Spark macOS beta and expanded integrations",
+      "summary": "Google starts rollout of macOS beta, new connected services and event-driven topic tracking.",
+      "status": "beta",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "spark:july",
+      "agentId": "spark",
+      "sourceId": "spark-july",
+      "date": "2026-07-30",
+      "version": null,
+      "title": "Spark Chrome and international access",
+      "summary": "Google reports Chrome integration initially rolling out in the US and access expansion for Pro across additional countries.",
+      "status": "released",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+      "checkedAt": "2026-12-25"
+    }
+  ],
+  "releaseAnalyses": [
+    {
+      "releaseId": "dots:launch",
+      "status": "partial",
+      "summary": "OpenAI introduces proactive personal agents operating on a cloud computer; capabilities and access described in the initial announcement.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://openai.com/index/introducing-dots/"
+    },
+    {
+      "releaseId": "dots:terra",
+      "status": "partial",
+      "summary": "The dated November update adds GPT-6.1 Terra to the pool that powers dots.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://openai.com/index/introducing-dots/"
+    },
+    {
+      "releaseId": "dots:global-access",
+      "status": "partial",
+      "summary": "December update extends availability globally on Plus, Pro and Business and describes a profile-level work view.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://openai.com/index/introducing-dots/"
+    },
+    {
+      "releaseId": "dots:email-plus",
+      "status": "partial",
+      "summary": "The release note describes gradual email-address access for eligible Plus users.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "releaseId": "dots:meetings",
+      "status": "partial",
+      "summary": "A limited desktop rollout offers meeting transcription with participant permission and saved actions.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "releaseId": "duet:intro",
+      "status": "partial",
+      "summary": "Anthropic announces a proactive agent with ongoing chat context and cloud execution in limited research preview.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://claude.com/resources/articles/claude-duet"
+    },
+    {
+      "releaseId": "duet:link",
+      "status": "partial",
+      "summary": "Changelog announces Stripe Link payments in beta with user authorization.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://claude.com/changelog?product=claude-duet"
+    },
+    {
+      "releaseId": "duet:preview-exit",
+      "status": "partial",
+      "summary": "December 10 update makes Duet available without waitlist on listed plans in supported regions.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://claude.com/resources/articles/claude-duet"
+    },
+    {
+      "releaseId": "duet:model-effort",
+      "status": "partial",
+      "summary": "Changelog adds choice of model and effort level on personal paid plans and eligible Team workspaces.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://claude.com/changelog?product=claude-duet"
+    },
+    {
+      "releaseId": "muse:launch",
+      "status": "partial",
+      "summary": "Initial launch introduces a dedicated secure virtual computer, background autonomy and a messaging interface.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
+    {
+      "releaseId": "muse:control-rollout",
+      "status": "partial",
+      "summary": "Vendor details rollout to additional users and explains permissions.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/"
+    },
+    {
+      "releaseId": "muse:eu-launch",
+      "status": "partial",
+      "summary": "Meta announces EU launch with app or WhatsApp access.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    },
+    {
+      "releaseId": "muse:network",
+      "status": "partial",
+      "summary": "Meta introduces agent-to-agent coordination and shareable spaces as a new collaboration experience.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    },
+    {
+      "releaseId": "spark:spark-announcement",
+      "status": "partial",
+      "summary": "Google introduces a cloud-based proactive agent and describes a phased tester and beta rollout.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/"
+    },
+    {
+      "releaseId": "spark:june",
+      "status": "partial",
+      "summary": "Google starts rollout of macOS beta, new connected services and event-driven topic tracking.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/"
+    },
+    {
+      "releaseId": "spark:july",
+      "status": "partial",
+      "summary": "Google reports Chrome integration initially rolling out in the US and access expansion for Pro across additional countries.",
+      "checkedAt": "2026-12-25",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/"
+    }
+  ],
+  "changes": [
+    {
+      "id": "dots:launch:context",
+      "releaseId": "dots:launch",
+      "title": "Personal context retention",
+      "summary": "The assistant learns preferences and carries context across communication channels.",
+      "kind": "added",
+      "sourceUrl": "https://openai.com/index/introducing-dots/",
+      "evidenceNote": "Introducing dots: sections describing personalization and cross-channel work."
+    },
+    {
+      "id": "dots:launch:background",
+      "releaseId": "dots:launch",
+      "title": "Background work",
+      "summary": "The assistant can work between conversations on its cloud environment and surface progress.",
+      "kind": "added",
+      "sourceUrl": "https://openai.com/index/introducing-dots/",
+      "evidenceNote": "Introducing dots: background work and communication sections."
+    },
+    {
+      "id": "dots:launch:permissions",
+      "releaseId": "dots:launch",
+      "title": "Access and approval controls",
+      "summary": "Connected apps are user-selected; rule-based action reviews govern consequential actions.",
+      "kind": "added",
+      "sourceUrl": "https://openai.com/index/introducing-dots/",
+      "evidenceNote": "Introducing dots: access and permissions, action review sections."
+    },
+    {
+      "id": "dots:terra:models",
+      "releaseId": "dots:terra",
+      "title": "Model routing expanded",
+      "summary": "The service can use different available models for separate work segments.",
+      "kind": "improved",
+      "sourceUrl": "https://openai.com/index/introducing-dots/",
+      "evidenceNote": "November 3 update explicitly describes expansion and selection for parts of work."
+    },
+    {
+      "id": "dots:global-access:availability",
+      "releaseId": "dots:global-access",
+      "title": "Global plan availability",
+      "summary": "The dated update expands supported regions and plans and enables dots by default in Enterprise.",
+      "kind": "improved",
+      "sourceUrl": "https://openai.com/index/introducing-dots/",
+      "evidenceNote": "December 14 update names plan and region expansion."
+    },
+    {
+      "id": "dots:global-access:activity",
+      "releaseId": "dots:global-access",
+      "title": "Visible activity",
+      "summary": "Users can inspect ongoing between-chat work via the profile.",
+      "kind": "improved",
+      "sourceUrl": "https://openai.com/index/introducing-dots/",
+      "evidenceNote": "December 14 update describes opening the profile to see work."
+    },
+    {
+      "id": "dots:email-plus:email",
+      "releaseId": "dots:email-plus",
+      "title": "Email interface and updates",
+      "summary": "Users gaining access can forward threads or attachments, send instructions and receive emailed updates.",
+      "kind": "added",
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "evidenceNote": "December 15 heading Email your dot on ChatGPT Plus; rollout and separate Enterprise rules apply."
+    },
+    {
+      "id": "dots:meetings:notes",
+      "releaseId": "dots:meetings",
+      "title": "Meeting notes and action items",
+      "summary": "After consent and recording, notes and follow-ups are saved to Space on eligible Business/Enterprise macOS accounts.",
+      "kind": "added",
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "evidenceNote": "December 22 entry explicitly limits plan/platform and admin access for Enterprise."
+    },
+    {
+      "id": "duet:intro:memory",
+      "releaseId": "duet:intro",
+      "title": "Context carryover",
+      "summary": "Duet inherits Claude account memory, skills, and selected integrations.",
+      "kind": "added",
+      "sourceUrl": "https://claude.com/resources/articles/claude-duet",
+      "evidenceNote": "How Claude Duet works section describes existing account context."
+    },
+    {
+      "id": "duet:intro:background",
+      "releaseId": "duet:intro",
+      "title": "Cloud work and notifications",
+      "summary": "A hosted browser handles tasks while the user is away and sends completion or review notifications.",
+      "kind": "added",
+      "sourceUrl": "https://claude.com/resources/articles/claude-duet",
+      "evidenceNote": "How Claude Duet works describes dedicated VM and completion messages."
+    },
+    {
+      "id": "duet:intro:gate",
+      "releaseId": "duet:intro",
+      "title": "Approval checkpoint",
+      "summary": "Important external actions such as email or purchases require confirmation; scheduled routines can differ.",
+      "kind": "added",
+      "sourceUrl": "https://claude.com/resources/articles/claude-duet",
+      "evidenceNote": "How Claude Duet works describes action boundaries."
+    },
+    {
+      "id": "duet:link:payments",
+      "releaseId": "duet:link",
+      "title": "Approved external purchase payments",
+      "summary": "Users connect the digital wallet and authorize purchases before Duet pays.",
+      "kind": "added",
+      "sourceUrl": "https://claude.com/changelog?product=claude-duet",
+      "evidenceNote": "October 21 entry marks Link payment feature Beta."
+    },
+    {
+      "id": "duet:preview-exit:availability",
+      "releaseId": "duet:preview-exit",
+      "title": "Wider plan access",
+      "summary": "The Dec 10 update names Pro, Max, Ultra and Team in supported countries.",
+      "kind": "improved",
+      "sourceUrl": "https://claude.com/resources/articles/claude-duet",
+      "evidenceNote": "December 10 update; article notes regional exclusions."
+    },
+    {
+      "id": "duet:model-effort:selection",
+      "releaseId": "duet:model-effort",
+      "title": "Model and effort choice",
+      "summary": "Users can choose model and reasoning effort on listed plans subject to organization permissions.",
+      "kind": "added",
+      "sourceUrl": "https://claude.com/changelog?product=claude-duet",
+      "evidenceNote": "December 21 entry names plan and organization constraints."
+    },
+    {
+      "id": "muse:launch:vm",
+      "releaseId": "muse:launch",
+      "title": "Dedicated hosted execution",
+      "summary": "A separate virtual computer can browse and carry out tasks while users step away.",
+      "kind": "added",
+      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "evidenceNote": "Initial September announcement; How It Works section."
+    },
+    {
+      "id": "muse:launch:message",
+      "releaseId": "muse:launch",
+      "title": "Messaging channel",
+      "summary": "Users communicate with the agent through its app or WhatsApp.",
+      "kind": "added",
+      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "evidenceNote": "Initial announcement describes communication surfaces."
+    },
+    {
+      "id": "muse:launch:checkin",
+      "releaseId": "muse:launch",
+      "title": "Background check-ins",
+      "summary": "Longer tasks progress away from the app; the agent returns when circumstances change or approval is needed.",
+      "kind": "added",
+      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "evidenceNote": "How It Works section distinguishes background progress and consent."
+    },
+    {
+      "id": "muse:control-rollout:access",
+      "releaseId": "muse:control-rollout",
+      "title": "Scoped app permissions",
+      "summary": "Users decide what services are accessible and can limit or withdraw permissions.",
+      "kind": "other",
+      "sourceUrl": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+      "evidenceNote": "You Decide What It Can Access section documents existing controls; not asserted new on this date."
+    },
+    {
+      "id": "muse:control-rollout:review",
+      "releaseId": "muse:control-rollout",
+      "title": "Action safety checks",
+      "summary": "A separate security agent checks proposed actions against granted permissions.",
+      "kind": "other",
+      "sourceUrl": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+      "evidenceNote": "Muse Asks You to Approve Anything Important section; not an independently verified new release capability."
+    },
+    {
+      "id": "muse:eu-launch:eu",
+      "releaseId": "muse:eu-launch",
+      "title": "EU availability",
+      "summary": "The official release reports access in the European Union, free with optional paid usage plans.",
+      "kind": "improved",
+      "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "evidenceNote": "December 7 takeaways and introduction."
+    },
+    {
+      "id": "muse:network:network",
+      "releaseId": "muse:network",
+      "title": "Agent-to-agent collaboration",
+      "summary": "Connected Muses can coordinate plans and handle follow-up with separate individual contexts.",
+      "kind": "added",
+      "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "evidenceNote": "Get More Done With Agent-to-Agent Collaboration section."
+    },
+    {
+      "id": "muse:network:controls",
+      "releaseId": "muse:network",
+      "title": "Connection and disclosure controls",
+      "summary": "Users choose connections and information-sharing limits; conversations are visible and agents ask before sharing beyond permission.",
+      "kind": "added",
+      "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "evidenceNote": "Built to Be Private section."
+    },
+    {
+      "id": "spark:spark-announcement:schedules",
+      "releaseId": "spark:spark-announcement",
+      "title": "Recurring task and trigger design",
+      "summary": "Announced recurring tasks and event triggers for monitoring or processing updates.",
+      "kind": "added",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+      "evidenceNote": "Gemini Spark: From information to action section; rollout still planned at announcement."
+    },
+    {
+      "id": "spark:spark-announcement:workspace",
+      "releaseId": "spark:spark-announcement",
+      "title": "Workspace workflow integration",
+      "summary": "The announcement describes connecting Gmail, Docs and Slides in multi-step workflows.",
+      "kind": "added",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+      "evidenceNote": "From information to action section; initial tester rollout."
+    },
+    {
+      "id": "spark:spark-announcement:approval",
+      "releaseId": "spark:spark-announcement",
+      "title": "High-stakes action approval",
+      "summary": "Google says users choose app connections and approval is requested before high-impact actions.",
+      "kind": "added",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+      "evidenceNote": "Announcement describes permission and high-stakes action boundary."
+    },
+    {
+      "id": "spark:june:desktop",
+      "releaseId": "spark:june",
+      "title": "Desktop file automation",
+      "summary": "US Ultra adult beta may automate permitted desktop files and apps; remote phone-to-Mac execution described as coming soon, not included here.",
+      "kind": "added",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+      "evidenceNote": "Bring Gemini Spark to your Mac section."
+    },
+    {
+      "id": "spark:june:apps",
+      "releaseId": "spark:june",
+      "title": "Expanded app connections",
+      "summary": "Google Tasks, Keep and selected third-party integrations roll out; custom MCP support also announced.",
+      "kind": "improved",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+      "evidenceNote": "Connect Gemini Spark to your favorite apps section; rollout timing varies."
+    },
+    {
+      "id": "spark:june:monitoring",
+      "releaseId": "spark:june",
+      "title": "Topic monitoring",
+      "summary": "Spark can track specified web topics and react to events with relevant updates.",
+      "kind": "added",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+      "evidenceNote": "Stay up to date on topics in real time section."
+    },
+    {
+      "id": "spark:july:browser",
+      "releaseId": "spark:july",
+      "title": "Chrome auto browse",
+      "summary": "With permission, Spark can operate in logged-in accounts for web errands and hand sensitive actions back to the user.",
+      "kind": "added",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+      "evidenceNote": "Handle web errands with Chrome auto browse; initial US rollout."
+    },
+    {
+      "id": "spark:july:regions",
+      "releaseId": "spark:july",
+      "title": "Pro access expands",
+      "summary": "The July update reports rollout to Google AI Pro subscribers in more than 160 additional countries.",
+      "kind": "improved",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+      "evidenceNote": "Expanding access section."
+    }
+  ],
+  "mappings": [
+    {
+      "changeId": "dots:launch:context",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "Documented change relates to persistent-memory: The assistant learns preferences and carries context across communication channels."
+    },
+    {
+      "changeId": "dots:launch:context",
+      "capabilityId": "session-context",
+      "relevance": "direct",
+      "rationale": "Documented change relates to session-context: The assistant learns preferences and carries context across communication channels."
+    },
+    {
+      "changeId": "dots:launch:background",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: The assistant can work between conversations on its cloud environment and surface progress."
+    },
+    {
+      "changeId": "dots:launch:background",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Documented change relates to notifications: The assistant can work between conversations on its cloud environment and surface progress."
+    },
+    {
+      "changeId": "dots:launch:permissions",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: Connected apps are user-selected; rule-based action reviews govern consequential actions."
+    },
+    {
+      "changeId": "dots:launch:permissions",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Connected apps are user-selected; rule-based action reviews govern consequential actions."
+    },
+    {
+      "changeId": "dots:terra:models",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Documented change relates to model-provider: The service can use different available models for separate work segments."
+    },
+    {
+      "changeId": "dots:global-access:availability",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: The dated update expands supported regions and plans and enables dots by default in Enterprise."
+    },
+    {
+      "changeId": "dots:global-access:activity",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Documented change relates to observability: Users can inspect ongoing between-chat work via the profile."
+    },
+    {
+      "changeId": "dots:email-plus:email",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: Users gaining access can forward threads or attachments, send instructions and receive emailed updates."
+    },
+    {
+      "changeId": "dots:email-plus:email",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Documented change relates to notifications: Users gaining access can forward threads or attachments, send instructions and receive emailed updates."
+    },
+    {
+      "changeId": "dots:email-plus:email",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to file-access: Users gaining access can forward threads or attachments, send instructions and receive emailed updates."
+    },
+    {
+      "changeId": "dots:meetings:notes",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to file-access: After consent and recording, notes and follow-ups are saved to Space on eligible Business/Enterprise macOS accounts."
+    },
+    {
+      "changeId": "dots:meetings:notes",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: After consent and recording, notes and follow-ups are saved to Space on eligible Business/Enterprise macOS accounts."
+    },
+    {
+      "changeId": "duet:intro:memory",
+      "capabilityId": "persistent-memory",
+      "relevance": "direct",
+      "rationale": "Documented change relates to persistent-memory: Duet inherits Claude account memory, skills, and selected integrations."
+    },
+    {
+      "changeId": "duet:intro:memory",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Documented change relates to external-connectors: Duet inherits Claude account memory, skills, and selected integrations."
+    },
+    {
+      "changeId": "duet:intro:background",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: A hosted browser handles tasks while the user is away and sends completion or review notifications."
+    },
+    {
+      "changeId": "duet:intro:background",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Documented change relates to notifications: A hosted browser handles tasks while the user is away and sends completion or review notifications."
+    },
+    {
+      "changeId": "duet:intro:gate",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Important external actions such as email or purchases require confirmation; scheduled routines can differ."
+    },
+    {
+      "changeId": "duet:link:payments",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Documented change relates to external-connectors: Users connect the digital wallet and authorize purchases before Duet pays."
+    },
+    {
+      "changeId": "duet:link:payments",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Users connect the digital wallet and authorize purchases before Duet pays."
+    },
+    {
+      "changeId": "duet:preview-exit:availability",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: The Dec 10 update names Pro, Max, Ultra and Team in supported countries."
+    },
+    {
+      "changeId": "duet:model-effort:selection",
+      "capabilityId": "model-provider",
+      "relevance": "direct",
+      "rationale": "Documented change relates to model-provider: Users can choose model and reasoning effort on listed plans subject to organization permissions."
+    },
+    {
+      "changeId": "muse:launch:vm",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: A separate virtual computer can browse and carry out tasks while users step away."
+    },
+    {
+      "changeId": "muse:launch:vm",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: A separate virtual computer can browse and carry out tasks while users step away."
+    },
+    {
+      "changeId": "muse:launch:message",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: Users communicate with the agent through its app or WhatsApp."
+    },
+    {
+      "changeId": "muse:launch:checkin",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Documented change relates to notifications: Longer tasks progress away from the app; the agent returns when circumstances change or approval is needed."
+    },
+    {
+      "changeId": "muse:launch:checkin",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Longer tasks progress away from the app; the agent returns when circumstances change or approval is needed."
+    },
+    {
+      "changeId": "muse:control-rollout:access",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: Users decide what services are accessible and can limit or withdraw permissions."
+    },
+    {
+      "changeId": "muse:control-rollout:access",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Documented change relates to external-connectors: Users decide what services are accessible and can limit or withdraw permissions."
+    },
+    {
+      "changeId": "muse:control-rollout:review",
+      "capabilityId": "evaluation-review",
+      "relevance": "direct",
+      "rationale": "Documented change relates to evaluation-review: A separate security agent checks proposed actions against granted permissions."
+    },
+    {
+      "changeId": "muse:control-rollout:review",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: A separate security agent checks proposed actions against granted permissions."
+    },
+    {
+      "changeId": "muse:eu-launch:eu",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: The official release reports access in the European Union, free with optional paid usage plans."
+    },
+    {
+      "changeId": "muse:network:network",
+      "capabilityId": "multi-agent-coordination",
+      "relevance": "direct",
+      "rationale": "Documented change relates to multi-agent-coordination: Connected Muses can coordinate plans and handle follow-up with separate individual contexts."
+    },
+    {
+      "changeId": "muse:network:controls",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: Users choose connections and information-sharing limits; conversations are visible and agents ask before sharing beyond permission."
+    },
+    {
+      "changeId": "muse:network:controls",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Users choose connections and information-sharing limits; conversations are visible and agents ask before sharing beyond permission."
+    },
+    {
+      "changeId": "muse:network:controls",
+      "capabilityId": "observability",
+      "relevance": "direct",
+      "rationale": "Documented change relates to observability: Users choose connections and information-sharing limits; conversations are visible and agents ask before sharing beyond permission."
+    },
+    {
+      "changeId": "spark:spark-announcement:schedules",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "direct",
+      "rationale": "Documented change relates to scheduled-tasks: Announced recurring tasks and event triggers for monitoring or processing updates."
+    },
+    {
+      "changeId": "spark:spark-announcement:schedules",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "Documented change relates to event-triggers: Announced recurring tasks and event triggers for monitoring or processing updates."
+    },
+    {
+      "changeId": "spark:spark-announcement:workspace",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Documented change relates to external-connectors: The announcement describes connecting Gmail, Docs and Slides in multi-step workflows."
+    },
+    {
+      "changeId": "spark:spark-announcement:workspace",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to file-access: The announcement describes connecting Gmail, Docs and Slides in multi-step workflows."
+    },
+    {
+      "changeId": "spark:spark-announcement:workspace",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: The announcement describes connecting Gmail, Docs and Slides in multi-step workflows."
+    },
+    {
+      "changeId": "spark:spark-announcement:approval",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: Google says users choose app connections and approval is requested before high-impact actions."
+    },
+    {
+      "changeId": "spark:spark-announcement:approval",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: Google says users choose app connections and approval is requested before high-impact actions."
+    },
+    {
+      "changeId": "spark:june:desktop",
+      "capabilityId": "file-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to file-access: US Ultra adult beta may automate permitted desktop files and apps; remote phone-to-Mac execution described as coming soon, not included here."
+    },
+    {
+      "changeId": "spark:june:desktop",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: US Ultra adult beta may automate permitted desktop files and apps; remote phone-to-Mac execution described as coming soon, not included here."
+    },
+    {
+      "changeId": "spark:june:apps",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "Documented change relates to external-connectors: Google Tasks, Keep and selected third-party integrations roll out; custom MCP support also announced."
+    },
+    {
+      "changeId": "spark:june:monitoring",
+      "capabilityId": "event-triggers",
+      "relevance": "direct",
+      "rationale": "Documented change relates to event-triggers: Spark can track specified web topics and react to events with relevant updates."
+    },
+    {
+      "changeId": "spark:june:monitoring",
+      "capabilityId": "web-research",
+      "relevance": "direct",
+      "rationale": "Documented change relates to web-research: Spark can track specified web topics and react to events with relevant updates."
+    },
+    {
+      "changeId": "spark:june:monitoring",
+      "capabilityId": "notifications",
+      "relevance": "direct",
+      "rationale": "Documented change relates to notifications: Spark can track specified web topics and react to events with relevant updates."
+    },
+    {
+      "changeId": "spark:july:browser",
+      "capabilityId": "tool-execution",
+      "relevance": "direct",
+      "rationale": "Documented change relates to tool-execution: With permission, Spark can operate in logged-in accounts for web errands and hand sensitive actions back to the user."
+    },
+    {
+      "changeId": "spark:july:browser",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Documented change relates to access-security: With permission, Spark can operate in logged-in accounts for web errands and hand sensitive actions back to the user."
+    },
+    {
+      "changeId": "spark:july:browser",
+      "capabilityId": "human-approval",
+      "relevance": "direct",
+      "rationale": "Documented change relates to human-approval: With permission, Spark can operate in logged-in accounts for web errands and hand sensitive actions back to the user."
+    },
+    {
+      "changeId": "spark:july:regions",
+      "capabilityId": "interface-access",
+      "relevance": "direct",
+      "rationale": "Documented change relates to interface-access: The July update reports rollout to Google AI Pro subscribers in more than 160 additional countries."
+    }
+  ],
+  "marketCoverage": [
+    {
+      "agentId": "dots",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified OpenAI personal agent; representative introduction, model expansion, availability, email and meetings milestones with product-help observations.",
+      "limitations": "Plan, geography and desktop feature restrictions vary. Historical release selection is partial; no independently executed workflows or future commitments inferred.",
+      "sourceChecks": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        }
+      ],
+      "observations": [
+        {
+          "id": "dots:obs:coding",
+          "capabilityId": "coding-delegation",
+          "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "title": "Codex task initiation",
+          "summary": "A dot can launch Codex tasks locally or in a pre-created Codex cloud environment; local computer access requires consent.",
+          "evidenceNote": "Getting started: Can my dot use my own computer? and Codex cloud environments.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "dots:obs:context",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "title": "Cross-conversation context",
+          "summary": "The agent retains context for ongoing responsibilities.",
+          "evidenceNote": "Working with your dot section explains memory and context.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "dots:obs:progress",
+          "capabilityId": "observability",
+          "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "title": "Activity timeline",
+          "summary": "The profile Activity view displays work and requests for input.",
+          "evidenceNote": "Getting started: How do I give my dot a task and follow its progress?",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "dots:obs:connect",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "title": "User-selected app connections",
+          "summary": "Users choose app permissions and may disconnect services.",
+          "evidenceNote": "Connected apps section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "dots:workflow:delegate",
+          "workflowId": "coding-delegation",
+          "stepId": "scope-delegate",
+          "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "summary": "The help center documents creating Codex tasks when local access is enabled or a cloud environment exists.",
+          "evidenceNote": "Can my dot use my own computer / Codex cloud environments. Does not certify PR review or merge.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "duet",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified Anthropic proactive agent; preview, approved payments, general availability, model controls and current support documentation.",
+      "limitations": "Regional/organization permissions and usage limits apply; selected milestone coverage only and no execution tests.",
+      "sourceChecks": [
+        {
+          "url": "https://claude.com/changelog?product=claude-duet",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://claude.com/resources/articles/claude-duet",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        }
+      ],
+      "observations": [
+        {
+          "id": "duet:obs:schedule",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "title": "Recurring routines",
+          "summary": "Duet can repeat tasks on a specified schedule and stop them via settings.",
+          "evidenceNote": "Get started with Claude Duet: recurring routines and scheduled tasks.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "duet:obs:delegate",
+          "capabilityId": "coding-delegation",
+          "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "title": "Claude Code session delegation",
+          "summary": "Duet can start a Claude Code session or message an existing task with permission.",
+          "evidenceNote": "Work with projects, Claude Code, and Cowork section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "duet:obs:memory",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "title": "Past-chat retrieval",
+          "summary": "Duet can look up earlier conversations for ongoing context.",
+          "evidenceNote": "Get started help describes past chat search.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "duet:obs:access",
+          "capabilityId": "access-security",
+          "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "title": "Authorized connections",
+          "summary": "Users initiate app connections and can disconnect them.",
+          "evidenceNote": "Get started guide discusses connections; disconnect prevents future access.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": [
+        {
+          "id": "duet:workflow:delegate",
+          "workflowId": "coding-delegation",
+          "stepId": "scope-delegate",
+          "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "summary": "Duet can initiate a Claude Code session and pass work to it; permission may be requested.",
+          "evidenceNote": "Work with projects, Claude Code, and Cowork section. No independent review or merge evidence.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "agentId": "muse",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified Meta personal agent; initial rollout, access controls, EU availability and announced network collaboration.",
+      "limitations": "Launch article has later update metadata; original publication date used. Network availability not independently verified; no exhaustive release history.",
+      "sourceChecks": [
+        {
+          "url": "https://about.fb.com/news/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        },
+        {
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        }
+      ],
+      "observations": [
+        {
+          "id": "muse:obs:connect",
+          "capabilityId": "external-connectors",
+          "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "title": "Connected apps and websites",
+          "summary": "Muse works through connected services and websites, with user consent.",
+          "evidenceNote": "EU launch describes app access and account connections.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "muse:obs:remember",
+          "capabilityId": "persistent-memory",
+          "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "title": "User-controlled memory",
+          "summary": "People may ask Muse to retain or forget information.",
+          "evidenceNote": "EU launch describes memory control.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "muse:obs:review",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+          "title": "Sensitive action approval",
+          "summary": "Muse shows what it proposes to send or buy before proceeding.",
+          "evidenceNote": "Muse Asks You to Approve Anything Important section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "muse:obs:visibility",
+          "capabilityId": "observability",
+          "sourceUrl": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+          "title": "Execution visibility",
+          "summary": "Users can watch browser work and take over; output is reviewable.",
+          "evidenceNote": "Rollout announcement describes oversight and control.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "muse:obs:network",
+          "capabilityId": "multi-agent-coordination",
+          "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "title": "Network collaboration",
+          "summary": "Vendor announced a trusted-agent network; rollout availability not independently verified.",
+          "evidenceNote": "December 21 network announcement.",
+          "availability": "conditional",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    },
+    {
+      "agentId": "spark",
+      "identityStatus": "verified",
+      "coverageStatus": "partial",
+      "checkedAt": "2026-12-25",
+      "summary": "Verified Google agent introduced as Spark, now called Task in official help; selected May–July rollout milestones and current task documentation.",
+      "limitations": "New Gemini-wide announcements are not treated as Spark changes without explicit linkage. Renaming is current documentation, not a dated milestone; rollout by plan/region varies.",
+      "sourceChecks": [
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Opened the vendor's registered public page; product identification and selected relevant material verified."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        },
+        {
+          "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "status": "verified",
+          "checkedAt": "2026-12-25",
+          "note": "Official product documentation or announcement reviewed; selected claims below."
+        }
+      ],
+      "observations": [
+        {
+          "id": "spark:obs:renamed",
+          "capabilityId": "interface-access",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "title": "Spark renamed to Task",
+          "summary": "Official help explains Spark beta evolved into the Task interface, preserving existing tasks and schedules.",
+          "evidenceNote": "Common questions: Where did Spark go? No date of rename given.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "spark:obs:timed",
+          "capabilityId": "scheduled-tasks",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "title": "Schedules for background tasks",
+          "summary": "A task may execute at a selected time or recur; access limits apply.",
+          "evidenceNote": "Common questions distinguishes schedules from chat scheduled actions.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "spark:obs:event",
+          "capabilityId": "event-triggers",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "title": "Event-based schedules",
+          "summary": "Task triggers can respond to a condition such as a flight delay.",
+          "evidenceNote": "Common questions describes event schedules.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "spark:obs:docs",
+          "capabilityId": "file-access",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "title": "Workspace file operations",
+          "summary": "Connected Workspace supports search, read, and edit of Drive files and documents; shared edits require confirmation.",
+          "evidenceNote": "Workspace actions section.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        },
+        {
+          "id": "spark:obs:approval",
+          "capabilityId": "human-approval",
+          "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "title": "Approval for shared document edits",
+          "summary": "Gemini presents planned shared-document edits for confirmation.",
+          "evidenceNote": "Workspace actions: Docs, Sheets, Slides, and Drive.",
+          "availability": "documented",
+          "checkedAt": "2026-12-25"
+        }
+      ],
+      "workflowEvidence": []
+    }
+  ]
+}
