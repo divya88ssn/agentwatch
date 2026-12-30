@@ -7,11 +7,19 @@ export const PILOTS=Object.freeze({
 const hash=s=>createHash('sha256').update(s).digest('hex');
 function plain(s){return s.replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/\s+/g,' ').trim()}
 function field(body,tag){return body.match(new RegExp('<'+tag+'(?:\\s[^>]*)?>([\\s\\S]*?)</'+tag+'>','i'))?.[1]??''}
-function dateFromRss(s){if(!/^[A-Z][a-z]{2}, \d{1,2} [A-Z][a-z]{2} \d{4} \d{2}:\d{2}:\d{2} GMT$/.test(s))return null;const d=new Date(s);return isNaN(d)?null:d.toISOString().slice(0,10)}
+function dateFromRss(s){
+ // Accept only the observed explicit GMT RSS format. Reject normalized impossible
+ // dates, incorrect weekdays and out-of-range time components by round-trip.
+ const m=s.match(/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun), (\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{4}) (\d{2}):(\d{2}):(\d{2}) GMT$/);
+ if(!m)return null;
+ const canonical=m[1]+', '+m[2].padStart(2,'0')+' '+m[3]+' '+m[4]+' '+m[5]+':'+m[6]+':'+m[7]+' GMT';
+ const d=new Date(canonical);
+ return !isNaN(d)&&d.toUTCString()===canonical?d.toISOString().slice(0,10):null;
+}
 function dateFromHeading(s){const m=s.match(/^(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}), (\d{4})$/);if(!m)return null;const months='January February March April May June July August September October November December'.split(' ');const day=m[2].padStart(2,'0');const date=m[3]+'-'+String(months.indexOf(m[1])+1).padStart(2,'0')+'-'+day;const d=new Date(date);return !isNaN(d)&&d.toISOString().startsWith(date)?date:null}
 function record(source,identity,url,title,date,body,kind){
  if(!title||!identity||!date)throw Error('Missing or invalid item identity/title/date');
- return {sourceId:source,identity,url,title,date,status:'unknown',itemType:kind,contentFingerprint:hash(body),metadataFingerprint:hash(JSON.stringify([url,title,date])),bodyEvidence:body||null,requiresHumanReview:true};
+ return {sourceId:source,identity,url,title,date,status:'unknown',itemType:kind,contentFingerprint:body?hash(body):null,metadataFingerprint:hash(JSON.stringify([url,title,date])),bodyEvidence:body||null,requiresHumanReview:true};
 }
 export function parseRss(raw){
  if(/<!DOCTYPE|<!ENTITY/i.test(raw)||!/<rss\b/.test(raw)||!/<\/rss>\s*$/.test(raw))throw Error('Unexpected RSS document');

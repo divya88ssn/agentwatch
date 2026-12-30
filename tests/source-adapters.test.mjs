@@ -17,6 +17,9 @@ test('RSS: metadata only, no product attribution/status and rejects invalid date
  const result=parseRss(rss(item('a')+item('b','Missing','')+item('c').replaceAll('claude.com','evil.example')));
  assert.equal(result.items.length,1);assert.equal(result.invalid,2);assert.equal(result.items[0].status,'unknown');assert.equal(result.items[0].bodyEvidence,null);
  assert.throws(()=>parseRss('<!DOCTYPE rss>'+rss(item('a'))));
+ const badDates=['Mon, 30 Feb 2026 12:00:00 GMT','Tue, 21 Dec 2026 21:46:37 GMT','Mon, 21 Dec 2026 24:00:00 GMT','Mon, 21 Dec 2026 21:60:00 GMT','2026-12-21'];
+ for(const [i,date] of badDates.entries()){const bad=parseRss(rss(item('bad-'+i,'Invalid',date)));assert.equal(bad.items.length,0);assert.equal(bad.invalid,1)}
+ assert.equal(parseRss(rss(item('valid','Valid','Tue, 1 Dec 2026 12:00:00 GMT'))).items[0].date,'2026-12-01');
 });
 test('Poke: dated anchored sections, unique identities for repeated title, rejects bad date/layout',()=>{
  const p=parsePoke(html);assert.equal(p.items.length,2);assert.notEqual(p.items[0].identity,p.items[1].identity);

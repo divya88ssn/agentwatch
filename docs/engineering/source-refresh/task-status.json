@@ -12,14 +12,23 @@
       "verification": "passed",
       "acceptance": [
         {
-          "id": "S1-01",
-          "criterion": "All exact IDs, methods, URLs and counts checked by targeted test.",
+          "criterion": "Exact 51 unique canonical source IDs, no omitted or duplicate source",
           "status": "passed",
           "evidence": [
-            "data/catalog.json",
             "docs/engineering/source-refresh/feasibility.json",
-            "node --test tests/source-adapters.test.mjs: 6/6 passed"
-          ]
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "S1-01"
+        },
+        {
+          "criterion": "21 agent groupings and registered URLs/methods (6 GitHub, 45 research)",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.json",
+            "docs/engineering/source-refresh/feasibility.md",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "S1-02"
         }
       ],
       "remaining": []
@@ -32,13 +41,29 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "S2-01",
-          "criterion": "All 51 URLs inspected as feasibility snapshots; weekly exact UTC audit not performed.",
-          "status": "partial",
+          "criterion": "All 51 registered pages readable as public feasibility snapshots",
+          "status": "passed",
           "evidence": [
-            "docs/engineering/source-refresh/feasibility.json",
-            "docs/engineering/source-refresh/feasibility.md"
-          ]
+            "docs/engineering/source-refresh/feasibility.json"
+          ],
+          "id": "S2-01"
+        },
+        {
+          "criterion": "Actual weekly UTC attempts, outcomes, scope, source citations and last success",
+          "status": "pending",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "S2-02"
+        },
+        {
+          "criterion": "Distinguish bounded retrieval partial or failed from complete review",
+          "status": "passed",
+          "evidence": [
+            "scripts/source-adapters.mjs",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "S2-03"
         }
       ],
       "remaining": [
@@ -53,13 +78,21 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "S3-01",
-          "criterion": "Metadata diff only, not semantic or material-change analysis.",
-          "status": "partial",
+          "criterion": "Traceable metadata changes and previous item preservation on failed retrieval",
+          "status": "passed",
           "evidence": [
             "scripts/source-adapters.mjs",
             "tests/source-adapters.test.mjs"
-          ]
+          ],
+          "id": "S3-01"
+        },
+        {
+          "criterion": "Compare official bodies, original factual dates and accepted evidence for reviewed material release/capability/status/documentation changes",
+          "status": "pending",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "S3-02"
         }
       ],
       "remaining": [
@@ -74,14 +107,32 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "S4-01",
-          "criterion": "Candidate-only branch and ignored local outputs; existing candidate infrastructure unchanged.",
+          "criterion": "Candidate-only metadata retrieval, ignored evidence and no accepted dataset writes",
+          "status": "passed",
+          "evidence": [
+            "scripts/source-adapter-cli.mjs",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "S4-01"
+        },
+        {
+          "criterion": "Validate actual source-grounded capability candidate against existing intelligence scripts",
+          "status": "pending",
+          "evidence": [
+            "scripts/source-drafts.mjs",
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "S4-02"
+        },
+        {
+          "criterion": "Research-only sources manually evidence-backed; preserve prior claims",
           "status": "partial",
           "evidence": [
-            "scripts/refresh.mjs",
-            "scripts/source-adapter-cli.mjs",
-            "scripts/source-drafts.mjs"
-          ]
+            "docs/engineering/source-refresh/feasibility.json",
+            "docs/engineering/source-refresh/tasks.md",
+            "scripts/source-adapters.mjs"
+          ],
+          "id": "S4-03"
         }
       ],
       "remaining": [
@@ -96,13 +147,21 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "S5-01",
-          "criterion": "Baseline report infrastructure and historical report exist; no current dated scheduled PR.",
-          "status": "partial",
+          "criterion": "Generate dated Markdown and JSON one-row-per-source report infrastructure",
+          "status": "passed",
           "evidence": [
             "scripts/source-audit-cli.mjs",
             "docs/engineering/source-refresh/reports/2026-12-25.md"
-          ]
+          ],
+          "id": "S5-01"
+        },
+        {
+          "criterion": "Open a new dated report-only weekly PR; preserve accepted snapshot separate from candidate",
+          "status": "pending",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "S5-02"
         }
       ],
       "remaining": [
@@ -117,13 +176,29 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "S6-01",
-          "criterion": "Existing merge gate documented; no candidate publication review performed.",
-          "status": "partial",
+          "criterion": "Document baseline CI, exact candidate semantic review, owner-approved separate data PR and no unattended merge",
+          "status": "passed",
           "evidence": [
             "docs/engineering/merge-policy.md",
             "docs/engineering/source-refresh/tasks.md"
-          ]
+          ],
+          "id": "S6-01"
+        },
+        {
+          "criterion": "Execute independent semantic review, CI and scope inspection on an actual material candidate",
+          "status": "pending",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "S6-02"
+        },
+        {
+          "criterion": "Obtain owner publication approval for material candidate if applicable",
+          "status": "pending",
+          "evidence": [
+            "docs/engineering/merge-policy.md"
+          ],
+          "id": "S6-03"
         }
       ],
       "remaining": [
@@ -138,12 +213,28 @@
       "verification": "blocked",
       "acceptance": [
         {
-          "id": "S7-01",
-          "criterion": "Existing trigger configured; actual scheduled occurrence is in future.",
+          "criterion": "Existing trigger and first planned run recorded",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "S7-01"
+        },
+        {
+          "criterion": "First actual scheduled audit interval, full source ledger and report PR",
           "status": "blocked",
           "evidence": [
             "docs/engineering/source-refresh/tasks.md"
-          ]
+          ],
+          "id": "S7-02"
+        },
+        {
+          "criterion": "Report link/required escalation to owner after first live run",
+          "status": "blocked",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "S7-03"
         }
       ],
       "remaining": [
@@ -158,14 +249,40 @@
       "verification": "passed",
       "acceptance": [
         {
-          "id": "A1-01",
-          "criterion": "All 51 / 21 accounted for; explicit automation unknown and blockers for 43, existing six and two verified pilot surfaces; counts and source links.",
+          "criterion": "51/51 source IDs and 21/21 agent groupings; registered method and URL retained",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.json",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "A1-01"
+        },
+        {
+          "criterion": "Official documented RSS and directly inspected HTML pilot surface; six existing feeds distinguished",
           "status": "passed",
           "evidence": [
             "docs/engineering/source-refresh/feasibility.json",
             "docs/engineering/source-refresh/feasibility.md",
-            "node --test tests/source-adapters.test.mjs: 6/6 passed"
-          ]
+            "https://claude.com/changelog/rss.xml",
+            "https://poke.com/docs/release-notes"
+          ],
+          "id": "A1-02"
+        },
+        {
+          "criterion": "Unknown entries explicitly state blocker, human assessment and unverified constraints rather than guessed feeds",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.json"
+          ],
+          "id": "A1-03"
+        },
+        {
+          "criterion": "Counts by method, agent, baseline and future eligibility published",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.md"
+          ],
+          "id": "A1-04"
         }
       ],
       "remaining": []
@@ -178,15 +295,47 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "A2-01",
-          "criterion": "Fixed-source bounded RSS and HTML metadata pilots, actual two manual runs, six fixture regression tests.",
+          "criterion": "Fixed-source contract preserves identity, URL, date, status unknown, attempted/successful times, bounded scope/errors and fingerprints",
+          "status": "passed",
+          "evidence": [
+            "scripts/source-adapters.mjs",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "A2-01"
+        },
+        {
+          "criterion": "Direct live official structured RSS and HTML metadata pilots, source-equivalence at metadata level",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.md"
+          ],
+          "id": "A2-02"
+        },
+        {
+          "criterion": "Fixture new/changed/unchanged, missing/malformed dates, duplicate, transient error/rate limit, redirects and dynamic/unavailable",
+          "status": "passed",
+          "evidence": [
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "A2-03"
+        },
+        {
+          "criterion": "Pagination/window completeness and source-specific launch-status/body equivalence",
           "status": "partial",
           "evidence": [
             "scripts/source-adapters.mjs",
-            "scripts/source-adapter-cli.mjs",
-            "tests/source-adapters.test.mjs",
             "docs/engineering/source-refresh/feasibility.md"
-          ]
+          ],
+          "id": "A2-04"
+        },
+        {
+          "criterion": "Manual fallback and recurring eligibility independent review",
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.json",
+            "docs/engineering/source-refresh/feasibility.md"
+          ],
+          "id": "A2-05"
         }
       ],
       "remaining": [
@@ -201,15 +350,40 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "A3-01",
-          "criterion": "Stable identity, metadata fingerprint, bounded no-delete comparison, retry no-change and recovery fixture.",
-          "status": "partial",
+          "criterion": "Repeated runs have no duplicate additions; same title distinct official IDs",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.md",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "A3-01"
+        },
+        {
+          "criterion": "Failed retrieval preserves prior success and retained observations",
+          "status": "passed",
           "evidence": [
             "scripts/source-adapters.mjs",
-            "scripts/source-adapter-cli.mjs",
-            "tests/source-adapters.test.mjs",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "A3-02"
+        },
+        {
+          "criterion": "Candidate diff traceable metadata change with before/after",
+          "status": "passed",
+          "evidence": [
+            "scripts/source-adapters.mjs",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "A3-03"
+        },
+        {
+          "criterion": "Material-body content fingerprints and authoritative status correction history/rationale",
+          "status": "pending",
+          "evidence": [
+            "scripts/source-adapters.mjs",
             "docs/engineering/source-refresh/feasibility.md"
-          ]
+          ],
+          "id": "A3-04"
         }
       ],
       "remaining": [
@@ -224,12 +398,29 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "A4-01",
-          "criterion": "Counts across all sources and explicit fallback; pilot coverage is metadata only.",
-          "status": "partial",
+          "criterion": "Report 8/51 sources, 8/21 agents collector or partial pilot; 2/45 research pilots, 43 unknown",
+          "status": "passed",
           "evidence": [
             "docs/engineering/source-refresh/feasibility.md"
-          ]
+          ],
+          "id": "A4-01"
+        },
+        {
+          "criterion": "Explicit source URL and scope plus manual fallback",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.json",
+            "docs/engineering/source-refresh/feasibility.md"
+          ],
+          "id": "A4-02"
+        },
+        {
+          "criterion": "Expand approved eligible adapters and independently verify actual source equivalence/permissions",
+          "status": "pending",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.md"
+          ],
+          "id": "A4-03"
         }
       ],
       "remaining": [
@@ -244,13 +435,38 @@
       "verification": "blocked",
       "acceptance": [
         {
-          "id": "A5-01",
-          "criterion": "Candidate pilots support bounded retry and retained state, but two scheduled runs have not occurred.",
-          "status": "blocked",
+          "criterion": "Use existing Monday trigger; no new schedule",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "A5-01"
+        },
+        {
+          "criterion": "Bounded retries, durable pilot state, dedup, partial/fail, preserve last success",
+          "status": "passed",
           "evidence": [
             "scripts/source-adapters.mjs",
+            "scripts/source-adapter-cli.mjs",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "A5-02"
+        },
+        {
+          "criterion": "First scheduled report and full 51/21 audit ledger with exact interval",
+          "status": "blocked",
+          "evidence": [
             "docs/engineering/source-refresh/tasks.md"
-          ]
+          ],
+          "id": "A5-03"
+        },
+        {
+          "criterion": "Second scheduled report and predecessor/retry idempotence plus actual recovery/escalation",
+          "status": "blocked",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "A5-04"
         }
       ],
       "remaining": [
@@ -265,13 +481,41 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "A6-01",
-          "criterion": "Pending abstaining draft schema and structural safeguards; no external model, no publish.",
-          "status": "partial",
+          "criterion": "Schema-bound abstaining draft with pending review and source provenance",
+          "status": "passed",
           "evidence": [
             "scripts/source-drafts.mjs",
             "tests/source-adapters.test.mjs"
-          ]
+          ],
+          "id": "A6-01"
+        },
+        {
+          "criterion": "Reject mismatched source, dates/status, missing body, unknown taxonomy IDs, guessed workflow claims, fixes/removal unverified gains",
+          "status": "passed",
+          "evidence": [
+            "scripts/source-drafts.mjs",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "A6-02"
+        },
+        {
+          "criterion": "Actually retrieved bodies generate reviewed release facts and capability hypotheses, preserve corrections/removals and semantic support",
+          "status": "pending",
+          "evidence": [
+            "scripts/source-drafts.mjs",
+            "docs/engineering/source-refresh/feasibility.md"
+          ],
+          "id": "A6-03"
+        },
+        {
+          "criterion": "No new model/access and local evidence only",
+          "status": "passed",
+          "evidence": [
+            "scripts/source-adapter-cli.mjs",
+            "scripts/source-drafts.mjs",
+            "docs/engineering/source-refresh/feasibility.md"
+          ],
+          "id": "A6-04"
         }
       ],
       "remaining": [
@@ -286,13 +530,28 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "A7-01",
-          "criterion": "Synthetic negative fixtures only, no reviewed gold or measured semantic accuracy.",
-          "status": "partial",
+          "criterion": "Synthetic negative fixtures for malformed/no-body and unsupported claims",
+          "status": "passed",
           "evidence": [
-            "tests/source-adapters.test.mjs",
+            "tests/source-adapters.test.mjs"
+          ],
+          "id": "A7-01"
+        },
+        {
+          "criterion": "Reviewed source-stratified gold sample with release/status/fixes/removal negatives and documented selection/denominator",
+          "status": "pending",
+          "evidence": [
             "docs/engineering/source-refresh/feasibility.md"
-          ]
+          ],
+          "id": "A7-02"
+        },
+        {
+          "criterion": "Per-field metrics, unresolved errors, thresholds and exact-head independent disposition",
+          "status": "pending",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.md"
+          ],
+          "id": "A7-03"
         }
       ],
       "remaining": [
@@ -307,14 +566,30 @@
       "verification": "partial",
       "acceptance": [
         {
-          "id": "A8-01",
-          "criterion": "Existing owner gate and candidate-only CLI; no material candidate or publication.",
-          "status": "partial",
+          "criterion": "Existing runbook enforces owner review, data-only vs report-only, no unattended publication",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md",
+            "docs/engineering/merge-policy.md"
+          ],
+          "id": "A8-01"
+        },
+        {
+          "criterion": "Real material candidate PR references weekly report, exact base/head, source citations, measured deltas, CI and independent review",
+          "status": "pending",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "A8-02"
+        },
+        {
+          "criterion": "Owner approval and recorded publication SHA/time, post-merge verification or report-only no-change",
+          "status": "pending",
           "evidence": [
             "docs/engineering/merge-policy.md",
-            "docs/engineering/source-refresh/tasks.md",
-            "scripts/source-adapter-cli.mjs"
-          ]
+            "docs/engineering/source-refresh/tasks.md"
+          ],
+          "id": "A8-03"
         }
       ],
       "remaining": [
