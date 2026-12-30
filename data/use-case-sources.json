@@ -80,7 +80,7 @@
     {
       "agentId": "poke",
       "status": "verified-source",
-      "note": "Tracked public discovery sources. Official recipes index and web search for first-person Poke personal agent stories. Recipe category labels visible, individual recipe contents not exposed; no qualifying report verified."
+      "note": "Verified official recipes index and original first-person account of recurring daily briefing; source accuracy and efficacy remain unverified."
     },
     {
       "agentId": "alien",
@@ -450,12 +450,12 @@
     {
       "id": "spark:gemini-task:discovery",
       "agentId": "spark",
-      "sourceClass": "first-person-project",
+      "sourceClass": "provider-case-study",
       "label": "Gemini Task product guidance and author's use reports",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
       "checkedAt": "2026-12-30",
       "access": "public",
-      "limitations": "Google executive's first-person reports and vendor guidance, not independent validation; Task feature availability varies.",
+      "limitations": "Google executive’s reported personal usage, vendor-published; not an independent customer study.",
       "method": "Manual discovery, then source verification",
       "nextTask": "Distinguish author's actual examples from illustrative prompts and older Spark releases.",
       "scope": "individual-evidence-page"
@@ -705,6 +705,19 @@
       "limitations": "Pseudonymous comment, beta, conflicting reports in thread; original date unknown.",
       "method": "Manual public page review; open each original item, verify product and evidence class",
       "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "individual-evidence-page"
+    },
+    {
+      "id": "poke:ai-news:discovery",
+      "agentId": "poke",
+      "sourceClass": "first-person-project",
+      "label": "Poke Pro daily news briefing: first-person account",
+      "url": "https://canberk.me/blog/poke-imessage-experience/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Author-reported recurring workflow; article created with AI assistance; visible briefing has no source links; no measured accuracy or time savings.",
+      "method": "Manual original first-person source review",
+      "nextTask": "Recheck source and preserve prior evidence if unavailable.",
       "scope": "individual-evidence-page"
     }
   ]

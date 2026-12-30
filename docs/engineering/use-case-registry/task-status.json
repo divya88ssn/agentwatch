@@ -18,7 +18,7 @@
           "evidence": [
             "data/use-cases.json",
             "tests/use-cases.test.mjs",
-            "npm test: 45/45"
+            "npm test: 46/46"
           ]
         }
       ],
@@ -80,7 +80,8 @@
           "evidence": [
             "tests/use-cases.test.mjs",
             "tests/use-case-curation.test.mjs",
-            "npm test: 45/45"
+            "npm test: 46/46",
+            "Clean npm ci and npm run ci: three validators, 46 tests, production build (feature candidate)"
           ]
         }
       ],
@@ -96,8 +97,10 @@
         {
           "id": "U5-1",
           "criterion": "Independent semantic and responsive UI review at exact head",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "data/use-case-curation-reviews.json: independent semantic review of 13 new candidates; revised exact fingerprints approved, final remote PR review pending"
+          ]
         },
         {
           "id": "U5-2",
@@ -107,8 +110,8 @@
         }
       ],
       "remaining": [
-        "Independent reviewer has not yet reviewed this head.",
-        "Owner merge decision pending."
+        "Final remote-head independent code and CI review pending; graphical, responsive and deep-link verification still pending.",
+        "Owner main merge/publication decision pending."
       ]
     },
     {
@@ -116,29 +119,32 @@
       "title": "Broaden researched coverage",
       "specAcceptance": "Sample remaining catalog agents by category; report reviewed-no-story separately from not researched. Search official showcases then public first-person sources; do not pad with inferred use cases.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "U6-1",
           "criterion": "All 13 previously unsampled agents examined; source-specific scope and distinction between no report, pending report and tutorials",
           "status": "passed",
           "evidence": [
-            "data/use-case-curation-audit.json",
-            "data/use-case-candidates.json",
-            "src/UseCaseRegistry.tsx",
-            "node scripts/use-case-curation.mjs validate: 12 candidates, 21 rows"
+            "data/use-case-curation-audit.json: 21 audit rows; all 13 previously unsampled agents reviewed",
+            "data/use-case-sources.json: 47 tracked sources",
+            "data/use-case-curation-reviews.json: 13 reviewed candidates (8 reported use cases, 5 documented examples)",
+            "src/UseCaseRegistry.tsx: reviewed records and evidence type differentiated"
           ]
         },
         {
           "id": "U6-2",
           "criterion": "Publication-grade entailed cases independently reviewed",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "PR #15: independent semantic review of original source pages and candidate fingerprints; 3 narrowed wording revisions and Poke addition expressly approved",
+            "data/use-case-curation-reviews.json: reviewer identity, notes, exact fingerprint/date for all 13 records",
+            "node scripts/use-case-curation.mjs propose /tmp/agentwatch-usecase-proposed.json: 22 proposed records; feature candidate only",
+            "data/use-cases.json: 22 reviewed records, 20/21 agents; Alien remains no qualifying story"
+          ]
         }
       ],
-      "remaining": [
-        "Independent semantic review and owner publication of candidate records."
-      ]
+      "remaining": []
     },
     {
       "id": "U7",
@@ -154,7 +160,8 @@
           "evidence": [
             "data/use-case-sources.json",
             "data/use-case-curation-audit.json",
-            "docs/engineering/use-case-registry/curation-runbook.md"
+            "docs/engineering/use-case-registry/curation-runbook.md",
+            "47 tracked sources across 21 agents; 19 recurring surfaces across 19 agents; Alien/Tomo still gap"
           ]
         },
         {
@@ -164,19 +171,22 @@
           "evidence": [
             "scripts/use-case-curation.mjs",
             "tests/use-case-curation.test.mjs",
-            "npm test: 45/45"
+            "npm test: 46/46",
+            "data/use-case-curation-reviews.json: exact fingerprints, reviewer and date archived; pending queue now empty after reviewed proposal"
           ]
         },
         {
           "id": "U7-3",
-          "criterion": "Independent semantic review and repeat-run publication gate exercised with real reviewed records",
-          "status": "pending",
-          "evidence": []
+          "criterion": "Repeat-run gate demonstrated operationally without unattended publication, including independent semantic review of new candidates",
+          "status": "partial",
+          "evidence": [
+            "13 independent exact-candidate semantic approvals archived; proposal command generated a non-overwriting 22-record candidate output; no actual second collection run"
+          ]
         }
       ],
       "remaining": [
-        "Alien and Tomo recurring source gaps; mixed indexes require product-specific filtering.",
-        "Human review and actual repeat-run not yet performed."
+        "Alien and Tomo recurring-source gaps; mixed indexes require product-specific filtering.",
+        "Repeat real collection and compare new candidates/diffs before proposing automated schedule; owner main publication and exact-head reviewer verification remain pending."
       ]
     }
   ]

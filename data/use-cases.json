@@ -10,17 +10,17 @@
     {
       "agentId": "duet",
       "status": "sampled",
-      "note": "Representative source-backed sample; not exhaustive."
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "muse",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. Only concrete prompt illustration retained; named owner feedback lacks discrete workflow; candidate vendor news article could not be opened."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "spark",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. Vendor employee self-report, not independent consumer evidence."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "grok-bot",
@@ -29,18 +29,18 @@
     },
     {
       "agentId": "perplexity",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. Prompt example retained; broader Computer business report did not establish Personal Computer identity."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "manus-cue",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. Illustration only; no sufficiently attributable Cue user report opened."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "siri",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. One commenter self-report kept; conflicting experiences and beta limitation."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "openclaw",
@@ -54,8 +54,8 @@
     },
     {
       "agentId": "nod",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. Supplier screenshot illustration; requested n8n task handoff in forum was prospective, not executed."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "khoj",
@@ -64,23 +64,23 @@
     },
     {
       "agentId": "open-interpreter",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. Documented prompt; historical CLI discussions not assumed to describe Work."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "nanoclaw",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. Custom fork self-report; not standard capability."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "instinct",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. Author's own workflow only; referral affiliation possible."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "poke",
-      "status": "no-qualifying-story",
-      "note": "No additional reviewed and published story yet. Recipe category labels visible, individual recipe contents not exposed; no qualifying report verified."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "alien",
@@ -89,8 +89,8 @@
     },
     {
       "agentId": "fo",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. Launch note explicitly labels tasks real; vendor report only."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "town",
@@ -104,8 +104,8 @@
     },
     {
       "agentId": "tomo",
-      "status": "candidate-pending",
-      "note": "No additional reviewed and published story yet. Actual vendor-reported purchase; index has no readable posts in inspected public surface; recurring discovery remains unverified."
+      "status": "sampled",
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     }
   ],
   "entries": [
@@ -269,6 +269,240 @@
       "actions": "Research prospects, organize results, build map, categorize prospects by fit",
       "output": "Spreadsheet and interactive map",
       "limitations": "First-person community report and screenshot; no independent accuracy, sales impact or repeat-use proof for this task.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "duet:inbox-task-setup",
+      "sourceId": "duet:setup:discovery",
+      "agentId": "duet",
+      "kind": "community-report",
+      "domain": "Personal productivity",
+      "title": "Turn inbox follow-ups into tasks",
+      "attribution": "Pseudonymous ClaudeDuet community author",
+      "publishedAt": null,
+      "sourceUrl": "https://www.reddit.com/r/ClaudeDuet/comments/1yo88zt/my_claude_duet_setup/",
+      "summary": "The author reports using Duet to turn items needing attention from their inbox into tasks.",
+      "trigger": "Inbox review (exact trigger unspecified)",
+      "inputs": "Inbox",
+      "actions": "Read messages and identify actionable items",
+      "output": "Task list",
+      "limitations": "Self-report; cadence, task accuracy and a specific event trigger were not established.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "muse:growth-plan-example",
+      "sourceId": "muse:small-business:discovery",
+      "agentId": "muse",
+      "kind": "documented-tutorial",
+      "domain": "Business operations",
+      "title": "Analyze sales and campaign performance for a growth plan",
+      "attribution": "Meta newsroom",
+      "publishedAt": "2026-09-29",
+      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-small-business/",
+      "summary": "Meta suggests reviewing annual sales, campaigns and social activity to produce a plan for next year's business targets.",
+      "trigger": "Business planning request",
+      "inputs": "Sales, campaign and social performance",
+      "actions": "Analyze performance and create a growth plan",
+      "output": "Proposed growth plan",
+      "limitations": "Prompt illustration only; no completed customer workflow or outcome reported.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "spark:school-calendar",
+      "sourceId": "spark:gemini-task:discovery",
+      "agentId": "spark",
+      "kind": "vendor-case-study",
+      "domain": "Personal productivity",
+      "title": "Turn school email dates into a shared calendar",
+      "attribution": "Google VP Josh Woodward",
+      "publishedAt": "2026-11-17",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "summary": "The Google executive reports forwarding school emails and receiving calendar entries with his spouse invited; Gemini also flagged a schedule conflict.",
+      "trigger": "Forward school emails",
+      "inputs": "School messages and calendar",
+      "actions": "Extract dates, add events and flag conflict",
+      "output": "Shared calendar events and a suggested follow-up",
+      "limitations": "Vendor employee's personal account, not an independent customer study; no evidence of repeated accuracy.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "perplexity:invoice-example",
+      "sourceId": "perplexity:windows:discovery",
+      "agentId": "perplexity",
+      "kind": "documented-tutorial",
+      "domain": "Business operations",
+      "title": "Reconcile invoices against prior payments",
+      "attribution": "Perplexity product page",
+      "publishedAt": null,
+      "sourceUrl": "https://www.perplexity.ai/en-GB/hub/products/computer-for-windows",
+      "summary": "The Windows Personal Computer showcase illustrates reconciling invoices and identifying duplicate payments.",
+      "trigger": "Reconciliation request",
+      "inputs": "Invoice spreadsheet and Q2 payment records",
+      "actions": "Compare invoices and prior payments; flag duplicates",
+      "output": "Proposed duplicate flags",
+      "limitations": "Example prompt, not a completed customer report or verified financial result.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "manus-cue:launch-team-example",
+      "sourceId": "manus-cue:launch:discovery",
+      "agentId": "manus-cue",
+      "kind": "documented-tutorial",
+      "domain": "Business operations",
+      "title": "Coordinate a launch planning team",
+      "attribution": "Manus launch announcement",
+      "publishedAt": "2026-09-28",
+      "sourceUrl": "https://manus.im/en/blog/introducing-manus-2-0",
+      "summary": "The Cue launch article illustrates several agents dividing venue research, shortlisting and slide drafting, while the user retains the final decision.",
+      "trigger": "Shared event-planning goal",
+      "inputs": "Launch requirements",
+      "actions": "Distribute venue research, shortlist and deck drafting",
+      "output": "Shortlist and draft deck",
+      "limitations": "Illustrative workflow; early-access product, no actual team or completed launch identified.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "siri:photo-invitation-calendar",
+      "sourceId": "siri:beta-calendar:discovery",
+      "agentId": "siri",
+      "kind": "community-report",
+      "domain": "Personal productivity",
+      "title": "Add a photo invitation to calendar",
+      "attribution": "Pseudonymous r/ios commenter",
+      "publishedAt": null,
+      "sourceUrl": "https://www.reddit.com/r/ios/comments/1yniym8/siri_is_useful_now/",
+      "summary": "A commenter in an iOS 27.3 discussion reports using Siri AI to add an invitation received as a photo to their calendar.",
+      "trigger": "Add-to-calendar request",
+      "inputs": "Photo invitation",
+      "actions": "Interpret invitation and add calendar event",
+      "output": "Calendar event",
+      "limitations": "One self-report; commenter software version unconfirmed; thread includes conflicting user experiences; accuracy not independently verified.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "nod:supplier-example",
+      "sourceId": "nod:docs:discovery",
+      "agentId": "nod",
+      "kind": "documented-tutorial",
+      "domain": "Business operations",
+      "title": "Compare suppliers and draft a response",
+      "attribution": "Nod documentation",
+      "publishedAt": null,
+      "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+      "summary": "The Nod introductory documentation depicts comparing three suppliers in a table and drafting an unsent response.",
+      "trigger": "Supplier comparison request",
+      "inputs": "Three suppliers",
+      "actions": "Compare suppliers and draft reply",
+      "output": "Comparison table and unsent draft",
+      "limitations": "Documentation illustration; no independent customer use, preview product.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "open-interpreter:receipts-example",
+      "sourceId": "open-interpreter:work-ideas:discovery",
+      "agentId": "open-interpreter",
+      "kind": "documented-tutorial",
+      "domain": "Business operations",
+      "title": "Turn receipt files into a categorized spreadsheet",
+      "attribution": "Interpreter Work documentation",
+      "publishedAt": null,
+      "sourceUrl": "https://www.openinterpreter.com/docs/desktop/use-cases",
+      "summary": "The Work documentation proposes extracting receipt dates, shops, amounts and tax, categorizing them and flagging unreadable receipts.",
+      "trigger": "Receipt organization request",
+      "inputs": "Receipt copies and categories file",
+      "actions": "Read, categorize and flag unclear records",
+      "output": "Structured receipt spreadsheet",
+      "limitations": "Suggested prompt only; specific to Interpreter Work, not historical CLI; no execution results.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "nanoclaw:admin-bridge",
+      "sourceId": "nanoclaw:bridge-report:discovery",
+      "agentId": "nanoclaw",
+      "kind": "community-report",
+      "domain": "Developer productivity",
+      "title": "Connect NanoClaw to a server-admin coding agent",
+      "attribution": "GitHub community contributor",
+      "publishedAt": "2026-02-20",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/discussions/330",
+      "summary": "A contributor describes building a file-based bridge between NanoClaw and Claude Code and reports an exchange checking duplicate containers.",
+      "trigger": "Agent diagnostic request",
+      "inputs": "Shared log files and server state",
+      "actions": "Exchange asynchronous messages and request container checks",
+      "output": "Reported container-check result",
+      "limitations": "Custom code modification, not stock feature; self-reported log, no independent replication.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "instinct:daily-news",
+      "sourceId": "instinct:reddit:discovery",
+      "agentId": "instinct",
+      "kind": "community-report",
+      "domain": "Personal productivity",
+      "title": "Receive a personalized daily news briefing",
+      "attribution": "Pseudonymous ThinkingDeeplyAI author",
+      "publishedAt": null,
+      "sourceUrl": "https://www.reddit.com/r/ThinkingDeeplyAI/comments/1y2s26z/results_from_using_the_instinct_ai_personal/",
+      "summary": "The author reports a daily 9 a.m. briefing covering news topics they care about.",
+      "trigger": "Daily scheduled briefing",
+      "inputs": "User news interests",
+      "actions": "Collect and summarize relevant stories",
+      "output": "Daily news briefing",
+      "limitations": "Referral link present in source; only author's stated personal usage counted, not aggregated claims; exact original date unavailable.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "fo:gift-overseas",
+      "sourceId": "fo:launch:discovery",
+      "agentId": "fo",
+      "kind": "vendor-case-study",
+      "domain": "Personal productivity",
+      "title": "Send a birthday gift overseas",
+      "attribution": "Wajo founder, unnamed real user",
+      "publishedAt": "2026-08-25",
+      "sourceUrl": "https://wajo.ai/blog/unveiling-wajo/",
+      "summary": "The founder’s launch note says Fo sent a birthday gift internationally in time for a holiday.",
+      "trigger": "Birthday gift task",
+      "inputs": "Recipient and occasion context; other inputs not specified",
+      "actions": "Arrange and send gift overseas",
+      "output": "Gift reportedly sent overseas in time for a holiday; delivery unverified",
+      "limitations": "Vendor-reported real user task, not independently verified; exact workflow details, delivery and recipient feedback unspecified.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "tomo:textbook-purchase",
+      "sourceId": "tomo:link:discovery",
+      "agentId": "tomo",
+      "kind": "vendor-case-study",
+      "domain": "Personal productivity",
+      "title": "Buy a textbook to support language learning",
+      "attribution": "Tomo Blog, unnamed user",
+      "publishedAt": "2026-09-09",
+      "sourceUrl": "https://www.tomo.ai/blog/tomo-x-link",
+      "summary": "Tomo states its first purchase was a Japanese-language textbook for a user pursuing language learning.",
+      "trigger": "Language-learning goal",
+      "inputs": "User goal; other transaction inputs unspecified",
+      "actions": "Purchase textbook",
+      "output": "Textbook purchase reported",
+      "limitations": "Vendor-reported single transaction; delivery, learning outcome, repeated use and approval specifics not established.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "poke:ai-news-brief",
+      "sourceId": "poke:ai-news:discovery",
+      "agentId": "poke",
+      "kind": "community-report",
+      "domain": "Personal productivity",
+      "title": "Receive a scheduled AI news briefing",
+      "attribution": "Canberk Kılıçarslan",
+      "publishedAt": "2026-09-23",
+      "sourceUrl": "https://canberk.me/blog/poke-imessage-experience/",
+      "summary": "The author reports receiving a daily Turkish-language briefing about AI developments and releases in iMessage while using Poke Pro over roughly six to seven months.",
+      "trigger": "Daily at 10:00",
+      "inputs": "Defined AI news topic and Turkish language preference",
+      "actions": "Compile and summarize AI news and release developments",
+      "output": "Daily iMessage briefing",
+      "limitations": "Author self-report; article created with AI assistance; example lacks source links, and no independently measured accuracy, time savings, or ROI.",
       "checkedAt": "2026-12-30"
     }
   ]

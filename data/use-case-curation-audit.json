@@ -27,10 +27,10 @@
         "duet:setup:discovery"
       ],
       "failedOrLimitedUrls": [],
-      "storyOutcome": "reported-story-candidate",
+      "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
       "note": "Pseudonymous self-report; date unknown.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "muse",
@@ -46,7 +46,7 @@
       "storyOutcome": "reviewed-no-reported-story",
       "recurringOutcome": "verified",
       "note": "Only concrete prompt illustration retained; named owner feedback lacks discrete workflow; candidate vendor news article could not be opened.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "spark",
@@ -57,10 +57,10 @@
         "spark:curation:index"
       ],
       "failedOrLimitedUrls": [],
-      "storyOutcome": "reported-story-candidate",
+      "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
       "note": "Vendor employee self-report, not independent consumer evidence.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "grok-bot",
@@ -88,7 +88,7 @@
       "storyOutcome": "reviewed-no-reported-story",
       "recurringOutcome": "verified",
       "note": "Prompt example retained; broader Computer business report did not establish Personal Computer identity.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "manus-cue",
@@ -102,7 +102,7 @@
       "storyOutcome": "reviewed-no-reported-story",
       "recurringOutcome": "verified",
       "note": "Illustration only; no sufficiently attributable Cue user report opened.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "siri",
@@ -114,10 +114,10 @@
         "siri:beta-calendar:discovery"
       ],
       "failedOrLimitedUrls": [],
-      "storyOutcome": "reported-story-candidate",
+      "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
       "note": "One commenter self-report kept; conflicting experiences and beta limitation.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "openclaw",
@@ -161,7 +161,7 @@
       "storyOutcome": "reviewed-no-reported-story",
       "recurringOutcome": "verified",
       "note": "Supplier screenshot illustration; requested n8n task handoff in forum was prospective, not executed.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "khoj",
@@ -189,7 +189,7 @@
       "storyOutcome": "reviewed-no-reported-story",
       "recurringOutcome": "verified",
       "note": "Documented prompt; historical CLI discussions not assumed to describe Work.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "nanoclaw",
@@ -201,10 +201,10 @@
         "nanoclaw:community:index"
       ],
       "failedOrLimitedUrls": [],
-      "storyOutcome": "reported-story-candidate",
+      "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
       "note": "Custom fork self-report; not standard capability.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "instinct",
@@ -215,22 +215,23 @@
         "instinct:curation:index"
       ],
       "failedOrLimitedUrls": [],
-      "storyOutcome": "reported-story-candidate",
+      "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
       "note": "Author's own workflow only; referral affiliation possible.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "poke",
       "checkedAt": "2026-12-30",
-      "scope": "Official recipes index and web search for first-person Poke personal agent stories",
+      "scope": "Official Poke recipes index, web search for public first-person accounts, and named author’s original Poke Pro experience article",
       "sourceIds": [
-        "poke:recipes:index"
+        "poke:recipes:index",
+        "poke:ai-news:discovery"
       ],
       "failedOrLimitedUrls": [],
-      "storyOutcome": "reviewed-no-reported-story",
+      "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
-      "note": "Recipe category labels visible, individual recipe contents not exposed; no qualifying report verified.",
+      "note": "Named first-person account of continued daily briefing; source links absent in example and no measured error rate; recipe index remains a discovery source.",
       "queuedCandidates": 0
     },
     {
@@ -255,10 +256,10 @@
         "fo:curation:index"
       ],
       "failedOrLimitedUrls": [],
-      "storyOutcome": "reported-story-candidate",
+      "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
       "note": "Launch note explicitly labels tasks real; vendor report only.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     },
     {
       "agentId": "town",
@@ -299,10 +300,10 @@
       "failedOrLimitedUrls": [
         "https://www.tomo.ai/blog"
       ],
-      "storyOutcome": "reported-story-candidate",
+      "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "searched-none-verified",
       "note": "Actual vendor-reported purchase; index has no readable posts in inspected public surface; recurring discovery remains unverified.",
-      "queuedCandidates": 1
+      "queuedCandidates": 0
     }
   ]
 }
