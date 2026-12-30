@@ -11,20 +11,27 @@ const list=x=>Array.isArray(x)&&x.every(nonempty);
 const iso=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!Number.isNaN(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
 const sha=x=>typeof x==='string'&&/^[0-9a-f]{40}$/.test(x);
 
-export function taskIds(spec){
-  const ids=[];
+export function taskDefinitions(spec){
+  const definitions=new Map();
   for(const line of spec.split(/\r?\n/)){
     const m=line.match(/^\s*\|\s*(?:P\d+\s*\/\s*)?([A-Z]+\d+)\b/);
-    if(m)ids.push(m[1]);
+    if(m){
+      const cells=line.trim().split(/(?<!\\)\|/).slice(1,-1).map(x=>x.trim());
+      const acceptance=cells.at(-1);
+      if(definitions.has(m[1])||cells.length<3||!nonempty(acceptance))throw Error('Invalid or duplicate spec task: '+m[1]);
+      definitions.set(m[1],acceptance);
+    }
   }
-  if(!ids.length||new Set(ids).size!==ids.length)throw Error('Missing or duplicate task IDs in spec');
-  return ids;
+  if(!definitions.size)throw Error('Missing task IDs in spec');
+  return definitions;
 }
-export function validateLedger(ledger,spec,stream){
-  if(!ledger||ledger.schemaVersion!==1||ledger.workstream!==stream||!streams.includes(stream)||!sha(ledger.baselineCommit)||!iso(ledger.updatedAt)||!Array.isArray(ledger.tasks))throw Error('Invalid ledger header: '+stream);
-  const expected=taskIds(spec),seen=new Set();
+export const taskIds=spec=>[...taskDefinitions(spec).keys()];
+export function validateLedger(ledger,spec,stream,expectedBaseline){
+  if(!ledger||ledger.schemaVersion!==1||ledger.workstream!==stream||!streams.includes(stream)||!sha(ledger.baselineCommit)||!sha(expectedBaseline)||ledger.baselineCommit!==expectedBaseline||!iso(ledger.updatedAt)||!Array.isArray(ledger.tasks))throw Error('Invalid ledger header: '+stream);
+  const expected=taskDefinitions(spec),seen=new Set();
   for(const t of ledger.tasks){
-    if(!t||!expected.includes(t.id)||seen.has(t.id)||!nonempty(t.title)||!impl.has(t.implementation)||!verified.has(t.verification)||!Array.isArray(t.acceptance)||!t.acceptance.length||!list(t.remaining))throw Error('Invalid or duplicate task: '+t?.id);
+    if(!t||!expected.has(t.id)||seen.has(t.id)||!nonempty(t.title)||!impl.has(t.implementation)||!verified.has(t.verification)||!Array.isArray(t.acceptance)||!t.acceptance.length||!list(t.remaining))throw Error('Invalid or duplicate task: '+t?.id);
+    if(t.specAcceptance!==expected.get(t.id))throw Error('Canonical acceptance clause differs from spec: '+t.id);
     seen.add(t.id);
     const criterionIds=new Set();
     for(const c of t.acceptance){
@@ -37,7 +44,7 @@ export function validateLedger(ledger,spec,stream){
     if(t.verification!=='passed'&&!t.remaining.length)throw Error('Unverified task needs remaining work: '+t.id);
     if(t.verification==='passed'&&t.remaining.length)throw Error('Verified task has remaining work: '+t.id);
   }
-  if(seen.size!==expected.length)throw Error('Ledger must cover every spec task exactly once: '+stream);
+  if(seen.size!==expected.size)throw Error('Ledger must cover every spec task exactly once: '+stream);
   return ledger;
 }
 export function summarize(ledger){
@@ -49,12 +56,14 @@ export function summarize(ledger){
     tasks:tasks.map(t=>({id:t.id,title:t.title,implementation:t.implementation,verification:t.verification,passed:t.acceptance.filter(c=>c.status==='passed').length,total:t.acceptance.length,remaining:t.remaining}))};
 }
 export function loadStatus(root,{allowMissing=false}={}){
+  const cycle=JSON.parse(readFileSync(resolve(root,'docs/engineering/task-tracking-cycle.json'),'utf8'));
+  if(cycle.schemaVersion!==1||!sha(cycle.baselineCommit)||!nonempty(cycle.cycleId))throw Error('Invalid task tracking cycle baseline');
   const summaries=[];
   for(const stream of streams){
     const dir=resolve(root,'docs/engineering',stream),path=resolve(dir,'task-status.json');
     if(!existsSync(path)){if(allowMissing)continue;throw Error('Missing task-status.json: '+stream)}
     const ledger=JSON.parse(readFileSync(path,'utf8')),spec=readFileSync(resolve(dir,'tasks.md'),'utf8');
-    summaries.push(summarize(validateLedger(ledger,spec,stream)));
+    summaries.push(summarize(validateLedger(ledger,spec,stream,cycle.baselineCommit)));
   }
   return summaries;
 }

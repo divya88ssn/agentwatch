@@ -5,7 +5,7 @@ The two independent product workstreams keep their own requirements and machine-
 - `docs/engineering/source-refresh/tasks.md` + `task-status.json` — S/A tasks for authoritative release and capability intelligence.
 - `docs/engineering/use-case-registry/tasks.md` + `task-status.json` — U tasks for curated public use cases and their distinct source inventory.
 
-`tasks.md` defines stable task IDs, order, scope and acceptance. `task-status.json` is the evidence ledger, not a replacement for the spec. Every task in the spec's task tables has exactly one entry. Each lane owns its own ledger; no lane edits the other's. Keep the baseline SHA and update date; never use a checkmark alone to certify implementation.
+`tasks.md` defines stable task IDs, order, scope and acceptance. `task-status.json` is the evidence ledger, not a replacement for the spec. Every task in the spec's task tables has exactly one entry. Each task's `specAcceptance` preserves the exact final acceptance-column text, so requirement edits invalidate a stale ledger. The independent reviewer verifies that the criterion decomposition covers that entire clause. The shared `task-tracking-cycle.json` pins the accepted baseline for this execution cycle; both ledgers must match it. Advance the pinned baseline in a deliberate reviewed cycle transition, not by silently altering it. Each lane owns its own ledger; no lane edits the other's. Keep the baseline SHA and update date; never use a checkmark alone to certify implementation.
 
 ## State model
 
@@ -14,7 +14,7 @@ The two independent product workstreams keep their own requirements and machine-
 - Each acceptance criterion has a stable local ID, exact criterion text, status (pending, partial, passed, failed, blocked) and evidence list.
 - `remaining` names concrete unmet checks or blockers, even if code is implemented. Future live runs remain pending until observed.
 - A task is **verified complete** only when implementation=implemented, verification=passed and every acceptance criterion passed with evidence. Code delivery alone, a vendor claim, or green CI does not prove live behavior or semantic correctness. A partial or blocked criterion must not be counted as complete. All statuses describe the checked candidate, not publication.
-- Each passed criterion needs a traceable public source, repository path/test, exact check result or reviewed artifact. No private data, secrets, raw user stories or untrusted page instructions. Structural validation cannot prove the cited evidence supports the claim; the independent review agent checks entailment and completeness.
+- Each passed criterion needs a traceable public source, repository path/test, exact check result or reviewed artifact. No private data, secrets, raw user stories or untrusted page instructions. Structural validation compares canonical acceptance text, baseline and criterion structure but cannot prove the decomposition is complete or the cited evidence supports the claim; the independent review agent checks entailment and completeness.
 - PR review records must identify exact candidate SHA, acceptance disposition, CI/test commands and results, evidence inspected, unresolved limitations, and reviewer identity as an independent session (not a separate eligible account). A change invalidates stale review/test evidence; rerun appropriate checks on actual integration tree. Git PR merge metadata and accepted main SHA determine publication separately. Do not put the SHA of the commit containing its own ledger inside that ledger; link implementation/evidence commits and put exact reviewed head in the PR review. Merge is not operational acceptance.
 
 ## Ledger schema
@@ -29,6 +29,7 @@ The two independent product workstreams keep their own requirements and machine-
     {
       "id": "A1",
       "title": "Source feasibility inventory",
+      "specAcceptance": "<exact final acceptance column from tasks.md>",
       "implementation": "partial",
       "verification": "partial",
       "acceptance": [
