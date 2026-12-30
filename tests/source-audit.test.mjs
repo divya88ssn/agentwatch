@@ -23,3 +23,25 @@ test('development rehearsal is explicitly labeled, stable, and cannot serve as w
  assert.throws(()=>buildReport({...fixture(),audit:make(),previousReport:rehearsal}),/rehearsal or unknown report/);
  assert.throws(()=>buildReport({...fixture(),baseline:true,rehearsal:true}),/mutually exclusive/);
 });
+test('weekly key and actual Eastern interval distinguish scheduled windows, recovery, and rehearsals',()=>{
+ const w=make();assert.equal(buildReport({...fixture(),audit:w}).runWindow.runType,'scheduled-window');
+ const bad={...w,date:'2027-01-05',startedAt:'2027-01-05T14:00:00Z',finishedAt:'2027-01-05T15:00:00Z',rows:[{...w.rows[0],attemptedAt:'2027-01-05T14:01:00Z',lastSuccessAt:'2027-01-05T14:01:00Z'}]};
+ assert.throws(()=>buildReport({...fixture(),audit:bad}),/Eastern Monday/);
+ const delayed={...bad,date:'2027-01-04'};assert.throws(()=>buildReport({...fixture(),audit:delayed}),/scheduled-window must start/);
+ assert.throws(()=>buildReport({...fixture(),audit:{...delayed,runType:'recovery'}}),/recovery requires reason/);
+ const recovered=buildReport({...fixture(),audit:{...delayed,runType:'recovery',recoveryReason:'Earlier run failed; retry within same week'}});
+ assert.equal(recovered.runWindow.runType,'recovery');assert.match(renderReport(recovered),/not proof/);
+ assert.throws(()=>buildReport({...fixture(),audit:{...w,finishedAt:'2027-01-05T15:00:00Z'}}),/cross-day finish/);
+ assert.equal(buildReport({...fixture(),audit:{...w,finishedAt:'2027-01-05T15:00:00Z',delayedFinishReason:'Review continued'}}).runWindow.delayedFinishReason,'Review continued');
+ assert.throws(()=>buildReport({...fixture(),audit:{...w,finishedAt:'2027-01-11T15:00:00Z',delayedFinishReason:'too late'}}),/outside keyed Eastern week/);
+});
+test('rehearsal stops same API after explicit rate/access restriction and retains skipped sources',async()=>{
+ const {githubRehearsalRows}=await import('../scripts/source-audit-rehearsal.mjs');
+ const ss=new Map(['a','b','c'].map(id=>[id,{id,method:'github',url:'https://github.com/example/'+id+'/releases'}]));
+ let calls=0;
+ const rows=await githubRehearsalRows(ss,{entries:[]},new Map([['a','2026-12-25'],['b','2026-12-25'],['c',null]]),{
+ now:()=> '2026-12-30T20:00:00Z',
+ collector:async()=>{calls++;return{status:'failed',entries:[],detail:'Page 1: HTTP 429 (rate limit or access restriction)'};}
+ });
+ assert.equal(calls,1);assert.deepEqual(rows.map(r=>r.status),['failed','not-attempted','not-attempted']);assert.equal(rows[1].attemptedAt,null);assert.equal(rows[1].lastSuccessAt,'2026-12-25');assert.equal(rows[2].lastSuccessAt,null);
+});
