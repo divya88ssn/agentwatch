@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "assessedAt": "2026-12-30",
+  "coverage": [
+    {
+      "agentId": "dots",
+      "status": "sampled",
+      "note": "Representative source-backed sample; not exhaustive."
+    },
+    {
+      "agentId": "duet",
+      "status": "sampled",
+      "note": "Representative source-backed sample; not exhaustive."
+    },
+    {
+      "agentId": "muse",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "spark",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "grok-bot",
+      "status": "sampled",
+      "note": "Representative source-backed sample; not exhaustive."
+    },
+    {
+      "agentId": "perplexity",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "manus-cue",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "siri",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "openclaw",
+      "status": "sampled",
+      "note": "Representative source-backed sample; not exhaustive."
+    },
+    {
+      "agentId": "hermes",
+      "status": "sampled",
+      "note": "Representative source-backed sample; not exhaustive."
+    },
+    {
+      "agentId": "nod",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "khoj",
+      "status": "sampled",
+      "note": "Representative source-backed sample; not exhaustive."
+    },
+    {
+      "agentId": "open-interpreter",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "nanoclaw",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "instinct",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "poke",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "alien",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "fo",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "town",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    },
+    {
+      "agentId": "lindy",
+      "status": "sampled",
+      "note": "Representative source-backed sample; not exhaustive."
+    },
+    {
+      "agentId": "tomo",
+      "status": "not-researched",
+      "note": "Use-case research pending in this seed; not evidence of absence."
+    }
+  ],
+  "entries": [
+    {
+      "id": "dots:legora-brief",
+      "agentId": "dots",
+      "kind": "vendor-case-study",
+      "domain": "Business operations",
+      "title": "Morning meeting brief",
+      "attribution": "Legora GTM manager",
+      "publishedAt": "2026-12-02",
+      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "summary": "A GTM manager reports receiving meeting context and daily priorities before starting work.",
+      "trigger": "Morning",
+      "inputs": "Meeting commitments and schedule",
+      "actions": "Prepare context and identify daily priorities",
+      "output": "Morning briefing",
+      "limitations": "Vendor-published named testimony; cadence reported, no independent test or impact metric.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "duet:pro-homes-calendar",
+      "agentId": "duet",
+      "kind": "vendor-case-study",
+      "domain": "Business operations",
+      "title": "Flag an incorrectly scheduled property showing",
+      "attribution": "Pro Homes broker",
+      "publishedAt": "2026-10-21",
+      "sourceUrl": "https://claude.com/resources/articles/claude-duet",
+      "summary": "A real estate broker reported that her morning rundown caught a showing scheduled on the wrong day.",
+      "trigger": "Morning rundown",
+      "inputs": "Calendar entries",
+      "actions": "Notice and flag a calendar discrepancy",
+      "output": "Alert to broker",
+      "limitations": "Early-access vendor-selected testimony; not independent verification of accuracy or repeated detection.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "hermes:echobind-slack",
+      "agentId": "hermes",
+      "kind": "community-report",
+      "domain": "Knowledge management",
+      "title": "Company knowledge assistant in Slack",
+      "attribution": "Echobind",
+      "publishedAt": null,
+      "sourceUrl": "https://echobind.com/post/hermes-agent-slack-setup-guide",
+      "summary": "Consultancy describes its proof-of-concept Slack assistant using scoped company knowledge and the Hermes runtime.",
+      "trigger": "Channel mention",
+      "inputs": "Company context files and user question",
+      "actions": "Retrieve relevant files and answer in Slack",
+      "output": "Contextual reply",
+      "limitations": "First-person implementation guide for proof of concept; no usage or ROI data; deployment configuration is specific.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "hermes:daily-briefing",
+      "agentId": "hermes",
+      "kind": "documented-tutorial",
+      "domain": "Research",
+      "title": "Scheduled topical briefing",
+      "attribution": "Hermes documentation",
+      "publishedAt": null,
+      "sourceUrl": "https://hermesagent.com/docs/guides/daily-briefing-bot",
+      "summary": "Official tutorial explains how to configure an agent to look up topics and deliver a daily digest.",
+      "trigger": "Daily scheduled job",
+      "inputs": "Configured topics and public web sources",
+      "actions": "Search, summarize and deliver via messaging",
+      "output": "Telegram or Discord briefing",
+      "limitations": "Tutorial only; no real deployed user or successful run independently verified.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "openclaw:data-ops",
+      "agentId": "openclaw",
+      "kind": "community-report",
+      "domain": "Engineering",
+      "title": "Data operations first response",
+      "attribution": "Backpressured (community report)",
+      "publishedAt": "2026-12-08",
+      "sourceUrl": "https://community.openclaw.ai/t/running-openclaw-as-a-data-platform-ops-agent-for-10-months/739",
+      "summary": "A four-person team reports using a Slack agent to investigate alerts, respond to questions, open PRs and inspect post-fix state.",
+      "trigger": "Alert or teammate question",
+      "inputs": "Monitoring, logs and operational tools",
+      "actions": "Investigate and open PRs; inspect system after fixes",
+      "output": "First-response notes and proposed code changes",
+      "limitations": "Self-reported ten-month deployment; reported cron/session cap and sandbox approval limitations. No independent uptime or quality metrics.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "khoj:research-mail",
+      "agentId": "khoj",
+      "kind": "documented-tutorial",
+      "domain": "Research",
+      "title": "Scheduled research newsletter",
+      "attribution": "Khoj documentation",
+      "publishedAt": null,
+      "sourceUrl": "https://docs.khoj.dev/features/automations/",
+      "summary": "Documentation describes repeated queries and research delivery by email.",
+      "trigger": "Configured recurring schedule",
+      "inputs": "User research query and available research sources",
+      "actions": "Run query and compose result",
+      "output": "Email research digest",
+      "limitations": "Documentation only; self-hosted email needs additional setup; no adoption or quality claim.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "lindy:interlaced-crm",
+      "agentId": "lindy",
+      "kind": "vendor-case-study",
+      "domain": "Sales and marketing",
+      "title": "Meeting-to-CRM follow-up",
+      "attribution": "Interlaced",
+      "publishedAt": null,
+      "sourceUrl": "https://www.lindy.ai/case-study/interlaced",
+      "summary": "IT services growth team reports turning demo calls into structured CRM material and preparing next steps.",
+      "trigger": "Client demo call",
+      "inputs": "Meeting content, CRM and availability",
+      "actions": "Summarize calls, draft follow-up, suggest next steps and schedule",
+      "output": "CRM-ready information and follow-up drafts",
+      "limitations": "Vendor-hosted customer testimony; claimed time savings not independently verified; no long-term retention data.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "grok-bot:joyful-account",
+      "agentId": "grok-bot",
+      "kind": "vendor-case-study",
+      "domain": "Business operations",
+      "title": "Account follow-up management",
+      "attribution": "Joyful Health",
+      "publishedAt": "2026-12-11",
+      "sourceUrl": "https://grok.com/stories/joyful-health",
+      "summary": "A healthcare technology vendor reports account bots turn customer commitments into tracked tasks and surface overdue work.",
+      "trigger": "Recorded customer call and weekday digest",
+      "inputs": "De-identified call transcripts, account channels and work trackers",
+      "actions": "Extract commitments, assign due dates, identify overdue items",
+      "output": "Linear tasks and Slack digest",
+      "limitations": "Vendor-published before/after cohort reports improved on-time completion, not independent causal validation. Patient details excluded by customer.",
+      "checkedAt": "2026-12-30"
+    }
+  ]
+}
