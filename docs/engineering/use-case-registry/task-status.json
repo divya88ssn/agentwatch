@@ -50,23 +50,23 @@
       "title": "Registry browse UI and deep links",
       "specAcceptance": "Fourth navigation tab; all agents and categories visible; filter agent/domain/evidence type; empty states and tracked-source disclosure per agent; existing agent detail links to registry and back.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "U3-1",
           "criterion": "Registry nav, filters, detail links, coverage and source disclosure rendered by app",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "src/UseCaseRegistry.tsx",
             "tests/views.test.mjs",
             "scripts/use-case-browser-qa.py: real Chromium 158, 5 viewports 1440/1024/768/390/320, all 21 deep links and returns, all filters and source disclosure; author regression passed after 320 overflow fix",
-            "docs/engineering/use-case-registry/browser-qa.md: visual screenshot inspection and reproduction instructions"
+            "docs/engineering/use-case-registry/browser-qa.md: visual screenshot inspection and reproduction instructions",
+            "Independent reviewer / backlog_reviewer verified exact #17 code/data head https://github.com/divya88ssn/agentwatch/commit/08eb2317e3bd9270cda0e5e505148fcbc51a8071.",
+            "Independent actual Chromium QA: all P1/P2/U3 views and 5 widths 1440/1024/768/390/320; categories/evidence/domain filters, all 21 agent links and returns, empty state, source disclosure, keyboard focus, route reload, no overflow/page errors/vendor requests; screenshots visually reviewed."
           ]
         }
       ],
-      "remaining": [
-        "Independent final exact-head browser review pending."
-      ]
+      "remaining": []
     },
     {
       "id": "U4",
@@ -99,12 +99,12 @@
         {
           "id": "U5-1",
           "criterion": "Independent semantic and responsive UI review at exact head",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
-            "data/use-case-curation-reviews.json: independent semantic review of 13 new candidates; revised exact fingerprints approved, final remote PR review pending",
-            "Prior PR #15 exact-head independent source/code review and owner-approved main merge PR #16 at ed9678bdc51206689687b41395381ce27b919db5",
-            "Independent baseline browser review identified 320px overflow; lane fix and browser re-run pass, final independent exact-head review pending",
-            "data/use-case-curation-reviews.json: 3 newly approved exact candidate hashes retained in cycle 2"
+            "data/use-case-curation-reviews.json: 16 archived exact review fingerprints; 13 preserved prior, 3 independently reviewed new cycle candidates",
+            "Independent reviewer / backlog_reviewer verified exact #17 code/data head https://github.com/divya88ssn/agentwatch/commit/08eb2317e3bd9270cda0e5e505148fcbc51a8071.",
+            "Independent browser QA: 5 viewports, five phase routes, registry filters/deep links/keyboard focus, no horizontal overflow or page errors; screenshots visually inspected; 22 prior records and 13 archived review hashes unchanged; 3 new approved hashes verified.",
+            "docs/engineering/use-case-registry/browser-qa.md"
           ]
         },
         {
@@ -112,12 +112,21 @@
           "criterion": "Combined validators, tests and build at exact reviewed head",
           "status": "passed",
           "evidence": [
-            "Prior owner-approved exact main ed9678bdc51206689687b41395381ce27b919db5 verified: 57/57 tests and production build; final cycle-two head CI to be independently verified"
+            "Independent reviewer / backlog_reviewer verified exact #17 code/data head https://github.com/divya88ssn/agentwatch/commit/08eb2317e3bd9270cda0e5e505148fcbc51a8071.",
+            "Independent exact-head clean npm ci / npm run ci passed 58/58 tests, three validators and production build; strict task-status CLI passed."
+          ]
+        },
+        {
+          "id": "U5-3",
+          "criterion": "Owner decides merge/publication of current feature proposal",
+          "status": "pending",
+          "evidence": [
+            "Prior owner-approved PR #16 main ed9678bdc51206689687b41395381ce27b919db5 is historical only; current PR #17 has no owner main-publication approval."
           ]
         }
       ],
       "remaining": [
-        "Exact current candidate independent browser/code review and owner main merge/publication decision pending."
+        "Owner main merge/publication decision for current cycle proposal pending."
       ]
     },
     {

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-30",
+  "evidenceCommit": "ed9678bdc51206689687b41395381ce27b919db5",
+  "phases": [
+    {
+      "id": "phase1",
+      "spec": "docs/product/phase1.md",
+      "requirements": [
+        {
+          "id": "P1-01",
+          "specAcceptance": "All 21 records visible, 8/6/7 grouped; selection opens correct detail; search/filter no-result state.",
+          "status": "passed",
+          "evidence": [
+            "PR #1 Phase 1 accepted; all 21 records grouped 8/6/7",
+            "docs/product/phase2-market-coverage-results.md",
+            "src/main.tsx"
+          ],
+          "remaining": ""
+        },
+        {
+          "id": "P1-02",
+          "specAcceptance": "Entries sorted newest publication date first; each shows date, title, summary, status and official link; optional version; no fake dated events.",
+          "status": "passed",
+          "evidence": [
+            "data/releases.json",
+            "src/main.tsx",
+            "tests/data.test.mjs"
+          ],
+          "remaining": ""
+        },
+        {
+          "id": "P1-03",
+          "specAcceptance": "Explicit separate roadmap treatment; planned status only with official supporting source; absent verified future plans display unknown rather than claim none exist.",
+          "status": "passed",
+          "evidence": [
+            "src/main.tsx: Forward roadmap and explicit unknown state",
+            "tests/data.test.mjs"
+          ],
+          "remaining": ""
+        },
+        {
+          "id": "P1-04",
+          "specAcceptance": "Each registered source visible with rationale/method and refresh status; unresolved agents have explicit no-source state; all displayed evidence attributable.",
+          "status": "passed",
+          "evidence": [
+            "data/catalog.json: 51 registered official sources",
+            "src/main.tsx: official source registry and recorded statuses",
+            "docs/engineering/source-refresh/feasibility.md"
+          ],
+          "remaining": ""
+        },
+        {
+          "id": "P1-05",
+          "specAcceptance": "A documented, repeatable retrieval/validation/deduplication process preserves prior history on failure; missing data is not interpreted as deletion. Timestamp actual runs and per-source outcomes. Activation remains a separate decision.",
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/refresh-runbook.md",
+            "docs/engineering/source-refresh/tasks.md",
+            "tests/source-audit.test.mjs"
+          ],
+          "remaining": "Weekly trigger supersedes monthly; actual dated scheduled run and per-source outcomes pending."
+        },
+        {
+          "id": "P1-06",
+          "specAcceptance": "Browser renders repository data, no vendor calls from browser; `npm run ci` and preview acceptance checks pass before integration.",
+          "status": "partial",
+          "evidence": [
+            "PR #16 exact accepted tree: 57 tests, production build and previous DOM smoke",
+            "docs/product/phase2-market-coverage-results.md"
+          ],
+          "remaining": "Independent graphical browser verification of current build pending."
+        },
+        {
+          "id": "P1-07",
+          "specAcceptance": "Source records are public-safe; changes carry commit, tests and review; owner authorizes merges/publishing.",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/merge-policy.md",
+            "https://github.com/divya88ssn/agentwatch/pull/16"
+          ],
+          "remaining": ""
+        }
+      ]
+    },
+    {
+      "id": "phase2",
+      "spec": "docs/product/phase2.md",
+      "requirements": [
+        {
+          "id": "P2-01",
+          "specAcceptance": "No mutation of existing release identities/status/date/source; new intelligence joins stable releaseId. Unanalyzed release and no source evidence explicitly unknown. Every displayed feature change links official source and evidence note.",
+          "status": "passed",
+          "evidence": [
+            "data/releases.json",
+            "data/changes.json",
+            "docs/product/phase2-market-coverage-results.md: separately reviewed status correction",
+            "tests/intelligence.test.mjs"
+          ],
+          "remaining": ""
+        },
+        {
+          "id": "P2-02",
+          "specAcceptance": "Pilot data for OpenClaw and Hermes contains genuine source-checked original paraphrases and discrete changes with change kinds added/improved/fixed/removed/security/other. Analysis coverage is counted by actual releaseId and status, not total catalog entries.",
+          "status": "passed",
+          "evidence": [
+            "docs/product/phase2-market-coverage-results.md",
+            "data/changes.json"
+          ],
+          "remaining": ""
+        },
+        {
+          "id": "P2-03",
+          "specAcceptance": "18 stable unique capability IDs under six themes, definitions, many-to-many change mappings (direct/inferred plus rationale), reject dangling/duplicate references. Taxonomy changes separate from vendor claims.",
+          "status": "passed",
+          "evidence": [
+            "data/capabilities.json",
+            "data/mappings.json",
+            "tests/intelligence.test.mjs"
+          ],
+          "remaining": ""
+        },
+        {
+          "id": "P2-04",
+          "specAcceptance": "five independent user workflow templates; require one or more known capability IDs, clear limitations and supporting evidence. For each agent and requirement, show evidence found, conditional or not evidenced; do not report feature absence or end-to-end validated status.",
+          "status": "passed",
+          "evidence": [
+            "data/workflows.json",
+            "data/workflow-steps.json",
+            "tests/views.test.mjs",
+            "src/main.tsx"
+          ],
+          "remaining": ""
+        },
+        {
+          "id": "P2-05",
+          "specAcceptance": "preserve category/agent and original Phase 1 release/roadmap behavior; capability and workflow navigation and source traceability; responsive accessible controls, keyboard use, explicit empty coverage states. Comparisons distinguish superseded, prerelease or roadmap evidence.",
+          "status": "partial",
+          "evidence": [
+            "src/main.tsx",
+            "tests/views.test.mjs",
+            "docs/product/phase2-market-coverage-results.md: integrated DOM smoke"
+          ],
+          "remaining": "Responsive graphical interaction and keyboard verification on current build pending."
+        },
+        {
+          "id": "P2-06",
+          "specAcceptance": "external collector records useful source inputs for new/materially changed notes. Intelligence is an explicit reviewed candidate analysis, never auto-generated from missing text. Detect repeat observations without duplication, preserve verified history on failure, separately flag partial and unavailable. One-time pilot backfill and monthly increments have distinct scopes.",
+          "status": "passed",
+          "evidence": [
+            "docs/product/phase2-market-coverage-results.md: bounded dry run and byte-identical reviewed batch replay",
+            "docs/engineering/refresh-runbook.md",
+            "scripts/collect-intelligence.mjs",
+            "tests/intelligence.test.mjs"
+          ],
+          "remaining": ""
+        },
+        {
+          "id": "P2-07",
+          "specAcceptance": "deterministic validation rejects unknown release/feature/capability IDs, invalid enum/duplicate data, bad or missing provenance, invalid workflow references; tests include direct stable evidence vs conditional prerelease/inference vs missing/removed/fix-only; build/QA at exact reviewed SHA.",
+          "status": "passed",
+          "evidence": [
+            "tests/intelligence.test.mjs",
+            "tests/views.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/16: CI/independent review; previous integrated DOM smoke"
+          ],
+          "remaining": ""
+        },
+        {
+          "id": "P2-08",
+          "specAcceptance": "specs/task lanes and review profiles in repo; same static hosting model, no browser-side vendor/model calls. No schedule, merge, deployment or authorization changes as part of Phase 2 implementation. Owner sees exact coverage and reviews PR before integration.",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase2-task-plan.md",
+            "docs/engineering/merge-policy.md",
+            "https://github.com/divya88ssn/agentwatch/pull/11"
+          ],
+          "remaining": ""
+        }
+      ]
+    }
+  ]
+}
