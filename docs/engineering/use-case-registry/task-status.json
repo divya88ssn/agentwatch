@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "workstream": "use-case-registry",
+  "baselineCommit": "f30c962b7fd9c537a827cfeda0f364c32b38b3f2",
+  "updatedAt": "2026-12-30",
+  "tasks": [
+    {
+      "id": "U1",
+      "title": "Define evidence and coverage model",
+      "specAcceptance": "Explicit separate community, vendor-story and tutorial types; date unknown distinct from checked date; all 21 catalog IDs represented; no synthetic usage claims.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "U1-1",
+          "criterion": "Evidence class, original/check date and all 21 coverage rows are explicit",
+          "status": "passed",
+          "evidence": [
+            "data/use-cases.json",
+            "tests/use-cases.test.mjs",
+            "npm test: 46/46"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "U2",
+      "title": "Seed representative source-linked records and separate discovery source registry",
+      "specAcceptance": "Original public source and attribution on each record; paraphrase and limits; no user-level adoption assumption; leave gaps explicit. Track source IDs, classes, recurring index versus individual page, exact URL, check dates/access, limits, method and next task for every agent; link each story to matching source ID.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "U2-1",
+          "criterion": "Seed stories each cite matching original evidence and retain limitations, with separate tracked sources for every agent",
+          "status": "passed",
+          "evidence": [
+            "data/use-cases.json",
+            "data/use-case-sources.json",
+            "tests/use-cases.test.mjs",
+            "PR #12 seed accepted in main f30c962b7fd9c537a827cfeda0f364c32b38b3f2"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "U3",
+      "title": "Registry browse UI and deep links",
+      "specAcceptance": "Fourth navigation tab; all agents and categories visible; filter agent/domain/evidence type; empty states and tracked-source disclosure per agent; existing agent detail links to registry and back.",
+      "implementation": "implemented",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "U3-1",
+          "criterion": "Registry nav, filters, detail links, coverage and source disclosure rendered by app",
+          "status": "partial",
+          "evidence": [
+            "src/UseCaseRegistry.tsx",
+            "tests/views.test.mjs"
+          ]
+        }
+      ],
+      "remaining": [
+        "Graphical, responsive, and interactive deep-link review at exact head pending."
+      ]
+    },
+    {
+      "id": "U4",
+      "title": "Structural tests",
+      "specAcceptance": "npm test validates schema, unique IDs, source protocol, required fields, coverage consistency, dates, types, and story-to-discovery-source references; npm run ci runs prior gates and build.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "U4-1",
+          "criterion": "Structural validation includes IDs, source protocol, fields, dates, compatibility, source references and coverage; new candidate gate structurally tested",
+          "status": "passed",
+          "evidence": [
+            "tests/use-cases.test.mjs",
+            "tests/use-case-curation.test.mjs",
+            "npm test: 46/46",
+            "Clean npm ci and npm run ci: three validators, 46 tests, production build (feature candidate)"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "U5",
+      "title": "Independent exact-head review",
+      "specAcceptance": "Review each source for entailment and wording, all filter/deep links and responsive layout; tests/build at exact reviewed commit; owner decides merge.",
+      "implementation": "in-progress",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "U5-1",
+          "criterion": "Independent semantic and responsive UI review at exact head",
+          "status": "partial",
+          "evidence": [
+            "data/use-case-curation-reviews.json: independent semantic review of 13 new candidates; revised exact fingerprints approved, final remote PR review pending"
+          ]
+        },
+        {
+          "id": "U5-2",
+          "criterion": "Combined validators, tests and build at exact reviewed head",
+          "status": "pending",
+          "evidence": []
+        }
+      ],
+      "remaining": [
+        "Final remote-head independent code and CI review pending; graphical, responsive and deep-link verification still pending.",
+        "Owner main merge/publication decision pending."
+      ]
+    },
+    {
+      "id": "U6",
+      "title": "Broaden researched coverage",
+      "specAcceptance": "Sample remaining catalog agents by category; report reviewed-no-story separately from not researched. Search official showcases then public first-person sources; do not pad with inferred use cases.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "U6-1",
+          "criterion": "All 13 previously unsampled agents examined; source-specific scope and distinction between no report, pending report and tutorials",
+          "status": "passed",
+          "evidence": [
+            "data/use-case-curation-audit.json: 21 audit rows; all 13 previously unsampled agents reviewed",
+            "data/use-case-sources.json: 47 tracked sources",
+            "data/use-case-curation-reviews.json: 13 reviewed candidates (8 reported use cases, 5 documented examples)",
+            "src/UseCaseRegistry.tsx: reviewed records and evidence type differentiated"
+          ]
+        },
+        {
+          "id": "U6-2",
+          "criterion": "Publication-grade entailed cases independently reviewed",
+          "status": "passed",
+          "evidence": [
+            "PR #15: independent semantic review of original source pages and candidate fingerprints; 3 narrowed wording revisions and Poke addition expressly approved",
+            "data/use-case-curation-reviews.json: reviewer identity, notes, exact fingerprint/date for all 13 records",
+            "node scripts/use-case-curation.mjs propose /tmp/agentwatch-usecase-proposed.json: 22 proposed records; feature candidate only",
+            "data/use-cases.json: 22 reviewed records, 20/21 agents; Alien remains no qualifying story"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "U7",
+      "title": "Repeatable use-case collection",
+      "specAcceptance": "Expand verified recurring discovery surfaces (9/21 agents covered; 12 still need recurring-source search); record explicit gaps if none are verified, establish deduplication; review date, evidence class, revisions and case limitations; candidate-only publication with independent semantic review.",
+      "implementation": "implemented",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "U7-1",
+          "criterion": "Investigated all 12 recurring gaps and recorded two still lacking verified recurring surface",
+          "status": "passed",
+          "evidence": [
+            "data/use-case-sources.json",
+            "data/use-case-curation-audit.json",
+            "docs/engineering/use-case-registry/curation-runbook.md",
+            "47 tracked sources across 21 agents; 19 recurring surfaces across 19 agents; Alien/Tomo still gap"
+          ]
+        },
+        {
+          "id": "U7-2",
+          "criterion": "Candidate-only workflow, deterministic dedup, date/evidence/revision validation, source-health and review gate",
+          "status": "passed",
+          "evidence": [
+            "scripts/use-case-curation.mjs",
+            "tests/use-case-curation.test.mjs",
+            "npm test: 46/46",
+            "data/use-case-curation-reviews.json: exact fingerprints, reviewer and date archived; pending queue now empty after reviewed proposal"
+          ]
+        },
+        {
+          "id": "U7-3",
+          "criterion": "Repeat-run gate demonstrated operationally without unattended publication, including independent semantic review of new candidates",
+          "status": "partial",
+          "evidence": [
+            "13 independent exact-candidate semantic approvals archived; proposal command generated a non-overwriting 22-record candidate output; no actual second collection run"
+          ]
+        }
+      ],
+      "remaining": [
+        "Alien and Tomo recurring-source gaps; mixed indexes require product-specific filtering.",
+        "Repeat real collection and compare new candidates/diffs before proposing automated schedule; owner main publication and exact-head reviewer verification remain pending."
+      ]
+    }
+  ]
+}
