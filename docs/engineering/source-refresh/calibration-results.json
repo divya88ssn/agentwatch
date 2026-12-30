@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "engineeringBaseline": "ed9678bdc51206689687b41395381ce27b919db5",
+  "extractorSha256": "765273e74b21dd3531587742b2500de4013982c9c7c5f37deb5c8a02cb5518f4",
+  "scope": "Purposive in-sample calibration; reviewer inspected source labels, not heldout performance. No claims about unsampled body content.",
+  "records": [
+    {
+      "sourceId": "duet-changelog",
+      "identity": "choose-claude-duet-model-on-more-plans",
+      "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+      "date": "2026-12-21",
+      "status": "unknown",
+      "kind": "release-fact",
+      "bodyFingerprint": "fb82018cfa8caa5d6bd9df72eab989d1702ec85242ce404a125217db16888af1",
+      "ruleId": "duet-model-scope",
+      "claimCount": 1,
+      "claimFingerprints": [
+        "fb82018cfa8caa5d6bd9df72eab989d1702ec85242ce404a125217db16888af1"
+      ],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "poke-notes",
+      "identity": "devin-bots",
+      "url": "https://poke.com/docs/release-notes#devin-bots",
+      "date": "2026-11-17",
+      "status": "unknown",
+      "kind": "abstain",
+      "bodyFingerprint": "3d95fea00aef0a394f9ebe91e345081212942084636f6262e889ee3f038cb004",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "poke-notes",
+      "identity": "poke-human",
+      "url": "https://poke.com/docs/release-notes#poke-human",
+      "date": "2026-06-25",
+      "status": "unknown",
+      "kind": "release-fact",
+      "bodyFingerprint": "212265735bb9b03ef79bed05564f8b9ea0893f9466a1233a13c2b461c767f02f",
+      "ruleId": "poke-human",
+      "claimCount": 1,
+      "claimFingerprints": [
+        "85dcfc9c0ae1c8649793c31d3a523a5f8a93d179f69d978bf311b2670a28434d"
+      ],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "poke-notes",
+      "identity": "poke-is-joining-cognition",
+      "url": "https://poke.com/docs/release-notes#poke-is-joining-cognition",
+      "date": "2026-07-23",
+      "status": "unknown",
+      "kind": "abstain",
+      "bodyFingerprint": "a6a022f01a452038a8b01445934305dbe82c9e01b4da0fa2e926f80ee36ffd08",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "town-updates",
+      "identity": "update-2026-12-15-microsoft-onedrive-and-sharepoint",
+      "url": "https://www.town.com/updates#update-2026-12-15-microsoft-onedrive-and-sharepoint",
+      "date": "2026-12-15",
+      "status": "unknown",
+      "kind": "release-fact",
+      "bodyFingerprint": "c0bc2093f0444532701e4bfe519ee68a7dd9634321401b845383b4ba5c6d2675",
+      "ruleId": "town-connectors",
+      "claimCount": 1,
+      "claimFingerprints": [
+        "167b7abe32e011847d0a9843163068f6be11bb4acfec90c82ddfb904dfa6fd23"
+      ],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "town-updates",
+      "identity": "update-2026-12-15-sso",
+      "url": "https://www.town.com/updates#update-2026-12-15-sso",
+      "date": "2026-12-15",
+      "status": "unknown",
+      "kind": "release-fact",
+      "bodyFingerprint": "e0be45d9ce4eab86765e7f2803d1d1c1bce8226c985f64a900f0534d9e7fe325",
+      "ruleId": "town-sso",
+      "claimCount": 1,
+      "claimFingerprints": [
+        "4f8ec9b6fbfc473f822a807705fbf482c3f4c30377531f4f78633a8eaf9835e4"
+      ],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "town-updates",
+      "identity": "update-2026-11-11-mercury",
+      "url": "https://www.town.com/updates#update-2026-11-11-mercury",
+      "date": "2026-11-11",
+      "status": "released",
+      "kind": "correction",
+      "bodyFingerprint": "8b5a4c0bd32fdc059969e03447818e8c0064d3ec0590c9922c7c01a6079b7c73",
+      "ruleId": "rollout-transition",
+      "claimCount": 1,
+      "claimFingerprints": [
+        "8daa5bb036d1cdf9ae5a24788bad70c95fc660ac541b4d83a3017a13c27ae5dc"
+      ],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "town-updates",
+      "identity": "update-2026-04-25-streaming-reconnect-fixes",
+      "url": "https://www.town.com/updates#update-2026-04-25-streaming-reconnect-fixes",
+      "date": "2026-04-25",
+      "status": "unknown",
+      "kind": "ordinary-fix",
+      "bodyFingerprint": "0f76bfc59c341997cf0c8339d494083bd4570f40f392c87124241a4f4f5e831e",
+      "ruleId": "ordinary-reconnect-fix",
+      "claimCount": 1,
+      "claimFingerprints": [
+        "0f76bfc59c341997cf0c8339d494083bd4570f40f392c87124241a4f4f5e831e"
+      ],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "lindy-notes",
+      "identity": "2026-12-22-microsoft-teams",
+      "url": "https://www.lindy.ai/changelog#2026-12-22-microsoft-teams",
+      "date": "2026-12-22",
+      "status": "unknown",
+      "kind": "release-fact",
+      "bodyFingerprint": "8d57fb16a2e37887d724aa9f6d2a2b296f7224bf97ba656e5c43fb87da5bf000",
+      "ruleId": "lindy-teams",
+      "claimCount": 1,
+      "claimFingerprints": [
+        "a8b8312a0b705aae04077980b6d4cdfeebb32185f7059f02244892469045eedb"
+      ],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "lindy-notes",
+      "identity": "2026-10-29-app-webhooks",
+      "url": "https://www.lindy.ai/changelog#2026-10-29-app-webhooks",
+      "date": "2026-10-29",
+      "status": "unknown",
+      "kind": "abstain",
+      "bodyFingerprint": "88513087c080ec60fab1b9b908207f22a3e3bd8eed2aca6c89be87d13604abc0",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "grok-bot-changelog",
+      "identity": "2026-12-20",
+      "url": "https://grok.com/product/bot/changelog#2026-12-20",
+      "date": "2026-12-20",
+      "status": "unknown",
+      "kind": "release-fact",
+      "bodyFingerprint": "4020e16df604693761a0c8d39bfb4c9029c3ae6af9a8b30ccdb2d6038eaca3f5",
+      "ruleId": "grok-slack",
+      "claimCount": 1,
+      "claimFingerprints": [
+        "d5e530c149ba308181f6ca46fe6559128d9a28af300ee107d8dd608ac8d25a73"
+      ],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "hermes-github",
+      "identity": "hermes:github-496539876",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "date": "2026-12-24",
+      "status": "released",
+      "kind": "ordinary-fix",
+      "bodyFingerprint": "866e3def8763f7f7886fea0045bdde1401f58e70b0bcfd05b3f90efafd43ee6a",
+      "ruleId": "patch-fix",
+      "claimCount": 1,
+      "claimFingerprints": [
+        "15431dd2ad4a7f4a14b4f3e5604d6e5ec6940dc32df6209e182200a4974bb767"
+      ],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "hermes-github",
+      "identity": "hermes:github-495731916",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T064601Z-v1.1.0",
+      "date": "2026-12-24",
+      "status": "prerelease",
+      "kind": "abstain",
+      "bodyFingerprint": "8d4152b2dbc520bd88779530bb29bfe0a349a7414c723597d10414283ef7520c",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "openclaw-github",
+      "identity": "openclaw:github-495853810",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3",
+      "date": "2026-12-24",
+      "status": "prerelease",
+      "kind": "release-fact",
+      "bodyFingerprint": "9b3d67d861185b52bc7cc26af5a7d68986aea5270283e715e0f142d8f8411aa0",
+      "ruleId": "beta-approval",
+      "claimCount": 1,
+      "claimFingerprints": [
+        "54cf60eeacf9820852a9253863926884fd1690a7f336ba4b6c722893222c5d6a"
+      ],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "openclaw-github",
+      "identity": "openclaw:github-496066762",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "date": "2026-12-24",
+      "status": "released",
+      "kind": "abstain",
+      "bodyFingerprint": "df5596a53b8870741e8a35506c035dbf0b29864ae484215d56f52dd70ba856dd",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    }
+  ],
+  "evaluation": {
+    "count": 15,
+    "metrics": {
+      "date": {
+        "correct": 15,
+        "total": 15
+      },
+      "status": {
+        "correct": 15,
+        "total": 15
+      },
+      "kind": {
+        "correct": 15,
+        "total": 15
+      },
+      "claimCount": {
+        "correct": 15,
+        "total": 15
+      }
+    },
+    "missing": 0,
+    "unsupported": 0,
+    "abstained": 5,
+    "discrepancies": [],
+    "review": "pending-independent-review",
+    "publication": "blocked"
+  },
+  "thresholds": {
+    "materialUnsupportedClaims": 0,
+    "missingOrMisdatedRetrievedRecords": 0,
+    "productionApproval": "independent review and held-out evidence; do not use aggregate accuracy alone"
+  }
+}

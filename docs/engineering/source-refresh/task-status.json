@@ -57,17 +57,27 @@
           "id": "S2-02"
         },
         {
-          "criterion": "Distinguish bounded retrieval partial or failed from complete review",
+          "criterion": "Distinct bounded live body retrieval partial, failed, and not-attempted direct access outcomes; no full review implied",
           "status": "passed",
           "evidence": [
-            "scripts/source-adapters.mjs",
-            "tests/source-adapters.test.mjs"
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "docs/engineering/source-refresh/direct-access-2026-12-30.json",
+            "tests/source-body-pilots.test.mjs"
           ],
           "id": "S2-03"
+        },
+        {
+          "id": "S2-04",
+          "status": "passed",
+          "criterion": "45 research-source direct policy/access observations with exact UTC attempts and explicit blocked/no-request reasons",
+          "evidence": [
+            "docs/engineering/source-refresh/direct-access-2026-12-30.json",
+            "docs/engineering/source-refresh/feasibility.json"
+          ]
         }
       ],
       "remaining": [
-        "Scheduled audit with actual per-source UTC evidence, scope and outcomes."
+        "First actual weekly full source ledger, including all GitHub sources, actual reviewed material coverage and last success."
       ]
     },
     {
@@ -87,16 +97,27 @@
           "id": "S3-01"
         },
         {
-          "criterion": "Compare official bodies, original factual dates and accepted evidence for reviewed material release/capability/status/documentation changes",
-          "status": "pending",
+          "criterion": "Actual scoped official-body fingerprints, repeated live no-change metadata/body comparison, and historical omission candidate compared against accepted snapshot; complete semantic review remains bounded",
+          "status": "partial",
           "evidence": [
-            "docs/engineering/source-refresh/tasks.md"
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "docs/engineering/source-refresh/historical-candidate-mercury.json",
+            "tests/source-body-pilots.test.mjs"
           ],
           "id": "S3-02"
+        },
+        {
+          "id": "S3-03",
+          "status": "passed",
+          "criterion": "Independent actual source review identified historical beta-to-availability omission without implying a new weekly release",
+          "evidence": [
+            "docs/engineering/source-refresh/historical-candidate-mercury.json",
+            "docs/engineering/source-refresh/cycle2-findings.md"
+          ]
         }
       ],
       "remaining": [
-        "Compare relevant bodies, status corrections, capability and release facts against accepted data."
+        "Actual weekly comparison of material official content and accepted observations for all sources; distinguish current docs, new dated fact and explicit historical correction."
       ]
     },
     {
@@ -116,11 +137,13 @@
           "id": "S4-01"
         },
         {
-          "criterion": "Validate actual source-grounded capability candidate against existing intelligence scripts",
-          "status": "pending",
+          "criterion": "Validated actual source-grounded historical release and capability candidate through existing refresh/intelligence commands without accepting writes",
+          "status": "passed",
           "evidence": [
-            "scripts/source-drafts.mjs",
-            "docs/engineering/source-refresh/tasks.md"
+            "docs/engineering/source-refresh/historical-candidate-mercury.json",
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "scripts/apply-evidence.mjs",
+            "scripts/apply-intelligence.mjs"
           ],
           "id": "S4-02"
         },
@@ -136,7 +159,7 @@
         }
       ],
       "remaining": [
-        "Live weekly evidence-backed candidates and independent semantic validation."
+        "Weekly material candidates and full independent scope validation at exact data-only PR; manual fallback for 40 sources."
       ]
     },
     {
@@ -185,10 +208,11 @@
           "id": "S6-01"
         },
         {
-          "criterion": "Execute independent semantic review, CI and scope inspection on an actual material candidate",
-          "status": "pending",
+          "criterion": "Independent scoped semantic review of one actual historical candidate in principle, exact material data-only PR/CI not yet available",
+          "status": "partial",
           "evidence": [
-            "docs/engineering/source-refresh/tasks.md"
+            "docs/engineering/source-refresh/historical-candidate-mercury.json",
+            "docs/engineering/source-refresh/cycle2-findings.md"
           ],
           "id": "S6-02"
         },
@@ -202,7 +226,7 @@
         }
       ],
       "remaining": [
-        "Independent semantic review and CI at exact material candidate SHA; owner approval."
+        "Exact data-only publication PR and CI scope review; owner gate; first weekly candidate review if any."
       ]
     },
     {
@@ -320,26 +344,38 @@
           "id": "A2-03"
         },
         {
-          "criterion": "Pagination/window completeness and source-specific launch-status/body equivalence",
+          "criterion": "Five official body pilot scopes with dates and source identity; statuses remain unknown unless explicit. Actual body repeats succeeded; structured broad RSS / pagination and full history unverified",
           "status": "partial",
           "evidence": [
-            "scripts/source-adapters.mjs",
-            "docs/engineering/source-refresh/feasibility.md"
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "scripts/source-body-pilots.mjs",
+            "tests/source-body-pilots.test.mjs"
           ],
           "id": "A2-04"
         },
         {
-          "criterion": "Manual fallback and recurring eligibility independent review",
+          "criterion": "Manual fallback with explicit per-source action and verified public source access; no automatic recurring approval or registry changes",
           "status": "partial",
           "evidence": [
+            "docs/engineering/source-refresh/direct-access-2026-12-30.json",
             "docs/engineering/source-refresh/feasibility.json",
-            "docs/engineering/source-refresh/feasibility.md"
+            "docs/engineering/source-refresh/cycle2-findings.md"
           ],
           "id": "A2-05"
+        },
+        {
+          "id": "A2-06",
+          "status": "passed",
+          "criterion": "Five distinct website/source-item body pilots run twice against exact official scope; no normalized body changes on repeat",
+          "evidence": [
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "scripts/source-body-cli.mjs",
+            "tests/source-body-pilots.test.mjs"
+          ]
         }
       ],
       "remaining": [
-        "Full body/date/status equivalence, explicit malformed pagination handling, independent access review before recurring use."
+        "Review recurring access and full source/scope eligibility before enrollment; pagination/full history intentionally unverified; broad RSS/other source discovery cannot imply release facts."
       ]
     },
     {
@@ -377,17 +413,29 @@
           "id": "A3-03"
         },
         {
-          "criterion": "Material-body content fingerprints and authoritative status correction history/rationale",
-          "status": "pending",
+          "criterion": "Actual body fingerprints and changed-body fixture retain before/after; local candidate history stored atomically; reviewed historical status candidate exists, prior accepted correction and weekly status changes remain untested",
+          "status": "partial",
           "evidence": [
-            "scripts/source-adapters.mjs",
-            "docs/engineering/source-refresh/feasibility.md"
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "docs/engineering/source-refresh/historical-candidate-mercury.json",
+            "scripts/source-body-pilots.mjs",
+            "scripts/source-body-cli.mjs",
+            "tests/source-body-pilots.test.mjs"
           ],
           "id": "A3-04"
+        },
+        {
+          "id": "A3-05",
+          "status": "passed",
+          "criterion": "All five pilot live body repeat checks return zero normalized diffs; fixture proves material body change distinguished from metadata and failed retrieval preserves prior state",
+          "evidence": [
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "tests/source-body-pilots.test.mjs"
+          ]
         }
       ],
       "remaining": [
-        "Material body fingerprints and reviewed status correction history."
+        "Historical or live authoritative correction of previously accepted record, exact reviewer rationale and owner approval; real changed vendor body after initial baseline not yet observed."
       ]
     },
     {
@@ -398,10 +446,12 @@
       "verification": "partial",
       "acceptance": [
         {
-          "criterion": "Report 8/51 sources, 8/21 agents collector or partial pilot; 2/45 research pilots, 43 unknown",
+          "criterion": "Report 11/51 source IDs, 11/21 agents collector or scoped body pilot; 5/45 research body pilots, 40 manual/unknown; direct access outcomes separately tracked",
           "status": "passed",
           "evidence": [
-            "docs/engineering/source-refresh/feasibility.md"
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "docs/engineering/source-refresh/direct-access-2026-12-30.json",
+            "docs/engineering/source-refresh/feasibility.json"
           ],
           "id": "A4-01"
         },
@@ -415,16 +465,27 @@
           "id": "A4-02"
         },
         {
-          "criterion": "Expand approved eligible adapters and independently verify actual source equivalence/permissions",
-          "status": "pending",
+          "criterion": "Expanded three official website adapters, scoped bodies for five total with independently reviewed selected source facts; more auxiliary official feeds discovered but not adopted; 40 manual/unknown explicit next actions",
+          "status": "partial",
           "evidence": [
-            "docs/engineering/source-refresh/feasibility.md"
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "docs/engineering/source-refresh/feasibility.json",
+            "docs/engineering/source-refresh/direct-access-2026-12-30.json"
           ],
           "id": "A4-03"
+        },
+        {
+          "id": "A4-04",
+          "status": "passed",
+          "criterion": "Explicit direct feasibility outcomes for all 45 research IDs; no unverified RSS enrollment or new source ID; documented scope and next step per row",
+          "evidence": [
+            "docs/engineering/source-refresh/direct-access-2026-12-30.json",
+            "docs/engineering/source-refresh/feasibility.json"
+          ]
         }
       ],
       "remaining": [
-        "43 unknown direct eligibility determinations; approved expansion and independent evidence review."
+        "Review candidate auxiliary RSS identities and actual live equivalence; independent recurring access approval; no automation target for unknown or manual-only sources."
       ]
     },
     {
@@ -499,11 +560,13 @@
           "id": "A6-02"
         },
         {
-          "criterion": "Actually retrieved bodies generate reviewed release facts and capability hypotheses, preserve corrections/removals and semantic support",
-          "status": "pending",
+          "criterion": "15 actual calibration records and 3 independent-reviewed analyst drafts with exact evidence spans, taxonomy hypotheses and status constraints; autonomous holdout fails six substantive omissions",
+          "status": "partial",
           "evidence": [
-            "scripts/source-drafts.mjs",
-            "docs/engineering/source-refresh/feasibility.md"
+            "docs/engineering/source-refresh/analyst-draft-proposals.json",
+            "docs/engineering/source-refresh/calibration-results.json",
+            "docs/engineering/source-refresh/holdout-results.json",
+            "docs/engineering/source-refresh/cycle2-findings.md"
           ],
           "id": "A6-03"
         },
@@ -516,10 +579,21 @@
             "docs/engineering/source-refresh/feasibility.md"
           ],
           "id": "A6-04"
+        },
+        {
+          "id": "A6-05",
+          "status": "passed",
+          "criterion": "Manual source-grounded draft path reproducibly validates record/body/span hashes, source date/status, allowed taxonomy hypothesis and independent review boundary; three exact actual examples",
+          "evidence": [
+            "docs/engineering/source-refresh/analyst-draft-proposals.json",
+            "scripts/source-analyst-drafts.mjs",
+            "scripts/source-analyst-cli.mjs",
+            "tests/source-body-pilots.test.mjs"
+          ]
         }
       ],
       "remaining": [
-        "Actual body-grounded candidate generation, semantic evaluation and reviewed correction/removal claims."
+        "Improve generalized extractor under approved workflow; analyst remains responsible for unsupported or ambiguous cases. Do not mark autonomous extraction implemented while heldout omissions remain."
       ]
     },
     {
@@ -527,7 +601,7 @@
       "title": "extraction evaluation and independent review",
       "specAcceptance": "Publish sample selection and count, per-field accuracy/error/abstention metrics, unresolved material errors, and a documented review disposition by an independent agent/human tied to exact candidate SHA. Define acceptable measured thresholds after baseline evaluation; do not certify unsupported claims or publish unreviewed changes. Block material errors even if aggregate score looks good.",
       "implementation": "partial",
-      "verification": "partial",
+      "verification": "failed",
       "acceptance": [
         {
           "criterion": "Synthetic negative fixtures for malformed/no-body and unsupported claims",
@@ -538,24 +612,39 @@
           "id": "A7-01"
         },
         {
-          "criterion": "Reviewed source-stratified gold sample with release/status/fixes/removal negatives and documented selection/denominator",
-          "status": "pending",
+          "criterion": "15 reviewed structured/web calibration samples and independent 7-item unseen website holdout with labels frozen before results; verified true removal and separate structured holdout still pending",
+          "status": "partial",
           "evidence": [
-            "docs/engineering/source-refresh/feasibility.md"
+            "docs/engineering/source-refresh/gold-sample.json",
+            "docs/engineering/source-refresh/holdout-sample.json",
+            "docs/engineering/source-refresh/cycle2-findings.md"
           ],
           "id": "A7-02"
         },
         {
-          "criterion": "Per-field metrics, unresolved errors, thresholds and exact-head independent disposition",
-          "status": "pending",
+          "criterion": "Frozen heldout quality gate: all 7 abstained, six expected substantive claims omitted; 13 field discrepancies, zero unsupported positives; cannot release autonomous extractor",
+          "status": "failed",
           "evidence": [
-            "docs/engineering/source-refresh/feasibility.md"
+            "docs/engineering/source-refresh/holdout-results.json",
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "scripts/source-holdout-cli.mjs"
           ],
           "id": "A7-03"
+        },
+        {
+          "id": "A7-04",
+          "status": "passed",
+          "criterion": "Measured date/status/kind/claim-count, abstention, overclaim and discrepancy counts, documented sample denominator and proposed no-material-error gate; no tuning after holdout",
+          "evidence": [
+            "docs/engineering/source-refresh/calibration-results.json",
+            "docs/engineering/source-refresh/holdout-results.json",
+            "docs/engineering/source-refresh/holdout-sample.json",
+            "tests/source-body-pilots.test.mjs"
+          ]
         }
       ],
       "remaining": [
-        "Source-stratified reviewed gold, per-field results, discrepancy log, independent disposition and accepted thresholds."
+        "Improve extraction approach without tuning to heldout; independent fresh structured/web source-stratified holdout including genuine removal and broader negatives. Zero invented and unresolved included-fact failures before publication; analyst review required."
       ]
     },
     {
@@ -575,10 +664,11 @@
           "id": "A8-01"
         },
         {
-          "criterion": "Real material candidate PR references weekly report, exact base/head, source citations, measured deltas, CI and independent review",
-          "status": "pending",
+          "criterion": "One reviewed-in-principle historical material candidate with exact base/source, +1 release/analysis/change/mapping and validated ignored candidate outputs; no actual weekly report or exact data-only PR yet",
+          "status": "partial",
           "evidence": [
-            "docs/engineering/source-refresh/tasks.md"
+            "docs/engineering/source-refresh/historical-candidate-mercury.json",
+            "docs/engineering/source-refresh/cycle2-findings.md"
           ],
           "id": "A8-02"
         },
@@ -590,10 +680,19 @@
             "docs/engineering/source-refresh/tasks.md"
           ],
           "id": "A8-03"
+        },
+        {
+          "id": "A8-04",
+          "status": "passed",
+          "criterion": "Historical material candidate artifact is separate from accepted files and weekly reports; publication status explicitly blocked pending owner approval and data-only PR review",
+          "evidence": [
+            "docs/engineering/source-refresh/historical-candidate-mercury.json",
+            "docs/engineering/source-refresh/cycle2-findings.md"
+          ]
         }
       ],
       "remaining": [
-        "Material data-only PR tied to actual candidate SHA, independent review and CI, explicit owner approval and post-merge verification."
+        "Explicit owner decision, separate data-only PR at current main baseline, exact review and CI, serialized owner-approved merge and post-merge validation; no weekly publication occurred."
       ]
     }
   ]

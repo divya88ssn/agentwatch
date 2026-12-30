@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "engineeringBaseline": "ed9678bdc51206689687b41395381ce27b919db5",
+  "candidateType": "historical-omission-not-new-weekly-release",
+  "review": "pending-independent-claim-review",
+  "ownerApproval": "not-requested",
+  "publication": "not-published",
+  "scope": "One historical dated release omission; no workflow proof or evidence of tested financial transactions. No prior matching accepted Town Mercury release identity or date.",
+  "sourceFingerprint": "8b5a4c0bd32fdc059969e03447818e8c0064d3ec0590c9922c7c01a6079b7c73",
+  "releaseBatch": {
+    "schemaVersion": 1,
+    "checkedAt": "2026-12-30",
+    "entries": [
+      {
+        "id": "town:mercury-general-availability",
+        "agentId": "town",
+        "sourceId": "town-updates",
+        "date": "2026-11-11",
+        "version": null,
+        "title": "Mercury integration available beyond beta",
+        "summary": "Town documented that the Mercury connector and its stock routines no longer require a beta invitation.",
+        "status": "released",
+        "url": "https://www.town.com/updates#update-2026-11-11-mercury",
+        "checkedAt": "2026-12-30"
+      }
+    ],
+    "coverage": {
+      "town-updates": {
+        "status": "partial",
+        "checkedAt": "2026-12-30",
+        "detail": "Bounded historical Mercury entry and official changelog body verified; no full-history or weekly audit claim."
+      }
+    }
+  },
+  "intelligenceBatch": {
+    "schemaVersion": 1,
+    "releaseAnalyses": [
+      {
+        "releaseId": "town:mercury-general-availability",
+        "status": "partial",
+        "summary": "Town documented that the Mercury connector and its stock routines no longer require a beta invitation.",
+        "checkedAt": "2026-12-30",
+        "sourceUrl": "https://www.town.com/updates#update-2026-11-11-mercury",
+        "sourceFingerprint": "sha256:8b5a4c0bd32fdc059969e03447818e8c0064d3ec0590c9922c7c01a6079b7c73"
+      }
+    ],
+    "changes": [
+      {
+        "id": "town:mercury-general-availability:connector-scope",
+        "releaseId": "town:mercury-general-availability",
+        "title": "Mercury connector beta restriction lifted",
+        "summary": "Mercury is accessible from Town integrations without the earlier invitation requirement.",
+        "kind": "improved",
+        "sourceUrl": "https://www.town.com/updates#update-2026-11-11-mercury",
+        "evidenceNote": "November 11 Mercury update explicitly distinguishes general connection availability from prior beta scope."
+      }
+    ],
+    "mappings": [
+      {
+        "changeId": "town:mercury-general-availability:connector-scope",
+        "capabilityId": "external-connectors",
+        "relevance": "direct",
+        "rationale": "The source documents broader access to an existing external connector, not introduction of a previously absent class of capabilities."
+      }
+    ]
+  }
+}

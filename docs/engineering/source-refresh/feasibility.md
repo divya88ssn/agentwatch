@@ -59,3 +59,7 @@ The extraction scaffold in `scripts/source-drafts.mjs` generates abstaining draf
 ## Follow-up
 
 A1 still needs direct eligibility assessment of 43 unknown research sources. A2 has actual narrowly scoped metadata pilots; body capture, status/attribution, broader parsing and independent approval remain. A3 has metadata compare and history retention; material-body fingerprints and verified status correction history remain. A4 expansion awaits approved eligible sources. A5/S7 first scheduled Monday run Jan 4, second Jan 11, 2027; do not add a schedule. A6/A7 actual body-based extraction and evaluated independent gold corpus are incomplete. A8/S6 owner publication gate remains unchanged. See task-status.json for criterion-level state. No automatic use of pilots in weekly refresh until explicitly reviewed and integrated.
+
+## Cycle 2 update — December 30, 2026
+
+The original counts above are preserved as cycle-one baseline. See [cycle 2 findings](cycle2-findings.md) and updated [source-level feasibility](feasibility.json) for 45 direct access checks, five total scoped body pilots and source-specific manual/unknown fallback. Current bounded collection code covers 11/51 source IDs and 11/21 agents; 5/45 research sources have scoped body pilots. This is not a full refresh or autonomous extraction.
