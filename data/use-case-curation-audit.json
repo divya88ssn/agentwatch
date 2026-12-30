@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "assessedAt": "2026-12-30",
+  "agents": [
+    {
+      "agentId": "dots",
+      "checkedAt": "2026-12-30",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "sourceIds": [
+        "dots:legora-brief:source",
+        "dots:intentful:discovery",
+        "dots:community:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "accepted-seed",
+      "recurringOutcome": "previously-verified",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "duet",
+      "checkedAt": "2026-12-30",
+      "scope": "Claude launch article and r/ClaudeDuet community; opened original setup report",
+      "sourceIds": [
+        "duet:pro-homes-calendar:source",
+        "duet:curation:index",
+        "duet:setup:discovery"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Pseudonymous self-report; date unknown.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "muse",
+      "checkedAt": "2026-12-30",
+      "scope": "Official newsroom article and Muse category; searched for customer stories and community",
+      "sourceIds": [
+        "muse:small-business:discovery",
+        "muse:curation:index"
+      ],
+      "failedOrLimitedUrls": [
+        "https://cx-ph.facebook.com/business/news/finding-his-squad-again-in-a-facebook-group"
+      ],
+      "storyOutcome": "reviewed-no-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Only concrete prompt illustration retained; named owner feedback lacks discrete workflow; candidate vendor news article could not be opened.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "spark",
+      "checkedAt": "2026-12-30",
+      "scope": "Google Task author account and Gemini community; searched Gemini Tasks personal agent stories",
+      "sourceIds": [
+        "spark:gemini-task:discovery",
+        "spark:curation:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Vendor employee self-report, not independent consumer evidence.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "grok-bot",
+      "checkedAt": "2026-12-30",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "sourceIds": [
+        "grok-bot:joyful-account:source",
+        "grok-bot:stories:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "accepted-seed",
+      "recurringOutcome": "previously-verified",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "perplexity",
+      "checkedAt": "2026-12-30",
+      "scope": "Personal Computer Windows page and mixed Perplexity community; searched exact Personal Computer",
+      "sourceIds": [
+        "perplexity:windows:discovery",
+        "perplexity:curation:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-no-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Prompt example retained; broader Computer business report did not establish Personal Computer identity.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "manus-cue",
+      "checkedAt": "2026-12-30",
+      "scope": "Cue section in Manus announcement; mixed Manus community searched for Cue",
+      "sourceIds": [
+        "manus-cue:launch:discovery",
+        "manus-cue:curation:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-no-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Illustration only; no sufficiently attributable Cue user report opened.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "siri",
+      "checkedAt": "2026-12-30",
+      "scope": "Apple Siri AI beta article and Siri community; searched iOS 27.3 first-person",
+      "sourceIds": [
+        "siri:tips:discovery",
+        "siri:curation:index",
+        "siri:beta-calendar:discovery"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-reported-story",
+      "recurringOutcome": "verified",
+      "note": "One commenter self-report kept; conflicting experiences and beta limitation.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "openclaw",
+      "checkedAt": "2026-12-30",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "sourceIds": [
+        "openclaw:data-ops:source",
+        "openclaw:showcase:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "accepted-seed",
+      "recurringOutcome": "previously-verified",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "hermes",
+      "checkedAt": "2026-12-30",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "sourceIds": [
+        "hermes:echobind-slack:source",
+        "hermes:daily-briefing:source",
+        "hermes:stories:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "accepted-seed",
+      "recurringOutcome": "previously-verified",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "nod",
+      "checkedAt": "2026-12-30",
+      "scope": "Nod docs and announcement replies plus n8n community",
+      "sourceIds": [
+        "nod:docs:discovery",
+        "nod:forum:discovery",
+        "nod:curation:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-no-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Supplier screenshot illustration; requested n8n task handoff in forum was prospective, not executed.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "khoj",
+      "checkedAt": "2026-12-30",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "sourceIds": [
+        "khoj:research-mail:source",
+        "khoj:community:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "accepted-seed",
+      "recurringOutcome": "previously-verified",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "open-interpreter",
+      "checkedAt": "2026-12-30",
+      "scope": "Interpreter Work prompts and GitHub discussions; searched desktop user showcase",
+      "sourceIds": [
+        "open-interpreter:work-ideas:discovery",
+        "open-interpreter:curation:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-no-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Documented prompt; historical CLI discussions not assumed to describe Work.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "nanoclaw",
+      "checkedAt": "2026-12-30",
+      "scope": "NanoClaw first-person bridge GitHub discussion and docs source",
+      "sourceIds": [
+        "nanoclaw:intro:discovery",
+        "nanoclaw:bridge-report:discovery",
+        "nanoclaw:community:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Custom fork self-report; not standard capability.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "instinct",
+      "checkedAt": "2026-12-30",
+      "scope": "Existing public Reddit report and Instinct-filtered subreddit results",
+      "sourceIds": [
+        "instinct:reddit:discovery",
+        "instinct:curation:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Author's own workflow only; referral affiliation possible.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "poke",
+      "checkedAt": "2026-12-30",
+      "scope": "Official Poke recipes index, web search for public first-person accounts, and named author’s original Poke Pro experience article",
+      "sourceIds": [
+        "poke:recipes:index",
+        "poke:ai-news:discovery"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Named first-person account of continued daily briefing; source links absent in example and no measured error rate; recipe index remains a discovery source.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "alien",
+      "checkedAt": "2026-12-30",
+      "scope": "Official AI product examples and parent protocol blog; searched Alien Agent personal AI user community",
+      "sourceIds": [
+        "alien:examples:discovery"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-no-reported-story",
+      "recurringOutcome": "searched-none-verified",
+      "note": "Examples lack attributable real users; protocol blog is not agent-specific; no recurring agent-specific discovery surface verified.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "fo",
+      "checkedAt": "2026-12-30",
+      "scope": "Wajo launch note and Fieldnotes archive; searched matched Fo/Wajo identity",
+      "sourceIds": [
+        "fo:launch:discovery",
+        "fo:curation:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "reviewed-reported-story",
+      "recurringOutcome": "verified",
+      "note": "Launch note explicitly labels tasks real; vendor report only.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "town",
+      "checkedAt": "2026-12-30",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "sourceIds": [
+        "town:community:discovery",
+        "town:press:discovery",
+        "town:community:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "accepted-seed",
+      "recurringOutcome": "previously-verified",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "lindy",
+      "checkedAt": "2026-12-30",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "sourceIds": [
+        "lindy:interlaced-crm:source",
+        "lindy:cases:index"
+      ],
+      "failedOrLimitedUrls": [],
+      "storyOutcome": "accepted-seed",
+      "recurringOutcome": "previously-verified",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "queuedCandidates": 0
+    },
+    {
+      "agentId": "tomo",
+      "checkedAt": "2026-12-30",
+      "scope": "Tomo purchase blog and blog landing; searched Tomo user stories",
+      "sourceIds": [
+        "tomo:link:discovery"
+      ],
+      "failedOrLimitedUrls": [
+        "https://www.tomo.ai/blog"
+      ],
+      "storyOutcome": "reviewed-reported-story",
+      "recurringOutcome": "searched-none-verified",
+      "note": "Actual vendor-reported purchase; index has no readable posts in inspected public surface; recurring discovery remains unverified.",
+      "queuedCandidates": 0
+    }
+  ]
+}

@@ -1,0 +1,926 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "f30c962b7fd9c537a827cfeda0f364c32b38b3f2",
+  "checkedOn": "2026-12-30",
+  "scope": "Public web title/line-count snapshots, not a complete source-wide weekly audit. Only RSS and Poke were directly inspected in this audit. No inferred absence of machine-readable or JS-rendered surfaces.",
+  "rows": [
+    {
+      "sourceId": "dots-release",
+      "agentId": "dots",
+      "registeredMethod": "research",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "checkedOn": "2026-12-30",
+      "classification": "public-listing-unverified-automation",
+      "evidence": {
+        "title": "ChatGPT release notes | OpenAI Help Center",
+        "lines": 3120,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "dots-announce",
+      "agentId": "dots",
+      "registeredMethod": "research",
+      "url": "https://openai.com/index/introducing-dots/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Introducing dots | OpenAI",
+        "lines": 227,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "dots-help",
+      "agentId": "dots",
+      "registeredMethod": "research",
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Getting started with your dot | OpenAI Help Center",
+        "lines": 273,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "duet-changelog",
+      "agentId": "duet",
+      "registeredMethod": "research",
+      "url": "https://claude.com/changelog?product=claude-duet",
+      "checkedOn": "2026-12-30",
+      "classification": "verified-rss",
+      "evidence": {
+        "title": "Changelog | Claude by Anthropic",
+        "lines": 339,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": "https://claude.com/changelog/rss.xml",
+      "access": "Official RSS link; direct GET 200 application/rss+xml; robots.txt Allow /; X-Robots-Tag noindex,nofollow; no page indexing or downstream automatic traversal.",
+      "dateStatus": "RSS pubDate and item URL, broad Claude feed, no reliable Duet product marker or launch status; manually verify linked product item.",
+      "humanAssessment": "Confirm Duet attribution and original product date/status against official item",
+      "confidence": "pilot-surface-verified"
+    },
+    {
+      "sourceId": "duet-announce",
+      "agentId": "duet",
+      "registeredMethod": "research",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Introducing Claude Duet | Claude by Anthropic",
+        "lines": 384,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "duet-help",
+      "agentId": "duet",
+      "registeredMethod": "research",
+      "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Get started with Claude Duet | Claude Help Center",
+        "lines": 629,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "muse-news",
+      "agentId": "muse",
+      "registeredMethod": "research",
+      "url": "https://about.fb.com/news/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-listing-unverified-automation",
+      "evidence": {
+        "title": "Newsroom | Meta Newsroom",
+        "lines": 525,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "muse-network",
+      "agentId": "muse",
+      "registeredMethod": "research",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Muse Network: Connect Your Muses and Get More Done Together",
+        "lines": 471,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "muse-launch",
+      "agentId": "muse",
+      "registeredMethod": "research",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone",
+        "lines": 475,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "muse-control",
+      "agentId": "muse",
+      "registeredMethod": "research",
+      "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Muse Is Rolling Out to More People Around the World: Muse Does the Work. You Stay in Control",
+        "lines": 467,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "muse-eu",
+      "agentId": "muse",
+      "registeredMethod": "research",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+        "lines": 466,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "spark-announce",
+      "agentId": "spark",
+      "registeredMethod": "research",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "The Gemini app becomes more agentic, delivering proactive, 24/7 help",
+        "lines": 334,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "spark-news",
+      "agentId": "spark",
+      "registeredMethod": "research",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-listing-unverified-automation",
+      "evidence": {
+        "title": "Gemini App",
+        "lines": 220,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "spark-june",
+      "agentId": "spark",
+      "registeredMethod": "research",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Gemini Spark updates: macOS launch, connected apps and more",
+        "lines": 300,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "spark-july",
+      "agentId": "spark",
+      "registeredMethod": "research",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Gemini Spark: new Chrome browsing integration",
+        "lines": 282,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "spark-task-help",
+      "agentId": "spark",
+      "registeredMethod": "research",
+      "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Manage your tasks & workflows in Gemini Apps - Computer - Gemini Apps Help",
+        "lines": 485,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "grok-bot-changelog",
+      "agentId": "grok-bot",
+      "registeredMethod": "research",
+      "url": "https://grok.com/product/bot/changelog",
+      "checkedOn": "2026-12-30",
+      "classification": "public-listing-unverified-automation",
+      "evidence": {
+        "title": "Grok Bot changelog | Grok",
+        "lines": 646,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "perplexity-changelog",
+      "agentId": "perplexity",
+      "registeredMethod": "research",
+      "url": "https://www.perplexity.ai/changelog",
+      "checkedOn": "2026-12-30",
+      "classification": "public-listing-unverified-automation",
+      "evidence": {
+        "title": "Perplexity Changelog",
+        "lines": 81,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "perplexity-announce",
+      "agentId": "perplexity",
+      "registeredMethod": "research",
+      "url": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Shared workspaces, Personal Computer, and Model Council",
+        "lines": 132,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "manus-cue-announce",
+      "agentId": "manus-cue",
+      "registeredMethod": "research",
+      "url": "https://manus.im/en/blog/introducing-manus-2-0",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "manus.im",
+        "lines": 186,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "manus-cue-help",
+      "agentId": "manus-cue",
+      "registeredMethod": "research",
+      "url": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "What is new in Manus 2.0? | Manus Help Center",
+        "lines": 229,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "cue-help",
+      "agentId": "manus-cue",
+      "registeredMethod": "research",
+      "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "What is Cue, and how do I get started? | Cue Help Center",
+        "lines": 93,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "siri-news",
+      "agentId": "siri",
+      "registeredMethod": "research",
+      "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Siri AI, a profoundly more capable and personal assistant, is here - Apple",
+        "lines": 383,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "siri-newsroom",
+      "agentId": "siri",
+      "registeredMethod": "research",
+      "url": "https://www.apple.com/newsroom/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-listing-unverified-automation",
+      "evidence": {
+        "title": "Newsroom - Apple",
+        "lines": 34,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "openclaw-github",
+      "agentId": "openclaw",
+      "registeredMethod": "github",
+      "url": "https://github.com/openclaw/openclaw/releases",
+      "checkedOn": "2026-12-30",
+      "classification": "existing-github-api",
+      "evidence": {
+        "title": "Releases · openclaw/openclaw · GitHub",
+        "lines": 1343,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": "https://api.github.com/repos/openclaw/openclaw/releases",
+      "access": "Existing GitHub collector with public REST bounded pagination and API limits; no direct API check in this feasibility audit.",
+      "dateStatus": "Existing API publishes date, draft/prerelease flags; release body still needs semantic review.",
+      "humanAssessment": "Release body and claims",
+      "confidence": "existing"
+    },
+    {
+      "sourceId": "openclaw-notes",
+      "agentId": "openclaw",
+      "registeredMethod": "research",
+      "url": "https://docs.openclaw.ai/releases",
+      "checkedOn": "2026-12-30",
+      "classification": "public-listing-unverified-automation",
+      "evidence": {
+        "title": "Release notes - OpenClaw",
+        "lines": 725,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "hermes-github",
+      "agentId": "hermes",
+      "registeredMethod": "github",
+      "url": "https://github.com/NousResearch/hermes-agent/releases",
+      "checkedOn": "2026-12-30",
+      "classification": "existing-github-api",
+      "evidence": {
+        "title": "Releases · NousResearch/hermes-agent · GitHub",
+        "lines": 1260,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": "https://api.github.com/repos/NousResearch/hermes-agent/releases",
+      "access": "Existing GitHub collector with public REST bounded pagination and API limits; no direct API check in this feasibility audit.",
+      "dateStatus": "Existing API publishes date, draft/prerelease flags; release body still needs semantic review.",
+      "humanAssessment": "Release body and claims",
+      "confidence": "existing"
+    },
+    {
+      "sourceId": "hermes-docs",
+      "agentId": "hermes",
+      "registeredMethod": "research",
+      "url": "https://hermesagent.com/docs",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Hermes Agent Docs (Official) | Nous Research",
+        "lines": 108,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "nod-announce",
+      "agentId": "nod",
+      "registeredMethod": "research",
+      "url": "https://blog.n8n.io/meet-nod/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Meet Nod: a standalone personal agent from n8n Labs that runs on your computer – n8n Blog",
+        "lines": 124,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "nod-docs",
+      "agentId": "nod",
+      "registeredMethod": "research",
+      "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "What is Nod | Nod",
+        "lines": 204,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "nod-github",
+      "agentId": "nod",
+      "registeredMethod": "github",
+      "url": "https://github.com/n8n-io/nod/releases",
+      "checkedOn": "2026-12-30",
+      "classification": "existing-github-api",
+      "evidence": {
+        "title": "Releases · n8n-io/nod · GitHub",
+        "lines": 1339,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": "https://api.github.com/repos/n8n-io/nod/releases",
+      "access": "Existing GitHub collector with public REST bounded pagination and API limits; no direct API check in this feasibility audit.",
+      "dateStatus": "Existing API publishes date, draft/prerelease flags; release body still needs semantic review.",
+      "humanAssessment": "Release body and claims",
+      "confidence": "existing"
+    },
+    {
+      "sourceId": "khoj-github",
+      "agentId": "khoj",
+      "registeredMethod": "github",
+      "url": "https://github.com/khoj-ai/khoj/releases",
+      "checkedOn": "2026-12-30",
+      "classification": "existing-github-api",
+      "evidence": {
+        "title": "Releases · khoj-ai/khoj · GitHub",
+        "lines": 696,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": "https://api.github.com/repos/khoj-ai/khoj/releases",
+      "access": "Existing GitHub collector with public REST bounded pagination and API limits; no direct API check in this feasibility audit.",
+      "dateStatus": "Existing API publishes date, draft/prerelease flags; release body still needs semantic review.",
+      "humanAssessment": "Release body and claims",
+      "confidence": "existing"
+    },
+    {
+      "sourceId": "khoj-dev",
+      "agentId": "khoj",
+      "registeredMethod": "research",
+      "url": "https://docs.khoj.dev/contributing/development/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Development | Khoj AI",
+        "lines": 282,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "open-interpreter-github",
+      "agentId": "open-interpreter",
+      "registeredMethod": "github",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases",
+      "checkedOn": "2026-12-30",
+      "classification": "existing-github-api",
+      "evidence": {
+        "title": "Releases · openinterpreter/openinterpreter · GitHub",
+        "lines": 780,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": "https://api.github.com/repos/openinterpreter/openinterpreter/releases",
+      "access": "Existing GitHub collector with public REST bounded pagination and API limits; no direct API check in this feasibility audit.",
+      "dateStatus": "Existing API publishes date, draft/prerelease flags; release body still needs semantic review.",
+      "humanAssessment": "Release body and claims",
+      "confidence": "existing"
+    },
+    {
+      "sourceId": "open-interpreter-repo",
+      "agentId": "open-interpreter",
+      "registeredMethod": "research",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "GitHub - openinterpreter/openinterpreter: Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider. · GitHub",
+        "lines": 380,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "nanoclaw-notes",
+      "agentId": "nanoclaw",
+      "registeredMethod": "research",
+      "url": "https://github.com/nanocoai/nanoclaw/blob/main/CHANGELOG.md",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "nanoclaw/CHANGELOG.md at main · nanocoai/nanoclaw · GitHub",
+        "lines": 710,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "nanoclaw-repo",
+      "agentId": "nanoclaw",
+      "registeredMethod": "research",
+      "url": "https://github.com/nanocoai/nanoclaw",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "GitHub - nanocoai/nanoclaw: Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. · GitHub",
+        "lines": 506,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "nanoclaw-github",
+      "agentId": "nanoclaw",
+      "registeredMethod": "github",
+      "url": "https://github.com/nanocoai/nanoclaw/releases",
+      "checkedOn": "2026-12-30",
+      "classification": "existing-github-api",
+      "evidence": {
+        "title": "Releases · nanocoai/nanoclaw · GitHub",
+        "lines": 962,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": "https://api.github.com/repos/nanocoai/nanoclaw/releases",
+      "access": "Existing GitHub collector with public REST bounded pagination and API limits; no direct API check in this feasibility audit.",
+      "dateStatus": "Existing API publishes date, draft/prerelease flags; release body still needs semantic review.",
+      "humanAssessment": "Release body and claims",
+      "confidence": "existing"
+    },
+    {
+      "sourceId": "instinct-home",
+      "agentId": "instinct",
+      "registeredMethod": "research",
+      "url": "https://instinct.com/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Instinct: AI Personal Assistant You Can Text or Call",
+        "lines": 47,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "instinct-blog",
+      "agentId": "instinct",
+      "registeredMethod": "research",
+      "url": "https://instinct.com/blog",
+      "checkedOn": "2026-12-30",
+      "classification": "public-listing-unverified-automation",
+      "evidence": {
+        "title": "Blog | Instinct",
+        "lines": 9,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "poke-notes",
+      "agentId": "poke",
+      "registeredMethod": "research",
+      "url": "https://poke.com/docs/release-notes",
+      "checkedOn": "2026-12-30",
+      "classification": "verified-html-structure",
+      "evidence": {
+        "title": "Release Notes – Poke Docs",
+        "lines": 237,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": "https://poke.com/docs/release-notes",
+      "access": "Direct GET public HTML with dated h2/h3 anchors; robots.txt 404. No authentication, no automated recurring pilot until eligibility review.",
+      "dateStatus": "Visible explicit date headings, section anchors; status and product relevance need source review.",
+      "humanAssessment": "Confirm heading date and anchor; review body and product status",
+      "confidence": "pilot-surface-verified"
+    },
+    {
+      "sourceId": "alien-privacy",
+      "agentId": "alien",
+      "registeredMethod": "research",
+      "url": "https://alien.org/blog/agent-privacy",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "How Alien Agent Privacy Works | Alien",
+        "lines": 272,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "fo-wajo-home",
+      "agentId": "fo",
+      "registeredMethod": "research",
+      "url": "https://wajo.ai/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Fo by Wajo: the AI assistant that calls, books and pays",
+        "lines": 356,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "fo-wajo-blog",
+      "agentId": "fo",
+      "registeredMethod": "research",
+      "url": "https://wajo.ai/blog/unveiling-wajo/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Unveiling Wajo – Wajo Fieldnotes",
+        "lines": 102,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "fo-wajo-trust",
+      "agentId": "fo",
+      "registeredMethod": "research",
+      "url": "https://wajo.ai/blog/trust-and-task-completion/",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Trust and Task Completion in the World of Consumer AI Agents – Wajo Fieldnotes",
+        "lines": 128,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "town-docs",
+      "agentId": "town",
+      "registeredMethod": "research",
+      "url": "https://www.town.com/docs/getting-started",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "What is Town? – Town Docs",
+        "lines": 941,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "town-updates",
+      "agentId": "town",
+      "registeredMethod": "research",
+      "url": "https://www.town.com/updates",
+      "checkedOn": "2026-12-30",
+      "classification": "public-listing-unverified-automation",
+      "evidence": {
+        "title": "Updates - Town",
+        "lines": 1721,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "lindy-notes",
+      "agentId": "lindy",
+      "registeredMethod": "research",
+      "url": "https://www.lindy.ai/changelog",
+      "checkedOn": "2026-12-30",
+      "classification": "public-listing-unverified-automation",
+      "evidence": {
+        "title": "What’s new in Lindy",
+        "lines": 663,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "tomo-announce",
+      "agentId": "tomo",
+      "registeredMethod": "research",
+      "url": "https://www.tomo.ai/blog/introducing-tomo",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Introducing Tomo - Tomo Blog",
+        "lines": 46,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "tomo-link",
+      "agentId": "tomo",
+      "registeredMethod": "research",
+      "url": "https://www.tomo.ai/blog/tomo-x-link",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Partnering with Link - Tomo Blog",
+        "lines": 34,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    },
+    {
+      "sourceId": "tomo-dachi",
+      "agentId": "tomo",
+      "registeredMethod": "research",
+      "url": "https://www.tomo.ai/blog/dachi-1-0",
+      "checkedOn": "2026-12-30",
+      "classification": "public-document-unverified-automation",
+      "evidence": {
+        "title": "Dachi 1.0 - Tomo Blog",
+        "lines": 371,
+        "type": "public-web-snapshot"
+      },
+      "retrievalUrl": null,
+      "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
+      "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
+      "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
+      "confidence": "unknown"
+    }
+  ]
+}
