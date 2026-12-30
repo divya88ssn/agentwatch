@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "assessedAt": "2026-12-30",
-  "promotionStatus": "reviewed-feature-proposal-owner-merge-pending",
-  "reviewBasis": "PR #15 initial exact head 46f9f7644214d9e087cc7ebcd143442a11bdbd5d; explicit independent review of corrected candidate hashes and new Poke hash before proposal",
+  "promotionStatus": "prior-13-approved-on-main; latest-3-reviewed-feature-proposal-owner-merge-pending",
+  "reviewBasis": "PR #15 initial exact head 46f9f7644214d9e087cc7ebcd143442a11bdbd5d; explicit independent review of corrected candidate hashes and new Poke hash before proposal; cycle 2 original source semantic reviews of three candidate fingerprints against baseline ed9678bdc51206689687b41395381ce27b919db5. Prior 13 accepted via PR #16.",
   "promoted": [
     {
       "record": {
@@ -405,6 +405,99 @@
         "reviewedAt": "2026-12-30",
         "notes": "Reviewed named author Sept 23 lines 35–51; first-person recurring report and missing links caveat. Exact revision approved.",
         "fingerprint": "444b2335905539800353bb3d2223adb15788e9adbf6ae312256df838ee5e8d44"
+      }
+    },
+    {
+      "record": {
+        "id": "tomo:recipe-retrieval",
+        "sourceId": "tomo:recipe-review:discovery",
+        "agentId": "tomo",
+        "kind": "community-report",
+        "domain": "Personal productivity",
+        "title": "Retrieve saved dinner recipes",
+        "attribution": "App Store reviewer KenziMabrouk",
+        "publishedAt": null,
+        "sourceUrl": "https://apps.apple.com/us/app/tomo-your-personal-ai/id6757726935",
+        "summary": "An App Store reviewer reports that Tomo saves recipes and sends a list when they need dinner ideas.",
+        "trigger": "Dinner ideas request",
+        "inputs": "Recipes previously saved (exact mechanism unspecified)",
+        "actions": "Maintain and return saved recipe list",
+        "output": "Recipe list",
+        "limitations": "Pseudonymous app-store self-report; date year and chat channel unspecified; same review edited to report reduced free-tier functionality and planned discontinuation, no independent measurement.",
+        "checkedAt": "2026-12-30"
+      },
+      "productIdentity": "Tomo: Your Personal AI by Mapo Labs",
+      "sourceLocator": "Best decision I made to download this app; Aug 6, year not displayed; lines 96–110",
+      "sourceHealth": "readable",
+      "revisionCheckedAt": "2026-12-30",
+      "review": {
+        "status": "approved",
+        "reviewer": "Independent AgentWatch reviewer / backlog_reviewer",
+        "reviewedAt": "2026-12-30",
+        "notes": "Original app listing lines 95–110 includes recipe retrieval and edited complaint about free-tier reduction and planned deletion; Aug 6 no year.",
+        "fingerprint": "8ee8384c0ac8fddc06dbda0af6dda9513e2aa3fe60e18167c8a273392788e06d"
+      }
+    },
+    {
+      "record": {
+        "id": "town:external-meeting-scheduling",
+        "sourceId": "town:scheduling:discovery",
+        "agentId": "town",
+        "kind": "community-report",
+        "domain": "Business operations",
+        "title": "Schedule an external meeting from an email thread",
+        "attribution": "Town forum author angela",
+        "publishedAt": "2026-10-01",
+        "sourceUrl": "https://community.town.com/t/i-cc-my-townie-in-emails-all-the-time/364",
+        "summary": "The author reports copying Townie into external meeting email threads; it uses scheduling preferences and thread context, replies to participants, and creates a calendar event.",
+        "trigger": "CC Townie on scheduling email",
+        "inputs": "Scheduling preferences and email context",
+        "actions": "Choose timing, respond on thread, create calendar event",
+        "output": "Replied thread and calendar event",
+        "limitations": "Self-report, approvals and calendar correctness not independently verified, exact scheduling algorithm unspecified.",
+        "checkedAt": "2026-12-30"
+      },
+      "productIdentity": "Town personal assistant / Townie",
+      "sourceLocator": "Forum title and original post; lines 5–7",
+      "sourceHealth": "readable",
+      "revisionCheckedAt": "2026-12-30",
+      "review": {
+        "status": "approved",
+        "reviewer": "Independent AgentWatch reviewer / backlog_reviewer",
+        "reviewedAt": "2026-12-30",
+        "notes": "Independent review of original Oct 1 forum post lines 5–7; scheduling preferences, replies and calendar creation supported; no independent measurement.",
+        "fingerprint": "75a1ce7b891ac439c1c026d42640e538e3c4899ea39a8accf0b1115a21294101"
+      }
+    },
+    {
+      "record": {
+        "id": "town:daily-meeting-prep",
+        "sourceId": "town:daily-prep:discovery",
+        "agentId": "town",
+        "kind": "community-report",
+        "domain": "Business operations",
+        "title": "Prepare the next day’s external meetings",
+        "attribution": "Town forum author Adriana Roche",
+        "publishedAt": "2026-07-31",
+        "sourceUrl": "https://community.town.com/t/favorite-workflow-is-a-simple-one/304",
+        "summary": "The author reports a roughly 9 p.m. recurring document covering next day’s external/candidate meetings, compiling contact context, meeting origin, suggested questions and portfolio-company connections from calendar, email and web.",
+        "trigger": "Evening around 9 p.m.",
+        "inputs": "Calendar, email and web",
+        "actions": "Compile meeting context and questions",
+        "output": "One prep document",
+        "limitations": "First-person account, accuracy and time saved not measured; only preparation workflow, no independent proof of follow-up.",
+        "checkedAt": "2026-12-30"
+      },
+      "productIdentity": "Town personal assistant / Townie",
+      "sourceLocator": "Forum title and original post; lines 5–13",
+      "sourceHealth": "readable",
+      "revisionCheckedAt": "2026-12-30",
+      "review": {
+        "status": "approved",
+        "reviewer": "Independent AgentWatch reviewer / backlog_reviewer",
+        "reviewedAt": "2026-12-30",
+        "notes": "Independent review of July 31 original forum post lines 5–13; roughly 9 pm prep, meeting context/questions/portfolio links supported; no independent measurement.",
+        "fingerprint": "67429fbc37aca01d07359fdf0856d4de1a60f0cc1fc79139acd76dde05a6613f"
       }
     }
   ]

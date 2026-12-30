@@ -7,7 +7,7 @@ const iso=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!Number.isNaN(D
 const nonempty=x=>typeof x==='string'&&x.trim().length>0;
 const kinds=['community-report','vendor-case-study','documented-tutorial'];
 const compatible={
- 'community-report':['first-person-project','community-forum'],
+ 'community-report':['first-person-project','community-forum','app-store-review'],
  'vendor-case-study':['provider-case-study','provider-showcase'],
  'documented-tutorial':['tutorial','tutorial-recipe-index','provider-showcase']
 };
