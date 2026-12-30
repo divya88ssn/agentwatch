@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "engineeringBaseline": "ed9678bdc51206689687b41395381ce27b919db5",
+  "extractorSha256": "765273e74b21dd3531587742b2500de4013982c9c7c5f37deb5c8a02cb5518f4",
+  "scope": "Untuned independent website-only holdout. Zero unsupported guesses is not adequate recall; all substantive missed claims are blocking omissions for autonomous classification. Holdout failure leaves publication blocked.",
+  "records": [
+    {
+      "sourceId": "town-updates",
+      "identity": "update-2026-11-03-greenhouse",
+      "url": "https://www.town.com/updates#update-2026-11-03-greenhouse",
+      "date": "2026-11-03",
+      "status": "unknown",
+      "kind": "abstain",
+      "bodyFingerprint": "8af6b4a52f4d91c69885b3df38e9df9f36e14185d98901722eb683dd971922aa",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "town-updates",
+      "identity": "update-2026-10-29-1password-integration",
+      "url": "https://www.town.com/updates#update-2026-10-29-1password-integration",
+      "date": "2026-10-29",
+      "status": "unknown",
+      "kind": "abstain",
+      "bodyFingerprint": "d0718f52b1af2519c85ef3cea772c0354ee0f3bdfc42d6198337744822f36a32",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "poke-notes",
+      "identity": "poke-ultra",
+      "url": "https://poke.com/docs/release-notes#poke-ultra",
+      "date": "2026-06-18",
+      "status": "unknown",
+      "kind": "abstain",
+      "bodyFingerprint": "7047cb5841f6600ba3d0ff8e98cebd733cab8b60365884701ac9062ac4fab47d",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "lindy-notes",
+      "identity": "2026-11-20-browser-use",
+      "url": "https://www.lindy.ai/changelog#2026-11-20-browser-use",
+      "date": "2026-11-20",
+      "status": "unknown",
+      "kind": "abstain",
+      "bodyFingerprint": "cc1df6c996d4d3859a7bcc115b4de9795684fe2e3e76e170001316db97a04c32",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "lindy-notes",
+      "identity": "2026-10-16-booking-links",
+      "url": "https://www.lindy.ai/changelog#2026-10-16-booking-links",
+      "date": "2026-10-16",
+      "status": "unknown",
+      "kind": "abstain",
+      "bodyFingerprint": "f2f92629f8561611b44b3bfb57a6b06d13847056ae61474215f20fb3ee6281c6",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "town-updates",
+      "identity": "update-2026-04-24-documents-and-attachments-render-better",
+      "url": "https://www.town.com/updates#update-2026-04-24-documents-and-attachments-render-better",
+      "date": "2026-04-24",
+      "status": "unknown",
+      "kind": "abstain",
+      "bodyFingerprint": "7d1d9ecdafdff95e745145a2fa5c21d00637b5db3c09beb19e192ae6f2dc090d",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    },
+    {
+      "sourceId": "poke-notes",
+      "identity": "a-note-on-release-notes",
+      "url": "https://poke.com/docs/release-notes#a-note-on-release-notes",
+      "date": "2026-03-19",
+      "status": "unknown",
+      "kind": "abstain",
+      "bodyFingerprint": "793a90813d36c38529e4adafac4f4875280f7e60137ad95cdbdcae3f79a4a739",
+      "ruleId": null,
+      "claimCount": 0,
+      "claimFingerprints": [],
+      "capabilityIds": [],
+      "review": "pending"
+    }
+  ],
+  "evaluation": {
+    "count": 7,
+    "metrics": {
+      "date": {
+        "correct": 7,
+        "total": 7
+      },
+      "status": {
+        "correct": 6,
+        "total": 7
+      },
+      "kind": {
+        "correct": 1,
+        "total": 7
+      },
+      "claimCount": {
+        "correct": 1,
+        "total": 7
+      }
+    },
+    "missing": 0,
+    "unsupported": 0,
+    "abstained": 7,
+    "discrepancies": [
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-11-03-greenhouse",
+        "field": "kind",
+        "expected": "release-fact",
+        "actual": "abstain"
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-11-03-greenhouse",
+        "field": "claimCount",
+        "expected": 1,
+        "actual": 0
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-10-29-1password-integration",
+        "field": "kind",
+        "expected": "release-fact",
+        "actual": "abstain"
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-10-29-1password-integration",
+        "field": "claimCount",
+        "expected": 1,
+        "actual": 0
+      },
+      {
+        "sourceId": "poke-notes",
+        "identity": "poke-ultra",
+        "field": "status",
+        "expected": "released",
+        "actual": "unknown"
+      },
+      {
+        "sourceId": "poke-notes",
+        "identity": "poke-ultra",
+        "field": "kind",
+        "expected": "release-fact",
+        "actual": "abstain"
+      },
+      {
+        "sourceId": "poke-notes",
+        "identity": "poke-ultra",
+        "field": "claimCount",
+        "expected": 1,
+        "actual": 0
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-11-20-browser-use",
+        "field": "kind",
+        "expected": "release-fact",
+        "actual": "abstain"
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-11-20-browser-use",
+        "field": "claimCount",
+        "expected": 1,
+        "actual": 0
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-10-16-booking-links",
+        "field": "kind",
+        "expected": "release-fact",
+        "actual": "abstain"
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-10-16-booking-links",
+        "field": "claimCount",
+        "expected": 1,
+        "actual": 0
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-24-documents-and-attachments-render-better",
+        "field": "kind",
+        "expected": "ordinary-fix",
+        "actual": "abstain"
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-24-documents-and-attachments-render-better",
+        "field": "claimCount",
+        "expected": 1,
+        "actual": 0
+      }
+    ],
+    "review": "pending-independent-review",
+    "publication": "blocked"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "engineeringBaseline": "ed9678bdc51206689687b41395381ce27b919db5",
+  "scope": "Three human/Dot-selected source-grounded release fact drafts, not autonomous extractor tuning. Exact source body/span hashes, original paraphrase and conditional taxonomy hypotheses; no raw evidence in repo, all pending independent review.",
+  "proposals": [
+    {
+      "sourceId": "town-updates",
+      "identity": "update-2026-12-07-town-mcp",
+      "url": "https://www.town.com/updates#update-2026-12-07-town-mcp",
+      "date": "2026-12-07",
+      "bodyFingerprint": "fd73a3a59fd654ccd7e9ff5c92e43c85c843a595e011ea8f3ff2bb00678f19bc",
+      "kind": "release-fact",
+      "spans": [
+        {
+          "start": 0,
+          "end": 555,
+          "sha256": "fd73a3a59fd654ccd7e9ff5c92e43c85c843a595e011ea8f3ff2bb00678f19bc",
+          "rationale": "Town MCP supports handoff from named AI tools with preserved approval settings and paid-plan limits. Existing accepted Town MCP release; no new release claim."
+        }
+      ],
+      "taxonomyHypothesis": {
+        "capabilityId": "external-connectors",
+        "rationale": "An external tool connection is explicitly documented; plan eligibility and approval constraints preserved.",
+        "review": "pending"
+      },
+      "review": "pending"
+    },
+    {
+      "sourceId": "grok-bot-changelog",
+      "identity": "2026-12-14",
+      "url": "https://grok.com/product/bot/changelog#2026-12-14",
+      "date": "2026-12-14",
+      "bodyFingerprint": "7328ab36f12475dfc55137454563b641c1099c10a0dd83c4854525c16d9585c8",
+      "kind": "release-fact",
+      "spans": [
+        {
+          "start": 150,
+          "end": 264,
+          "sha256": "d5bb3708bc38e75caae15c5cdf01b61c4e162bad66a4b7835a356adc71bfafb7",
+          "rationale": "Vendor documents routine starts on delivery of new connected Outlook mail; no proof of observed trigger success."
+        }
+      ],
+      "taxonomyHypothesis": {
+        "capabilityId": "event-triggers",
+        "rationale": "Incoming connected email event is the stated trigger; not evidence of scheduling or workflow execution.",
+        "review": "pending"
+      },
+      "review": "pending"
+    },
+    {
+      "sourceId": "lindy-notes",
+      "identity": "2026-12-11-composio-integrations",
+      "url": "https://www.lindy.ai/changelog#2026-12-11-composio-integrations",
+      "date": "2026-12-11",
+      "bodyFingerprint": "31120d5b12409173f1ec8f17ecf7e753e1448e546c9519d3c3277ceb4f0a99c3",
+      "kind": "release-fact",
+      "spans": [
+        {
+          "start": 99,
+          "end": 522,
+          "sha256": "9e683e76c77cef54b047eb66bd3675f2b1ad3a808a3a492b56a02bb24e86d03f",
+          "rationale": "Vendor reports expanded app integration via Composio; connection approval required. No independent count validation or installed app proof."
+        }
+      ],
+      "taxonomyHypothesis": {
+        "capabilityId": "external-connectors",
+        "rationale": "Explicitly documented additional connector scope; no claim that all actions are available or tested.",
+        "review": "pending"
+      },
+      "review": "pending"
+    }
+  ]
+}
