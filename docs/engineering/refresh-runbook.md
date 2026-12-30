@@ -20,3 +20,14 @@ npm run integrate-market
 npm run integrate-market -- managed-a
 ```
 The command validates the whole candidate and writes only ignored `.evidence/market-candidate/{catalog,releases,changes,mappings,market-coverage}.json`. Inspect and independently verify scope, citations, dates and material changes; compare against the prior datasets. It refuses conflicting historical records/source IDs or observation IDs; a separately reviewed correction is necessary rather than silent overwrite. Latest failed source attempt retains prior success date and verified observations, explicitly not evidence of current availability. Promote the five reviewed files together into `data/` on the accepted feature branch, then run `npm run ci` (including `validate-market`). Do not commit the ignored candidate directory or schedule publication automatically. Source batches may be reviewed independently; no schedule or deployment is activated here.
+
+## Additional discovery surfaces (2026-12-30 findings)
+
+See [F-002/F-003 in the durable findings register](findings.md). Treat these as additional retrieval evidence under existing canonical source IDs, not separate releases or source-count inflation:
+
+| Canonical source ID | Auxiliary observation | Review rule |
+|---|---|---|
+| `duet-changelog` | [Official Claude RSS](https://claude.com/changelog/rss.xml) provides broad Claude product metadata. Also continue checking the [Duet-specific changelog](https://claude.com/changelog?product=claude-duet). | Monitor the RSS as an auxiliary discovery surface; verify product identity, original date and status against the exact Duet item. Do not publish all feed entries as Duet or derive capabilities from titles. |
+| `poke-notes` | [Official Poke release notes](https://poke.com/docs/release-notes) exposes dated HTML headings/anchors. | Monitor the existing canonical page. Bounded heading metadata is discovery only; review actual release bodies and statuses. If reusable parser access or layout changes, fall back to manual review and preserve prior records. |
+
+Pilot code and associated feasibility evidence are proposed separately in PR #14; do not treat a candidate adapter as enabled production automation before review and accepted integration. During the weekly source audit report any auxiliary retrieval separately from the canonical ledger (no duplicate source count), preserve manual comparisons and document failures. Source registry changes must retain provenance, identity and approved scope. See [source-refresh tasks](source-refresh/tasks.md) and the separate [use-case registry tasks](use-case-registry/tasks.md). No use-case source is enrolled in this official-release job.

@@ -62,3 +62,7 @@ The first two commands require both ledgers and validate against the task tables
 5. After owner-approved main merge verify final tree and CI. Weekly audit reports prove live runs as they occur; later reviewed ledger updates cite the actual scheduled report(s) and acceptance evidence. No unverified runtime success or unattended merge.
 
 Scope: the weekly Dot official-source audit is already scheduled separately, first Jan 4 2027; use-case curation is distinct and has no active schedule. The status contract does not create or alter a schedule.
+
+## Durable findings
+
+Each lane records material source discoveries, review findings, corrections, limitations and next actions in [findings.md](findings.md) (or a linked scoped findings file) with stable finding ID, evidence, affected task/spec and review/commit reference. When a discovery establishes a new permitted official retrieval surface, register its role in the source feasibility inventory and refresh runbook; for use-case discovery, update only the dedicated use-case source registry and curation audit. Do not make chat the sole record. Routine findings are saved with the PR/weekly report; escalate blockers, decisions or approval needs and communicate completed batches. 
