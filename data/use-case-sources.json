@@ -14,13 +14,13 @@
     },
     {
       "agentId": "muse",
-      "status": "not-researched",
-      "note": "Discovery research pending; no assertion that public sources do not exist."
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
     },
     {
       "agentId": "spark",
-      "status": "not-researched",
-      "note": "Discovery research pending; no assertion that public sources do not exist."
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
     },
     {
       "agentId": "grok-bot",
@@ -64,13 +64,13 @@
     },
     {
       "agentId": "open-interpreter",
-      "status": "not-researched",
-      "note": "Discovery research pending; no assertion that public sources do not exist."
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
     },
     {
       "agentId": "nanoclaw",
-      "status": "not-researched",
-      "note": "Discovery research pending; no assertion that public sources do not exist."
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
     },
     {
       "agentId": "instinct",
@@ -119,7 +119,8 @@
       "access": "public",
       "limitations": "Vendor-published named testimony; cadence reported, no independent test or impact metric.",
       "method": "Manual evidence review",
-      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+      "nextTask": "Recheck source and preserve prior evidence if unavailable.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "duet:pro-homes-calendar:source",
@@ -131,7 +132,8 @@
       "access": "public",
       "limitations": "Early-access vendor-selected testimony; not independent verification of accuracy or repeated detection.",
       "method": "Manual evidence review",
-      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+      "nextTask": "Recheck source and preserve prior evidence if unavailable.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "hermes:echobind-slack:source",
@@ -143,7 +145,8 @@
       "access": "public",
       "limitations": "First-person implementation guide for proof of concept; no usage or ROI data; deployment configuration is specific.",
       "method": "Manual evidence review",
-      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+      "nextTask": "Recheck source and preserve prior evidence if unavailable.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "hermes:daily-briefing:source",
@@ -155,7 +158,8 @@
       "access": "public",
       "limitations": "Tutorial only; no real deployed user or successful run independently verified.",
       "method": "Manual evidence review",
-      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+      "nextTask": "Recheck source and preserve prior evidence if unavailable.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "openclaw:data-ops:source",
@@ -167,7 +171,8 @@
       "access": "public",
       "limitations": "Self-reported ten-month deployment; reported cron/session cap and sandbox approval limitations. No independent uptime or quality metrics.",
       "method": "Manual evidence review",
-      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+      "nextTask": "Recheck source and preserve prior evidence if unavailable.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "khoj:research-mail:source",
@@ -179,7 +184,8 @@
       "access": "public",
       "limitations": "Documentation only; self-hosted email needs additional setup; no adoption or quality claim.",
       "method": "Manual evidence review",
-      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+      "nextTask": "Recheck source and preserve prior evidence if unavailable.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "lindy:interlaced-crm:source",
@@ -191,7 +197,8 @@
       "access": "public",
       "limitations": "Vendor-hosted customer testimony; claimed time savings not independently verified; no long-term retention data.",
       "method": "Manual evidence review",
-      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+      "nextTask": "Recheck source and preserve prior evidence if unavailable.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "grok-bot:joyful-account:source",
@@ -203,7 +210,8 @@
       "access": "public",
       "limitations": "Vendor-published before/after cohort reports improved on-time completion, not independent causal validation. Patient details excluded by customer.",
       "method": "Manual evidence review",
-      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+      "nextTask": "Recheck source and preserve prior evidence if unavailable.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "hermes:stories:index",
@@ -215,7 +223,8 @@
       "access": "public",
       "limitations": "Curated links; original evidence and attribution must be verified individually.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Sample new high-quality original reports by use-case domain."
+      "nextTask": "Sample new high-quality original reports by use-case domain.",
+      "scope": "recurring-discovery-surface"
     },
     {
       "id": "openclaw:showcase:index",
@@ -227,7 +236,8 @@
       "access": "public",
       "limitations": "Provider-curated builds, not independently verified adoption.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Follow original posts and check actual deployment context."
+      "nextTask": "Follow original posts and check actual deployment context.",
+      "scope": "recurring-discovery-surface"
     },
     {
       "id": "lindy:cases:index",
@@ -239,7 +249,8 @@
       "access": "public",
       "limitations": "Vendor-selected stories; outcomes may be self-reported.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Review additional customer cases and distinguish outcome claims."
+      "nextTask": "Review additional customer cases and distinguish outcome claims.",
+      "scope": "recurring-discovery-surface"
     },
     {
       "id": "grok-bot:stories:index",
@@ -251,19 +262,21 @@
       "access": "public",
       "limitations": "Multiple Grok products represented; filter specifically to Bot.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Review Bot stories and avoid conflating Build/API examples."
+      "nextTask": "Review Bot stories and avoid conflating Build/API examples.",
+      "scope": "recurring-discovery-surface"
     },
     {
-      "id": "dots:intentful:index",
+      "id": "dots:intentful:discovery",
       "agentId": "dots",
       "sourceClass": "provider-case-study",
       "label": "Intentful dot case study",
       "url": "https://openai.com/business/customer-stories/intentful-dots/",
       "checkedAt": "2026-12-30",
       "access": "public",
-      "limitations": "Vendor-published self-reported outcome.",
+      "limitations": "Single vendor-published customer case with self-reported outcome, not a recurring source index.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Extract proposal use case; do not generalize time savings."
+      "nextTask": "Extract proposal use case; do not generalize time savings.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "poke:recipes:index",
@@ -275,7 +288,8 @@
       "access": "public",
       "limitations": "Recipe templates do not establish customer deployment or adoption.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Inspect recipe details and separately seek first-person reports."
+      "nextTask": "Inspect recipe details and separately seek first-person reports.",
+      "scope": "recurring-discovery-surface"
     },
     {
       "id": "perplexity:windows:discovery",
@@ -287,7 +301,8 @@
       "access": "public",
       "limitations": "Vendor example prompts are not deployment reports.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Curate examples as documented, seek actual user stories."
+      "nextTask": "Curate examples as documented, seek actual user stories.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "siri:tips:discovery",
@@ -299,7 +314,8 @@
       "access": "public",
       "limitations": "Beta-era vendor examples; availability varies.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Record explicit example only, seek original users."
+      "nextTask": "Record explicit example only, seek original users.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "nod:docs:discovery",
@@ -311,7 +327,8 @@
       "access": "public",
       "limitations": "Official documentation, not deployment evidence.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Review specific practical examples; keep research preview scope."
+      "nextTask": "Review specific practical examples; keep research preview scope.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "nod:forum:discovery",
@@ -323,7 +340,8 @@
       "access": "public",
       "limitations": "Provider launch thread and discussion may contain ideas, not deployed use.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Find first-person implementation follow-ups."
+      "nextTask": "Find first-person implementation follow-ups.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "manus-cue:launch:discovery",
@@ -335,7 +353,8 @@
       "access": "public",
       "limitations": "Multiple Manus products; only Cue examples in scope, not adoption.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Review Cue-specific examples and source links."
+      "nextTask": "Review Cue-specific examples and source links.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "town:community:discovery",
@@ -347,7 +366,8 @@
       "access": "public",
       "limitations": "First-person community report, no independent proof of accuracy or sales outcomes.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Extract only task pattern; do not copy prospect personal data."
+      "nextTask": "Extract only task pattern; do not copy prospect personal data.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "town:press:discovery",
@@ -359,7 +379,8 @@
       "access": "public",
       "limitations": "Vendor-reported examples and outcomes; not independent adoption evidence.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Verify individual examples and original dates."
+      "nextTask": "Verify individual examples and original dates.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "fo:launch:discovery",
@@ -371,7 +392,8 @@
       "access": "public",
       "limitations": "Provider says examples come from real user tasks; unverified independently.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Extract bounded tasks with clear provider attribution."
+      "nextTask": "Extract bounded tasks with clear provider attribution.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "tomo:link:discovery",
@@ -383,7 +405,8 @@
       "access": "public",
       "limitations": "Provider narrative; no independent confirmation or repeat-use evidence.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Curate actual reported purchase separately from payment capability."
+      "nextTask": "Curate actual reported purchase separately from payment capability.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "alien:examples:discovery",
@@ -395,7 +418,8 @@
       "access": "public",
       "limitations": "Illustrative vendor prompts and outputs, not verified deployment.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Seek actual user reports and distinguish planned features."
+      "nextTask": "Seek actual user reports and distinguish planned features.",
+      "scope": "individual-evidence-page"
     },
     {
       "id": "instinct:reddit:discovery",
@@ -407,7 +431,73 @@
       "access": "public",
       "limitations": "First-person examples plus aggregated secondary claims and promotional invite link; do not count duplicated reports.",
       "method": "Manual discovery, then source verification",
-      "nextTask": "Review original first-person examples; independently trace secondary claims."
+      "nextTask": "Review original first-person examples; independently trace secondary claims.",
+      "scope": "individual-evidence-page"
+    },
+    {
+      "id": "muse:small-business:discovery",
+      "agentId": "muse",
+      "sourceClass": "tutorial-recipe-index",
+      "label": "Muse for Small Business example prompts",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-small-business/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Single vendor announcement includes prompt examples and early feedback; examples are not adoption evidence.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Extract documented examples separately from named user reports.",
+      "scope": "individual-evidence-page"
+    },
+    {
+      "id": "spark:gemini-task:discovery",
+      "agentId": "spark",
+      "sourceClass": "first-person-project",
+      "label": "Gemini Task product guidance and author's use reports",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Google executive's first-person reports and vendor guidance, not independent validation; Task feature availability varies.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Distinguish author's actual examples from illustrative prompts and older Spark releases.",
+      "scope": "individual-evidence-page"
+    },
+    {
+      "id": "open-interpreter:work-ideas:discovery",
+      "agentId": "open-interpreter",
+      "sourceClass": "tutorial-recipe-index",
+      "label": "Interpreter Work ideas to try",
+      "url": "https://www.openinterpreter.com/docs/desktop/use-cases",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Official Desktop/Work documentation gives example prompts, not reported use; no generalization to Code or earlier versions.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Curate documented examples with exact edition scope; seek actual user projects.",
+      "scope": "individual-evidence-page"
+    },
+    {
+      "id": "nanoclaw:intro:discovery",
+      "agentId": "nanoclaw",
+      "sourceClass": "tutorial",
+      "label": "NanoClaw introduction",
+      "url": "https://docs.nanoclaw.dev/introduction",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Illustrative conversation and setup docs; documented possibilities only.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Review examples and current version details.",
+      "scope": "individual-evidence-page"
+    },
+    {
+      "id": "nanoclaw:bridge-report:discovery",
+      "agentId": "nanoclaw",
+      "sourceClass": "community-forum",
+      "label": "NanoClaw community report on custom AI bridge",
+      "url": "https://github.com/nanocoai/nanoclaw/discussions/330",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "February 2026 first-person report of customized historical version; not default feature or independent proof.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Review original implementation context and version before curating.",
+      "scope": "individual-evidence-page"
     }
   ]
 }
