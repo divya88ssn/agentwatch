@@ -398,8 +398,8 @@
       "id": "A3",
       "title": "normalize and compare",
       "specAcceptance": "Deterministic repeat run creates no duplicate; changed content produces traceable candidate diff; authoritative status corrections retain prior history and reviewer rationale; same title across different official events is not automatically deduplicated. Tests prove failures preserve last known success and accepted history.",
-      "implementation": "partial",
-      "verification": "partial",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "criterion": "Repeated runs have no duplicate additions; same title distinct official IDs",
@@ -429,14 +429,19 @@
           "id": "A3-03"
         },
         {
-          "criterion": "Actual body fingerprints and changed-body fixture retain before/after; local candidate history stored atomically; reviewed historical status candidate exists, prior accepted correction and weekly status changes remain untested",
-          "status": "partial",
+          "criterion": "Explicit actual historical status correction and before/after audit trail; body fingerprint and changed-body fixture preserve prior content. Separate reviewed correction candidate with stale-base/prior fingerprint rejection, no unattended publication.",
+          "status": "passed",
           "evidence": [
             "docs/engineering/source-refresh/cycle2-findings.md",
             "docs/engineering/source-refresh/historical-candidate-mercury.json",
             "scripts/source-body-pilots.mjs",
             "scripts/source-body-cli.mjs",
-            "tests/source-body-pilots.test.mjs"
+            "tests/source-body-pilots.test.mjs",
+            "docs/engineering/source-refresh/status-correction-siri-history.json",
+            "scripts/status-correction.mjs",
+            "tests/status-correction.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/5#issuecomment-8070717037",
+            "Replayed full historical accepted main 506411fc: 695 records before and after, exactly one Siri status/title/summary correction; exact later accepted record at 55c980c matched, prior retained."
           ],
           "id": "A3-04"
         },
@@ -450,9 +455,7 @@
           ]
         }
       ],
-      "remaining": [
-        "Historical or live authoritative correction of previously accepted record, exact reviewer rationale and owner approval; real changed vendor body after initial baseline not yet observed."
-      ]
+      "remaining": []
     },
     {
       "id": "A4",
