@@ -94,8 +94,8 @@
     },
     {
       "agentId": "town",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "sampled",
+      "note": "Representative source-backed sample; not exhaustive."
     },
     {
       "agentId": "lindy",
@@ -124,7 +124,8 @@
       "actions": "Prepare context and identify daily priorities",
       "output": "Morning briefing",
       "limitations": "Vendor-published named testimony; cadence reported, no independent test or impact metric.",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "sourceId": "dots:legora-brief:source"
     },
     {
       "id": "duet:pro-homes-calendar",
@@ -141,7 +142,8 @@
       "actions": "Notice and flag a calendar discrepancy",
       "output": "Alert to broker",
       "limitations": "Early-access vendor-selected testimony; not independent verification of accuracy or repeated detection.",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "sourceId": "duet:pro-homes-calendar:source"
     },
     {
       "id": "hermes:echobind-slack",
@@ -158,7 +160,8 @@
       "actions": "Retrieve relevant files and answer in Slack",
       "output": "Contextual reply",
       "limitations": "First-person implementation guide for proof of concept; no usage or ROI data; deployment configuration is specific.",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "sourceId": "hermes:echobind-slack:source"
     },
     {
       "id": "hermes:daily-briefing",
@@ -175,7 +178,8 @@
       "actions": "Search, summarize and deliver via messaging",
       "output": "Telegram or Discord briefing",
       "limitations": "Tutorial only; no real deployed user or successful run independently verified.",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "sourceId": "hermes:daily-briefing:source"
     },
     {
       "id": "openclaw:data-ops",
@@ -192,7 +196,8 @@
       "actions": "Investigate and open PRs; inspect system after fixes",
       "output": "First-response notes and proposed code changes",
       "limitations": "Self-reported ten-month deployment; reported cron/session cap and sandbox approval limitations. No independent uptime or quality metrics.",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "sourceId": "openclaw:data-ops:source"
     },
     {
       "id": "khoj:research-mail",
@@ -209,7 +214,8 @@
       "actions": "Run query and compose result",
       "output": "Email research digest",
       "limitations": "Documentation only; self-hosted email needs additional setup; no adoption or quality claim.",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "sourceId": "khoj:research-mail:source"
     },
     {
       "id": "lindy:interlaced-crm",
@@ -226,7 +232,8 @@
       "actions": "Summarize calls, draft follow-up, suggest next steps and schedule",
       "output": "CRM-ready information and follow-up drafts",
       "limitations": "Vendor-hosted customer testimony; claimed time savings not independently verified; no long-term retention data.",
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-30",
+      "sourceId": "lindy:interlaced-crm:source"
     },
     {
       "id": "grok-bot:joyful-account",
@@ -243,6 +250,25 @@
       "actions": "Extract commitments, assign due dates, identify overdue items",
       "output": "Linear tasks and Slack digest",
       "limitations": "Vendor-published before/after cohort reports improved on-time completion, not independent causal validation. Patient details excluded by customer.",
+      "checkedAt": "2026-12-30",
+      "sourceId": "grok-bot:joyful-account:source"
+    },
+    {
+      "id": "town:prospect-map",
+      "agentId": "town",
+      "kind": "community-report",
+      "domain": "Sales and marketing",
+      "title": "Map and prioritize potential business customers",
+      "attribution": "SpryWorx community account",
+      "publishedAt": "2026-07-30",
+      "sourceUrl": "https://community.town.com/t/one-of-many-cool-tasks-my-town-agent-has-done-for-me/299",
+      "sourceId": "town:community:discovery",
+      "summary": "A consulting business owner reports asking Town to research local wineries, turn results into a map and prioritize prospects against service-fit criteria.",
+      "trigger": "Business owner request",
+      "inputs": "Public business listings and user-defined fit criteria",
+      "actions": "Research prospects, organize results, build map, categorize prospects by fit",
+      "output": "Spreadsheet and interactive map",
+      "limitations": "First-person community report and screenshot; no independent accuracy, sales impact or repeat-use proof for this task.",
       "checkedAt": "2026-12-30"
     }
   ]

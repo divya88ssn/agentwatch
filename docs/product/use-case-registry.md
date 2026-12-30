@@ -6,3 +6,6 @@ Each entry names an agent, use-case domain, task, public attribution, original l
 
 ## Refresh boundary
 Official vendor release/capability discovery remains in [the current source registry and manual/structured refresh runbook](../engineering/refresh-runbook.md). Use-case discovery is a separate curation pipeline: identify provider collections and public first-person examples, check product identity, link original source, record source date/check and classify evidence, deduplicate, independently review, validate and publish by separately approved PR. No crawling, automatic publication, schedules or release-data changes in this seed. See [implementation tasks](../engineering/use-case-registry/tasks.md).
+
+## Separate discovery source registry
+`data/use-case-sources.json` has all agent coverage rows, independently maintained source IDs, class, exact URL, public access/check date, limitations, method and next curation task. Each story references its exact source record. Provider showcases and recipe indexes can be tracked independently without creating unsupported stories. A source check does not establish usage. UI exposes sources for each agent even where story research is pending; no change to official source registry.

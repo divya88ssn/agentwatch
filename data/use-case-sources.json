@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "assessedAt": "2026-12-30",
+  "coverage": [
+    {
+      "agentId": "dots",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "duet",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "muse",
+      "status": "not-researched",
+      "note": "Discovery research pending; no assertion that public sources do not exist."
+    },
+    {
+      "agentId": "spark",
+      "status": "not-researched",
+      "note": "Discovery research pending; no assertion that public sources do not exist."
+    },
+    {
+      "agentId": "grok-bot",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "perplexity",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "manus-cue",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "siri",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "openclaw",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "hermes",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "nod",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "khoj",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "open-interpreter",
+      "status": "not-researched",
+      "note": "Discovery research pending; no assertion that public sources do not exist."
+    },
+    {
+      "agentId": "nanoclaw",
+      "status": "not-researched",
+      "note": "Discovery research pending; no assertion that public sources do not exist."
+    },
+    {
+      "agentId": "instinct",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "poke",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "alien",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "fo",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "town",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "lindy",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    },
+    {
+      "agentId": "tomo",
+      "status": "verified-source",
+      "note": "Public source(s) verified in this bounded discovery pass."
+    }
+  ],
+  "sources": [
+    {
+      "id": "dots:legora-brief:source",
+      "agentId": "dots",
+      "sourceClass": "provider-case-study",
+      "label": "Morning meeting brief — original evidence",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Vendor-published named testimony; cadence reported, no independent test or impact metric.",
+      "method": "Manual evidence review",
+      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+    },
+    {
+      "id": "duet:pro-homes-calendar:source",
+      "agentId": "duet",
+      "sourceClass": "provider-case-study",
+      "label": "Flag an incorrectly scheduled property showing — original evidence",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Early-access vendor-selected testimony; not independent verification of accuracy or repeated detection.",
+      "method": "Manual evidence review",
+      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+    },
+    {
+      "id": "hermes:echobind-slack:source",
+      "agentId": "hermes",
+      "sourceClass": "first-person-project",
+      "label": "Company knowledge assistant in Slack — original evidence",
+      "url": "https://echobind.com/post/hermes-agent-slack-setup-guide",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "First-person implementation guide for proof of concept; no usage or ROI data; deployment configuration is specific.",
+      "method": "Manual evidence review",
+      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+    },
+    {
+      "id": "hermes:daily-briefing:source",
+      "agentId": "hermes",
+      "sourceClass": "tutorial",
+      "label": "Scheduled topical briefing — original evidence",
+      "url": "https://hermesagent.com/docs/guides/daily-briefing-bot",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Tutorial only; no real deployed user or successful run independently verified.",
+      "method": "Manual evidence review",
+      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+    },
+    {
+      "id": "openclaw:data-ops:source",
+      "agentId": "openclaw",
+      "sourceClass": "community-forum",
+      "label": "Data operations first response — original evidence",
+      "url": "https://community.openclaw.ai/t/running-openclaw-as-a-data-platform-ops-agent-for-10-months/739",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Self-reported ten-month deployment; reported cron/session cap and sandbox approval limitations. No independent uptime or quality metrics.",
+      "method": "Manual evidence review",
+      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+    },
+    {
+      "id": "khoj:research-mail:source",
+      "agentId": "khoj",
+      "sourceClass": "tutorial",
+      "label": "Scheduled research newsletter — original evidence",
+      "url": "https://docs.khoj.dev/features/automations/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Documentation only; self-hosted email needs additional setup; no adoption or quality claim.",
+      "method": "Manual evidence review",
+      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+    },
+    {
+      "id": "lindy:interlaced-crm:source",
+      "agentId": "lindy",
+      "sourceClass": "provider-case-study",
+      "label": "Meeting-to-CRM follow-up — original evidence",
+      "url": "https://www.lindy.ai/case-study/interlaced",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Vendor-hosted customer testimony; claimed time savings not independently verified; no long-term retention data.",
+      "method": "Manual evidence review",
+      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+    },
+    {
+      "id": "grok-bot:joyful-account:source",
+      "agentId": "grok-bot",
+      "sourceClass": "provider-case-study",
+      "label": "Account follow-up management — original evidence",
+      "url": "https://grok.com/stories/joyful-health",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Vendor-published before/after cohort reports improved on-time completion, not independent causal validation. Patient details excluded by customer.",
+      "method": "Manual evidence review",
+      "nextTask": "Recheck source and preserve prior evidence if unavailable."
+    },
+    {
+      "id": "hermes:stories:index",
+      "agentId": "hermes",
+      "sourceClass": "provider-showcase",
+      "label": "Hermes User Stories & Use Cases",
+      "url": "https://hermesagent.com/docs/user-stories",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Curated links; original evidence and attribution must be verified individually.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Sample new high-quality original reports by use-case domain."
+    },
+    {
+      "id": "openclaw:showcase:index",
+      "agentId": "openclaw",
+      "sourceClass": "provider-showcase",
+      "label": "OpenClaw Showcase",
+      "url": "https://openclaw.ai/showcase",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Provider-curated builds, not independently verified adoption.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Follow original posts and check actual deployment context."
+    },
+    {
+      "id": "lindy:cases:index",
+      "agentId": "lindy",
+      "sourceClass": "provider-showcase",
+      "label": "Lindy case studies",
+      "url": "https://www.lindy.ai/case-studies",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Vendor-selected stories; outcomes may be self-reported.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Review additional customer cases and distinguish outcome claims."
+    },
+    {
+      "id": "grok-bot:stories:index",
+      "agentId": "grok-bot",
+      "sourceClass": "provider-showcase",
+      "label": "Grok customer stories",
+      "url": "https://grok.com/stories",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Multiple Grok products represented; filter specifically to Bot.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Review Bot stories and avoid conflating Build/API examples."
+    },
+    {
+      "id": "dots:intentful:index",
+      "agentId": "dots",
+      "sourceClass": "provider-case-study",
+      "label": "Intentful dot case study",
+      "url": "https://openai.com/business/customer-stories/intentful-dots/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Vendor-published self-reported outcome.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Extract proposal use case; do not generalize time savings."
+    },
+    {
+      "id": "poke:recipes:index",
+      "agentId": "poke",
+      "sourceClass": "tutorial-recipe-index",
+      "label": "Poke recipe directory",
+      "url": "https://poke.com/recipes?category=integrate",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Recipe templates do not establish customer deployment or adoption.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Inspect recipe details and separately seek first-person reports."
+    },
+    {
+      "id": "perplexity:windows:discovery",
+      "agentId": "perplexity",
+      "sourceClass": "tutorial-recipe-index",
+      "label": "Personal Computer Windows examples",
+      "url": "https://www.perplexity.ai/en-GB/hub/products/computer-for-windows",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Vendor example prompts are not deployment reports.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Curate examples as documented, seek actual user stories."
+    },
+    {
+      "id": "siri:tips:discovery",
+      "agentId": "siri",
+      "sourceClass": "tutorial-recipe-index",
+      "label": "Apple Siri AI tips",
+      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Beta-era vendor examples; availability varies.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Record explicit example only, seek original users."
+    },
+    {
+      "id": "nod:docs:discovery",
+      "agentId": "nod",
+      "sourceClass": "tutorial",
+      "label": "Nod getting started",
+      "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Official documentation, not deployment evidence.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Review specific practical examples; keep research preview scope."
+    },
+    {
+      "id": "nod:forum:discovery",
+      "agentId": "nod",
+      "sourceClass": "community-forum",
+      "label": "Nod research preview community announcement",
+      "url": "https://community.n8n.io/t/nod-an-open-source-personal-agent-with-its-own-computer-research-preview-from-n8n-labs/328026",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Provider launch thread and discussion may contain ideas, not deployed use.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Find first-person implementation follow-ups."
+    },
+    {
+      "id": "manus-cue:launch:discovery",
+      "agentId": "manus-cue",
+      "sourceClass": "tutorial-recipe-index",
+      "label": "Manus 2.0 introduction",
+      "url": "https://manus.im/en/blog/introducing-manus-2-0",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Multiple Manus products; only Cue examples in scope, not adoption.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Review Cue-specific examples and source links."
+    },
+    {
+      "id": "town:community:discovery",
+      "agentId": "town",
+      "sourceClass": "community-forum",
+      "label": "Town in Practice prospect mapping report",
+      "url": "https://community.town.com/t/one-of-many-cool-tasks-my-town-agent-has-done-for-me/299",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "First-person community report, no independent proof of accuracy or sales outcomes.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Extract only task pattern; do not copy prospect personal data."
+    },
+    {
+      "id": "town:press:discovery",
+      "agentId": "town",
+      "sourceClass": "provider-showcase",
+      "label": "Town user examples in Series A announcement",
+      "url": "https://www.town.com/press/series-a",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Vendor-reported examples and outcomes; not independent adoption evidence.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Verify individual examples and original dates."
+    },
+    {
+      "id": "fo:launch:discovery",
+      "agentId": "fo",
+      "sourceClass": "provider-showcase",
+      "label": "Fo launch task stories",
+      "url": "https://wajo.ai/blog/unveiling-wajo/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Provider says examples come from real user tasks; unverified independently.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Extract bounded tasks with clear provider attribution."
+    },
+    {
+      "id": "tomo:link:discovery",
+      "agentId": "tomo",
+      "sourceClass": "provider-case-study",
+      "label": "Tomo Link purchase examples",
+      "url": "https://www.tomo.ai/blog/tomo-x-link",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Provider narrative; no independent confirmation or repeat-use evidence.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Curate actual reported purchase separately from payment capability."
+    },
+    {
+      "id": "alien:examples:discovery",
+      "agentId": "alien",
+      "sourceClass": "tutorial-recipe-index",
+      "label": "Alien Agent product examples",
+      "url": "https://ai.alien.org/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Illustrative vendor prompts and outputs, not verified deployment.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Seek actual user reports and distinguish planned features."
+    },
+    {
+      "id": "instinct:reddit:discovery",
+      "agentId": "instinct",
+      "sourceClass": "community-forum",
+      "label": "Instinct use-case field guide",
+      "url": "https://www.reddit.com/r/ThinkingDeeplyAI/comments/1y2s26z/results_from_using_the_instinct_ai_personal/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "First-person examples plus aggregated secondary claims and promotional invite link; do not count duplicated reports.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Review original first-person examples; independently trace secondary claims."
+    }
+  ]
+}
