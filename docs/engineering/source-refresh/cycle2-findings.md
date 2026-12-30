@@ -60,3 +60,9 @@ Proposed minimum review gates: **zero invented factual/capability claims, zero w
 ## Operational dependencies
 
 First scheduled audit January 4, second January 11, 2027. Neither occurred in this run; S7/A5 blocked on actual timed audit, complete source ledger, retry/PR idempotence and owner report. No additional scheduler or deployment. The 40 manual/unknown sources have explicit source-specific next step; use scoped manual official-source research for the weekly report. Semantic extraction must remain analyst-led until demonstrated coverage with independent gold evaluation. No production publication at this stage.
+
+### Separate publication candidate prepared
+
+[Historical Mercury data-only draft PR #19](https://github.com/divya88ssn/agentwatch/pull/19), main base `ed9678bdc51206689687b41395381ce27b919db5`, exact head `492dd9cfab73cf3889ed8f8b0159048c71c3b216`, changes only releases/changes/mappings (37 inserted lines, 2 replaced coverage note lines). Clean exact-head `npm ci`, `npm run ci`, strict task CLI all passed (57 tests, three validators, build), candidate counts 744/104/264/354. Reviewer independently confirmed the source claim in principle; final exact data diff review and owner publication decision pending. Revalidate when main moves; no unattended merge.
+
+Reviewer hardening adds explicit nonempty source spans for factual analyst drafts and rejects even malformed failed body responses from injecting candidate items. Tests reject unsupported redirects, MIME, oversized body, rate limits (no retry), and pagination links (only fixed endpoint requested). Frozen extractor digest and independent holdout results unchanged.

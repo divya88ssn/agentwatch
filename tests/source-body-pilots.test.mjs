@@ -73,7 +73,26 @@ test('analyst proposal ties exact body/span hashes and scoped taxonomy hypothesi
  const p={sourceId:record.sourceId,identity:record.identity,url:record.url,date:record.date,bodyFingerprint:hash(body),kind:'release-fact',spans:[{start:0,end:body.length,sha256:hash(body),rationale:'Synthetic test only.'}],taxonomyHypothesis:{capabilityId:'external-connectors',rationale:'Candidate hypothesis, not fact.',review:'pending'},review:'pending'};
  const d=buildAnalystDraft(p,record,catalog,taxonomy);assert.equal(d.draft.claims[0].capabilityId,null);assert.equal(d.taxonomyHypothesis.capabilityId,'external-connectors');assert.equal(d.publication,'blocked');
  assert.throws(()=>buildAnalystDraft({...p,bodyFingerprint:'bad'},record,catalog,taxonomy));
+ assert.throws(()=>buildAnalystDraft({...p,spans:[],taxonomyHypothesis:null},record,catalog,taxonomy));
+ assert.throws(()=>buildAnalystDraft({...p,spans:null,taxonomyHypothesis:null},record,catalog,taxonomy));
  assert.throws(()=>buildAnalystDraft({...p,spans:[{...p.spans[0],end:body.length+1}]},record,catalog,taxonomy));
  assert.throws(()=>buildAnalystDraft({...p,kind:'ordinary-fix'},record,catalog,taxonomy));
  assert.throws(()=>buildAnalystDraft({...p,taxonomyHypothesis:{...p.taxonomyHypothesis,capabilityId:'invented'}},record,catalog,taxonomy));
+});
+test('body retrieval never follows pagination or redirect; MIME, size and rate-limit failures retain prior success and no unauthorized data',async()=>{
+ let requests=0;
+ const initial=await retrieveBodies('poke-notes',{fetcher:async(url,opts)=>{requests++;assert.equal(url,BODY_SOURCES['poke-notes'].url);assert.equal(opts.redirect,'error');return new Response(poke+'<a rel="next" href="https://unapproved.example/next">Next page</a>',{headers:{'content-type':'text/html'}})}});
+ assert.equal(requests,1);assert.equal(initial.status,'partial');assert.equal(initial.items.length,2);
+ const makeFailure=async response=>{
+   let count=0;const failed=await retrieveBodies('poke-notes',{previous:initial,fetcher:async()=>{count++;return response}});
+   assert.equal(count,1);assert.equal(failed.status,'failed');assert.equal(failed.lastSuccessAt,initial.lastSuccessAt);
+   // Malformed failed result cannot introduce candidate changes.
+   const delta=compareBodies(initial,{...failed,items:[{identity:'fake',body:'unapproved'}]});
+   assert.deepEqual(delta.retained,initial.items);assert.equal(delta.changes.length,0);
+ };
+ await makeFailure(new Response('',{status:302,headers:{location:'https://unapproved.example/'}}));
+ const unexpected=new Response(poke,{headers:{'content-type':'text/html'}});Object.defineProperty(unexpected,'redirected',{value:true});await makeFailure(unexpected);
+ await makeFailure(new Response(poke,{headers:{'content-type':'application/json'}}));
+ await makeFailure(new Response('x'.repeat(2_000_001),{headers:{'content-type':'text/html'}}));
+ await makeFailure(new Response('',{status:429,headers:{'retry-after':'120'}}));
 });

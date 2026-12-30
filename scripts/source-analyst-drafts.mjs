@@ -7,6 +7,7 @@ export function buildAnalystDraft(proposal,record,catalog,taxonomy){
    proposal.date!==record.date||proposal.bodyFingerprint!==hash(record.body??'')||
    !record.body||record.truncated||record.status==='failed')throw Error('Analyst source identity/body mismatch');
  if(!['release-fact','documentation','correction','ordinary-fix','removal','abstain'].includes(proposal.kind))throw Error('Unknown analyst kind');
+ if(!Array.isArray(proposal.spans)||(proposal.kind!=='abstain'&&!proposal.spans.length))throw Error('Factual analyst draft requires at least one evidence span');
  const draft=draftFromEvidence(record),claims=[];
  if(proposal.kind==='abstain'){
   if(proposal.spans.length||proposal.taxonomyHypothesis!==null)throw Error('Abstention cannot propose claim or mapping');

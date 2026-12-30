@@ -97,6 +97,7 @@ export async function retrieveBodies(sourceId,{fetcher=fetch,now=()=>new Date().
 export function compareBodies(previous,current){
  if(previous&&previous.sourceId!==current.sourceId)throw Error('Mismatched source');
  const retained=new Map((previous?.items??[]).map(i=>[i.identity,i])),changes=[];
+ if(current.status==='failed')return {retained:[...retained.values()],changes,outcome:'undetermined'};
  for(const item of current.items){
   const old=retained.get(item.identity);
   if(!old)changes.push({kind:'new-evidence',after:item});

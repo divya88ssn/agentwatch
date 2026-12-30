@@ -208,11 +208,11 @@
           "id": "S6-01"
         },
         {
-          "criterion": "Independent scoped semantic review of one actual historical candidate in principle, exact material data-only PR/CI not yet available",
+          "criterion": "Independent scoped semantic source review of actual material historical candidate; separate data-only PR exact CI passed, final exact data diff review pending",
           "status": "partial",
           "evidence": [
-            "docs/engineering/source-refresh/historical-candidate-mercury.json",
-            "docs/engineering/source-refresh/cycle2-findings.md"
+            "https://github.com/divya88ssn/agentwatch/pull/19",
+            "docs/engineering/source-refresh/historical-candidate-mercury.json"
           ],
           "id": "S6-02"
         },
@@ -226,7 +226,7 @@
         }
       ],
       "remaining": [
-        "Exact data-only publication PR and CI scope review; owner gate; first weekly candidate review if any."
+        "Independent final exact data diff review and explicit owner publication approval; first weekly candidate review if material source delta."
       ]
     },
     {
@@ -371,6 +371,15 @@
             "docs/engineering/source-refresh/cycle2-findings.md",
             "scripts/source-body-cli.mjs",
             "tests/source-body-pilots.test.mjs"
+          ]
+        },
+        {
+          "id": "A2-07",
+          "criterion": "Bounded next-link nontraversal, unexpected response redirect, MIME and body-size rejection, no rate-limit retry, preserve prior last success",
+          "status": "passed",
+          "evidence": [
+            "tests/source-body-pilots.test.mjs",
+            "scripts/source-body-pilots.mjs"
           ]
         }
       ],
@@ -664,11 +673,12 @@
           "id": "A8-01"
         },
         {
-          "criterion": "One reviewed-in-principle historical material candidate with exact base/source, +1 release/analysis/change/mapping and validated ignored candidate outputs; no actual weekly report or exact data-only PR yet",
+          "criterion": "Separate material historical data-only draft PR at exact source/base/head + measured deltas and exact CI; weekly report not applicable because historical one-time candidate, future operational candidates remain gated",
           "status": "partial",
           "evidence": [
+            "https://github.com/divya88ssn/agentwatch/pull/19",
             "docs/engineering/source-refresh/historical-candidate-mercury.json",
-            "docs/engineering/source-refresh/cycle2-findings.md"
+            "Exact head 492dd9cfab73cf3889ed8f8b0159048c71c3b216 CI: 57/57, validators/build/strict task CLI."
           ],
           "id": "A8-02"
         },
@@ -689,10 +699,20 @@
             "docs/engineering/source-refresh/historical-candidate-mercury.json",
             "docs/engineering/source-refresh/cycle2-findings.md"
           ]
+        },
+        {
+          "id": "A8-05",
+          "criterion": "Create actual separate historical data-only draft PR, exact head CI and recorded deltas; no weekly report or publication asserted",
+          "status": "passed",
+          "evidence": [
+            "https://github.com/divya88ssn/agentwatch/pull/19",
+            "docs/engineering/source-refresh/historical-candidate-mercury.json",
+            "492dd9cfab73cf3889ed8f8b0159048c71c3b216"
+          ]
         }
       ],
       "remaining": [
-        "Explicit owner decision, separate data-only PR at current main baseline, exact review and CI, serialized owner-approved merge and post-merge validation; no weekly publication occurred."
+        "Independent exact data PR review and owner publication decision; rebase/retest when main changes, serialized merge/post-merge verification only after owner approval; future weekly material reports only if actual runs."
       ]
     }
   ]

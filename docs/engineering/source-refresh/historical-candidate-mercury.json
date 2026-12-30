@@ -63,5 +63,19 @@
         "rationale": "The source documents broader access to an existing external connector, not introduction of a previously absent class of capabilities."
       }
     ]
+  },
+  "candidate": {
+    "prUrl": "https://github.com/divya88ssn/agentwatch/pull/19",
+    "baseSha": "ed9678bdc51206689687b41395381ce27b919db5",
+    "headSha": "492dd9cfab73cf3889ed8f8b0159048c71c3b216",
+    "status": "draft",
+    "scope": [
+      "data/releases.json",
+      "data/changes.json",
+      "data/mappings.json"
+    ],
+    "ci": "Exact clean head npm ci, npm run ci, strict task CLI all passed; 57/57 tests, validators/build.",
+    "review": "Independent semantic source review approved in principle; exact data PR review pending at recording.",
+    "publication": "blocked-owner-decision"
   }
 }
