@@ -48,6 +48,8 @@ This example is illustrative, not completion evidence. The real ledger must cont
 ```sh
 node scripts/task-status.mjs
 node scripts/task-status.mjs --json
+node scripts/phase-status.mjs
+node scripts/phase-status.mjs --json
 npm run ci
 ```
 
@@ -66,3 +68,7 @@ Scope: the weekly Dot official-source audit is already scheduled separately, fir
 ## Durable findings
 
 Each lane records material source discoveries, review findings, corrections, limitations and next actions in [findings.md](findings.md) (or a linked scoped findings file) with stable finding ID, evidence, affected task/spec and review/commit reference. When a discovery establishes a new permitted official retrieval surface, register its role in the source feasibility inventory and refresh runbook; for use-case discovery, update only the dedicated use-case source registry and curation audit. Do not make chat the sole record. Routine findings are saved with the PR/weekly report; escalate blockers, decisions or approval needs and communicate completed batches. 
+
+## Phase-level reporting
+
+[Phase-progress guidance](phase-progress.md) defines the denominator and scope. The phase CLI reports versioned product requirement gates, live task/criterion ledger ratios, and actual data coverage separately. Review changes to product gate dispositions and exact acceptance wording; do not inflate scores from counts of code, releases, sources, test cases or hours.
