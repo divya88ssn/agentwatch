@@ -1,6 +1,6 @@
 # Source refresh and tracking tasks
 
-Scope: authoritative release and capability intelligence for every catalog agent. Independent of the use-case registry. **Weekly audit trigger:** Dot, Mondays around 9 AM Eastern, intended start January 4, 2027; scheduler activation and run verification tracked by the orchestrator, not by this file. No GitHub Actions schedule, deployment, or automatic merge. A weekly check is a freshness audit and candidate-preparation opportunity, not guaranteed vendor change or publication.
+Scope: authoritative release and capability intelligence for every catalog agent; only the canonical official-source catalog. Use-case registry source curation has its own tasks and coverage, outside this audit. **Weekly audit trigger:** Dot, Mondays around 9 AM Eastern, configured by orchestrator; first scheduled run January 4, 2027. A completed run is not yet verified. No GitHub Actions schedule, deployment, or automatic merge. A weekly check is a freshness audit and candidate-preparation opportunity, not guaranteed vendor change or publication.
 
 ## Ordered implementation tasks
 
