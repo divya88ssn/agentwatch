@@ -13,6 +13,628 @@
     "changeCount": 263
   },
   "candidateStatus": "not-created",
+  "candidate": null,
+  "agentSummary": [
+    {
+      "agentId": "dots",
+      "agent": "ChatGPT dots",
+      "categoryId": "managed",
+      "sourceCount": 3,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 3,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "dots:meetings",
+        "date": "2026-12-22",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "dots:meetings",
+        "date": "2026-12-22",
+        "status": "released"
+      },
+      "releaseCount": 5,
+      "analysisCount": 5,
+      "partialAnalysisCount": 5,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 4,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "duet",
+      "agent": "Claude Duet",
+      "categoryId": "managed",
+      "sourceCount": 3,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 3,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "duet:model-effort",
+        "date": "2026-12-21",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "duet:model-effort",
+        "date": "2026-12-21",
+        "status": "released"
+      },
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 4,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "muse",
+      "agent": "Muse",
+      "categoryId": "managed",
+      "sourceCount": 5,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 5,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 5
+      },
+      "latestDatedRecord": {
+        "id": "muse:network",
+        "date": "2026-12-21",
+        "status": "announced"
+      },
+      "latestReleasedRecord": {
+        "id": "muse:eu-launch",
+        "date": "2026-12-07",
+        "status": "released"
+      },
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 5,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "spark",
+      "agent": "Gemini Spark",
+      "categoryId": "managed",
+      "sourceCount": 5,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 5,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 5
+      },
+      "latestDatedRecord": {
+        "id": "spark:july",
+        "date": "2026-07-30",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "spark:july",
+        "date": "2026-07-30",
+        "status": "released"
+      },
+      "releaseCount": 3,
+      "analysisCount": 3,
+      "partialAnalysisCount": 3,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 5,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "grok-bot",
+      "agent": "Grok Bot",
+      "categoryId": "managed",
+      "sourceCount": 1,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 1,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 1
+      },
+      "latestDatedRecord": {
+        "id": "grok-bot:2026-12-20",
+        "date": "2026-12-20",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "grok-bot:2026-12-20",
+        "date": "2026-12-20",
+        "status": "released"
+      },
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 2,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "perplexity",
+      "agent": "Personal Computer",
+      "categoryId": "managed",
+      "sourceCount": 2,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 2,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "perplexity:2026-11-06",
+        "date": "2026-11-06",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "perplexity:2026-11-06",
+        "date": "2026-11-06",
+        "status": "released"
+      },
+      "releaseCount": 5,
+      "analysisCount": 5,
+      "partialAnalysisCount": 5,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 5,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "manus-cue",
+      "agent": "Manus Cue",
+      "categoryId": "managed",
+      "sourceCount": 3,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 3,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "manus-cue:2026-09-28",
+        "date": "2026-09-28",
+        "status": "beta"
+      },
+      "latestReleasedRecord": null,
+      "releaseCount": 1,
+      "analysisCount": 1,
+      "partialAnalysisCount": 1,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 6,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "siri",
+      "agent": "Siri AI",
+      "categoryId": "managed",
+      "sourceCount": 2,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 2,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "siri:2026-12-14",
+        "date": "2026-12-14",
+        "status": "beta"
+      },
+      "latestReleasedRecord": null,
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 3,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "openclaw",
+      "agent": "OpenClaw",
+      "categoryId": "self-hosted",
+      "sourceCount": 2,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 2,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "openclaw:github-495853810",
+        "date": "2026-12-24",
+        "status": "prerelease"
+      },
+      "latestReleasedRecord": {
+        "id": "openclaw:github-496066762",
+        "date": "2026-12-24",
+        "status": "released"
+      },
+      "releaseCount": 346,
+      "analysisCount": 14,
+      "partialAnalysisCount": 14,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 3,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "hermes",
+      "agent": "Hermes Agent",
+      "categoryId": "self-hosted",
+      "sourceCount": 2,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 2,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "hermes:github-495731916",
+        "date": "2026-12-24",
+        "status": "prerelease"
+      },
+      "latestReleasedRecord": {
+        "id": "hermes:github-496539876",
+        "date": "2026-12-24",
+        "status": "released"
+      },
+      "releaseCount": 85,
+      "analysisCount": 15,
+      "partialAnalysisCount": 15,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 4,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "nod",
+      "agent": "Nod",
+      "categoryId": "self-hosted",
+      "sourceCount": 3,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 3,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "nod:nod-v0.11.4",
+        "date": "2026-12-24",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "nod:nod-v0.11.4",
+        "date": "2026-12-24",
+        "status": "released"
+      },
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 8,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "khoj",
+      "agent": "Khoj",
+      "categoryId": "self-hosted",
+      "sourceCount": 2,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 2,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "khoj:github-489779230",
+        "date": "2026-12-20",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "khoj:github-489779230",
+        "date": "2026-12-20",
+        "status": "released"
+      },
+      "releaseCount": 174,
+      "analysisCount": 10,
+      "partialAnalysisCount": 10,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 7,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "open-interpreter",
+      "agent": "Open Interpreter",
+      "categoryId": "self-hosted",
+      "sourceCount": 2,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 2,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "open-interpreter:github-472108372",
+        "date": "2026-12-07",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "open-interpreter:github-472108372",
+        "date": "2026-12-07",
+        "status": "released"
+      },
+      "releaseCount": 82,
+      "analysisCount": 8,
+      "partialAnalysisCount": 8,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 6,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "nanoclaw",
+      "agent": "NanoClaw",
+      "categoryId": "self-hosted",
+      "sourceCount": 3,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 3,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "nanoclaw:v2026.12.0-beta.1",
+        "date": "2026-12-23",
+        "status": "prerelease"
+      },
+      "latestReleasedRecord": {
+        "id": "nanoclaw:v2026.11.0",
+        "date": "2026-11-20",
+        "status": "released"
+      },
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 6,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "instinct",
+      "agent": "Instinct",
+      "categoryId": "emerging",
+      "sourceCount": 2,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 2,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": null,
+      "latestReleasedRecord": null,
+      "releaseCount": 0,
+      "analysisCount": 0,
+      "partialAnalysisCount": 0,
+      "latestAnalysisCheck": null,
+      "currentObservationCount": 6,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "poke",
+      "agent": "Poke",
+      "categoryId": "emerging",
+      "sourceCount": 1,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 1,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 1
+      },
+      "latestDatedRecord": {
+        "id": "poke:devin-bots",
+        "date": "2026-11-17",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "poke:devin-bots",
+        "date": "2026-11-17",
+        "status": "released"
+      },
+      "releaseCount": 5,
+      "analysisCount": 5,
+      "partialAnalysisCount": 5,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 1,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "alien",
+      "agent": "Alien Agent",
+      "categoryId": "emerging",
+      "sourceCount": 1,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 1,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 1
+      },
+      "latestDatedRecord": null,
+      "latestReleasedRecord": null,
+      "releaseCount": 0,
+      "analysisCount": 0,
+      "partialAnalysisCount": 0,
+      "latestAnalysisCheck": null,
+      "currentObservationCount": 8,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "fo",
+      "agent": "Fo",
+      "categoryId": "emerging",
+      "sourceCount": 3,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 3,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "fo:launch",
+        "date": "2026-08-25",
+        "status": "announced"
+      },
+      "latestReleasedRecord": null,
+      "releaseCount": 1,
+      "analysisCount": 1,
+      "partialAnalysisCount": 1,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 4,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "town",
+      "agent": "Town",
+      "categoryId": "emerging",
+      "sourceCount": 2,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 2,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "town:microsoft-files",
+        "date": "2026-12-15",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "town:microsoft-files",
+        "date": "2026-12-15",
+        "status": "released"
+      },
+      "releaseCount": 5,
+      "analysisCount": 5,
+      "partialAnalysisCount": 5,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 5,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "lindy",
+      "agent": "Lindy",
+      "categoryId": "emerging",
+      "sourceCount": 1,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 1,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 1
+      },
+      "latestDatedRecord": {
+        "id": "lindy:teams",
+        "date": "2026-12-22",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "lindy:teams",
+        "date": "2026-12-22",
+        "status": "released"
+      },
+      "releaseCount": 5,
+      "analysisCount": 5,
+      "partialAnalysisCount": 5,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 2,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "tomo",
+      "agent": "Tomo",
+      "categoryId": "emerging",
+      "sourceCount": 3,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 3,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "tomo:link",
+        "date": "2026-09-09",
+        "status": "announced"
+      },
+      "latestReleasedRecord": null,
+      "releaseCount": 2,
+      "analysisCount": 2,
+      "partialAnalysisCount": 2,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 3,
+      "latestObservationCheck": "2026-12-25"
+    }
+  ],
   "rows": [
     {
       "sourceId": "dots-release",
@@ -23,7 +645,16 @@
       "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "published": {
         "releaseCount": 2,
-        "latestDatedRelease": "2026-12-22",
+        "latestDatedRecord": {
+          "id": "dots:meetings",
+          "date": "2026-12-22",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "dots:meetings",
+          "date": "2026-12-22",
+          "status": "released"
+        },
         "analyzedCount": 2,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -55,7 +686,16 @@
       "sourceUrl": "https://openai.com/index/introducing-dots/",
       "published": {
         "releaseCount": 3,
-        "latestDatedRelease": "2026-12-14",
+        "latestDatedRecord": {
+          "id": "dots:global-access",
+          "date": "2026-12-14",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "dots:global-access",
+          "date": "2026-12-14",
+          "status": "released"
+        },
         "analyzedCount": 3,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -87,7 +727,8 @@
       "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 4,
@@ -119,7 +760,16 @@
       "sourceUrl": "https://claude.com/changelog?product=claude-duet",
       "published": {
         "releaseCount": 2,
-        "latestDatedRelease": "2026-12-21",
+        "latestDatedRecord": {
+          "id": "duet:model-effort",
+          "date": "2026-12-21",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "duet:model-effort",
+          "date": "2026-12-21",
+          "status": "released"
+        },
         "analyzedCount": 2,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -151,7 +801,16 @@
       "sourceUrl": "https://claude.com/resources/articles/claude-duet",
       "published": {
         "releaseCount": 2,
-        "latestDatedRelease": "2026-12-10",
+        "latestDatedRecord": {
+          "id": "duet:preview-exit",
+          "date": "2026-12-10",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "duet:preview-exit",
+          "date": "2026-12-10",
+          "status": "released"
+        },
         "analyzedCount": 2,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -183,7 +842,8 @@
       "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 4,
@@ -215,7 +875,8 @@
       "sourceUrl": "https://about.fb.com/news/",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 0,
@@ -247,7 +908,12 @@
       "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-12-21",
+        "latestDatedRecord": {
+          "id": "muse:network",
+          "date": "2026-12-21",
+          "status": "announced"
+        },
+        "latestReleasedRecord": null,
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 1,
@@ -279,7 +945,16 @@
       "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-09-08",
+        "latestDatedRecord": {
+          "id": "muse:launch",
+          "date": "2026-09-08",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "muse:launch",
+          "date": "2026-09-08",
+          "status": "released"
+        },
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -311,7 +986,16 @@
       "sourceUrl": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-11-23",
+        "latestDatedRecord": {
+          "id": "muse:control-rollout",
+          "date": "2026-11-23",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "muse:control-rollout",
+          "date": "2026-11-23",
+          "status": "released"
+        },
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 2,
@@ -343,7 +1027,16 @@
       "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-12-07",
+        "latestDatedRecord": {
+          "id": "muse:eu-launch",
+          "date": "2026-12-07",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "muse:eu-launch",
+          "date": "2026-12-07",
+          "status": "released"
+        },
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 2,
@@ -375,7 +1068,12 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-05-19",
+        "latestDatedRecord": {
+          "id": "spark:spark-announcement",
+          "date": "2026-05-19",
+          "status": "announced"
+        },
+        "latestReleasedRecord": null,
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -407,7 +1105,8 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 0,
@@ -439,7 +1138,12 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-06-30",
+        "latestDatedRecord": {
+          "id": "spark:june",
+          "date": "2026-06-30",
+          "status": "beta"
+        },
+        "latestReleasedRecord": null,
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -471,7 +1175,16 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-07-30",
+        "latestDatedRecord": {
+          "id": "spark:july",
+          "date": "2026-07-30",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "spark:july",
+          "date": "2026-07-30",
+          "status": "released"
+        },
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -503,7 +1216,8 @@
       "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 5,
@@ -535,7 +1249,16 @@
       "sourceUrl": "https://grok.com/product/bot/changelog",
       "published": {
         "releaseCount": 4,
-        "latestDatedRelease": "2026-12-20",
+        "latestDatedRecord": {
+          "id": "grok-bot:2026-12-20",
+          "date": "2026-12-20",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "grok-bot:2026-12-20",
+          "date": "2026-12-20",
+          "status": "released"
+        },
         "analyzedCount": 4,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 2,
@@ -567,7 +1290,16 @@
       "sourceUrl": "https://www.perplexity.ai/changelog",
       "published": {
         "releaseCount": 4,
-        "latestDatedRelease": "2026-11-06",
+        "latestDatedRecord": {
+          "id": "perplexity:2026-11-06",
+          "date": "2026-11-06",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "perplexity:2026-11-06",
+          "date": "2026-11-06",
+          "status": "released"
+        },
         "analyzedCount": 4,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -599,7 +1331,16 @@
       "sourceUrl": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-08-04",
+        "latestDatedRecord": {
+          "id": "perplexity:2026-08-04",
+          "date": "2026-08-04",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "perplexity:2026-08-04",
+          "date": "2026-08-04",
+          "status": "released"
+        },
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -631,7 +1372,12 @@
       "sourceUrl": "https://manus.im/en/blog/introducing-manus-2-0",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-09-28",
+        "latestDatedRecord": {
+          "id": "manus-cue:2026-09-28",
+          "date": "2026-09-28",
+          "status": "beta"
+        },
+        "latestReleasedRecord": null,
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -663,7 +1409,8 @@
       "sourceUrl": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 0,
@@ -695,7 +1442,8 @@
       "sourceUrl": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 2,
@@ -727,7 +1475,12 @@
       "sourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-09-14",
+        "latestDatedRecord": {
+          "id": "siri:siri-release",
+          "date": "2026-09-14",
+          "status": "beta"
+        },
+        "latestReleasedRecord": null,
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 2,
@@ -759,7 +1512,12 @@
       "sourceUrl": "https://www.apple.com/newsroom/",
       "published": {
         "releaseCount": 3,
-        "latestDatedRelease": "2026-12-14",
+        "latestDatedRecord": {
+          "id": "siri:2026-12-14",
+          "date": "2026-12-14",
+          "status": "beta"
+        },
+        "latestReleasedRecord": null,
         "analyzedCount": 3,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -791,7 +1549,16 @@
       "sourceUrl": "https://github.com/openclaw/openclaw/releases",
       "published": {
         "releaseCount": 344,
-        "latestDatedRelease": "2026-12-24",
+        "latestDatedRecord": {
+          "id": "openclaw:github-495853810",
+          "date": "2026-12-24",
+          "status": "prerelease"
+        },
+        "latestReleasedRecord": {
+          "id": "openclaw:github-496066762",
+          "date": "2026-12-24",
+          "status": "released"
+        },
         "analyzedCount": 14,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -823,7 +1590,16 @@
       "sourceUrl": "https://docs.openclaw.ai/releases",
       "published": {
         "releaseCount": 2,
-        "latestDatedRelease": "2026-12-19",
+        "latestDatedRecord": {
+          "id": "openclaw:v2026.12.19",
+          "date": "2026-12-19",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "openclaw:v2026.12.19",
+          "date": "2026-12-19",
+          "status": "released"
+        },
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 0,
@@ -855,7 +1631,16 @@
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases",
       "published": {
         "releaseCount": 85,
-        "latestDatedRelease": "2026-12-24",
+        "latestDatedRecord": {
+          "id": "hermes:github-495731916",
+          "date": "2026-12-24",
+          "status": "prerelease"
+        },
+        "latestReleasedRecord": {
+          "id": "hermes:github-496539876",
+          "date": "2026-12-24",
+          "status": "released"
+        },
         "analyzedCount": 15,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -887,7 +1672,8 @@
       "sourceUrl": "https://hermesagent.com/docs",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 1,
@@ -919,7 +1705,12 @@
       "sourceUrl": "https://blog.n8n.io/meet-nod/",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-11-10",
+        "latestDatedRecord": {
+          "id": "nod:research-preview",
+          "date": "2026-11-10",
+          "status": "beta"
+        },
+        "latestReleasedRecord": null,
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -951,7 +1742,8 @@
       "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 8,
@@ -983,7 +1775,16 @@
       "sourceUrl": "https://github.com/n8n-io/nod/releases",
       "published": {
         "releaseCount": 3,
-        "latestDatedRelease": "2026-12-24",
+        "latestDatedRecord": {
+          "id": "nod:nod-v0.11.4",
+          "date": "2026-12-24",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "nod:nod-v0.11.4",
+          "date": "2026-12-24",
+          "status": "released"
+        },
         "analyzedCount": 3,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -1015,7 +1816,16 @@
       "sourceUrl": "https://github.com/khoj-ai/khoj/releases",
       "published": {
         "releaseCount": 174,
-        "latestDatedRelease": "2026-12-20",
+        "latestDatedRecord": {
+          "id": "khoj:github-489779230",
+          "date": "2026-12-20",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "khoj:github-489779230",
+          "date": "2026-12-20",
+          "status": "released"
+        },
         "analyzedCount": 10,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -1047,7 +1857,8 @@
       "sourceUrl": "https://docs.khoj.dev/contributing/development/",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 0,
@@ -1079,7 +1890,16 @@
       "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases",
       "published": {
         "releaseCount": 82,
-        "latestDatedRelease": "2026-12-07",
+        "latestDatedRecord": {
+          "id": "open-interpreter:github-472108372",
+          "date": "2026-12-07",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "open-interpreter:github-472108372",
+          "date": "2026-12-07",
+          "status": "released"
+        },
         "analyzedCount": 8,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -1111,7 +1931,8 @@
       "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 6,
@@ -1143,7 +1964,8 @@
       "sourceUrl": "https://github.com/nanocoai/nanoclaw/blob/main/CHANGELOG.md",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 0,
@@ -1175,7 +1997,8 @@
       "sourceUrl": "https://github.com/nanocoai/nanoclaw",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 6,
@@ -1207,7 +2030,16 @@
       "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases",
       "published": {
         "releaseCount": 4,
-        "latestDatedRelease": "2026-12-23",
+        "latestDatedRecord": {
+          "id": "nanoclaw:v2026.12.0-beta.1",
+          "date": "2026-12-23",
+          "status": "prerelease"
+        },
+        "latestReleasedRecord": {
+          "id": "nanoclaw:v2026.11.0",
+          "date": "2026-11-20",
+          "status": "released"
+        },
         "analyzedCount": 4,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -1239,7 +2071,8 @@
       "sourceUrl": "https://instinct.com/",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 6,
@@ -1271,7 +2104,8 @@
       "sourceUrl": "https://instinct.com/blog",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 0,
@@ -1303,7 +2137,16 @@
       "sourceUrl": "https://poke.com/docs/release-notes",
       "published": {
         "releaseCount": 5,
-        "latestDatedRelease": "2026-11-17",
+        "latestDatedRecord": {
+          "id": "poke:devin-bots",
+          "date": "2026-11-17",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "poke:devin-bots",
+          "date": "2026-11-17",
+          "status": "released"
+        },
         "analyzedCount": 5,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 1,
@@ -1335,7 +2178,8 @@
       "sourceUrl": "https://alien.org/blog/agent-privacy",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 8,
@@ -1367,7 +2211,8 @@
       "sourceUrl": "https://wajo.ai/",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 3,
@@ -1399,7 +2244,12 @@
       "sourceUrl": "https://wajo.ai/blog/unveiling-wajo/",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-08-25",
+        "latestDatedRecord": {
+          "id": "fo:launch",
+          "date": "2026-08-25",
+          "status": "announced"
+        },
+        "latestReleasedRecord": null,
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -1431,7 +2281,8 @@
       "sourceUrl": "https://wajo.ai/blog/trust-and-task-completion/",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 1,
@@ -1463,7 +2314,8 @@
       "sourceUrl": "https://www.town.com/docs/getting-started",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 3,
@@ -1495,7 +2347,16 @@
       "sourceUrl": "https://www.town.com/updates",
       "published": {
         "releaseCount": 5,
-        "latestDatedRelease": "2026-12-15",
+        "latestDatedRecord": {
+          "id": "town:microsoft-files",
+          "date": "2026-12-15",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "town:microsoft-files",
+          "date": "2026-12-15",
+          "status": "released"
+        },
         "analyzedCount": 5,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 2,
@@ -1527,7 +2388,16 @@
       "sourceUrl": "https://www.lindy.ai/changelog",
       "published": {
         "releaseCount": 5,
-        "latestDatedRelease": "2026-12-22",
+        "latestDatedRecord": {
+          "id": "lindy:teams",
+          "date": "2026-12-22",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "lindy:teams",
+          "date": "2026-12-22",
+          "status": "released"
+        },
         "analyzedCount": 5,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 2,
@@ -1559,7 +2429,12 @@
       "sourceUrl": "https://www.tomo.ai/blog/introducing-tomo",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-06-25",
+        "latestDatedRecord": {
+          "id": "tomo:intro",
+          "date": "2026-06-25",
+          "status": "announced"
+        },
+        "latestReleasedRecord": null,
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -1591,7 +2466,12 @@
       "sourceUrl": "https://www.tomo.ai/blog/tomo-x-link",
       "published": {
         "releaseCount": 1,
-        "latestDatedRelease": "2026-09-09",
+        "latestDatedRecord": {
+          "id": "tomo:link",
+          "date": "2026-09-09",
+          "status": "announced"
+        },
+        "latestReleasedRecord": null,
         "analyzedCount": 1,
         "latestAnalysisCheck": "2026-12-25",
         "exactUrlCurrentObservationCount": 0,
@@ -1623,7 +2503,8 @@
       "sourceUrl": "https://www.tomo.ai/blog/dachi-1-0",
       "published": {
         "releaseCount": 0,
-        "latestDatedRelease": null,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
         "analyzedCount": 0,
         "latestAnalysisCheck": null,
         "exactUrlCurrentObservationCount": 3,
