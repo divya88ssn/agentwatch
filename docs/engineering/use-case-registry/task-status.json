@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "workstream": "use-case-registry",
-  "baselineCommit": "f30c962b7fd9c537a827cfeda0f364c32b38b3f2",
+  "baselineCommit": "ed9678bdc51206689687b41395381ce27b919db5",
   "updatedAt": "2026-12-30",
   "tasks": [
     {
@@ -50,21 +50,23 @@
       "title": "Registry browse UI and deep links",
       "specAcceptance": "Fourth navigation tab; all agents and categories visible; filter agent/domain/evidence type; empty states and tracked-source disclosure per agent; existing agent detail links to registry and back.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "U3-1",
           "criterion": "Registry nav, filters, detail links, coverage and source disclosure rendered by app",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "src/UseCaseRegistry.tsx",
-            "tests/views.test.mjs"
+            "tests/views.test.mjs",
+            "scripts/use-case-browser-qa.py: real Chromium 158, 5 viewports 1440/1024/768/390/320, all 21 deep links and returns, all filters and source disclosure; author regression passed after 320 overflow fix",
+            "docs/engineering/use-case-registry/browser-qa.md: visual screenshot inspection and reproduction instructions",
+            "Independent reviewer / backlog_reviewer verified exact #17 code/data head https://github.com/divya88ssn/agentwatch/commit/08eb2317e3bd9270cda0e5e505148fcbc51a8071.",
+            "Independent actual Chromium QA: all P1/P2/U3 views and 5 widths 1440/1024/768/390/320; categories/evidence/domain filters, all 21 agent links and returns, empty state, source disclosure, keyboard focus, route reload, no overflow/page errors/vendor requests; screenshots visually reviewed."
           ]
         }
       ],
-      "remaining": [
-        "Graphical, responsive, and interactive deep-link review at exact head pending."
-      ]
+      "remaining": []
     },
     {
       "id": "U4",
@@ -97,21 +99,34 @@
         {
           "id": "U5-1",
           "criterion": "Independent semantic and responsive UI review at exact head",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
-            "data/use-case-curation-reviews.json: independent semantic review of 13 new candidates; revised exact fingerprints approved, final remote PR review pending"
+            "data/use-case-curation-reviews.json: 16 archived exact review fingerprints; 13 preserved prior, 3 independently reviewed new cycle candidates",
+            "Independent reviewer / backlog_reviewer verified exact #17 code/data head https://github.com/divya88ssn/agentwatch/commit/08eb2317e3bd9270cda0e5e505148fcbc51a8071.",
+            "Independent browser QA: 5 viewports, five phase routes, registry filters/deep links/keyboard focus, no horizontal overflow or page errors; screenshots visually inspected; 22 prior records and 13 archived review hashes unchanged; 3 new approved hashes verified.",
+            "docs/engineering/use-case-registry/browser-qa.md"
           ]
         },
         {
           "id": "U5-2",
           "criterion": "Combined validators, tests and build at exact reviewed head",
+          "status": "passed",
+          "evidence": [
+            "Independent reviewer / backlog_reviewer verified exact #17 code/data head https://github.com/divya88ssn/agentwatch/commit/08eb2317e3bd9270cda0e5e505148fcbc51a8071.",
+            "Independent exact-head clean npm ci / npm run ci passed 58/58 tests, three validators and production build; strict task-status CLI passed."
+          ]
+        },
+        {
+          "id": "U5-3",
+          "criterion": "Owner decides merge/publication of current feature proposal",
           "status": "pending",
-          "evidence": []
+          "evidence": [
+            "Prior owner-approved PR #16 main ed9678bdc51206689687b41395381ce27b919db5 is historical only; current PR #17 has no owner main-publication approval."
+          ]
         }
       ],
       "remaining": [
-        "Final remote-head independent code and CI review pending; graphical, responsive and deep-link verification still pending.",
-        "Owner main merge/publication decision pending."
+        "Owner main merge/publication decision for current cycle proposal pending."
       ]
     },
     {
@@ -151,17 +166,18 @@
       "title": "Repeatable use-case collection",
       "specAcceptance": "Expand verified recurring discovery surfaces (9/21 agents covered; 12 still need recurring-source search); record explicit gaps if none are verified, establish deduplication; review date, evidence class, revisions and case limitations; candidate-only publication with independent semantic review.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "U7-1",
-          "criterion": "Investigated all 12 recurring gaps and recorded two still lacking verified recurring surface",
+          "criterion": "Investigate all 12 original recurring gaps and verify exact-product discovery surfaces, recording gaps where none exist.",
           "status": "passed",
           "evidence": [
             "data/use-case-sources.json",
             "data/use-case-curation-audit.json",
             "docs/engineering/use-case-registry/curation-runbook.md",
-            "47 tracked sources across 21 agents; 19 recurring surfaces across 19 agents; Alien/Tomo still gap"
+            "47 tracked sources across 21 agents; 19 recurring surfaces across 19 agents; Alien/Tomo still gap",
+            "data/use-case-collection-runs.json: 21 verified recurring surfaces across 21 agents; Alien/Tomo US App Store review indexes added; Alien no granular use-case report"
           ]
         },
         {
@@ -177,17 +193,17 @@
         },
         {
           "id": "U7-3",
-          "criterion": "Repeat-run gate demonstrated operationally without unattended publication, including independent semantic review of new candidates",
-          "status": "partial",
+          "criterion": "A real repeat collection run with independent semantic review and owner-gated candidate-only output; dedup prior accepted records",
+          "status": "passed",
           "evidence": [
-            "13 independent exact-candidate semantic approvals archived; proposal command generated a non-overwriting 22-record candidate output; no actual second collection run"
+            "13 independent exact-candidate semantic approvals archived; proposal command generated a non-overwriting 22-record candidate output; no actual second collection run",
+            "data/use-case-collection-runs.json: manual same-day repeat run against prior owner-approved PR #16 ed9678b, one recurring index per each of 21 agents, four duplicate observations kept once, three distinct new candidates independently reviewed",
+            "node scripts/use-case-curation.mjs propose /tmp/agentwatch-usecase-cycle2-proposed.json: non-overwriting 25-record feature proposal",
+            "data/use-case-curation-reviews.json: 16 archived semantic reviews, 3 latest exact fingerprints; owner-gated feature proposal"
           ]
         }
       ],
-      "remaining": [
-        "Alien and Tomo recurring-source gaps; mixed indexes require product-specific filtering.",
-        "Repeat real collection and compare new candidates/diffs before proposing automated schedule; owner main publication and exact-head reviewer verification remain pending."
-      ]
+      "remaining": []
     }
   ]
 }

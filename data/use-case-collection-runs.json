@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "runs": [
+    {
+      "runId": "manual-2026-12-30-cycle2",
+      "baselineCommit": "ed9678bdc51206689687b41395381ce27b919db5",
+      "checkedAt": "2026-12-30",
+      "method": "Same-day second manual collection from the accepted PR #16 snapshot; inspect one recurring index per catalog agent, open original sources for selected discrete new claims, check product identity and limitations; manually screen previously accepted original sources for duplicates. Not a freshness interval or scheduled run.",
+      "checks": [
+        {
+          "agentId": "dots",
+          "sourceId": "dots:community:index",
+          "sourceUrl": "https://community.openai.com/c/chatgpt/dots/47",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Public forum list visible; latest topics include feature requests/support, not accepted as new workflow claims."
+        },
+        {
+          "agentId": "duet",
+          "sourceId": "duet:curation:index",
+          "sourceUrl": "https://www.reddit.com/r/ClaudeDuet/",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Mixed discussion posts and prompt advice; existing seed preserved, no additional original reviewed candidate selected."
+        },
+        {
+          "agentId": "muse",
+          "sourceId": "muse:curation:index",
+          "sourceUrl": "https://about.fb.com/news/category/muse/",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Newsroom archive readable; mixed provider product launches and promotional examples, not user adoption."
+        },
+        {
+          "agentId": "spark",
+          "sourceId": "spark:curation:index",
+          "sourceUrl": "https://support.google.com/gemini/community",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Gemini Apps forum readable; mixed chat/agent support; exact Tasks identity required."
+        },
+        {
+          "agentId": "grok-bot",
+          "sourceId": "grok-bot:stories:index",
+          "sourceUrl": "https://grok.com/stories",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Provider customer-story index visible; mixed product stories need individual Grok Bot identity and claim review."
+        },
+        {
+          "agentId": "perplexity",
+          "sourceId": "perplexity:curation:index",
+          "sourceUrl": "https://www.reddit.com/r/perplexity_ai/",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Mixed Perplexity product discussion, generic Computer not assumed Personal Computer; no new claim."
+        },
+        {
+          "agentId": "manus-cue",
+          "sourceId": "manus-cue:curation:index",
+          "sourceUrl": "https://www.reddit.com/r/ManusOfficial/",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Mixed Manus subscription/chat posts, no discrete Cue identity verified in sampled results."
+        },
+        {
+          "agentId": "siri",
+          "sourceId": "siri:curation:index",
+          "sourceUrl": "https://www.reddit.com/r/Siri/",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Legacy Siri and beta Siri AI mixed; troubleshooting not interpreted as successful workflow."
+        },
+        {
+          "agentId": "openclaw",
+          "sourceId": "openclaw:showcase:index",
+          "sourceUrl": "https://openclaw.ai/showcase",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Showcase social excerpts visible; original posts not independently opened in this bounded repeat, so no new card."
+        },
+        {
+          "agentId": "hermes",
+          "sourceId": "hermes:stories:index",
+          "sourceUrl": "https://hermesagent.com/docs/user-stories",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Vendor-curated first-person social excerpts visible; original X links not independently opened in this bounded repeat, so no new card."
+        },
+        {
+          "agentId": "nod",
+          "sourceId": "nod:curation:index",
+          "sourceUrl": "https://community.n8n.io/",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Broad n8n forum, mixed shared workflow agents; no specific Nod workflow established by sampled posts."
+        },
+        {
+          "agentId": "khoj",
+          "sourceId": "khoj:community:index",
+          "sourceUrl": "https://github.com/khoj-ai/khoj/discussions",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "GitHub discussions visible; several feature ideas and troubleshooting threads, not adopted as workflow evidence."
+        },
+        {
+          "agentId": "open-interpreter",
+          "sourceId": "open-interpreter:curation:index",
+          "sourceUrl": "https://github.com/openinterpreter/openinterpreter/discussions",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Discussion index mixed historic CLI/Work/Code; no new product-exact claim selected."
+        },
+        {
+          "agentId": "nanoclaw",
+          "sourceId": "nanoclaw:community:index",
+          "sourceUrl": "https://github.com/nanocoai/nanoclaw/discussions",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "GitHub discussions visible; troubleshooting/project posts mixed; no additional source-backed claim promoted."
+        },
+        {
+          "agentId": "instinct",
+          "sourceId": "instinct:curation:index",
+          "sourceUrl": "https://www.reddit.com/r/ThinkingDeeplyAI/search/?q=Instinct&restrict_sr=1",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Scoped Instinct search index visible; prior first-person 90-day post re-opened, existing news briefing retained once."
+        },
+        {
+          "agentId": "poke",
+          "sourceId": "poke:recipes:index",
+          "sourceUrl": "https://poke.com/recipes?category=integrate",
+          "checkedAt": "2026-12-30",
+          "access": "readable-limited-detail",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Recipe index visible but individual card details still not exposed by public-text inspection; prior Canberk briefing re-opened."
+        },
+        {
+          "agentId": "alien",
+          "sourceId": "alien:appstore:index",
+          "sourceUrl": "https://apps.apple.com/us/app/alien-private-ai-agent/id6807988983?see-all=reviews&platform=iphone",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "New exact US App Store review index visible, two broad reviews; no specific task-level workflow in reported relocation praise."
+        },
+        {
+          "agentId": "fo",
+          "sourceId": "fo:curation:index",
+          "sourceUrl": "https://wajo.ai/blog/",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Fieldnotes lists launch and research/simulation posts; launch gift example re-opened, simulations not actual usage."
+        },
+        {
+          "agentId": "town",
+          "sourceId": "town:community:index",
+          "sourceUrl": "https://community.town.com/",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Public pro tips list visible; opened original scheduling and prep threads, independently reviewed distinct workflow cards."
+        },
+        {
+          "agentId": "lindy",
+          "sourceId": "lindy:cases:index",
+          "sourceUrl": "https://www.lindy.ai/case-studies",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "Provider case-study listing accessible; opened Interlaced again (existing); Truemed discovery was not promoted in this bounded batch."
+        },
+        {
+          "agentId": "tomo",
+          "sourceId": "tomo:appstore:index",
+          "sourceUrl": "https://apps.apple.com/us/app/tomo-your-personal-ai/id6757726935?see-all=reviews&platform=iphone",
+          "checkedAt": "2026-12-30",
+          "access": "readable-index",
+          "scope": "Public text inspection of a bounded visible listing, not a crawl of every linked item",
+          "result": "New exact US App Store review index visible; original product page recipe report individually identified and reviewed."
+        }
+      ],
+      "duplicateObservations": [
+        {
+          "existingId": "instinct:daily-news",
+          "agentId": "instinct",
+          "sourceUrl": "https://www.reddit.com/r/ThinkingDeeplyAI/comments/1y2s26z/results_from_using_the_instinct_ai_personal/",
+          "title": "Receive a personalized daily news briefing",
+          "disposition": "already-reviewed; no new candidate",
+          "reason": "Same original public page and same workflow re-opened in repeat pass; deduplicate against accepted registry."
+        },
+        {
+          "existingId": "fo:gift-overseas",
+          "agentId": "fo",
+          "sourceUrl": "https://wajo.ai/blog/unveiling-wajo/",
+          "title": "Send a birthday gift overseas",
+          "disposition": "already-reviewed; no new candidate",
+          "reason": "Same original public page and same workflow re-opened in repeat pass; deduplicate against accepted registry."
+        },
+        {
+          "existingId": "lindy:interlaced-crm",
+          "agentId": "lindy",
+          "sourceUrl": "https://www.lindy.ai/case-study/interlaced",
+          "title": "Meeting-to-CRM follow-up",
+          "disposition": "already-reviewed; no new candidate",
+          "reason": "Same original public page and same workflow re-opened in repeat pass; deduplicate against accepted registry."
+        },
+        {
+          "existingId": "poke:ai-news-brief",
+          "agentId": "poke",
+          "sourceUrl": "https://canberk.me/blog/poke-imessage-experience/",
+          "title": "Receive a scheduled AI news briefing",
+          "disposition": "already-reviewed; no new candidate",
+          "reason": "Same original public page and same workflow re-opened in repeat pass; deduplicate against accepted registry."
+        }
+      ],
+      "newReviewedCandidateIds": [
+        "tomo:recipe-retrieval",
+        "town:external-meeting-scheduling",
+        "town:daily-meeting-prep"
+      ],
+      "acceptedBefore": 22,
+      "proposedAfter": 25,
+      "pendingQueueAfter": 0,
+      "ownerPublicationStatus": "Prior PR #16 approved and merged; this cycle proposal remains owner-gated.",
+      "limitations": [
+        "All index checks were bounded public text views, some search cache timestamps differ; not a comprehensive crawl or daily/weekly recurrence proof.",
+        "Alien generic relocation report lacks task-level actions/outputs.",
+        "Mixed product indexes require exact product evidence; unreviewed leads remain unpromoted.",
+        "Tomo blog and Love page had no readable text; App Store ratings/reviews index is publicly readable."
+      ]
+    }
+  ]
+}

@@ -14,7 +14,7 @@ const fixture=()=>{
 };
 test('bounded curation audit covers all catalog agents; pending discovery is not publication',()=>{
  const x=input();validateCandidates(x);assert.deepEqual(preparePublication(x),x.accepted);
- assert.equal(x.archive.promoted.length,13);assert.equal(x.queue.candidates.length,0);assert.equal(x.audit.agents.filter(a=>a.recurringOutcome==='searched-none-verified').length,2);
+ assert.equal(x.archive.promoted.length,16);assert.equal(x.queue.candidates.length,0);assert.equal(x.audit.agents.filter(a=>a.recurringOutcome==='searched-none-verified').length,0);
  for(const a of x.audit.agents.filter(a=>a.storyOutcome==='reported-story-candidate'))assert.ok(x.queue.candidates.some(c=>c.record.agentId===a.agentId&&c.record.kind!=='documented-tutorial'));
 });
 test('independent review is bound to exact candidate revision; source failure cannot publish',()=>{
@@ -47,4 +47,14 @@ test('archive preserves exact independently reviewed revision and matches propos
  const x=input();
  x.archive.promoted[0].record.summary+=' tampered';assert.throws(()=>validateCandidates(x),/Expected values|strictly equal|fingerprint/);
  const y=input();y.accepted.entries.find(e=>e.id===y.archive.promoted[0].record.id).summary+=' tampered';assert.throws(()=>validateCandidates(y),/archived record differs/);
+});
+
+test('actual second collection checks every agent recurring index, preserves duplicate dispositions and approved proposal delta',()=>{
+ const x=input(),run=read('use-case-collection-runs.json').runs.at(-1);
+ assert.deepEqual(run.checks.map(c=>c.agentId).sort(),x.catalog.agents.map(a=>a.id).sort());
+ for(const c of run.checks){const source=x.sources.sources.find(s=>s.id===c.sourceId);assert.ok(source);assert.equal(source.agentId,c.agentId);assert.equal(source.scope,'recurring-discovery-surface');assert.equal(source.url,c.sourceUrl);assert.ok(c.result&&c.scope)}
+ for(const d of run.duplicateObservations){const e=x.accepted.entries.find(e=>e.id===d.existingId);assert.ok(e);assert.equal(e.sourceUrl,d.sourceUrl);assert.equal(e.title,d.title);assert.equal(x.accepted.entries.filter(x=>x.id===d.existingId).length,1)}
+ assert.equal(run.proposedAfter-run.acceptedBefore,run.newReviewedCandidateIds.length);
+ for(const id of run.newReviewedCandidateIds){assert.ok(x.archive.promoted.some(c=>c.record.id===id&&c.review.status==='approved'));assert.ok(x.accepted.entries.some(e=>e.id===id))}
+ assert.equal(run.pendingQueueAfter,x.queue.candidates.length);
 });

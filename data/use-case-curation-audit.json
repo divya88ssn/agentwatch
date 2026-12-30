@@ -5,7 +5,7 @@
     {
       "agentId": "dots",
       "checkedAt": "2026-12-30",
-      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass; cycle-2 recurring index re-opened",
       "sourceIds": [
         "dots:legora-brief:source",
         "dots:intentful:discovery",
@@ -14,13 +14,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "accepted-seed",
       "recurringOutcome": "previously-verified",
-      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted. Cycle-2 index check: Public forum list visible; latest topics include feature requests/support, not accepted as new workflow claims.",
       "queuedCandidates": 0
     },
     {
       "agentId": "duet",
       "checkedAt": "2026-12-30",
-      "scope": "Claude launch article and r/ClaudeDuet community; opened original setup report",
+      "scope": "Claude launch article and r/ClaudeDuet community; opened original setup report; cycle-2 recurring index re-opened",
       "sourceIds": [
         "duet:pro-homes-calendar:source",
         "duet:curation:index",
@@ -29,13 +29,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
-      "note": "Pseudonymous self-report; date unknown.",
+      "note": "Pseudonymous self-report; date unknown. Cycle-2 index check: Mixed discussion posts and prompt advice; existing seed preserved, no additional original reviewed candidate selected.",
       "queuedCandidates": 0
     },
     {
       "agentId": "muse",
       "checkedAt": "2026-12-30",
-      "scope": "Official newsroom article and Muse category; searched for customer stories and community",
+      "scope": "Official newsroom article and Muse category; searched for customer stories and community; cycle-2 recurring index re-opened",
       "sourceIds": [
         "muse:small-business:discovery",
         "muse:curation:index"
@@ -45,13 +45,13 @@
       ],
       "storyOutcome": "reviewed-no-reported-story",
       "recurringOutcome": "verified",
-      "note": "Only concrete prompt illustration retained; named owner feedback lacks discrete workflow; candidate vendor news article could not be opened.",
+      "note": "Only concrete prompt illustration retained; named owner feedback lacks discrete workflow; candidate vendor news article could not be opened. Cycle-2 index check: Newsroom archive readable; mixed provider product launches and promotional examples, not user adoption.",
       "queuedCandidates": 0
     },
     {
       "agentId": "spark",
       "checkedAt": "2026-12-30",
-      "scope": "Google Task author account and Gemini community; searched Gemini Tasks personal agent stories",
+      "scope": "Google Task author account and Gemini community; searched Gemini Tasks personal agent stories; cycle-2 recurring index re-opened",
       "sourceIds": [
         "spark:gemini-task:discovery",
         "spark:curation:index"
@@ -59,13 +59,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
-      "note": "Vendor employee self-report, not independent consumer evidence.",
+      "note": "Vendor employee self-report, not independent consumer evidence. Cycle-2 index check: Gemini Apps forum readable; mixed chat/agent support; exact Tasks identity required.",
       "queuedCandidates": 0
     },
     {
       "agentId": "grok-bot",
       "checkedAt": "2026-12-30",
-      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass; cycle-2 recurring index re-opened",
       "sourceIds": [
         "grok-bot:joyful-account:source",
         "grok-bot:stories:index"
@@ -73,13 +73,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "accepted-seed",
       "recurringOutcome": "previously-verified",
-      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted. Cycle-2 index check: Provider customer-story index visible; mixed product stories need individual Grok Bot identity and claim review.",
       "queuedCandidates": 0
     },
     {
       "agentId": "perplexity",
       "checkedAt": "2026-12-30",
-      "scope": "Personal Computer Windows page and mixed Perplexity community; searched exact Personal Computer",
+      "scope": "Personal Computer Windows page and mixed Perplexity community; searched exact Personal Computer; cycle-2 recurring index re-opened",
       "sourceIds": [
         "perplexity:windows:discovery",
         "perplexity:curation:index"
@@ -87,13 +87,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-no-reported-story",
       "recurringOutcome": "verified",
-      "note": "Prompt example retained; broader Computer business report did not establish Personal Computer identity.",
+      "note": "Prompt example retained; broader Computer business report did not establish Personal Computer identity. Cycle-2 index check: Mixed Perplexity product discussion, generic Computer not assumed Personal Computer; no new claim.",
       "queuedCandidates": 0
     },
     {
       "agentId": "manus-cue",
       "checkedAt": "2026-12-30",
-      "scope": "Cue section in Manus announcement; mixed Manus community searched for Cue",
+      "scope": "Cue section in Manus announcement; mixed Manus community searched for Cue; cycle-2 recurring index re-opened",
       "sourceIds": [
         "manus-cue:launch:discovery",
         "manus-cue:curation:index"
@@ -101,13 +101,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-no-reported-story",
       "recurringOutcome": "verified",
-      "note": "Illustration only; no sufficiently attributable Cue user report opened.",
+      "note": "Illustration only; no sufficiently attributable Cue user report opened. Cycle-2 index check: Mixed Manus subscription/chat posts, no discrete Cue identity verified in sampled results.",
       "queuedCandidates": 0
     },
     {
       "agentId": "siri",
       "checkedAt": "2026-12-30",
-      "scope": "Apple Siri AI beta article and Siri community; searched iOS 27.3 first-person",
+      "scope": "Apple Siri AI beta article and Siri community; searched iOS 27.3 first-person; cycle-2 recurring index re-opened",
       "sourceIds": [
         "siri:tips:discovery",
         "siri:curation:index",
@@ -116,13 +116,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
-      "note": "One commenter self-report kept; conflicting experiences and beta limitation.",
+      "note": "One commenter self-report kept; conflicting experiences and beta limitation. Cycle-2 index check: Legacy Siri and beta Siri AI mixed; troubleshooting not interpreted as successful workflow.",
       "queuedCandidates": 0
     },
     {
       "agentId": "openclaw",
       "checkedAt": "2026-12-30",
-      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass; cycle-2 recurring index re-opened",
       "sourceIds": [
         "openclaw:data-ops:source",
         "openclaw:showcase:index"
@@ -130,13 +130,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "accepted-seed",
       "recurringOutcome": "previously-verified",
-      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted. Cycle-2 index check: Showcase social excerpts visible; original posts not independently opened in this bounded repeat, so no new card.",
       "queuedCandidates": 0
     },
     {
       "agentId": "hermes",
       "checkedAt": "2026-12-30",
-      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass; cycle-2 recurring index re-opened",
       "sourceIds": [
         "hermes:echobind-slack:source",
         "hermes:daily-briefing:source",
@@ -145,13 +145,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "accepted-seed",
       "recurringOutcome": "previously-verified",
-      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted. Cycle-2 index check: Vendor-curated first-person social excerpts visible; original X links not independently opened in this bounded repeat, so no new card.",
       "queuedCandidates": 0
     },
     {
       "agentId": "nod",
       "checkedAt": "2026-12-30",
-      "scope": "Nod docs and announcement replies plus n8n community",
+      "scope": "Nod docs and announcement replies plus n8n community; cycle-2 recurring index re-opened",
       "sourceIds": [
         "nod:docs:discovery",
         "nod:forum:discovery",
@@ -160,13 +160,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-no-reported-story",
       "recurringOutcome": "verified",
-      "note": "Supplier screenshot illustration; requested n8n task handoff in forum was prospective, not executed.",
+      "note": "Supplier screenshot illustration; requested n8n task handoff in forum was prospective, not executed. Cycle-2 index check: Broad n8n forum, mixed shared workflow agents; no specific Nod workflow established by sampled posts.",
       "queuedCandidates": 0
     },
     {
       "agentId": "khoj",
       "checkedAt": "2026-12-30",
-      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass; cycle-2 recurring index re-opened",
       "sourceIds": [
         "khoj:research-mail:source",
         "khoj:community:index"
@@ -174,13 +174,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "accepted-seed",
       "recurringOutcome": "previously-verified",
-      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted. Cycle-2 index check: GitHub discussions visible; several feature ideas and troubleshooting threads, not adopted as workflow evidence.",
       "queuedCandidates": 0
     },
     {
       "agentId": "open-interpreter",
       "checkedAt": "2026-12-30",
-      "scope": "Interpreter Work prompts and GitHub discussions; searched desktop user showcase",
+      "scope": "Interpreter Work prompts and GitHub discussions; searched desktop user showcase; cycle-2 recurring index re-opened",
       "sourceIds": [
         "open-interpreter:work-ideas:discovery",
         "open-interpreter:curation:index"
@@ -188,13 +188,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-no-reported-story",
       "recurringOutcome": "verified",
-      "note": "Documented prompt; historical CLI discussions not assumed to describe Work.",
+      "note": "Documented prompt; historical CLI discussions not assumed to describe Work. Cycle-2 index check: Discussion index mixed historic CLI/Work/Code; no new product-exact claim selected.",
       "queuedCandidates": 0
     },
     {
       "agentId": "nanoclaw",
       "checkedAt": "2026-12-30",
-      "scope": "NanoClaw first-person bridge GitHub discussion and docs source",
+      "scope": "NanoClaw first-person bridge GitHub discussion and docs source; cycle-2 recurring index re-opened",
       "sourceIds": [
         "nanoclaw:intro:discovery",
         "nanoclaw:bridge-report:discovery",
@@ -203,13 +203,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
-      "note": "Custom fork self-report; not standard capability.",
+      "note": "Custom fork self-report; not standard capability. Cycle-2 index check: GitHub discussions visible; troubleshooting/project posts mixed; no additional source-backed claim promoted.",
       "queuedCandidates": 0
     },
     {
       "agentId": "instinct",
       "checkedAt": "2026-12-30",
-      "scope": "Existing public Reddit report and Instinct-filtered subreddit results",
+      "scope": "Existing public Reddit report and Instinct-filtered subreddit results; cycle-2 recurring index re-opened",
       "sourceIds": [
         "instinct:reddit:discovery",
         "instinct:curation:index"
@@ -217,13 +217,13 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
-      "note": "Author's own workflow only; referral affiliation possible.",
+      "note": "Author's own workflow only; referral affiliation possible. Cycle-2 index check: Scoped Instinct search index visible; prior first-person 90-day post re-opened, existing news briefing retained once.",
       "queuedCandidates": 0
     },
     {
       "agentId": "poke",
       "checkedAt": "2026-12-30",
-      "scope": "Official Poke recipes index, web search for public first-person accounts, and named author’s original Poke Pro experience article",
+      "scope": "Official Poke recipes index, web search for public first-person accounts, and named author’s original Poke Pro experience article; cycle-2 recurring index re-opened",
       "sourceIds": [
         "poke:recipes:index",
         "poke:ai-news:discovery"
@@ -231,26 +231,27 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
-      "note": "Named first-person account of continued daily briefing; source links absent in example and no measured error rate; recipe index remains a discovery source.",
+      "note": "Named first-person account of continued daily briefing; source links absent in example and no measured error rate; recipe index remains a discovery source. Cycle-2 index check: Recipe index visible but individual card details still not exposed by public-text inspection; prior Canberk briefing re-opened.",
       "queuedCandidates": 0
     },
     {
       "agentId": "alien",
       "checkedAt": "2026-12-30",
-      "scope": "Official AI product examples and parent protocol blog; searched Alien Agent personal AI user community",
+      "scope": "Repeat source discovery: Alien Agent product and blog, US App Store review index and listing, Google Play listing; matched developer and product identity",
       "sourceIds": [
-        "alien:examples:discovery"
+        "alien:examples:discovery",
+        "alien:appstore:index"
       ],
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-no-reported-story",
-      "recurringOutcome": "searched-none-verified",
-      "note": "Examples lack attributable real users; protocol blog is not agent-specific; no recurring agent-specific discovery surface verified.",
+      "recurringOutcome": "verified",
+      "note": "Verified recurring US App Store review surface. Two visible public reviews include general praise and a relocation report without specific task, inputs or outputs; Google Play listing contains provider examples, no visible user review. No granular reported case accepted.",
       "queuedCandidates": 0
     },
     {
       "agentId": "fo",
       "checkedAt": "2026-12-30",
-      "scope": "Wajo launch note and Fieldnotes archive; searched matched Fo/Wajo identity",
+      "scope": "Wajo launch note and Fieldnotes archive; searched matched Fo/Wajo identity; cycle-2 recurring index re-opened",
       "sourceIds": [
         "fo:launch:discovery",
         "fo:curation:index"
@@ -258,28 +259,30 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "verified",
-      "note": "Launch note explicitly labels tasks real; vendor report only.",
+      "note": "Launch note explicitly labels tasks real; vendor report only. Cycle-2 index check: Fieldnotes lists launch and research/simulation posts; launch gift example re-opened, simulations not actual usage.",
       "queuedCandidates": 0
     },
     {
       "agentId": "town",
       "checkedAt": "2026-12-30",
-      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "scope": "Re-opened Town community, original scheduling and prep document posts",
       "sourceIds": [
         "town:community:discovery",
         "town:press:discovery",
-        "town:community:index"
+        "town:community:index",
+        "town:scheduling:discovery",
+        "town:daily-prep:discovery"
       ],
       "failedOrLimitedUrls": [],
-      "storyOutcome": "accepted-seed",
+      "storyOutcome": "reviewed-reported-story",
       "recurringOutcome": "previously-verified",
-      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "note": "Two distinct firsthand workflow reports. Existing prospect map retained; separate original URLs and outputs.",
       "queuedCandidates": 0
     },
     {
       "agentId": "lindy",
       "checkedAt": "2026-12-30",
-      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass",
+      "scope": "Retained existing bounded seed; prior sources not re-fetched in this pass; cycle-2 recurring index re-opened",
       "sourceIds": [
         "lindy:interlaced-crm:source",
         "lindy:cases:index"
@@ -287,22 +290,24 @@
       "failedOrLimitedUrls": [],
       "storyOutcome": "accepted-seed",
       "recurringOutcome": "previously-verified",
-      "note": "Existing accepted source sample preserved; freshness not newly asserted.",
+      "note": "Existing accepted source sample preserved; freshness not newly asserted. Cycle-2 index check: Provider case-study listing accessible; opened Interlaced again (existing); Truemed discovery was not promoted in this bounded batch.",
       "queuedCandidates": 0
     },
     {
       "agentId": "tomo",
       "checkedAt": "2026-12-30",
-      "scope": "Tomo purchase blog and blog landing; searched Tomo user stories",
+      "scope": "Repeat discovery: Tomo blog and Love page unreadable through public text view; US App Store product listing and verified recurring review index",
       "sourceIds": [
-        "tomo:link:discovery"
+        "tomo:link:discovery",
+        "tomo:appstore:index",
+        "tomo:recipe-review:discovery"
       ],
       "failedOrLimitedUrls": [
         "https://www.tomo.ai/blog"
       ],
       "storyOutcome": "reviewed-reported-story",
-      "recurringOutcome": "searched-none-verified",
-      "note": "Actual vendor-reported purchase; index has no readable posts in inspected public surface; recurring discovery remains unverified.",
+      "recurringOutcome": "verified",
+      "note": "Original vendor purchase record preserved. New recipe-retrieval self-report; public review reports later restrictions and planned discontinuation. No adoption inference.",
       "queuedCandidates": 0
     }
   ]

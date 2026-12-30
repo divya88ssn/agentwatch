@@ -7,6 +7,6 @@ Desktop: catalog/category/search controls at left, agent details at right. On na
 - Select a release status filter -> matching evidence newest first; distinguish released, beta/preview, prerelease, announced, planned and withdrawn without relying solely on color. Clear filter returns all evidence.
 - Follow an official link in a new tab; text describes source destination.
 ## States (P1-02–04)
-Timeline empty: no verified entries in this view. Missing sources: source identity/coverage requires verification. Unknown future roadmap: no verified public roadmap recorded, not a claim vendor has none. Source partial/failed: show last actual attempt status/date; retain prior evidence and avoid presenting a failure as freshness. Distinguish initial snapshot from a successful monthly refresh.
+Timeline empty: no verified entries in this view. Missing sources: source identity/coverage requires verification. Unknown future roadmap: no verified public roadmap recorded, not a claim vendor has none. Source partial/failed: show last actual attempt status/date; retain prior evidence and avoid presenting a failure as freshness. Distinguish initial snapshot from a successful scheduled source audit.
 ## Quality
 Visible focus indicators, semantic navigation/buttons/headings, labels, legible status contrasts, responsive layout, no hover-only essential information. Test overview, category search, click/open via hash, status filtering, no-source record, empty timeline, source links, narrow view and keyboard operation.

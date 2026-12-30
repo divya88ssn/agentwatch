@@ -85,7 +85,7 @@
     {
       "agentId": "alien",
       "status": "no-qualifying-story",
-      "note": "No additional reviewed and published story yet. Examples lack attributable real users; protocol blog is not agent-specific; no recurring agent-specific discovery surface verified."
+      "note": "No granular reported use case found in bounded reviewed sources. Public US App Store review index is tracked; visible praise/relocation report does not identify specific workflow actions or outputs."
     },
     {
       "agentId": "fo",
@@ -95,7 +95,7 @@
     {
       "agentId": "town",
       "status": "sampled",
-      "note": "Representative source-backed sample; not exhaustive."
+      "note": "Representative reviewed source-backed sample; not exhaustive."
     },
     {
       "agentId": "lindy",
@@ -503,6 +503,60 @@
       "actions": "Compile and summarize AI news and release developments",
       "output": "Daily iMessage briefing",
       "limitations": "Author self-report; article created with AI assistance; example lacks source links, and no independently measured accuracy, time savings, or ROI.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "tomo:recipe-retrieval",
+      "sourceId": "tomo:recipe-review:discovery",
+      "agentId": "tomo",
+      "kind": "community-report",
+      "domain": "Personal productivity",
+      "title": "Retrieve saved dinner recipes",
+      "attribution": "App Store reviewer KenziMabrouk",
+      "publishedAt": null,
+      "sourceUrl": "https://apps.apple.com/us/app/tomo-your-personal-ai/id6757726935",
+      "summary": "An App Store reviewer reports that Tomo saves recipes and sends a list when they need dinner ideas.",
+      "trigger": "Dinner ideas request",
+      "inputs": "Recipes previously saved (exact mechanism unspecified)",
+      "actions": "Maintain and return saved recipe list",
+      "output": "Recipe list",
+      "limitations": "Pseudonymous app-store self-report; date year and chat channel unspecified; same review edited to report reduced free-tier functionality and planned discontinuation, no independent measurement.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "town:external-meeting-scheduling",
+      "sourceId": "town:scheduling:discovery",
+      "agentId": "town",
+      "kind": "community-report",
+      "domain": "Business operations",
+      "title": "Schedule an external meeting from an email thread",
+      "attribution": "Town forum author angela",
+      "publishedAt": "2026-10-01",
+      "sourceUrl": "https://community.town.com/t/i-cc-my-townie-in-emails-all-the-time/364",
+      "summary": "The author reports copying Townie into external meeting email threads; it uses scheduling preferences and thread context, replies to participants, and creates a calendar event.",
+      "trigger": "CC Townie on scheduling email",
+      "inputs": "Scheduling preferences and email context",
+      "actions": "Choose timing, respond on thread, create calendar event",
+      "output": "Replied thread and calendar event",
+      "limitations": "Self-report, approvals and calendar correctness not independently verified, exact scheduling algorithm unspecified.",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "town:daily-meeting-prep",
+      "sourceId": "town:daily-prep:discovery",
+      "agentId": "town",
+      "kind": "community-report",
+      "domain": "Business operations",
+      "title": "Prepare the next day’s external meetings",
+      "attribution": "Town forum author Adriana Roche",
+      "publishedAt": "2026-07-31",
+      "sourceUrl": "https://community.town.com/t/favorite-workflow-is-a-simple-one/304",
+      "summary": "The author reports a roughly 9 p.m. recurring document covering next day’s external/candidate meetings, compiling contact context, meeting origin, suggested questions and portfolio-company connections from calendar, email and web.",
+      "trigger": "Evening around 9 p.m.",
+      "inputs": "Calendar, email and web",
+      "actions": "Compile meeting context and questions",
+      "output": "One prep document",
+      "limitations": "First-person account, accuracy and time saved not measured; only preparation workflow, no independent proof of follow-up.",
       "checkedAt": "2026-12-30"
     }
   ]

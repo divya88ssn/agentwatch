@@ -20,7 +20,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:46.231959+00:00",
+          "httpStatus": 0,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Direct retrieval unsuccessful: 0; URLError",
+        "nextAction": "Retry bounded transient connectivity in scheduled audit; preserve prior evidence."
+      }
     },
     {
       "sourceId": "dots-announce",
@@ -38,7 +50,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:43.306976+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "dots-help",
@@ -56,7 +80,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:54.240417+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "duet-changelog",
@@ -74,7 +110,19 @@
       "access": "Official RSS link; direct GET 200 application/rss+xml; robots.txt Allow /; X-Robots-Tag noindex,nofollow; no page indexing or downstream automatic traversal.",
       "dateStatus": "RSS pubDate and item URL, broad Claude feed, no reliable Duet product marker or launch status; manually verify linked product item.",
       "humanAssessment": "Confirm Duet attribution and original product date/status against official item",
-      "confidence": "pilot-surface-verified"
+      "confidence": "pilot-surface-verified",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:45.734311+00:00",
+          "httpStatus": 0,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "verified-scoped-body-pilot",
+        "blocker": "Availability, source-wide scope and automated ongoing eligibility not asserted.",
+        "nextAction": "Independent semantic review; integrate in scheduled audit only with owner-reviewed scope."
+      }
     },
     {
       "sourceId": "duet-announce",
@@ -92,7 +140,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:53.742791+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "duet-help",
@@ -110,7 +170,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:46.066026+00:00",
+          "httpStatus": 0,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Direct retrieval unsuccessful: 0; URLError",
+        "nextAction": "Retry bounded transient connectivity in scheduled audit; preserve prior evidence."
+      }
     },
     {
       "sourceId": "muse-news",
@@ -128,7 +200,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:45.564338+00:00",
+          "httpStatus": 0,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Direct retrieval unsuccessful: 0; URLError",
+        "nextAction": "Retry bounded transient connectivity in scheduled audit; preserve prior evidence."
+      }
     },
     {
       "sourceId": "muse-network",
@@ -146,7 +230,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:53.581292+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "muse-launch",
@@ -164,7 +260,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:59.937623+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "muse-control",
@@ -182,7 +290,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:10.250641+00:00",
+          "httpStatus": 0,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Direct retrieval unsuccessful: 0; URLError",
+        "nextAction": "Retry bounded transient connectivity in scheduled audit; preserve prior evidence."
+      }
     },
     {
       "sourceId": "muse-eu",
@@ -200,7 +320,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:18.261354+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "spark-announce",
@@ -218,7 +350,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:53.800101+00:00",
+          "httpStatus": null,
+          "robotsHttpStatus": 0,
+          "robotsPolicy": "unconfirmed-or-disallowed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Robots unavailable or disallows path; no direct content retrieval.",
+        "nextAction": "Resolve public robots/authorization evidence before automated fetch; manual review."
+      }
     },
     {
       "sourceId": "spark-news",
@@ -236,7 +380,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:53.800140+00:00",
+          "httpStatus": null,
+          "robotsHttpStatus": 0,
+          "robotsPolicy": "unconfirmed-or-disallowed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Robots unavailable or disallows path; no direct content retrieval.",
+        "nextAction": "Resolve public robots/authorization evidence before automated fetch; manual review."
+      }
     },
     {
       "sourceId": "spark-june",
@@ -254,7 +410,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:53.800144+00:00",
+          "httpStatus": null,
+          "robotsHttpStatus": 0,
+          "robotsPolicy": "unconfirmed-or-disallowed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Robots unavailable or disallows path; no direct content retrieval.",
+        "nextAction": "Resolve public robots/authorization evidence before automated fetch; manual review."
+      }
     },
     {
       "sourceId": "spark-july",
@@ -272,7 +440,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:53.800147+00:00",
+          "httpStatus": null,
+          "robotsHttpStatus": 0,
+          "robotsPolicy": "unconfirmed-or-disallowed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Robots unavailable or disallows path; no direct content retrieval.",
+        "nextAction": "Resolve public robots/authorization evidence before automated fetch; manual review."
+      }
     },
     {
       "sourceId": "spark-task-help",
@@ -290,7 +470,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:00.817730+00:00",
+          "httpStatus": null,
+          "robotsHttpStatus": 0,
+          "robotsPolicy": "unconfirmed-or-disallowed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Robots unavailable or disallows path; no direct content retrieval.",
+        "nextAction": "Resolve public robots/authorization evidence before automated fetch; manual review."
+      }
     },
     {
       "sourceId": "grok-bot-changelog",
@@ -308,7 +500,22 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:56.559662+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": {
+          "url": "https://grok.com/product/bot/changelog/rss.xml",
+          "scope": "Product-specific official feed advertised in registered source HTML; Python direct GET 200 RSS; Node live equivalence request failed; fixture only; retain HTML pilot and manual RSS verification."
+        },
+        "coverage": "verified-scoped-body-pilot",
+        "blocker": "Availability, source-wide scope and automated ongoing eligibility not asserted.",
+        "nextAction": "Independent semantic review; integrate in scheduled audit only with owner-reviewed scope."
+      }
     },
     {
       "sourceId": "perplexity-changelog",
@@ -326,7 +533,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:59.224895+00:00",
+          "httpStatus": 403,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Direct retrieval unsuccessful: 403; None",
+        "nextAction": "Manual public-source review; no automated retry around access restriction."
+      }
     },
     {
       "sourceId": "perplexity-announce",
@@ -344,7 +563,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:04.244183+00:00",
+          "httpStatus": 403,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Direct retrieval unsuccessful: 403; None",
+        "nextAction": "Manual public-source review; no automated retry around access restriction."
+      }
     },
     {
       "sourceId": "manus-cue-announce",
@@ -362,7 +593,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:18:59.976046+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "manus-cue-help",
@@ -380,7 +623,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:04.308160+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "cue-help",
@@ -398,7 +653,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:03.849881+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "siri-news",
@@ -416,7 +683,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:09.463550+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "siri-newsroom",
@@ -434,7 +713,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:13.791962+00:00",
+          "httpStatus": 0,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Direct retrieval unsuccessful: 0; URLError",
+        "nextAction": "Retry bounded transient connectivity in scheduled audit; preserve prior evidence."
+      }
     },
     {
       "sourceId": "openclaw-github",
@@ -470,7 +761,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:11.298085+00:00",
+          "httpStatus": 0,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Direct retrieval unsuccessful: 0; URLError",
+        "nextAction": "Retry bounded transient connectivity in scheduled audit; preserve prior evidence."
+      }
     },
     {
       "sourceId": "hermes-github",
@@ -506,7 +809,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:11.456536+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "nod-announce",
@@ -524,7 +839,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:12.370732+00:00",
+          "httpStatus": 0,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Direct retrieval unsuccessful: 0; URLError",
+        "nextAction": "Retry bounded transient connectivity in scheduled audit; preserve prior evidence."
+      }
     },
     {
       "sourceId": "nod-docs",
@@ -542,7 +869,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:26.276096+00:00",
+          "httpStatus": null,
+          "robotsHttpStatus": 0,
+          "robotsPolicy": "unconfirmed-or-disallowed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Robots unavailable or disallows path; no direct content retrieval.",
+        "nextAction": "Resolve public robots/authorization evidence before automated fetch; manual review."
+      }
     },
     {
       "sourceId": "nod-github",
@@ -596,7 +935,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:26.310873+00:00",
+          "httpStatus": null,
+          "robotsHttpStatus": 0,
+          "robotsPolicy": "unconfirmed-or-disallowed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Robots unavailable or disallows path; no direct content retrieval.",
+        "nextAction": "Resolve public robots/authorization evidence before automated fetch; manual review."
+      }
     },
     {
       "sourceId": "open-interpreter-github",
@@ -632,7 +983,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:27.395007+00:00",
+          "httpStatus": null,
+          "robotsHttpStatus": 0,
+          "robotsPolicy": "unconfirmed-or-disallowed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Robots unavailable or disallows path; no direct content retrieval.",
+        "nextAction": "Resolve public robots/authorization evidence before automated fetch; manual review."
+      }
     },
     {
       "sourceId": "nanoclaw-notes",
@@ -650,7 +1013,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:27.395034+00:00",
+          "httpStatus": null,
+          "robotsHttpStatus": 0,
+          "robotsPolicy": "unconfirmed-or-disallowed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Robots unavailable or disallows path; no direct content retrieval.",
+        "nextAction": "Resolve public robots/authorization evidence before automated fetch; manual review."
+      }
     },
     {
       "sourceId": "nanoclaw-repo",
@@ -668,7 +1043,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:27.395039+00:00",
+          "httpStatus": null,
+          "robotsHttpStatus": 0,
+          "robotsPolicy": "unconfirmed-or-disallowed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Robots unavailable or disallows path; no direct content retrieval.",
+        "nextAction": "Resolve public robots/authorization evidence before automated fetch; manual review."
+      }
     },
     {
       "sourceId": "nanoclaw-github",
@@ -704,7 +1091,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:24.134587+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "instinct-blog",
@@ -722,7 +1121,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:27.970888+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Inspect stable source listing DOM, pagination and feed metadata; verify dates, product and item scope before any adapter."
+      }
     },
     {
       "sourceId": "poke-notes",
@@ -740,7 +1151,19 @@
       "access": "Direct GET public HTML with dated h2/h3 anchors; robots.txt 404. No authentication, no automated recurring pilot until eligibility review.",
       "dateStatus": "Visible explicit date headings, section anchors; status and product relevance need source review.",
       "humanAssessment": "Confirm heading date and anchor; review body and product status",
-      "confidence": "pilot-surface-verified"
+      "confidence": "pilot-surface-verified",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:29.493707+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 404,
+          "robotsPolicy": "404-no-rules-observed"
+        },
+        "auxiliaryRss": null,
+        "coverage": "verified-scoped-body-pilot",
+        "blocker": "Availability, source-wide scope and automated ongoing eligibility not asserted.",
+        "nextAction": "Independent semantic review; integrate in scheduled audit only with owner-reviewed scope."
+      }
     },
     {
       "sourceId": "alien-privacy",
@@ -758,7 +1181,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:29.953908+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "fo-wajo-home",
@@ -776,7 +1211,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:30.644667+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "fo-wajo-blog",
@@ -794,7 +1241,22 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:36.233180+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": {
+          "url": "https://wajo.ai/blog/rss.xml",
+          "scope": "Official Fieldnotes general blog discovery only; direct RSS GET 200; not Fo-specific release history; provider feed adoption/identity requires review."
+        },
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Verify publisher feed product attribution, canonical deduplication and exact status/date in independent review; no registry addition yet."
+      }
     },
     {
       "sourceId": "fo-wajo-trust",
@@ -812,7 +1274,22 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:39.830376+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": {
+          "url": "https://wajo.ai/blog/rss.xml",
+          "scope": "Same general Fieldnotes feed discovered; not an additional canonical source or release count."
+        },
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Verify publisher feed product attribution, canonical deduplication and exact status/date in independent review; no registry addition yet."
+      }
     },
     {
       "sourceId": "town-docs",
@@ -830,7 +1307,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:31.214759+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      }
     },
     {
       "sourceId": "town-updates",
@@ -848,7 +1337,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:37.439089+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "verified-scoped-body-pilot",
+        "blocker": "Availability, source-wide scope and automated ongoing eligibility not asserted.",
+        "nextAction": "Independent semantic review; integrate in scheduled audit only with owner-reviewed scope."
+      }
     },
     {
       "sourceId": "lindy-notes",
@@ -866,7 +1367,19 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:37.765089+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": null,
+        "coverage": "verified-scoped-body-pilot",
+        "blocker": "Availability, source-wide scope and automated ongoing eligibility not asserted.",
+        "nextAction": "Independent semantic review; integrate in scheduled audit only with owner-reviewed scope."
+      }
     },
     {
       "sourceId": "tomo-announce",
@@ -884,7 +1397,22 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:39.073334+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": {
+          "url": "https://www.tomo.ai/blog/rss.xml",
+          "scope": "General official Tomo blog feed direct GET 200; canonical article links may use non-www host and include non-release posts; proposed discovery only."
+        },
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Verify publisher feed product attribution, canonical deduplication and exact status/date in independent review; no registry addition yet."
+      }
     },
     {
       "sourceId": "tomo-link",
@@ -902,7 +1430,22 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:42.432015+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": {
+          "url": "https://www.tomo.ai/blog/rss.xml",
+          "scope": "Same Tomo blog feed; collapse auxiliary feed identity across article sources."
+        },
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Verify publisher feed product attribution, canonical deduplication and exact status/date in independent review; no registry addition yet."
+      }
     },
     {
       "sourceId": "tomo-dachi",
@@ -920,7 +1463,41 @@
       "access": "Readable web snapshot only; direct HTTP markup stability, terms, robots, rate limits, feed availability and dynamic rendering not established.",
       "dateStatus": "Do not infer publication date, availability or version from retrieval time; analyst verify relevant source scope and dates.",
       "humanAssessment": "Manual source research; direct feed/markup/permissions feasibility pending",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "cycle2": {
+        "directAccess": {
+          "checkedAt": "2026-12-30T20:19:50.644039+00:00",
+          "httpStatus": 200,
+          "robotsHttpStatus": 200,
+          "robotsPolicy": "allowed-by-basic-parser"
+        },
+        "auxiliaryRss": {
+          "url": "https://www.tomo.ai/blog/rss.xml",
+          "scope": "Same Tomo blog feed; no duplicate canonical count."
+        },
+        "coverage": "manual-or-unknown",
+        "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
+        "nextAction": "Verify publisher feed product attribution, canonical deduplication and exact status/date in independent review; no registry addition yet."
+      }
     }
-  ]
+  ],
+  "cycle2": {
+    "engineeringBaseline": "ed9678bdc51206689687b41395381ce27b919db5",
+    "checkedOn": "2026-12-30",
+    "totalSources": 51,
+    "agents": 21,
+    "existingGithub": 6,
+    "researchBodyPilots": 5,
+    "researchStarting": 45,
+    "collectorOrScopedBodySources": 11,
+    "collectorOrScopedBodyAgents": 11,
+    "remainingResearchManualOrUnknown": 40,
+    "directResearchOutcomes": {
+      "http200": 25,
+      "http403": 2,
+      "connectionOrTimeout": 8,
+      "noRequestRobotsUnknown": 10
+    },
+    "classification": "Candidate body pilots require scoped analyst validation and are not recurring adopted sources."
+  }
 }
