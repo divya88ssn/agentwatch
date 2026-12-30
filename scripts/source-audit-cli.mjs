@@ -1,0 +1,14 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {join,resolve} from 'node:path';
+import {buildReport,renderReport} from './source-audit.mjs';
+const args=process.argv.slice(2);
+const opt=k=>args[args.indexOf(k)+1];
+if(!args.includes('--base-sha')||!args.includes('--output')||(!args.includes('--audit')&&!args.includes('--baseline')))throw Error('Usage: node scripts/source-audit-cli.mjs --base-sha SHA --output .evidence/source-audit --audit file.json [--previous previous.json], or --baseline instead of --audit');
+const read=async path=>JSON.parse(await readFile(path,'utf8'));
+const [catalog,releases,changes,market]=await Promise.all(['catalog','releases','changes','market-coverage'].map(x=>read('data/'+x+'.json')));
+const output=resolve(opt('--output'));
+if(output!==resolve('.evidence/source-audit'))throw Error('output must be ignored .evidence/source-audit');
+const r=buildReport({catalog,releases,changes,market,baseSha:opt('--base-sha'),audit:args.includes('--audit')?await read(opt('--audit')):undefined,previousReport:args.includes('--previous')?await read(opt('--previous')):undefined,baseline:args.includes('--baseline')});
+await mkdir(output,{recursive:true});
+await writeFile(join(output,r.date+'.json'),JSON.stringify(r,null,2)+'\n');
+await writeFile(join(output,r.date+'.md'),renderReport(r));
