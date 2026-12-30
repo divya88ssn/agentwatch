@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "workstream": "source-refresh",
+  "baselineCommit": "f30c962b7fd9c537a827cfeda0f364c32b38b3f2",
+  "updatedAt": "2026-12-30",
+  "tasks": [
+    {
+      "id": "S1",
+      "title": "Catalog-derived source inventory",
+      "specAcceptance": "Enumerate every current `data/catalog.json` source (baseline 21 agents / 51 sources: 6 GitHub, 45 research); exact agent/source ID, method and URL; no omitted or duplicate source IDs.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "S1-01",
+          "criterion": "All exact IDs, methods, URLs and counts checked by targeted test.",
+          "status": "passed",
+          "evidence": [
+            "data/catalog.json",
+            "docs/engineering/source-refresh/feasibility.json",
+            "node --test tests/source-adapters.test.mjs: 6/6 passed"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "S2",
+      "title": "Weekly authoritative-source retrieval",
+      "specAcceptance": "Attempt every registered source. Record UTC attempt time, outcome, scope/dates examined, exact evidence links, retrieval failures/limits and last actual success. Never invent success or pass off truncation as a complete check.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "S2-01",
+          "criterion": "All 51 URLs inspected as feasibility snapshots; weekly exact UTC audit not performed.",
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.json",
+            "docs/engineering/source-refresh/feasibility.md"
+          ]
+        }
+      ],
+      "remaining": [
+        "Scheduled audit with actual per-source UTC evidence, scope and outcomes."
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Material-change analysis",
+      "specAcceptance": "Distinguish new releases, changed dates/status/rollout corrections, documentation and capability changes from no verified change. Compare relevant official source content and prior accepted evidence; factual releases use original dates; current docs use checked date only.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "S3-01",
+          "criterion": "Metadata diff only, not semantic or material-change analysis.",
+          "status": "partial",
+          "evidence": [
+            "scripts/source-adapters.mjs",
+            "tests/source-adapters.test.mjs"
+          ]
+        }
+      ],
+      "remaining": [
+        "Compare relevant bodies, status corrections, capability and release facts against accepted data."
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Candidate preparation",
+      "specAcceptance": "Run validated structured metadata and capability candidates with existing refresh/intelligence scripts; research-only sources require evidence-backed manual research. Separate raw local evidence, candidate data and accepted publication. Preserve previous verified claims on failures.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "S4-01",
+          "criterion": "Candidate-only branch and ignored local outputs; existing candidate infrastructure unchanged.",
+          "status": "partial",
+          "evidence": [
+            "scripts/refresh.mjs",
+            "scripts/source-adapter-cli.mjs",
+            "scripts/source-drafts.mjs"
+          ]
+        }
+      ],
+      "remaining": [
+        "Live weekly evidence-backed candidates and independent semantic validation."
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "Report publication",
+      "specAcceptance": "Generate dated Markdown and JSON report; one row per source with candidate/accepted status, release and capability freshness, material changes, actual coverage, evidence and next action. Open report-only dated branch/PR; cannot write directly to main.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "S5-01",
+          "criterion": "Baseline report infrastructure and historical report exist; no current dated scheduled PR.",
+          "status": "partial",
+          "evidence": [
+            "scripts/source-audit-cli.mjs",
+            "docs/engineering/source-refresh/reports/2026-12-25.md"
+          ]
+        }
+      ],
+      "remaining": [
+        "Actual weekly report-only PR."
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "Review and owner gate",
+      "specAcceptance": "Independent semantic review of claim/capability links tied to exact candidate SHA; run npm ci, npm run ci, inspect scope and diff. Material data changes require owner-approved data-only PR, separate from report. Never merge unattended.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "S6-01",
+          "criterion": "Existing merge gate documented; no candidate publication review performed.",
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/merge-policy.md",
+            "docs/engineering/source-refresh/tasks.md"
+          ]
+        }
+      ],
+      "remaining": [
+        "Independent semantic review and CI at exact material candidate SHA; owner approval."
+      ]
+    },
+    {
+      "id": "S7",
+      "title": "Live verification",
+      "specAcceptance": "Orchestrator schedules weekly wake; prove first actual scheduled report exists with correct run interval and source ledger. Report link to owner; escalate failed required checks, materially changed vendor claims needing review, access blockers, proposed source identity changes and any merge decision.",
+      "implementation": "partial",
+      "verification": "blocked",
+      "acceptance": [
+        {
+          "id": "S7-01",
+          "criterion": "Existing trigger configured; actual scheduled occurrence is in future.",
+          "status": "blocked",
+          "evidence": [
+            "docs/engineering/source-refresh/tasks.md"
+          ]
+        }
+      ],
+      "remaining": [
+        "Verify Jan 4 live report and escalation/owner delivery."
+      ]
+    },
+    {
+      "id": "A1",
+      "title": "inventory automation feasibility",
+      "specAcceptance": "51/51 assessed or explicit unknown with blocker; 21/21 agent groupings. No guessed feeds or unsupported scraping. Publish counts per method and per-agent supported/unsupported/unknown status, while retaining verified six current feeds and 45 research starting entries separately from future eligibility.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "A1-01",
+          "criterion": "All 51 / 21 accounted for; explicit automation unknown and blockers for 43, existing six and two verified pilot surfaces; counts and source links.",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.json",
+            "docs/engineering/source-refresh/feasibility.md",
+            "node --test tests/source-adapters.test.mjs: 6/6 passed"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "A2",
+      "title": "adapter contract and pilots",
+      "specAcceptance": "Fixture and live retrieval tests for new/changed/unchanged, malformed/missing date/status, pagination, rate limit, redirects, dynamic/unavailable source and duplicate item. Demonstrate actual official source equivalence, not a fabricated URL or title-derived claim. If a pilot class has no eligible source, document manual fallback rather than substitute questionable evidence.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "A2-01",
+          "criterion": "Fixed-source bounded RSS and HTML metadata pilots, actual two manual runs, six fixture regression tests.",
+          "status": "partial",
+          "evidence": [
+            "scripts/source-adapters.mjs",
+            "scripts/source-adapter-cli.mjs",
+            "tests/source-adapters.test.mjs",
+            "docs/engineering/source-refresh/feasibility.md"
+          ]
+        }
+      ],
+      "remaining": [
+        "Full body/date/status equivalence, explicit malformed pagination handling, independent access review before recurring use."
+      ]
+    },
+    {
+      "id": "A3",
+      "title": "normalize and compare",
+      "specAcceptance": "Deterministic repeat run creates no duplicate; changed content produces traceable candidate diff; authoritative status corrections retain prior history and reviewer rationale; same title across different official events is not automatically deduplicated. Tests prove failures preserve last known success and accepted history.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "A3-01",
+          "criterion": "Stable identity, metadata fingerprint, bounded no-delete comparison, retry no-change and recovery fixture.",
+          "status": "partial",
+          "evidence": [
+            "scripts/source-adapters.mjs",
+            "scripts/source-adapter-cli.mjs",
+            "tests/source-adapters.test.mjs",
+            "docs/engineering/source-refresh/feasibility.md"
+          ]
+        }
+      ],
+      "remaining": [
+        "Material body fingerprints and reviewed status correction history."
+      ]
+    },
+    {
+      "id": "A4",
+      "title": "expand verified adapters",
+      "specAcceptance": "Report actual coverage as **N/51 sources** and **M/21 agents**, plus eligible research sources automated / 45 starting research sources, manual/unknown/failed counts and supported scope. Verify each newly automated source against official content and show independent evidence review; targets set from A1 feasibility, not an unsupported 100% promise. Source additions/identity corrections are reviewed separately; no bypass of gating or rate limits.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "A4-01",
+          "criterion": "Counts across all sources and explicit fallback; pilot coverage is metadata only.",
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/source-refresh/feasibility.md"
+          ]
+        }
+      ],
+      "remaining": [
+        "43 unknown direct eligibility determinations; approved expansion and independent evidence review."
+      ]
+    },
+    {
+      "id": "A5",
+      "title": "operational weekly runs",
+      "specAcceptance": "First **two scheduled live runs** produce one dated report/PR each, with actual UTC interval and full current catalog ledger (baseline 51/21), plus no duplicate publication on retry. Failed/partial/not-attempted sources are distinguishable from successful no-change checks; last success and candidate/published state remain separate. Escalate unresolved failures/owner action. Do not change cadence or activate another scheduler.",
+      "implementation": "partial",
+      "verification": "blocked",
+      "acceptance": [
+        {
+          "id": "A5-01",
+          "criterion": "Candidate pilots support bounded retry and retained state, but two scheduled runs have not occurred.",
+          "status": "blocked",
+          "evidence": [
+            "scripts/source-adapters.mjs",
+            "docs/engineering/source-refresh/tasks.md"
+          ]
+        }
+      ],
+      "remaining": [
+        "Jan 4 and Jan 11 scheduled report/PR with recovery and dedup evidence."
+      ]
+    },
+    {
+      "id": "A6",
+      "title": "source-grounded extraction and classification",
+      "specAcceptance": "Validator rejects absent/mismatched sources, invented dates, dangling IDs, unsupported gains from titles, ordinary fixes, removals or prereleases, and guessed workflow execution. Corrections/removals are explicit candidates with supporting evidence, not unconditional positive capabilities or erased history. No new model provider or unapproved access; raw materials remain ignored local evidence.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "A6-01",
+          "criterion": "Pending abstaining draft schema and structural safeguards; no external model, no publish.",
+          "status": "partial",
+          "evidence": [
+            "scripts/source-drafts.mjs",
+            "tests/source-adapters.test.mjs"
+          ]
+        }
+      ],
+      "remaining": [
+        "Actual body-grounded candidate generation, semantic evaluation and reviewed correction/removal claims."
+      ]
+    },
+    {
+      "id": "A7",
+      "title": "extraction evaluation and independent review",
+      "specAcceptance": "Publish sample selection and count, per-field accuracy/error/abstention metrics, unresolved material errors, and a documented review disposition by an independent agent/human tied to exact candidate SHA. Define acceptable measured thresholds after baseline evaluation; do not certify unsupported claims or publish unreviewed changes. Block material errors even if aggregate score looks good.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "A7-01",
+          "criterion": "Synthetic negative fixtures only, no reviewed gold or measured semantic accuracy.",
+          "status": "partial",
+          "evidence": [
+            "tests/source-adapters.test.mjs",
+            "docs/engineering/source-refresh/feasibility.md"
+          ]
+        }
+      ],
+      "remaining": [
+        "Source-stratified reviewed gold, per-field results, discrepancy log, independent disposition and accepted thresholds."
+      ]
+    },
+    {
+      "id": "A8",
+      "title": "owner-reviewed publication and audit trail",
+      "specAcceptance": "Candidate evidence, independent review and CI tied to exact commit; owner approves publication before main merge. No unattended merge/deploy. Report records accepted snapshot vs pending/rejected/approved candidate, source failures, next action, and post-merge verification evidence; escalation includes inability to obtain reliable sources or required approvals.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "A8-01",
+          "criterion": "Existing owner gate and candidate-only CLI; no material candidate or publication.",
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/merge-policy.md",
+            "docs/engineering/source-refresh/tasks.md",
+            "scripts/source-adapter-cli.mjs"
+          ]
+        }
+      ],
+      "remaining": [
+        "Material data-only PR tied to actual candidate SHA, independent review and CI, explicit owner approval and post-merge verification."
+      ]
+    }
+  ]
+}
