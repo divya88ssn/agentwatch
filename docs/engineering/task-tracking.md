@@ -1,0 +1,63 @@
+# Task status and evidence contract
+
+The two independent product workstreams keep their own requirements and machine-readable completion ledger:
+
+- `docs/engineering/source-refresh/tasks.md` + `task-status.json` — S/A tasks for authoritative release and capability intelligence.
+- `docs/engineering/use-case-registry/tasks.md` + `task-status.json` — U tasks for curated public use cases and their distinct source inventory.
+
+`tasks.md` defines stable task IDs, order, scope and acceptance. `task-status.json` is the evidence ledger, not a replacement for the spec. Every task in the spec's task tables has exactly one entry. Each lane owns its own ledger; no lane edits the other's. Keep the baseline SHA and update date; never use a checkmark alone to certify implementation.
+
+## State model
+
+- `implementation`: not-started, in-progress, partial, implemented, blocked.
+- `verification`: not-run, partial, passed, failed, blocked.
+- Each acceptance criterion has a stable local ID, exact criterion text, status (pending, partial, passed, failed, blocked) and evidence list.
+- `remaining` names concrete unmet checks or blockers, even if code is implemented. Future live runs remain pending until observed.
+- A task is **verified complete** only when implementation=implemented, verification=passed and every acceptance criterion passed with evidence. Code delivery alone, a vendor claim, or green CI does not prove live behavior or semantic correctness. A partial or blocked criterion must not be counted as complete. All statuses describe the checked candidate, not publication.
+- Each passed criterion needs a traceable public source, repository path/test, exact check result or reviewed artifact. No private data, secrets, raw user stories or untrusted page instructions. Structural validation cannot prove the cited evidence supports the claim; the independent review agent checks entailment and completeness.
+- PR review records must identify exact candidate SHA, acceptance disposition, CI/test commands and results, evidence inspected, unresolved limitations, and reviewer identity as an independent session (not a separate eligible account). A change invalidates stale review/test evidence; rerun appropriate checks on actual integration tree. Git PR merge metadata and accepted main SHA determine publication separately. Do not put the SHA of the commit containing its own ledger inside that ledger; link implementation/evidence commits and put exact reviewed head in the PR review. Merge is not operational acceptance.
+
+## Ledger schema
+
+```json
+{
+  "schemaVersion": 1,
+  "workstream": "source-refresh",
+  "baselineCommit": "<40-character accepted SHA>",
+  "updatedAt": "YYYY-MM-DD",
+  "tasks": [
+    {
+      "id": "A1",
+      "title": "Source feasibility inventory",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {"id":"a1-ledger","criterion":"Every registered source is assessed or explicitly unknown","status":"partial","evidence":["path/to/actual/evidence"]}
+      ],
+      "remaining": ["Resolve unverified sources before claiming full assessment"]
+    }
+  ]
+}
+```
+
+This example is illustrative, not completion evidence. The real ledger must contain all IDs/criteria from its specification.
+
+## Verification and reporting
+
+```sh
+node scripts/task-status.mjs
+node scripts/task-status.mjs --json
+npm run ci
+```
+
+The first two commands require both ledgers and validate against the task tables. CI includes structural tests; while the integration branch and independent lane PRs are incomplete, tests permit a missing sibling ledger but validate every present ledger. Before integration-to-main, the coordinator **must** run the explicit CLI requiring both ledgers and the combined CI on the exact candidate tree. No missing ledger can be accepted at main merge. The CLI derives counts of total, independently verifiable completed states, implemented-but-not-verified, and outstanding criteria; counts are not effort percentages or actual adoption. For meaningful changes, review each updated criterion and preserve earlier PR/audit history.
+
+## Parallel review workflow
+
+1. Baseline accepted main CI recorded; isolated lane branches begin from exact SHA.
+2. Authors encode each actual task/criterion result and evidence with their implementation PR, no self-approval.
+3. Independent reviewer checks the exact head against baseline and acceptance criteria. Record findings and re-review corrections; reject any misleading completed state. 
+4. Serialize feature integration merges, validating combined tree whenever base changes. Verify both ledgers and exact-head CI, then open a combined owner-review PR; no direct main changes.
+5. After owner-approved main merge verify final tree and CI. Weekly audit reports prove live runs as they occur; later reviewed ledger updates cite the actual scheduled report(s) and acceptance evidence. No unverified runtime success or unattended merge.
+
+Scope: the weekly Dot official-source audit is already scheduled separately, first Jan 4 2027; use-case curation is distinct and has no active schedule. The status contract does not create or alter a schedule.
