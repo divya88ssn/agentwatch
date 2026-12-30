@@ -1,0 +1,2531 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "kind": "development-rehearsal",
+  "baseSha": "9ecfd22f0da4596d50fc9bc019097dd473477c6e",
+  "startedAt": "2026-12-30T20:18:43.306Z",
+  "finishedAt": "2026-12-30T23:53:16.387Z",
+  "publishedSnapshot": {
+    "releaseLastRun": "2026-12-25T00:27:58.218Z",
+    "marketAssessedAt": "2026-12-25",
+    "releaseCount": 744,
+    "analysisCount": 104,
+    "changeCount": 264
+  },
+  "candidateStatus": "not-created",
+  "candidate": null,
+  "agentSummary": [
+    {
+      "agentId": "dots",
+      "agent": "ChatGPT dots",
+      "categoryId": "managed",
+      "sourceCount": 3,
+      "attempted": 3,
+      "complete": 0,
+      "partial": 2,
+      "failed": 1,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "dots:meetings",
+        "date": "2026-12-22",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "dots:meetings",
+        "date": "2026-12-22",
+        "status": "released"
+      },
+      "releaseCount": 5,
+      "analysisCount": 5,
+      "partialAnalysisCount": 5,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 4,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "duet",
+      "agent": "Claude Duet",
+      "categoryId": "managed",
+      "sourceCount": 3,
+      "attempted": 3,
+      "complete": 0,
+      "partial": 1,
+      "failed": 2,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "duet:model-effort",
+        "date": "2026-12-21",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "duet:model-effort",
+        "date": "2026-12-21",
+        "status": "released"
+      },
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 4,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "muse",
+      "agent": "Muse",
+      "categoryId": "managed",
+      "sourceCount": 5,
+      "attempted": 5,
+      "complete": 0,
+      "partial": 3,
+      "failed": 2,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 5
+      },
+      "latestDatedRecord": {
+        "id": "muse:network",
+        "date": "2026-12-21",
+        "status": "announced"
+      },
+      "latestReleasedRecord": {
+        "id": "muse:eu-launch",
+        "date": "2026-12-07",
+        "status": "released"
+      },
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 5,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "spark",
+      "agent": "Gemini Spark",
+      "categoryId": "managed",
+      "sourceCount": 5,
+      "attempted": 0,
+      "complete": 0,
+      "partial": 0,
+      "failed": 0,
+      "notAttempted": 5,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 5
+      },
+      "latestDatedRecord": {
+        "id": "spark:july",
+        "date": "2026-07-30",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "spark:july",
+        "date": "2026-07-30",
+        "status": "released"
+      },
+      "releaseCount": 3,
+      "analysisCount": 3,
+      "partialAnalysisCount": 3,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 5,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "grok-bot",
+      "agent": "Grok Bot",
+      "categoryId": "managed",
+      "sourceCount": 1,
+      "attempted": 1,
+      "complete": 0,
+      "partial": 1,
+      "failed": 0,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 1
+      },
+      "latestDatedRecord": {
+        "id": "grok-bot:2026-12-20",
+        "date": "2026-12-20",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "grok-bot:2026-12-20",
+        "date": "2026-12-20",
+        "status": "released"
+      },
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 2,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "perplexity",
+      "agent": "Personal Computer",
+      "categoryId": "managed",
+      "sourceCount": 2,
+      "attempted": 2,
+      "complete": 0,
+      "partial": 0,
+      "failed": 2,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "perplexity:2026-11-06",
+        "date": "2026-11-06",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "perplexity:2026-11-06",
+        "date": "2026-11-06",
+        "status": "released"
+      },
+      "releaseCount": 5,
+      "analysisCount": 5,
+      "partialAnalysisCount": 5,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 5,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "manus-cue",
+      "agent": "Manus Cue",
+      "categoryId": "managed",
+      "sourceCount": 3,
+      "attempted": 3,
+      "complete": 0,
+      "partial": 3,
+      "failed": 0,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "manus-cue:2026-09-28",
+        "date": "2026-09-28",
+        "status": "beta"
+      },
+      "latestReleasedRecord": null,
+      "releaseCount": 1,
+      "analysisCount": 1,
+      "partialAnalysisCount": 1,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 6,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "siri",
+      "agent": "Siri AI",
+      "categoryId": "managed",
+      "sourceCount": 2,
+      "attempted": 2,
+      "complete": 0,
+      "partial": 1,
+      "failed": 1,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "siri:2026-12-14",
+        "date": "2026-12-14",
+        "status": "beta"
+      },
+      "latestReleasedRecord": null,
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 3,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "openclaw",
+      "agent": "OpenClaw",
+      "categoryId": "self-hosted",
+      "sourceCount": 2,
+      "attempted": 2,
+      "complete": 0,
+      "partial": 1,
+      "failed": 1,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "openclaw:github-495853810",
+        "date": "2026-12-24",
+        "status": "prerelease"
+      },
+      "latestReleasedRecord": {
+        "id": "openclaw:github-496066762",
+        "date": "2026-12-24",
+        "status": "released"
+      },
+      "releaseCount": 346,
+      "analysisCount": 14,
+      "partialAnalysisCount": 14,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 3,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "hermes",
+      "agent": "Hermes Agent",
+      "categoryId": "self-hosted",
+      "sourceCount": 2,
+      "attempted": 2,
+      "complete": 0,
+      "partial": 2,
+      "failed": 0,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "hermes:github-495731916",
+        "date": "2026-12-24",
+        "status": "prerelease"
+      },
+      "latestReleasedRecord": {
+        "id": "hermes:github-496539876",
+        "date": "2026-12-24",
+        "status": "released"
+      },
+      "releaseCount": 85,
+      "analysisCount": 15,
+      "partialAnalysisCount": 15,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 4,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "nod",
+      "agent": "Nod",
+      "categoryId": "self-hosted",
+      "sourceCount": 3,
+      "attempted": 2,
+      "complete": 0,
+      "partial": 1,
+      "failed": 1,
+      "notAttempted": 1,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "nod:nod-v0.11.4",
+        "date": "2026-12-24",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "nod:nod-v0.11.4",
+        "date": "2026-12-24",
+        "status": "released"
+      },
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 8,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "khoj",
+      "agent": "Khoj",
+      "categoryId": "self-hosted",
+      "sourceCount": 2,
+      "attempted": 1,
+      "complete": 0,
+      "partial": 1,
+      "failed": 0,
+      "notAttempted": 1,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "khoj:github-489779230",
+        "date": "2026-12-20",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "khoj:github-489779230",
+        "date": "2026-12-20",
+        "status": "released"
+      },
+      "releaseCount": 174,
+      "analysisCount": 10,
+      "partialAnalysisCount": 10,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 7,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "open-interpreter",
+      "agent": "Open Interpreter",
+      "categoryId": "self-hosted",
+      "sourceCount": 2,
+      "attempted": 1,
+      "complete": 0,
+      "partial": 1,
+      "failed": 0,
+      "notAttempted": 1,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "open-interpreter:github-472108372",
+        "date": "2026-12-07",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "open-interpreter:github-472108372",
+        "date": "2026-12-07",
+        "status": "released"
+      },
+      "releaseCount": 82,
+      "analysisCount": 8,
+      "partialAnalysisCount": 8,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 6,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "nanoclaw",
+      "agent": "NanoClaw",
+      "categoryId": "self-hosted",
+      "sourceCount": 3,
+      "attempted": 1,
+      "complete": 0,
+      "partial": 1,
+      "failed": 0,
+      "notAttempted": 2,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "nanoclaw:v2026.12.0-beta.1",
+        "date": "2026-12-23",
+        "status": "prerelease"
+      },
+      "latestReleasedRecord": {
+        "id": "nanoclaw:v2026.11.0",
+        "date": "2026-11-20",
+        "status": "released"
+      },
+      "releaseCount": 4,
+      "analysisCount": 4,
+      "partialAnalysisCount": 4,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 6,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "instinct",
+      "agent": "Instinct",
+      "categoryId": "emerging",
+      "sourceCount": 2,
+      "attempted": 2,
+      "complete": 0,
+      "partial": 2,
+      "failed": 0,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": null,
+      "latestReleasedRecord": null,
+      "releaseCount": 0,
+      "analysisCount": 0,
+      "partialAnalysisCount": 0,
+      "latestAnalysisCheck": null,
+      "currentObservationCount": 6,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "poke",
+      "agent": "Poke",
+      "categoryId": "emerging",
+      "sourceCount": 1,
+      "attempted": 1,
+      "complete": 0,
+      "partial": 1,
+      "failed": 0,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 1
+      },
+      "latestDatedRecord": {
+        "id": "poke:devin-bots",
+        "date": "2026-11-17",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "poke:devin-bots",
+        "date": "2026-11-17",
+        "status": "released"
+      },
+      "releaseCount": 5,
+      "analysisCount": 5,
+      "partialAnalysisCount": 5,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 1,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "alien",
+      "agent": "Alien Agent",
+      "categoryId": "emerging",
+      "sourceCount": 1,
+      "attempted": 1,
+      "complete": 0,
+      "partial": 1,
+      "failed": 0,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 1
+      },
+      "latestDatedRecord": null,
+      "latestReleasedRecord": null,
+      "releaseCount": 0,
+      "analysisCount": 0,
+      "partialAnalysisCount": 0,
+      "latestAnalysisCheck": null,
+      "currentObservationCount": 8,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "fo",
+      "agent": "Fo",
+      "categoryId": "emerging",
+      "sourceCount": 3,
+      "attempted": 3,
+      "complete": 0,
+      "partial": 3,
+      "failed": 0,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "fo:launch",
+        "date": "2026-08-25",
+        "status": "announced"
+      },
+      "latestReleasedRecord": null,
+      "releaseCount": 1,
+      "analysisCount": 1,
+      "partialAnalysisCount": 1,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 4,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "town",
+      "agent": "Town",
+      "categoryId": "emerging",
+      "sourceCount": 2,
+      "attempted": 2,
+      "complete": 0,
+      "partial": 2,
+      "failed": 0,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-30",
+      "priorSourceStatusCounts": {
+        "partial": 2
+      },
+      "latestDatedRecord": {
+        "id": "town:microsoft-files",
+        "date": "2026-12-15",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "town:microsoft-files",
+        "date": "2026-12-15",
+        "status": "released"
+      },
+      "releaseCount": 6,
+      "analysisCount": 6,
+      "partialAnalysisCount": 6,
+      "latestAnalysisCheck": "2026-12-30",
+      "currentObservationCount": 5,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "lindy",
+      "agent": "Lindy",
+      "categoryId": "emerging",
+      "sourceCount": 1,
+      "attempted": 1,
+      "complete": 0,
+      "partial": 1,
+      "failed": 0,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 1
+      },
+      "latestDatedRecord": {
+        "id": "lindy:teams",
+        "date": "2026-12-22",
+        "status": "released"
+      },
+      "latestReleasedRecord": {
+        "id": "lindy:teams",
+        "date": "2026-12-22",
+        "status": "released"
+      },
+      "releaseCount": 5,
+      "analysisCount": 5,
+      "partialAnalysisCount": 5,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 2,
+      "latestObservationCheck": "2026-12-25"
+    },
+    {
+      "agentId": "tomo",
+      "agent": "Tomo",
+      "categoryId": "emerging",
+      "sourceCount": 3,
+      "attempted": 3,
+      "complete": 0,
+      "partial": 3,
+      "failed": 0,
+      "notAttempted": 0,
+      "priorLatestCheck": "2026-12-25",
+      "priorSourceStatusCounts": {
+        "partial": 3
+      },
+      "latestDatedRecord": {
+        "id": "tomo:link",
+        "date": "2026-09-09",
+        "status": "announced"
+      },
+      "latestReleasedRecord": null,
+      "releaseCount": 2,
+      "analysisCount": 2,
+      "partialAnalysisCount": 2,
+      "latestAnalysisCheck": "2026-12-25",
+      "currentObservationCount": 3,
+      "latestObservationCheck": "2026-12-25"
+    }
+  ],
+  "rows": [
+    {
+      "sourceId": "dots-release",
+      "agentId": "dots",
+      "agent": "ChatGPT dots",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "published": {
+        "releaseCount": 2,
+        "latestDatedRecord": {
+          "id": "dots:meetings",
+          "date": "2026-12-22",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "dots:meetings",
+          "date": "2026-12-22",
+          "status": "released"
+        },
+        "analyzedCount": 2,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+      },
+      "attemptedAt": "2026-12-30T20:18:46.231Z",
+      "lastSuccessAt": null,
+      "status": "failed",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval did not succeed; Direct retrieval unsuccessful: 0; URLError",
+      "evidenceUrls": [
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "dots-announce",
+      "agentId": "dots",
+      "agent": "ChatGPT dots",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://openai.com/index/introducing-dots/",
+      "published": {
+        "releaseCount": 3,
+        "latestDatedRecord": {
+          "id": "dots:global-access",
+          "date": "2026-12-14",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "dots:global-access",
+          "date": "2026-12-14",
+          "status": "released"
+        },
+        "analyzedCount": 3,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+      },
+      "attemptedAt": "2026-12-30T20:18:43.306Z",
+      "lastSuccessAt": "2026-12-30T20:18:43.306Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://openai.com/index/introducing-dots/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "dots-help",
+      "agentId": "dots",
+      "agent": "ChatGPT dots",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 4,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official public evidence reviewed for selected capability milestones."
+      },
+      "attemptedAt": "2026-12-30T20:18:54.240Z",
+      "lastSuccessAt": "2026-12-30T20:18:54.240Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "duet-changelog",
+      "agentId": "duet",
+      "agent": "Claude Duet",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://claude.com/changelog?product=claude-duet",
+      "published": {
+        "releaseCount": 2,
+        "latestDatedRecord": {
+          "id": "duet:model-effort",
+          "date": "2026-12-21",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "duet:model-effort",
+          "date": "2026-12-21",
+          "status": "released"
+        },
+        "analyzedCount": 2,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+      },
+      "attemptedAt": "2026-12-30T20:18:45.734Z",
+      "lastSuccessAt": null,
+      "status": "failed",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval did not succeed; Direct retrieval unsuccessful: 0; URLError",
+      "evidenceUrls": [
+        "https://claude.com/changelog?product=claude-duet"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "duet-announce",
+      "agentId": "duet",
+      "agent": "Claude Duet",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://claude.com/resources/articles/claude-duet",
+      "published": {
+        "releaseCount": 2,
+        "latestDatedRecord": {
+          "id": "duet:preview-exit",
+          "date": "2026-12-10",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "duet:preview-exit",
+          "date": "2026-12-10",
+          "status": "released"
+        },
+        "analyzedCount": 2,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+      },
+      "attemptedAt": "2026-12-30T20:18:53.742Z",
+      "lastSuccessAt": "2026-12-30T20:18:53.742Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://claude.com/resources/articles/claude-duet"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "duet-help",
+      "agentId": "duet",
+      "agent": "Claude Duet",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 4,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official public evidence reviewed for selected capability milestones."
+      },
+      "attemptedAt": "2026-12-30T20:18:46.066Z",
+      "lastSuccessAt": null,
+      "status": "failed",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval did not succeed; Direct retrieval unsuccessful: 0; URLError",
+      "evidenceUrls": [
+        "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "muse-news",
+      "agentId": "muse",
+      "agent": "Muse",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://about.fb.com/news/",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+      },
+      "attemptedAt": "2026-12-30T20:18:45.564Z",
+      "lastSuccessAt": null,
+      "status": "failed",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval did not succeed; Direct retrieval unsuccessful: 0; URLError",
+      "evidenceUrls": [
+        "https://about.fb.com/news/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "muse-network",
+      "agentId": "muse",
+      "agent": "Muse",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "muse:network",
+          "date": "2026-12-21",
+          "status": "announced"
+        },
+        "latestReleasedRecord": null,
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 1,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+      },
+      "attemptedAt": "2026-12-30T20:18:53.581Z",
+      "lastSuccessAt": "2026-12-30T20:18:53.581Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "muse-launch",
+      "agentId": "muse",
+      "agent": "Muse",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "muse:launch",
+          "date": "2026-09-08",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "muse:launch",
+          "date": "2026-09-08",
+          "status": "released"
+        },
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official public evidence reviewed for selected capability milestones."
+      },
+      "attemptedAt": "2026-12-30T20:18:59.937Z",
+      "lastSuccessAt": "2026-12-30T20:18:59.937Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "muse-control",
+      "agentId": "muse",
+      "agent": "Muse",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "muse:control-rollout",
+          "date": "2026-11-23",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "muse:control-rollout",
+          "date": "2026-11-23",
+          "status": "released"
+        },
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 2,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official public evidence reviewed for selected capability milestones."
+      },
+      "attemptedAt": "2026-12-30T20:19:10.250Z",
+      "lastSuccessAt": null,
+      "status": "failed",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval did not succeed; Direct retrieval unsuccessful: 0; URLError",
+      "evidenceUrls": [
+        "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "muse-eu",
+      "agentId": "muse",
+      "agent": "Muse",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "muse:eu-launch",
+          "date": "2026-12-07",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "muse:eu-launch",
+          "date": "2026-12-07",
+          "status": "released"
+        },
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 2,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official public evidence reviewed for selected capability milestones."
+      },
+      "attemptedAt": "2026-12-30T20:19:18.261Z",
+      "lastSuccessAt": "2026-12-30T20:19:18.261Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "spark-announce",
+      "agentId": "spark",
+      "agent": "Gemini Spark",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "spark:spark-announcement",
+          "date": "2026-05-19",
+          "status": "announced"
+        },
+        "latestReleasedRecord": null,
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+      },
+      "attemptedAt": null,
+      "lastSuccessAt": null,
+      "status": "not-attempted",
+      "outcome": "undetermined",
+      "coverage": "No direct request in earlier same-day feasibility check: Robots unavailable or disallows path; no direct content retrieval.",
+      "evidenceUrls": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "spark-news",
+      "agentId": "spark",
+      "agent": "Gemini Spark",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Public official page checked; representative milestones reviewed, not exhaustive."
+      },
+      "attemptedAt": null,
+      "lastSuccessAt": null,
+      "status": "not-attempted",
+      "outcome": "undetermined",
+      "coverage": "No direct request in earlier same-day feasibility check: Robots unavailable or disallows path; no direct content retrieval.",
+      "evidenceUrls": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "spark-june",
+      "agentId": "spark",
+      "agent": "Gemini Spark",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "spark:june",
+          "date": "2026-06-30",
+          "status": "beta"
+        },
+        "latestReleasedRecord": null,
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official public evidence reviewed for selected capability milestones."
+      },
+      "attemptedAt": null,
+      "lastSuccessAt": null,
+      "status": "not-attempted",
+      "outcome": "undetermined",
+      "coverage": "No direct request in earlier same-day feasibility check: Robots unavailable or disallows path; no direct content retrieval.",
+      "evidenceUrls": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "spark-july",
+      "agentId": "spark",
+      "agent": "Gemini Spark",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "spark:july",
+          "date": "2026-07-30",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "spark:july",
+          "date": "2026-07-30",
+          "status": "released"
+        },
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official public evidence reviewed for selected capability milestones."
+      },
+      "attemptedAt": null,
+      "lastSuccessAt": null,
+      "status": "not-attempted",
+      "outcome": "undetermined",
+      "coverage": "No direct request in earlier same-day feasibility check: Robots unavailable or disallows path; no direct content retrieval.",
+      "evidenceUrls": [
+        "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "spark-task-help",
+      "agentId": "spark",
+      "agent": "Gemini Spark",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 5,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official public evidence reviewed for selected capability milestones."
+      },
+      "attemptedAt": null,
+      "lastSuccessAt": null,
+      "status": "not-attempted",
+      "outcome": "undetermined",
+      "coverage": "No direct request in earlier same-day feasibility check: Robots unavailable or disallows path; no direct content retrieval.",
+      "evidenceUrls": [
+        "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "grok-bot-changelog",
+      "agentId": "grok-bot",
+      "agent": "Grok Bot",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://grok.com/product/bot/changelog",
+      "published": {
+        "releaseCount": 4,
+        "latestDatedRecord": {
+          "id": "grok-bot:2026-12-20",
+          "date": "2026-12-20",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "grok-bot:2026-12-20",
+          "date": "2026-12-20",
+          "status": "released"
+        },
+        "analyzedCount": 4,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 2,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Sampled four dated Bot release notes; remaining historic notes not yet classified."
+      },
+      "attemptedAt": "2026-12-30T20:18:56.559Z",
+      "lastSuccessAt": "2026-12-30T20:18:56.559Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://grok.com/product/bot/changelog"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "perplexity-changelog",
+      "agentId": "perplexity",
+      "agent": "Personal Computer",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://www.perplexity.ai/changelog",
+      "published": {
+        "releaseCount": 4,
+        "latestDatedRecord": {
+          "id": "perplexity:2026-11-06",
+          "date": "2026-11-06",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "perplexity:2026-11-06",
+          "date": "2026-11-06",
+          "status": "released"
+        },
+        "analyzedCount": 4,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Five representative Personal Computer milestones sampled; product-wide changelog not exhaustively analyzed."
+      },
+      "attemptedAt": "2026-12-30T20:18:59.224Z",
+      "lastSuccessAt": null,
+      "status": "failed",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval did not succeed; Direct retrieval unsuccessful: 403; None",
+      "evidenceUrls": [
+        "https://www.perplexity.ai/changelog"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "perplexity-announce",
+      "agentId": "perplexity",
+      "agent": "Personal Computer",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "perplexity:2026-08-04",
+          "date": "2026-08-04",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "perplexity:2026-08-04",
+          "date": "2026-08-04",
+          "status": "released"
+        },
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Reviewed Windows-specific section of Aug 4 changelog."
+      },
+      "attemptedAt": "2026-12-30T20:19:04.244Z",
+      "lastSuccessAt": null,
+      "status": "failed",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval did not succeed; Direct retrieval unsuccessful: 403; None",
+      "evidenceUrls": [
+        "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "manus-cue-announce",
+      "agentId": "manus-cue",
+      "agent": "Manus Cue",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://manus.im/en/blog/introducing-manus-2-0",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "manus-cue:2026-09-28",
+          "date": "2026-09-28",
+          "status": "beta"
+        },
+        "latestReleasedRecord": null,
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Reviewed dated Cue release announcement only."
+      },
+      "attemptedAt": "2026-12-30T20:18:59.976Z",
+      "lastSuccessAt": "2026-12-30T20:18:59.976Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://manus.im/en/blog/introducing-manus-2-0"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "manus-cue-help",
+      "agentId": "manus-cue",
+      "agent": "Manus Cue",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Reviewed Cue section; invitation statement superseded by newer Cue Help."
+      },
+      "attemptedAt": "2026-12-30T20:19:04.308Z",
+      "lastSuccessAt": "2026-12-30T20:19:04.308Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "cue-help",
+      "agentId": "manus-cue",
+      "agent": "Manus Cue",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 2,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Reviewed four Cue help pages without treating documentation dates as releases."
+      },
+      "attemptedAt": "2026-12-30T20:19:03.849Z",
+      "lastSuccessAt": "2026-12-30T20:19:03.849Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "siri-news",
+      "agentId": "siri",
+      "agent": "Siri AI",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "siri:siri-release",
+          "date": "2026-09-14",
+          "status": "beta"
+        },
+        "latestReleasedRecord": null,
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 2,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Reviewed Sept 14 official article; seed status needs audited correction to beta."
+      },
+      "attemptedAt": "2026-12-30T20:19:09.463Z",
+      "lastSuccessAt": "2026-12-30T20:19:09.463Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "siri-newsroom",
+      "agentId": "siri",
+      "agent": "Siri AI",
+      "categoryId": "managed",
+      "method": "research",
+      "sourceUrl": "https://www.apple.com/newsroom/",
+      "published": {
+        "releaseCount": 3,
+        "latestDatedRecord": {
+          "id": "siri:2026-12-14",
+          "date": "2026-12-14",
+          "status": "beta"
+        },
+        "latestReleasedRecord": null,
+        "analyzedCount": 3,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Reviewed June, October and December Siri AI-specific milestones; not all Apple Intelligence announcements."
+      },
+      "attemptedAt": "2026-12-30T20:19:13.791Z",
+      "lastSuccessAt": null,
+      "status": "failed",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval did not succeed; Direct retrieval unsuccessful: 0; URLError",
+      "evidenceUrls": [
+        "https://www.apple.com/newsroom/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "openclaw-github",
+      "agentId": "openclaw",
+      "agent": "OpenClaw",
+      "categoryId": "self-hosted",
+      "method": "github",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases",
+      "published": {
+        "releaseCount": 344,
+        "latestDatedRecord": {
+          "id": "openclaw:github-495853810",
+          "date": "2026-12-24",
+          "status": "prerelease"
+        },
+        "latestReleasedRecord": {
+          "id": "openclaw:github-496066762",
+          "date": "2026-12-24",
+          "status": "released"
+        },
+        "analyzedCount": 14,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": "2026-12-25",
+        "status": "partial",
+        "detail": "Sampled 10 official stable release bodies and linked changelogs where present; retained all existing release records. Not a complete feed refresh."
+      },
+      "attemptedAt": "2026-12-30T23:53:08.229Z",
+      "lastSuccessAt": "2026-12-30T23:53:08.229Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Live one-page GitHub metadata rehearsal: Page limit reached; older results may be missing. 100 records, 9 not in accepted lookup, 0 differing metadata records. No release body/status or material-change semantic review; older pages not inspected.",
+      "evidenceUrls": [
+        "https://github.com/openclaw/openclaw/releases"
+      ],
+      "materialChanges": [],
+      "nextAction": "Inspect official release bodies and actual date/status before any material candidate."
+    },
+    {
+      "sourceId": "openclaw-notes",
+      "agentId": "openclaw",
+      "agent": "OpenClaw",
+      "categoryId": "self-hosted",
+      "method": "research",
+      "sourceUrl": "https://docs.openclaw.ai/releases",
+      "published": {
+        "releaseCount": 2,
+        "latestDatedRecord": {
+          "id": "openclaw:v2026.12.19",
+          "date": "2026-12-19",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "openclaw:v2026.12.19",
+          "date": "2026-12-19",
+          "status": "released"
+        },
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official release index checked; linked documented changelog content retrieved for sampled notes."
+      },
+      "attemptedAt": "2026-12-30T20:19:11.298Z",
+      "lastSuccessAt": null,
+      "status": "failed",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval did not succeed; Direct retrieval unsuccessful: 0; URLError",
+      "evidenceUrls": [
+        "https://docs.openclaw.ai/releases"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "hermes-github",
+      "agentId": "hermes",
+      "agent": "Hermes Agent",
+      "categoryId": "self-hosted",
+      "method": "github",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases",
+      "published": {
+        "releaseCount": 85,
+        "latestDatedRecord": {
+          "id": "hermes:github-495731916",
+          "date": "2026-12-24",
+          "status": "prerelease"
+        },
+        "latestReleasedRecord": {
+          "id": "hermes:github-496539876",
+          "date": "2026-12-24",
+          "status": "released"
+        },
+        "analyzedCount": 15,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": "2026-12-25",
+        "status": "partial",
+        "detail": "Sampled 10 official stable release bodies and linked changelogs where present; retained all existing release records. Not a complete feed refresh."
+      },
+      "attemptedAt": "2026-12-30T23:53:11.455Z",
+      "lastSuccessAt": "2026-12-30T23:53:11.455Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Live one-page GitHub metadata rehearsal: Reached end of public GitHub releases (85 records read). 85 records, 9 not in accepted lookup, 0 differing metadata records. No release body/status or material-change semantic review; older pages not inspected.",
+      "evidenceUrls": [
+        "https://github.com/NousResearch/hermes-agent/releases"
+      ],
+      "materialChanges": [],
+      "nextAction": "Inspect official release bodies and actual date/status before any material candidate."
+    },
+    {
+      "sourceId": "hermes-docs",
+      "agentId": "hermes",
+      "agent": "Hermes Agent",
+      "categoryId": "self-hosted",
+      "method": "research",
+      "sourceUrl": "https://hermesagent.com/docs",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 1,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official documentation overview, cron and delegation guides checked; not every feature guide or workflow tested."
+      },
+      "attemptedAt": "2026-12-30T20:19:11.456Z",
+      "lastSuccessAt": "2026-12-30T20:19:11.456Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://hermesagent.com/docs"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "nod-announce",
+      "agentId": "nod",
+      "agent": "Nod",
+      "categoryId": "self-hosted",
+      "method": "research",
+      "sourceUrl": "https://blog.n8n.io/meet-nod/",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "nod:research-preview",
+          "date": "2026-11-10",
+          "status": "beta"
+        },
+        "latestReleasedRecord": null,
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Launch publication read and analyzed; preview."
+      },
+      "attemptedAt": "2026-12-30T20:19:12.370Z",
+      "lastSuccessAt": null,
+      "status": "failed",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval did not succeed; Direct retrieval unsuccessful: 0; URLError",
+      "evidenceUrls": [
+        "https://blog.n8n.io/meet-nod/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "nod-docs",
+      "agentId": "nod",
+      "agent": "Nod",
+      "categoryId": "self-hosted",
+      "method": "research",
+      "sourceUrl": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 8,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Read overview; linked pages not exhaustively reviewed."
+      },
+      "attemptedAt": null,
+      "lastSuccessAt": null,
+      "status": "not-attempted",
+      "outcome": "undetermined",
+      "coverage": "No direct request in earlier same-day feasibility check: Robots unavailable or disallows path; no direct content retrieval.",
+      "evidenceUrls": [
+        "https://nod.n8n.io/docs/get-started/what-is-nod/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "nod-github",
+      "agentId": "nod",
+      "agent": "Nod",
+      "categoryId": "self-hosted",
+      "method": "github",
+      "sourceUrl": "https://github.com/n8n-io/nod/releases",
+      "published": {
+        "releaseCount": 3,
+        "latestDatedRecord": {
+          "id": "nod:nod-v0.11.4",
+          "date": "2026-12-24",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "nod:nod-v0.11.4",
+          "date": "2026-12-24",
+          "status": "released"
+        },
+        "analyzedCount": 3,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Selected three published release pages checked; feed not exhaustively enumerated."
+      },
+      "attemptedAt": "2026-12-30T23:53:12.268Z",
+      "lastSuccessAt": "2026-12-30T23:53:12.268Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Live one-page GitHub metadata rehearsal: Reached end of public GitHub releases (47 records read). 47 records, 47 not in accepted lookup, 0 differing metadata records. No release body/status or material-change semantic review; older pages not inspected.",
+      "evidenceUrls": [
+        "https://github.com/n8n-io/nod/releases"
+      ],
+      "materialChanges": [],
+      "nextAction": "Inspect official release bodies and actual date/status before any material candidate."
+    },
+    {
+      "sourceId": "khoj-github",
+      "agentId": "khoj",
+      "agent": "Khoj",
+      "categoryId": "self-hosted",
+      "method": "github",
+      "sourceUrl": "https://github.com/khoj-ai/khoj/releases",
+      "published": {
+        "releaseCount": 174,
+        "latestDatedRecord": {
+          "id": "khoj:github-489779230",
+          "date": "2026-12-20",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "khoj:github-489779230",
+          "date": "2026-12-20",
+          "status": "released"
+        },
+        "analyzedCount": 10,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": "2026-12-25",
+        "status": "partial",
+        "detail": "Ten exact historical release pages reviewed; previous complete feed check retained."
+      },
+      "attemptedAt": "2026-12-30T23:53:13.405Z",
+      "lastSuccessAt": "2026-12-30T23:53:13.405Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Live one-page GitHub metadata rehearsal: Page limit reached; older results may be missing. 100 records, 0 not in accepted lookup, 0 differing metadata records. No release body/status or material-change semantic review; older pages not inspected.",
+      "evidenceUrls": [
+        "https://github.com/khoj-ai/khoj/releases"
+      ],
+      "materialChanges": [],
+      "nextAction": "Inspect official release bodies and actual date/status before any material candidate."
+    },
+    {
+      "sourceId": "khoj-dev",
+      "agentId": "khoj",
+      "agent": "Khoj",
+      "categoryId": "self-hosted",
+      "method": "research",
+      "sourceUrl": "https://docs.khoj.dev/contributing/development/",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Verified development status and maintenance mode."
+      },
+      "attemptedAt": null,
+      "lastSuccessAt": null,
+      "status": "not-attempted",
+      "outcome": "undetermined",
+      "coverage": "No direct request in earlier same-day feasibility check: Robots unavailable or disallows path; no direct content retrieval.",
+      "evidenceUrls": [
+        "https://docs.khoj.dev/contributing/development/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "open-interpreter-github",
+      "agentId": "open-interpreter",
+      "agent": "Open Interpreter",
+      "categoryId": "self-hosted",
+      "method": "github",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter/releases",
+      "published": {
+        "releaseCount": 82,
+        "latestDatedRecord": {
+          "id": "open-interpreter:github-472108372",
+          "date": "2026-12-07",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "open-interpreter:github-472108372",
+          "date": "2026-12-07",
+          "status": "released"
+        },
+        "analyzedCount": 8,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": "2026-12-25",
+        "status": "partial",
+        "detail": "Eight selected release pages analyzed; four earlier pages examined had minimal or no descriptive release notes, previous feed check retained."
+      },
+      "attemptedAt": "2026-12-30T23:53:14.039Z",
+      "lastSuccessAt": "2026-12-30T23:53:14.039Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Live one-page GitHub metadata rehearsal: Reached end of public GitHub releases (82 records read). 82 records, 0 not in accepted lookup, 0 differing metadata records. No release body/status or material-change semantic review; older pages not inspected.",
+      "evidenceUrls": [
+        "https://github.com/openinterpreter/openinterpreter/releases"
+      ],
+      "materialChanges": [],
+      "nextAction": "Inspect official release bodies and actual date/status before any material candidate."
+    },
+    {
+      "sourceId": "open-interpreter-repo",
+      "agentId": "open-interpreter",
+      "agent": "Open Interpreter",
+      "categoryId": "self-hosted",
+      "method": "research",
+      "sourceUrl": "https://github.com/openinterpreter/openinterpreter",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 6,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Read official repository README."
+      },
+      "attemptedAt": null,
+      "lastSuccessAt": null,
+      "status": "not-attempted",
+      "outcome": "undetermined",
+      "coverage": "No direct request in earlier same-day feasibility check: Robots unavailable or disallows path; no direct content retrieval.",
+      "evidenceUrls": [
+        "https://github.com/openinterpreter/openinterpreter"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "nanoclaw-notes",
+      "agentId": "nanoclaw",
+      "agent": "NanoClaw",
+      "categoryId": "self-hosted",
+      "method": "research",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/blob/main/CHANGELOG.md",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Changelog read; unreleased section not treated as shipped."
+      },
+      "attemptedAt": null,
+      "lastSuccessAt": null,
+      "status": "not-attempted",
+      "outcome": "undetermined",
+      "coverage": "No direct request in earlier same-day feasibility check: Robots unavailable or disallows path; no direct content retrieval.",
+      "evidenceUrls": [
+        "https://github.com/nanocoai/nanoclaw/blob/main/CHANGELOG.md"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "nanoclaw-repo",
+      "agentId": "nanoclaw",
+      "agent": "NanoClaw",
+      "categoryId": "self-hosted",
+      "method": "research",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 6,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official README inspected."
+      },
+      "attemptedAt": null,
+      "lastSuccessAt": null,
+      "status": "not-attempted",
+      "outcome": "undetermined",
+      "coverage": "No direct request in earlier same-day feasibility check: Robots unavailable or disallows path; no direct content retrieval.",
+      "evidenceUrls": [
+        "https://github.com/nanocoai/nanoclaw"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "nanoclaw-github",
+      "agentId": "nanoclaw",
+      "agent": "NanoClaw",
+      "categoryId": "self-hosted",
+      "method": "github",
+      "sourceUrl": "https://github.com/nanocoai/nanoclaw/releases",
+      "published": {
+        "releaseCount": 4,
+        "latestDatedRecord": {
+          "id": "nanoclaw:v2026.12.0-beta.1",
+          "date": "2026-12-23",
+          "status": "prerelease"
+        },
+        "latestReleasedRecord": {
+          "id": "nanoclaw:v2026.11.0",
+          "date": "2026-11-20",
+          "status": "released"
+        },
+        "analyzedCount": 4,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Three stable milestones and one separately labeled beta reviewed; feed not exhaustive."
+      },
+      "attemptedAt": "2026-12-30T23:53:15.855Z",
+      "lastSuccessAt": "2026-12-30T23:53:15.855Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Live one-page GitHub metadata rehearsal: Reached end of public GitHub releases (22 records read). 22 records, 22 not in accepted lookup, 0 differing metadata records. No release body/status or material-change semantic review; older pages not inspected.",
+      "evidenceUrls": [
+        "https://github.com/nanocoai/nanoclaw/releases"
+      ],
+      "materialChanges": [],
+      "nextAction": "Inspect official release bodies and actual date/status before any material candidate."
+    },
+    {
+      "sourceId": "instinct-home",
+      "agentId": "instinct",
+      "agent": "Instinct",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://instinct.com/",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 6,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:24.134Z",
+      "lastSuccessAt": "2026-12-30T20:19:24.134Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://instinct.com/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "instinct-blog",
+      "agentId": "instinct",
+      "agent": "Instinct",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://instinct.com/blog",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:27.970Z",
+      "lastSuccessAt": "2026-12-30T20:19:27.970Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://instinct.com/blog"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "poke-notes",
+      "agentId": "poke",
+      "agent": "Poke",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://poke.com/docs/release-notes",
+      "published": {
+        "releaseCount": 5,
+        "latestDatedRecord": {
+          "id": "poke:devin-bots",
+          "date": "2026-11-17",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "poke:devin-bots",
+          "date": "2026-11-17",
+          "status": "released"
+        },
+        "analyzedCount": 5,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 1,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:29.493Z",
+      "lastSuccessAt": "2026-12-30T20:19:29.493Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://poke.com/docs/release-notes"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "alien-privacy",
+      "agentId": "alien",
+      "agent": "Alien Agent",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://alien.org/blog/agent-privacy",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 8,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:29.953Z",
+      "lastSuccessAt": "2026-12-30T20:19:29.953Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://alien.org/blog/agent-privacy"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "fo-wajo-home",
+      "agentId": "fo",
+      "agent": "Fo",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://wajo.ai/",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 3,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:30.644Z",
+      "lastSuccessAt": "2026-12-30T20:19:30.644Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://wajo.ai/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "fo-wajo-blog",
+      "agentId": "fo",
+      "agent": "Fo",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://wajo.ai/blog/unveiling-wajo/",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "fo:launch",
+          "date": "2026-08-25",
+          "status": "announced"
+        },
+        "latestReleasedRecord": null,
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:36.233Z",
+      "lastSuccessAt": "2026-12-30T20:19:36.233Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://wajo.ai/blog/unveiling-wajo/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "fo-wajo-trust",
+      "agentId": "fo",
+      "agent": "Fo",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://wajo.ai/blog/trust-and-task-completion/",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 1,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:39.830Z",
+      "lastSuccessAt": "2026-12-30T20:19:39.830Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://wajo.ai/blog/trust-and-task-completion/"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "town-docs",
+      "agentId": "town",
+      "agent": "Town",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://www.town.com/docs/getting-started",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 3,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:31.214Z",
+      "lastSuccessAt": "2026-12-30T20:19:31.214Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://www.town.com/docs/getting-started"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "town-updates",
+      "agentId": "town",
+      "agent": "Town",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://www.town.com/updates",
+      "published": {
+        "releaseCount": 6,
+        "latestDatedRecord": {
+          "id": "town:microsoft-files",
+          "date": "2026-12-15",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "town:microsoft-files",
+          "date": "2026-12-15",
+          "status": "released"
+        },
+        "analyzedCount": 6,
+        "latestAnalysisCheck": "2026-12-30",
+        "exactUrlCurrentObservationCount": 2,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-30",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Bounded historical Mercury entry and official changelog body verified; no full-history or weekly audit claim."
+      },
+      "attemptedAt": "2026-12-30T20:19:37.439Z",
+      "lastSuccessAt": "2026-12-30T20:19:37.439Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://www.town.com/updates"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "lindy-notes",
+      "agentId": "lindy",
+      "agent": "Lindy",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://www.lindy.ai/changelog",
+      "published": {
+        "releaseCount": 5,
+        "latestDatedRecord": {
+          "id": "lindy:teams",
+          "date": "2026-12-22",
+          "status": "released"
+        },
+        "latestReleasedRecord": {
+          "id": "lindy:teams",
+          "date": "2026-12-22",
+          "status": "released"
+        },
+        "analyzedCount": 5,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 2,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:37.765Z",
+      "lastSuccessAt": "2026-12-30T20:19:37.765Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://www.lindy.ai/changelog"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "tomo-announce",
+      "agentId": "tomo",
+      "agent": "Tomo",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://www.tomo.ai/blog/introducing-tomo",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "tomo:intro",
+          "date": "2026-06-25",
+          "status": "announced"
+        },
+        "latestReleasedRecord": null,
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:39.073Z",
+      "lastSuccessAt": "2026-12-30T20:19:39.073Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://www.tomo.ai/blog/introducing-tomo"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "tomo-link",
+      "agentId": "tomo",
+      "agent": "Tomo",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://www.tomo.ai/blog/tomo-x-link",
+      "published": {
+        "releaseCount": 1,
+        "latestDatedRecord": {
+          "id": "tomo:link",
+          "date": "2026-09-09",
+          "status": "announced"
+        },
+        "latestReleasedRecord": null,
+        "analyzedCount": 1,
+        "latestAnalysisCheck": "2026-12-25",
+        "exactUrlCurrentObservationCount": 0,
+        "latestObservationCheck": null
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:42.432Z",
+      "lastSuccessAt": "2026-12-30T20:19:42.432Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://www.tomo.ai/blog/tomo-x-link"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    },
+    {
+      "sourceId": "tomo-dachi",
+      "agentId": "tomo",
+      "agent": "Tomo",
+      "categoryId": "emerging",
+      "method": "research",
+      "sourceUrl": "https://www.tomo.ai/blog/dachi-1-0",
+      "published": {
+        "releaseCount": 0,
+        "latestDatedRecord": null,
+        "latestReleasedRecord": null,
+        "analyzedCount": 0,
+        "latestAnalysisCheck": null,
+        "exactUrlCurrentObservationCount": 3,
+        "latestObservationCheck": "2026-12-25"
+      },
+      "prior": {
+        "checkedAt": "2026-12-25",
+        "lastSuccessAt": null,
+        "status": "partial",
+        "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      },
+      "attemptedAt": "2026-12-30T20:19:50.644Z",
+      "lastSuccessAt": "2026-12-30T20:19:50.644Z",
+      "status": "partial",
+      "outcome": "undetermined",
+      "coverage": "Recorded earlier same-day direct URL retrieval HTTP 200; markup/metadata feasibility only, not a reviewed content comparison.",
+      "evidenceUrls": [
+        "https://www.tomo.ai/blog/dachi-1-0"
+      ],
+      "materialChanges": [],
+      "nextAction": "Review actual official product content and scope in weekly audit; preserve known evidence and do not claim unchanged."
+    }
+  ]
+}

@@ -15,3 +15,11 @@ test('candidate evidence remains separate and not-created rejects details',()=>{
 test('previous future or same-week report is rejected',()=>{const previousReport=buildReport({...fixture(),audit:make()});assert.throws(()=>buildReport({...fixture(),audit:make(),previousReport}),/precede/);});
 test('partial cannot regress recorded successful check or use future success',()=>{assert.throws(()=>buildReport({...fixture(),audit:make({status:'partial',outcome:'undetermined',lastSuccessAt:null})}),/regress/);assert.throws(()=>buildReport({...fixture(),audit:make({status:'partial',outcome:'undetermined',lastSuccessAt:'2027-01-05T14:01:00Z'})}),/invalid success time/);});
 test('historical baseline may be predecessor to first weekly run',()=>{const prior=buildReport({...fixture(),baseline:true});assert.equal(buildReport({...fixture(),audit:make(),previousReport:prior}).rows[0].status,'checked');});
+test('development rehearsal is explicitly labeled, stable, and cannot serve as weekly predecessor',()=>{
+ const audit={...make(),date:'2026-12-30',startedAt:'2026-12-30T14:00:00Z',finishedAt:'2026-12-30T15:00:00Z',rows:[{...make().rows[0],attemptedAt:'2026-12-30T14:01:00Z',lastSuccessAt:'2026-12-30T14:01:00Z'}]};
+ const rehearsal=buildReport({...fixture(),audit,rehearsal:true});
+ assert.equal(rehearsal.kind,'development-rehearsal');
+ assert.match(renderReport(rehearsal),/not a scheduled weekly audit/);
+ assert.throws(()=>buildReport({...fixture(),audit:make(),previousReport:rehearsal}),/rehearsal or unknown report/);
+ assert.throws(()=>buildReport({...fixture(),baseline:true,rehearsal:true}),/mutually exclusive/);
+});

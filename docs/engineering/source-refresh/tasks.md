@@ -14,7 +14,7 @@ Scope: authoritative release and capability intelligence for every catalog agent
 | S6 | Review and owner gate | Independent semantic review of claim/capability links tied to exact candidate SHA; run npm ci, npm run ci, inspect scope and diff. Material data changes require owner-approved data-only PR, separate from report. Never merge unattended. |
 | S7 | Live verification | Orchestrator schedules weekly wake; prove first actual scheduled report exists with correct run interval and source ledger. Report link to owner; escalate failed required checks, materially changed vendor claims needing review, access blockers, proposed source identity changes and any merge decision. |
 
-S1/S5 report infrastructure and baseline are implemented here; S2–S4 are performed each run by Dot/analyst. S6 and S7 are gated on actual evidence and owner approval, not implied by these specs.
+S1/S5 report infrastructure and baseline are implemented here; S2–S4 are performed each run by Dot/analyst. S6/A8 now have actual owner-approved, independently reviewed historical publication evidence from PR #19; every future material candidate still requires the same gate. S7 remains gated on actual scheduled execution.
 
 ## Weekly operational runbook
 
@@ -52,3 +52,15 @@ Order dependencies: A1 → A2/A3 → A4; A5 begins with the already configured t
 ## Cycle 2 execution evidence (December 30, 2026)
 
 See [cycle 2 findings](cycle2-findings.md) for exact engineering baseline, direct access ledger, reviewed source body pilots and auxiliary feed discovery proposals. The independent frozen holdout demonstrates an unacceptable autonomous extraction recall baseline (six expected facts omitted). Continue source-grounded analyst/Dot draft preparation, source-body provenance and independent semantic review; do not publish unsampled or unreviewed claims. Keep planned January 4 and January 11 live weekly runs separate from development pilot checks, and keep historical material candidates outside the accepted data until separate owner-approved publication. The task-status ledger records acceptance criterion states; this execution note does not redefine canonical criteria or alter schedule.
+
+
+### Development-only rehearsal
+
+To exercise report generation without representing a scheduled audit, use the recorded same-Eastern-day direct-access feasibility evidence plus live bounded structured metadata checks:
+
+```sh
+node scripts/source-audit-rehearsal.mjs docs/engineering/source-refresh/direct-access-2026-12-30.json
+node scripts/source-audit-cli.mjs --base-sha "$(git rev-parse HEAD)" --audit .evidence/development-rehearsal-input.json --previous docs/engineering/source-refresh/reports/2026-12-25.json --output .evidence/source-audit --rehearsal
+```
+
+Run only on the exact accepted base with unmodified tracked source data. The rehearsal writes `YYYY-MM-DD-rehearsal.{json,md}`, distinctly under [rehearsals](rehearsals/) for reviewed evidence; the weekly CLI output remains the ordinary date key. A rehearsal cannot act as a previous weekly report. The actual Dec 30 structured metadata sampling and earlier direct feasibility evidence are replayed together; no complete material comparison, new weekly report, scheduled delivery, or successful source-wide refresh is asserted. Retry generation with the identical input to verify unchanged bytes, no duplicate filenames; weekly PR branch/retry uniqueness is separately orchestrated in step 6.

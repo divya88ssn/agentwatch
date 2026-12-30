@@ -62,7 +62,9 @@
           "evidence": [
             "docs/engineering/source-refresh/cycle2-findings.md",
             "docs/engineering/source-refresh/direct-access-2026-12-30.json",
-            "tests/source-body-pilots.test.mjs"
+            "tests/source-body-pilots.test.mjs",
+            "docs/engineering/source-refresh/rehearsals/2026-12-30-rehearsal.json",
+            "Same-day development rehearsal replays earlier 45 direct access records and performs live bounded 6 GitHub metadata samples, 31 partial/10 failed/10 skipped; not a scheduled audit."
           ],
           "id": "S2-03"
         },
@@ -174,7 +176,10 @@
           "status": "passed",
           "evidence": [
             "scripts/source-audit-cli.mjs",
-            "docs/engineering/source-refresh/reports/2026-12-25.md"
+            "docs/engineering/source-refresh/reports/2026-12-25.md",
+            "docs/engineering/source-refresh/rehearsals/2026-12-30-rehearsal.json",
+            "scripts/source-audit-cli.mjs",
+            "Exact SHA/clean data gate, separate development-rehearsal output and repeated identical file pair."
           ],
           "id": "S5-01"
         },
@@ -195,8 +200,8 @@
       "id": "S6",
       "title": "Review and owner gate",
       "specAcceptance": "Independent semantic review of claim/capability links tied to exact candidate SHA; run npm ci, npm run ci, inspect scope and diff. Material data changes require owner-approved data-only PR, separate from report. Never merge unattended.",
-      "implementation": "partial",
-      "verification": "partial",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "criterion": "Document baseline CI, exact candidate semantic review, owner-approved separate data PR and no unattended merge",
@@ -220,16 +225,16 @@
         },
         {
           "criterion": "Obtain owner publication approval for material candidate if applicable",
-          "status": "pending",
+          "status": "passed",
           "evidence": [
-            "docs/engineering/merge-policy.md"
+            "docs/engineering/merge-policy.md",
+            "https://github.com/divya88ssn/agentwatch/pull/19#issuecomment-8234226663",
+            "Owner authorized separate historical data-only PR #19; accepted main 9ecfd22f0da4596d50fc9bc019097dd473477c6e exact tree and post-merge CI verified."
           ],
           "id": "S6-03"
         }
       ],
-      "remaining": [
-        "Explicit owner publication approval and retest/review if base changes; first weekly candidate review if material source delta."
-      ]
+      "remaining": []
     },
     {
       "id": "S7",
@@ -520,7 +525,10 @@
           "evidence": [
             "scripts/source-adapters.mjs",
             "scripts/source-adapter-cli.mjs",
-            "tests/source-adapters.test.mjs"
+            "tests/source-adapters.test.mjs",
+            "docs/engineering/source-refresh/rehearsals/2026-12-30-rehearsal.json",
+            "tests/source-audit.test.mjs",
+            "Same input replay yielded byte-identical JSON and Markdown, no duplicate filenames; rehearsal cannot serve as weekly predecessor."
           ],
           "id": "A5-02"
         },
@@ -662,8 +670,8 @@
       "id": "A8",
       "title": "owner-reviewed publication and audit trail",
       "specAcceptance": "Candidate evidence, independent review and CI tied to exact commit; owner approves publication before main merge. No unattended merge/deploy. Report records accepted snapshot vs pending/rejected/approved candidate, source failures, next action, and post-merge verification evidence; escalation includes inability to obtain reliable sources or required approvals.",
-      "implementation": "partial",
-      "verification": "partial",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "criterion": "Existing runbook enforces owner review, data-only vs report-only, no unattended publication",
@@ -687,21 +695,24 @@
         },
         {
           "criterion": "Owner approval and recorded publication SHA/time, post-merge verification or report-only no-change",
-          "status": "pending",
+          "status": "passed",
           "evidence": [
             "docs/engineering/merge-policy.md",
-            "docs/engineering/source-refresh/tasks.md"
+            "docs/engineering/source-refresh/tasks.md",
+            "https://github.com/divya88ssn/agentwatch/pull/19#issuecomment-8234226663",
+            "Exact approved publication recorded in findings; accepted SHA 9ecfd22f0da4596d50fc9bc019097dd473477c6e after #20; exact post-main 69/69 CI, validators/build/strict CLI."
           ],
           "id": "A8-03"
         },
         {
           "id": "A8-04",
           "status": "passed",
-          "criterion": "Historical material candidate artifact is separate from accepted files and weekly reports; independent exact data-only PR review passed, publication blocked pending owner approval.",
+          "criterion": "Historical material candidate artifact and independently reviewed approval/main publication are separate from weekly reports and accepted files; no unattended publication.",
           "evidence": [
             "docs/engineering/source-refresh/historical-candidate-mercury.json",
             "docs/engineering/source-refresh/cycle2-findings.md",
-            "https://github.com/divya88ssn/agentwatch/pull/19#issuecomment-8233726377"
+            "https://github.com/divya88ssn/agentwatch/pull/19#issuecomment-8233726377",
+            "https://github.com/divya88ssn/agentwatch/pull/19#issuecomment-8234226663"
           ]
         },
         {
@@ -715,9 +726,7 @@
           ]
         }
       ],
-      "remaining": [
-        "Explicit owner publication decision; retest/review against updated main if base changes; serialized merge/post-merge verification only after approval; future weekly reports only if actual runs."
-      ]
+      "remaining": []
     }
   ]
 }
