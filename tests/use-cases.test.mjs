@@ -7,7 +7,7 @@ const iso=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!Number.isNaN(D
 test('use-case registry covers every agent exactly once and marks sampling consistently',()=>{
  assert.equal(data.schemaVersion,1);assert.ok(iso(data.assessedAt));
  assert.deepEqual(data.coverage.map(c=>c.agentId).sort(),catalog.agents.map(a=>a.id).sort());
- for(const c of data.coverage){assert.ok(['sampled','not-researched','no-qualifying-story'].includes(c.status));assert.ok(c.note.trim());assert.equal(data.entries.some(e=>e.agentId===c.agentId),c.status==='sampled')}
+ for(const c of data.coverage){assert.ok(['sampled','not-researched','no-qualifying-story','candidate-pending'].includes(c.status));assert.ok(c.note.trim());assert.equal(data.entries.some(e=>e.agentId===c.agentId),c.status==='sampled')}
 });
 test('every use case has a unique identity, provenance, valid evidence type, and limits',()=>{
  const ids=new Set();const sources=new Set();

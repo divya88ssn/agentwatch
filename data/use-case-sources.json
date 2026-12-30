@@ -5,107 +5,107 @@
     {
       "agentId": "dots",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Retained existing bounded seed; prior sources not re-fetched in this pass. Existing accepted source sample preserved; freshness not newly asserted."
     },
     {
       "agentId": "duet",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Claude launch article and r/ClaudeDuet community; opened original setup report. Pseudonymous self-report; date unknown."
     },
     {
       "agentId": "muse",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Official newsroom article and Muse category; searched for customer stories and community. Only concrete prompt illustration retained; named owner feedback lacks discrete workflow; candidate vendor news article could not be opened."
     },
     {
       "agentId": "spark",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Google Task author account and Gemini community; searched Gemini Tasks personal agent stories. Vendor employee self-report, not independent consumer evidence."
     },
     {
       "agentId": "grok-bot",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Retained existing bounded seed; prior sources not re-fetched in this pass. Existing accepted source sample preserved; freshness not newly asserted."
     },
     {
       "agentId": "perplexity",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Personal Computer Windows page and mixed Perplexity community; searched exact Personal Computer. Prompt example retained; broader Computer business report did not establish Personal Computer identity."
     },
     {
       "agentId": "manus-cue",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Cue section in Manus announcement; mixed Manus community searched for Cue. Illustration only; no sufficiently attributable Cue user report opened."
     },
     {
       "agentId": "siri",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Apple Siri AI beta article and Siri community; searched iOS 27.3 first-person. One commenter self-report kept; conflicting experiences and beta limitation."
     },
     {
       "agentId": "openclaw",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Retained existing bounded seed; prior sources not re-fetched in this pass. Existing accepted source sample preserved; freshness not newly asserted."
     },
     {
       "agentId": "hermes",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Retained existing bounded seed; prior sources not re-fetched in this pass. Existing accepted source sample preserved; freshness not newly asserted."
     },
     {
       "agentId": "nod",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Nod docs and announcement replies plus n8n community. Supplier screenshot illustration; requested n8n task handoff in forum was prospective, not executed."
     },
     {
       "agentId": "khoj",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Retained existing bounded seed; prior sources not re-fetched in this pass. Existing accepted source sample preserved; freshness not newly asserted."
     },
     {
       "agentId": "open-interpreter",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Interpreter Work prompts and GitHub discussions; searched desktop user showcase. Documented prompt; historical CLI discussions not assumed to describe Work."
     },
     {
       "agentId": "nanoclaw",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. NanoClaw first-person bridge GitHub discussion and docs source. Custom fork self-report; not standard capability."
     },
     {
       "agentId": "instinct",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Existing public Reddit report and Instinct-filtered subreddit results. Author's own workflow only; referral affiliation possible."
     },
     {
       "agentId": "poke",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Official recipes index and web search for first-person Poke personal agent stories. Recipe category labels visible, individual recipe contents not exposed; no qualifying report verified."
     },
     {
       "agentId": "alien",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Official AI product examples and parent protocol blog; searched Alien Agent personal AI user community. Examples lack attributable real users; protocol blog is not agent-specific; no recurring agent-specific discovery surface verified."
     },
     {
       "agentId": "fo",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Wajo launch note and Fieldnotes archive; searched matched Fo/Wajo identity. Launch note explicitly labels tasks real; vendor report only."
     },
     {
       "agentId": "town",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Retained existing bounded seed; prior sources not re-fetched in this pass. Existing accepted source sample preserved; freshness not newly asserted."
     },
     {
       "agentId": "lindy",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Retained existing bounded seed; prior sources not re-fetched in this pass. Existing accepted source sample preserved; freshness not newly asserted."
     },
     {
       "agentId": "tomo",
       "status": "verified-source",
-      "note": "Public source(s) verified in this bounded discovery pass."
+      "note": "Tracked public discovery sources. Tomo purchase blog and blog landing; searched Tomo user stories. Actual vendor-reported purchase; index has no readable posts in inspected public surface; recurring discovery remains unverified."
     }
   ],
   "sources": [
@@ -550,6 +550,162 @@
       "method": "Manual discovery, then source verification",
       "nextTask": "Verify dates, project status and edition before curating original use reports.",
       "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "duet:curation:index",
+      "agentId": "duet",
+      "sourceClass": "community-forum",
+      "label": "ClaudeDuet community",
+      "url": "https://www.reddit.com/r/ClaudeDuet/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Product-specific community; unverified claims, Mac/Windows differences.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "muse:curation:index",
+      "agentId": "muse",
+      "sourceClass": "provider-showcase",
+      "label": "Meta Muse newsroom archive",
+      "url": "https://about.fb.com/news/category/muse/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Mixed launch news and vendor-promoted examples; only explicit user reports count as usage.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "spark:curation:index",
+      "agentId": "spark",
+      "sourceClass": "community-forum",
+      "label": "Gemini Apps community",
+      "url": "https://support.google.com/gemini/community",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Mixed Gemini products; filter for Task/personal agent, not chat.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "perplexity:curation:index",
+      "agentId": "perplexity",
+      "sourceClass": "community-forum",
+      "label": "Perplexity community",
+      "url": "https://www.reddit.com/r/perplexity_ai/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Perplexity Computer and Personal Computer can differ; only explicitly matching product reports qualify.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "manus-cue:curation:index",
+      "agentId": "manus-cue",
+      "sourceClass": "community-forum",
+      "label": "Manus community",
+      "url": "https://www.reddit.com/r/ManusOfficial/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Mixed Studio/general Manus and Cue; require explicit Cue identity.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "siri:curation:index",
+      "agentId": "siri",
+      "sourceClass": "community-forum",
+      "label": "Siri community",
+      "url": "https://www.reddit.com/r/Siri/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Mixed legacy Siri and Siri AI; require beta/version evidence.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "nod:curation:index",
+      "agentId": "nod",
+      "sourceClass": "community-forum",
+      "label": "n8n community",
+      "url": "https://community.n8n.io/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Mixed n8n and Nod; filter exact Nod personal agent, not n8n workflow agents.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "open-interpreter:curation:index",
+      "agentId": "open-interpreter",
+      "sourceClass": "community-forum",
+      "label": "Open Interpreter discussion index",
+      "url": "https://github.com/openinterpreter/openinterpreter/discussions",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Mixed historical CLI and current Work/Code products; preserve product identity.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "instinct:curation:index",
+      "agentId": "instinct",
+      "sourceClass": "community-forum",
+      "label": "Instinct-filtered community discovery",
+      "url": "https://www.reddit.com/r/ThinkingDeeplyAI/search/?q=Instinct&restrict_sr=1",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Mixed community with promotional and referral posts; original self-report required, not aggregated third-party claims.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "fo:curation:index",
+      "agentId": "fo",
+      "sourceClass": "provider-showcase",
+      "label": "Wajo Fieldnotes",
+      "url": "https://wajo.ai/blog/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Vendor product and research posts; Fo identity must be explicit; no simulation treated as use.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "duet:setup:discovery",
+      "agentId": "duet",
+      "sourceClass": "first-person-project",
+      "label": "Claude Duet setup report",
+      "url": "https://www.reddit.com/r/ClaudeDuet/comments/1yo88zt/my_claude_duet_setup/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Pseudonymous self-report; exact original date unavailable.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "individual-evidence-page"
+    },
+    {
+      "id": "siri:beta-calendar:discovery",
+      "agentId": "siri",
+      "sourceClass": "community-forum",
+      "label": "iOS 27.3 Siri AI report",
+      "url": "https://www.reddit.com/r/ios/comments/1yniym8/siri_is_useful_now/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Pseudonymous comment, beta, conflicting reports in thread; original date unknown.",
+      "method": "Manual public page review; open each original item, verify product and evidence class",
+      "nextTask": "Recheck at the next manual curation pass; preserve history if unavailable",
+      "scope": "individual-evidence-page"
     }
   ]
 }

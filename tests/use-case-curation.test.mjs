@@ -1,0 +1,34 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {validateCandidates,preparePublication,fingerprint,canonicalUrl} from '../scripts/use-case-curation.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../data/'+p,import.meta.url),'utf8'));
+const input=()=>({catalog:read('catalog.json'),sources:read('use-case-sources.json'),accepted:read('use-cases.json'),queue:read('use-case-candidates.json'),audit:read('use-case-curation-audit.json')});
+test('bounded curation audit covers all catalog agents; pending discovery is not publication',()=>{
+ const x=input();validateCandidates(x);assert.deepEqual(preparePublication(x),x.accepted);
+ assert.equal(x.audit.agents.filter(a=>a.recurringOutcome==='searched-none-verified').length,2);
+ for(const a of x.audit.agents.filter(a=>a.storyOutcome==='reported-story-candidate'))assert.ok(x.queue.candidates.some(c=>c.record.agentId===a.agentId&&c.record.kind!=='documented-tutorial'));
+});
+test('independent review is bound to exact candidate revision; source failure cannot publish',()=>{
+ const x=input(),c=x.queue.candidates[0];
+ c.review={status:'approved',reviewer:'fixture-independent-reviewer',reviewedAt:x.queue.assessedAt,notes:'Fixture only',fingerprint:fingerprint(c)};
+ assert.equal(preparePublication(x).entries.length,x.accepted.entries.length+1);
+ c.record.summary+=' revised';assert.throws(()=>preparePublication(x),/exact candidate revision/);
+ c.sourceHealth='unavailable';c.review.fingerprint=fingerprint(c);assert.throws(()=>preparePublication(x),/unhealthy source/);
+});
+test('canonical dedup strips tracking parameters; duplicate ID and same-source workflow rejected',()=>{
+ assert.equal(canonicalUrl('https://example.com/a/?utm_campaign=x#foo'),canonicalUrl('https://example.com/a'));
+ const x=input();x.queue.candidates.push(structuredClone(x.queue.candidates[0]));x.audit.agents.find(a=>a.agentId===x.queue.candidates[0].record.agentId).queuedCandidates++;
+ assert.throws(()=>validateCandidates(x),/duplicate ID/);
+ x.queue.candidates.at(-1).record.id+='-copy';assert.throws(()=>validateCandidates(x),/duplicate source\/workflow/);
+});
+test('missing source, wrong product agent, invalid evidence type, dates, or inadequate scope fail',()=>{
+ for(const mutate of [
+ x=>x.queue.candidates[0].record.sourceId='missing',
+ x=>x.queue.candidates[0].record.kind='inferred',
+ x=>x.queue.candidates[0].record.publishedAt='2027-01-01',
+ x=>x.queue.candidates[0].productIdentity='',
+ x=>x.audit.agents[0].scope='',
+ x=>x.audit.agents[0].sourceIds=['missing']
+ ]){const x=input();mutate(x);assert.throws(()=>validateCandidates(x))}
+});

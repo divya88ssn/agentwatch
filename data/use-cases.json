@@ -14,13 +14,13 @@
     },
     {
       "agentId": "muse",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. Only concrete prompt illustration retained; named owner feedback lacks discrete workflow; candidate vendor news article could not be opened."
     },
     {
       "agentId": "spark",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. Vendor employee self-report, not independent consumer evidence."
     },
     {
       "agentId": "grok-bot",
@@ -29,18 +29,18 @@
     },
     {
       "agentId": "perplexity",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. Prompt example retained; broader Computer business report did not establish Personal Computer identity."
     },
     {
       "agentId": "manus-cue",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. Illustration only; no sufficiently attributable Cue user report opened."
     },
     {
       "agentId": "siri",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. One commenter self-report kept; conflicting experiences and beta limitation."
     },
     {
       "agentId": "openclaw",
@@ -54,8 +54,8 @@
     },
     {
       "agentId": "nod",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. Supplier screenshot illustration; requested n8n task handoff in forum was prospective, not executed."
     },
     {
       "agentId": "khoj",
@@ -64,33 +64,33 @@
     },
     {
       "agentId": "open-interpreter",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. Documented prompt; historical CLI discussions not assumed to describe Work."
     },
     {
       "agentId": "nanoclaw",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. Custom fork self-report; not standard capability."
     },
     {
       "agentId": "instinct",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. Author's own workflow only; referral affiliation possible."
     },
     {
       "agentId": "poke",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "no-qualifying-story",
+      "note": "No additional reviewed and published story yet. Recipe category labels visible, individual recipe contents not exposed; no qualifying report verified."
     },
     {
       "agentId": "alien",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "no-qualifying-story",
+      "note": "No additional reviewed and published story yet. Examples lack attributable real users; protocol blog is not agent-specific; no recurring agent-specific discovery surface verified."
     },
     {
       "agentId": "fo",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. Launch note explicitly labels tasks real; vendor report only."
     },
     {
       "agentId": "town",
@@ -104,8 +104,8 @@
     },
     {
       "agentId": "tomo",
-      "status": "not-researched",
-      "note": "Use-case research pending in this seed; not evidence of absence."
+      "status": "candidate-pending",
+      "note": "No additional reviewed and published story yet. Actual vendor-reported purchase; index has no readable posts in inspected public surface; recurring discovery remains unverified."
     }
   ],
   "entries": [

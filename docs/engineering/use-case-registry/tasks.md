@@ -12,3 +12,12 @@ Base: 55c980c344a8886d403b27171f0bd05e8fa9a9dd. Scope: proposed feature branch, 
 | U7 Repeatable use-case collection | Future data/research | Expand verified recurring discovery surfaces (9/21 agents covered; 12 still need recurring-source search); record explicit gaps if none are verified, establish deduplication; review date, evidence class, revisions and case limitations; candidate-only publication with independent semantic review. |
 
 U1–U4 delivered as bounded seed for review. U5 pending exact-head independent review and verification. U6–U7 follow-up; no scheduler or automated crawler activated. The official release/capability update mechanism remains [separate](../refresh-runbook.md).
+
+## Follow-up priority and exit gates
+
+1. **P0 — U6/U7**: widen the bounded source pass across every agent, fill explicit recurring-source gaps where public evidence permits, and log reviewed-no-reported-story separately from unpublished candidates. Independent semantic review of source-linked candidates precedes publication.
+2. **P1 — U7**: repeat manual candidate collection; validate exact original source and product identity, revisions, evidence classes, limits, dedup, review fingerprint, and candidate-only output. Record source failures without deleting history. Demonstrate a reviewed publication PR before any automation decision.
+3. **P2 — U3/U5**: after reviewed evidence is published, improve domain and comparative browse, source freshness and defensible workflow links. Verify exact-head CI, interactive and responsive behavior, and avoid implying capability or adoption from examples.
+4. **Later owner decision**: only activate recurring scheduling after a verified end-to-end manual run and explicit owner approval. Release/Capability Atlas sources remain a separate workstream.
+
+Task-level implementation and verification evidence is maintained in [task-status.json](task-status.json). A merged implementation is not automatic evidence of operational recurring refresh or completed semantic review.
