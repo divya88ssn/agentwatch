@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "workstream": "use-case-registry",
-  "baselineCommit": "f30c962b7fd9c537a827cfeda0f364c32b38b3f2",
+  "baselineCommit": "ed9678bdc51206689687b41395381ce27b919db5",
   "updatedAt": "2026-12-30",
   "tasks": [
     {

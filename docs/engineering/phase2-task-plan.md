@@ -15,4 +15,4 @@ Start isolated lane branches from accepted main; communicate contract and stable
 
 ## Initial pilot versus continued maintenance
 - First backfill is a separately scoped research operation (actual notes reviewed, explicit partial/unknown coverage), not a corpus-wide 695-entry intelligence claim.
-- Monthly refresh remains proposed. A later approved recurring process can retrieve new/changed releases, compare fingerprints, analyze a bounded candidate with two role perspectives, validate and prepare a data-only PR. Report newly added/changed/skipped/unavailable records and prior records preserved. No autonomous recurring worker is started by this plan.
+- The original monthly proposal was superseded by the separately owner-approved weekly Dot audit, first scheduled January 4, 2027; actual live runs remain unverified. Retrieve new/changed releases, compare fingerprints, analyze a bounded candidate with two role perspectives, validate and prepare a data-only PR. Report newly added/changed/skipped/unavailable records and prior records preserved. No unattended data publication.

@@ -2,7 +2,7 @@
 [Decision ADR-0001](adr/0001-static-refresh.md) records static frontend plus external refresh.
 ```text
 Official releases / changelogs / announcements
-  -> monthly collection worker (proposed) -> normalized evidence
+  -> weekly Dot audit (scheduled; successful live runs pending) -> normalized evidence
   -> validation + deduplication + coverage results
   -> data-only Git branch / review -> approved main commit
   -> optional Amplify build -> static application

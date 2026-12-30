@@ -36,3 +36,27 @@ The scope above uses original Phase 1 and Phase 2 product specs, not the much la
 ## Continuation policy
 
 Continue independently actionable tasks in dependency order, preserving the separate official-source and use-case scope. Record discoveries in scoped findings/evidence and synchronize the relevant spec/registry/status ledger, not chat alone. Separate verification blocked by real future runs from actionable code/research. The first two scheduled official audits on Jan 4 and Jan 11, 2027 must actually happen; simulated or manual runs can verify tooling but not those scheduled acceptance gates. Owner publication approval is specific to a reviewed PR and exact head. No scheduler for use-case collection or unattended data publication is implied.
+
+## Cycle 2 graphical and use-case gates (integration candidate)
+
+After independent actual browser review of [PR #17 final head](https://github.com/divya88ssn/agentwatch/pull/17#issuecomment-8233650088), 320px overflow is fixed and all five viewport widths passed. P1-06 and P2-05 now have evidence; Phase 1 is **6/7 (85.7%)**, Phase 2 product implementation **8/8 (100%)**. The Phase 2 research corpus is still partial (see market coverage above); this 100% concerns the original bounded product requirements, not autonomous semantic extraction or market coverage. The repeat use-case collection has 25 cards across 20 agents, 52 sources and 21 recurring source surfaces across 21 agents; registry **6/7 (85.7%)** verified tasks and **11/12 (91.7%)** pass (one criterion was explicitly split into exact-head review and evidence-review/owner gates, no weaker acceptance). The current cycle owner-publication decision remains open; this feature integration is not yet main publication.
+
+## Cycle 2 combined candidate — review ready (not main)
+
+Independent [source lane review](https://github.com/divya88ssn/agentwatch/pull/18#issuecomment-8233772233) and [use-case lane review](https://github.com/divya88ssn/agentwatch/pull/17#issuecomment-8233650088) completed. Serial integration at `f24fcd61083837fc091563eaa059e96851caa9fd` passed 69/69 tests, all validators/build and strict phase/task CLI. The subsequent ledger-only review evidence credits the separate exact source-data review of [PR #19](https://github.com/divya88ssn/agentwatch/pull/19#issuecomment-8233726377); no historical fact is published by this engineering PR.
+
+| Workstream phase | Verified tasks | Passed criteria |
+|---|---:|---:|
+| Source delivery S1–S7 | 1/7 (14.3%) | 13/20 (65.0%) |
+| Source P0 feasibility and pilots | 1/2 (50.0%) | 9/11 (81.8%) |
+| Source P1 normalization, expansion and operations | 0/3 (0%) | 9/13 (69.2%) |
+| Source P2 extraction, evaluation and publication | 0/3 (0%) | 10/14 (71.4%) |
+| **Source refresh total** | **2/15 (13.3%)** | **41/58 (70.7%)** |
+| Registry seed and browse U1–U5 | 4/5 (80.0%) | 6/7 (85.7%) |
+| Registry coverage and repeat collection U6–U7 | 2/2 (100%) | 5/5 (100%) |
+| **Registry total** | **6/7 (85.7%)** | **11/12 (91.7%)** |
+| **Combined** | **8/22 (36.4%)** | **52/70 (74.3%)** |
+
+Criterion denominator grew from 59 to 70 because granular separately verifiable checks were added for body pilots, independent holdout, source access, review and data-only PR; the canonical spec clauses remain intact. The task denominator is unchanged. A correct bounded negative test or actual review may pass a criterion while the whole task remains partial due to future execution, quality, or owner gate.
+
+The reviewed, bounded cycle 2 implementation batch is exhausted; remaining generalized extraction improvement requires a new approach and fresh evaluation. Remaining work is real scheduled Jan 4 and Jan 11 audits, owner-reviewed engineering and historical data publication, verified recurring source access/auxiliary scope and improved generalized extraction with **fresh** independent evaluation (not tuning on the existing failed holdout). Use the separate source feasibility registry and live weekly report to address manual/unknown sources incrementally; no assumption all 45 research URLs support automated feeds. Continue source-grounded analyst/Dot candidate preparation for the weekly audit while autonomous extraction remains blocked. Product Phase 2 does not imply full historical or workflow intelligence; future official-source research and stable-release backfill remain explicit.

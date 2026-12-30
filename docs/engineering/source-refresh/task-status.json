@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "workstream": "source-refresh",
-  "baselineCommit": "f30c962b7fd9c537a827cfeda0f364c32b38b3f2",
+  "baselineCommit": "ed9678bdc51206689687b41395381ce27b919db5",
   "updatedAt": "2026-12-30",
   "tasks": [
     {
@@ -208,11 +208,13 @@
           "id": "S6-01"
         },
         {
-          "criterion": "Independent scoped semantic source review of actual material historical candidate; separate data-only PR exact CI passed, final exact data diff review pending",
-          "status": "partial",
+          "criterion": "Independent scoped semantic/source and exact data-diff review, separate material historical data-only PR and clean exact-head CI; future weekly candidates remain independently gated.",
+          "status": "passed",
           "evidence": [
             "https://github.com/divya88ssn/agentwatch/pull/19",
-            "docs/engineering/source-refresh/historical-candidate-mercury.json"
+            "docs/engineering/source-refresh/historical-candidate-mercury.json",
+            "https://github.com/divya88ssn/agentwatch/pull/19#issuecomment-8233726377",
+            "Independent exact head 492dd9cfab73cf3889ed8f8b0159048c71c3b216: 57 tests, all validators/build, strict ledger; only three expected data files."
           ],
           "id": "S6-02"
         },
@@ -226,7 +228,7 @@
         }
       ],
       "remaining": [
-        "Independent final exact data diff review and explicit owner publication approval; first weekly candidate review if material source delta."
+        "Explicit owner publication approval and retest/review if base changes; first weekly candidate review if material source delta."
       ]
     },
     {
@@ -674,11 +676,12 @@
         },
         {
           "criterion": "Separate material historical data-only draft PR at exact source/base/head + measured deltas and exact CI; weekly report not applicable because historical one-time candidate, future operational candidates remain gated",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "https://github.com/divya88ssn/agentwatch/pull/19",
             "docs/engineering/source-refresh/historical-candidate-mercury.json",
-            "Exact head 492dd9cfab73cf3889ed8f8b0159048c71c3b216 CI: 57/57, validators/build/strict task CLI."
+            "Exact head 492dd9cfab73cf3889ed8f8b0159048c71c3b216 CI: 57/57, validators/build/strict task CLI.",
+            "https://github.com/divya88ssn/agentwatch/pull/19#issuecomment-8233726377"
           ],
           "id": "A8-02"
         },
@@ -694,10 +697,11 @@
         {
           "id": "A8-04",
           "status": "passed",
-          "criterion": "Historical material candidate artifact is separate from accepted files and weekly reports; publication status explicitly blocked pending owner approval and data-only PR review",
+          "criterion": "Historical material candidate artifact is separate from accepted files and weekly reports; independent exact data-only PR review passed, publication blocked pending owner approval.",
           "evidence": [
             "docs/engineering/source-refresh/historical-candidate-mercury.json",
-            "docs/engineering/source-refresh/cycle2-findings.md"
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "https://github.com/divya88ssn/agentwatch/pull/19#issuecomment-8233726377"
           ]
         },
         {
@@ -712,7 +716,7 @@
         }
       ],
       "remaining": [
-        "Independent exact data PR review and owner publication decision; rebase/retest when main changes, serialized merge/post-merge verification only after owner approval; future weekly material reports only if actual runs."
+        "Explicit owner publication decision; retest/review against updated main if base changes; serialized merge/post-merge verification only after approval; future weekly reports only if actual runs."
       ]
     }
   ]

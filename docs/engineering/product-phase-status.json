@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-30",
-  "evidenceCommit": "ed9678bdc51206689687b41395381ce27b919db5",
+  "evidenceCommit": "12e08ceac486d6d14c4218fede2d2bc3f894dcc0",
   "phases": [
     {
       "id": "phase1",
@@ -64,12 +64,15 @@
         {
           "id": "P1-06",
           "specAcceptance": "Browser renders repository data, no vendor calls from browser; `npm run ci` and preview acceptance checks pass before integration.",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "PR #16 exact accepted tree: 57 tests, production build and previous DOM smoke",
-            "docs/product/phase2-market-coverage-results.md"
+            "docs/product/phase2-market-coverage-results.md",
+            "https://github.com/divya88ssn/agentwatch/pull/17#issuecomment-8233650088: exact independent Chromium review at 934bac4, five routes and five widths, 105 agent/viewport pairs, keyboard/filters/deep-links/roadmap/source evidence, no overflow/errors/vendor requests",
+            "docs/engineering/use-case-registry/browser-qa.md",
+            "Integration 12e08ce exact reviewed tree fa6ceba7ca0d71cb357ce6588cd368e9f68ca2d6: 60 tests, three validators/build and strict task ledger"
           ],
-          "remaining": "Independent graphical browser verification of current build pending."
+          "remaining": ""
         },
         {
           "id": "P1-07",
@@ -135,17 +138,20 @@
         {
           "id": "P2-05",
           "specAcceptance": "preserve category/agent and original Phase 1 release/roadmap behavior; capability and workflow navigation and source traceability; responsive accessible controls, keyboard use, explicit empty coverage states. Comparisons distinguish superseded, prerelease or roadmap evidence.",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "src/main.tsx",
             "tests/views.test.mjs",
-            "docs/product/phase2-market-coverage-results.md: integrated DOM smoke"
+            "docs/product/phase2-market-coverage-results.md: integrated DOM smoke",
+            "https://github.com/divya88ssn/agentwatch/pull/17#issuecomment-8233650088: exact independent Chromium review at 934bac4, five routes and five widths, 105 agent/viewport pairs, keyboard/filters/deep-links/roadmap/source evidence, no overflow/errors/vendor requests",
+            "docs/engineering/use-case-registry/browser-qa.md",
+            "Integration 12e08ce exact reviewed tree fa6ceba7ca0d71cb357ce6588cd368e9f68ca2d6: 60 tests, three validators/build and strict task ledger"
           ],
-          "remaining": "Responsive graphical interaction and keyboard verification on current build pending."
+          "remaining": ""
         },
         {
           "id": "P2-06",
-          "specAcceptance": "external collector records useful source inputs for new/materially changed notes. Intelligence is an explicit reviewed candidate analysis, never auto-generated from missing text. Detect repeat observations without duplication, preserve verified history on failure, separately flag partial and unavailable. One-time pilot backfill and monthly increments have distinct scopes.",
+          "specAcceptance": "external collector records useful source inputs for new/materially changed notes. Intelligence is an explicit reviewed candidate analysis, never auto-generated from missing text. Detect repeat observations without duplication, preserve verified history on failure, separately flag partial and unavailable. One-time pilot backfill and weekly incremental audits have distinct scopes.",
           "status": "passed",
           "evidence": [
             "docs/product/phase2-market-coverage-results.md: bounded dry run and byte-identical reviewed batch replay",
