@@ -85,7 +85,7 @@
     {
       "agentId": "alien",
       "status": "verified-source",
-      "note": "Tracked public discovery sources. Official AI product examples and parent protocol blog; searched Alien Agent personal AI user community. Examples lack attributable real users; protocol blog is not agent-specific; no recurring agent-specific discovery surface verified."
+      "note": "Verified product-specific US App Store review index. Visible reviews lack task-level workflow detail; provider product claims are not observed customer usage."
     },
     {
       "agentId": "fo",
@@ -95,7 +95,7 @@
     {
       "agentId": "town",
       "status": "verified-source",
-      "note": "Tracked public discovery sources. Retained existing bounded seed; prior sources not re-fetched in this pass. Existing accepted source sample preserved; freshness not newly asserted."
+      "note": "Town community discussion index plus original posts; distinguish first-person community accounts from independently measured outcomes."
     },
     {
       "agentId": "lindy",
@@ -105,7 +105,7 @@
     {
       "agentId": "tomo",
       "status": "verified-source",
-      "note": "Tracked public discovery sources. Tomo purchase blog and blog landing; searched Tomo user stories. Actual vendor-reported purchase; index has no readable posts in inspected public surface; recurring discovery remains unverified."
+      "note": "Verified product-specific US App Store review index plus prior vendor purchase story; public review experiences cannot establish adoption or verified performance."
     }
   ],
   "sources": [
@@ -718,6 +718,71 @@
       "limitations": "Author-reported recurring workflow; article created with AI assistance; visible briefing has no source links; no measured accuracy or time savings.",
       "method": "Manual original first-person source review",
       "nextTask": "Recheck source and preserve prior evidence if unavailable.",
+      "scope": "individual-evidence-page"
+    },
+    {
+      "id": "alien:appstore:index",
+      "agentId": "alien",
+      "sourceClass": "app-store-review",
+      "label": "Alien Agent US App Store ratings and reviews",
+      "url": "https://apps.apple.com/us/app/alien-private-ai-agent/id6807988983?see-all=reviews&platform=iphone",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Storefront-specific, self-selected public reviews; two visible, broad praise/relocation support without task-level evidence; ratings are not usage.",
+      "method": "Manual public source review; check exact product identity and individual source evidence",
+      "nextTask": "Recheck in next bounded collection pass; preserve prior accepted records",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "tomo:appstore:index",
+      "agentId": "tomo",
+      "sourceClass": "app-store-review",
+      "label": "Tomo US App Store ratings and reviews",
+      "url": "https://apps.apple.com/us/app/tomo-your-personal-ai/id6757726935?see-all=reviews&platform=iphone",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Storefront-specific and self-selected; review dates may omit year; experiences vary by plan and version.",
+      "method": "Manual public source review; check exact product identity and individual source evidence",
+      "nextTask": "Recheck in next bounded collection pass; preserve prior accepted records",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "tomo:recipe-review:discovery",
+      "agentId": "tomo",
+      "sourceClass": "app-store-review",
+      "label": "Tomo app review: saved dinner recipes",
+      "url": "https://apps.apple.com/us/app/tomo-your-personal-ai/id6757726935",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Public first-person review with later edited complaints; year omitted.",
+      "method": "Manual public source review; check exact product identity and individual source evidence",
+      "nextTask": "Recheck in next bounded collection pass; preserve prior accepted records",
+      "scope": "individual-evidence-page"
+    },
+    {
+      "id": "town:scheduling:discovery",
+      "agentId": "town",
+      "sourceClass": "community-forum",
+      "label": "Town forum: external meeting scheduling",
+      "url": "https://community.town.com/t/i-cc-my-townie-in-emails-all-the-time/364",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Self-report; approvals and calendar correctness not independently verified.",
+      "method": "Manual public source review; check exact product identity and individual source evidence",
+      "nextTask": "Recheck in next bounded collection pass; preserve prior accepted records",
+      "scope": "individual-evidence-page"
+    },
+    {
+      "id": "town:daily-prep:discovery",
+      "agentId": "town",
+      "sourceClass": "community-forum",
+      "label": "Town forum: daily meeting preparation",
+      "url": "https://community.town.com/t/favorite-workflow-is-a-simple-one/304",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "First-person report; accuracy and time saved not measured.",
+      "method": "Manual public source review; check exact product identity and individual source evidence",
+      "nextTask": "Recheck in next bounded collection pass; preserve prior accepted records",
       "scope": "individual-evidence-page"
     }
   ]
