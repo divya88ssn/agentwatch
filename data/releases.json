@@ -68,8 +68,8 @@
     },
     "town-updates": {
       "status": "partial",
-      "checkedAt": "2026-12-25",
-      "detail": "Official product source inspected; representative sections reviewed, not exhaustive history."
+      "checkedAt": "2026-12-30",
+      "detail": "Bounded historical Mercury entry and official changelog body verified; no full-history or weekly audit claim."
     },
     "lindy-notes": {
       "status": "partial",
@@ -1858,6 +1858,18 @@
       "status": "released",
       "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61",
       "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "town:mercury-general-availability",
+      "agentId": "town",
+      "sourceId": "town-updates",
+      "date": "2026-11-11",
+      "version": null,
+      "title": "Mercury integration available beyond beta",
+      "summary": "Town documented that the Mercury connector and its stock routines no longer require a beta invitation.",
+      "status": "released",
+      "url": "https://www.town.com/updates#update-2026-11-11-mercury",
+      "checkedAt": "2026-12-30"
     },
     {
       "id": "hermes:github-439803874",

@@ -738,6 +738,14 @@
       "sourceUrl": "https://www.town.com/updates"
     },
     {
+      "releaseId": "town:mercury-general-availability",
+      "status": "partial",
+      "summary": "Town documented that the Mercury connector and its stock routines no longer require a beta invitation.",
+      "checkedAt": "2026-12-30",
+      "sourceUrl": "https://www.town.com/updates#update-2026-11-11-mercury",
+      "sourceFingerprint": "sha256:8b5a4c0bd32fdc059969e03447818e8c0064d3ec0590c9922c7c01a6079b7c73"
+    },
+    {
       "releaseId": "town:microsoft-files",
       "status": "partial",
       "summary": "Town added Microsoft document-library access and team SSO.",
@@ -3083,6 +3091,15 @@
       "kind": "added",
       "sourceUrl": "https://www.town.com/updates",
       "evidenceNote": "December 7, Town MCP."
+    },
+    {
+      "id": "town:mercury-general-availability:connector-scope",
+      "releaseId": "town:mercury-general-availability",
+      "title": "Mercury connector beta restriction lifted",
+      "summary": "Mercury is accessible from Town integrations without the earlier invitation requirement.",
+      "kind": "improved",
+      "sourceUrl": "https://www.town.com/updates#update-2026-11-11-mercury",
+      "evidenceNote": "November 11 Mercury update explicitly distinguishes general connection availability from prior beta scope."
     },
     {
       "id": "town:microsoft-files:files",
