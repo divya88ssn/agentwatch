@@ -498,6 +498,58 @@
       "method": "Manual discovery, then source verification",
       "nextTask": "Review original implementation context and version before curating.",
       "scope": "individual-evidence-page"
+    },
+    {
+      "id": "dots:community:index",
+      "agentId": "dots",
+      "sourceClass": "community-forum",
+      "label": "OpenAI community Dots category",
+      "url": "https://community.openai.com/c/chatgpt/dots/47",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Mixed discussions include support requests and feature ideas; filter to original user-reported tasks and independently check claims.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Seek first-person workflow reports, excluding support-only threads.",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "town:community:index",
+      "agentId": "town",
+      "sourceClass": "community-forum",
+      "label": "Town community forum",
+      "url": "https://community.town.com/",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Mixed Town in Practice, tips and announcements; public posts do not independently establish adoption.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Review Town in Practice and first-person tips for distinct tasks.",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "nanoclaw:community:index",
+      "agentId": "nanoclaw",
+      "sourceClass": "community-forum",
+      "label": "NanoClaw GitHub Discussions",
+      "url": "https://github.com/nanocoai/nanoclaw/discussions",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Public categories include show-and-tell, ideas and support; some interface elements failed to load in source check; version-specific reports may be historical.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Check show-and-tell and original reports; distinguish proposed from implemented workflows.",
+      "scope": "recurring-discovery-surface"
+    },
+    {
+      "id": "khoj:community:index",
+      "agentId": "khoj",
+      "sourceClass": "community-forum",
+      "label": "Khoj GitHub Discussions",
+      "url": "https://github.com/khoj-ai/khoj/discussions",
+      "checkedAt": "2026-12-30",
+      "access": "public",
+      "limitations": "Public repository discussions include ideas and support; some interface elements failed to load in source check; historic examples may not reflect current project or product status.",
+      "method": "Manual discovery, then source verification",
+      "nextTask": "Verify dates, project status and edition before curating original use reports.",
+      "scope": "recurring-discovery-surface"
     }
   ]
 }
