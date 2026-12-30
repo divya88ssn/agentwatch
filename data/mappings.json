@@ -2090,6 +2090,12 @@
       "rationale": "Requests create labeled Town threads that users can resume."
     },
     {
+      "changeId": "town:mercury-general-availability:connector-scope",
+      "capabilityId": "external-connectors",
+      "relevance": "direct",
+      "rationale": "The source documents broader access to an existing external connector, not introduction of a previously absent class of capabilities."
+    },
+    {
       "changeId": "town:microsoft-files:files",
       "capabilityId": "external-connectors",
       "relevance": "direct",
