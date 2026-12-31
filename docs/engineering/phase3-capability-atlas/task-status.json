@@ -99,7 +99,7 @@
     {
       "id": "C303",
       "title": "Implement taxonomy validator and canonical agent profile skeleton",
-      "specAcceptance": "Validator rejects duplicate/orphan/invalid references, missing old IDs, enum/rationale errors and conflicts with legacy IDs; Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21×18 canonical profile skeleton rows with exact theme ordering and explicit unknowns; New taxonomy validator integrated into full CI; existing tests and strict ledgers pass.",
+      "specAcceptance": "Validator rejects duplicate/orphan/invalid references, missing old IDs, enum/rationale errors and conflicts with legacy IDs; Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21\u00d718 canonical profile skeleton rows with exact theme ordering and explicit unknowns; New taxonomy validator integrated into full CI; existing tests and strict ledgers pass.",
       "implementation": "implemented",
       "verification": "passed",
       "acceptance": [
@@ -118,7 +118,7 @@
         },
         {
           "id": "c303-02",
-          "criterion": "Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21×18 canonical profile skeleton rows with exact theme ordering and explicit unknowns",
+          "criterion": "Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21\u00d718 canonical profile skeleton rows with exact theme ordering and explicit unknowns",
           "status": "passed",
           "evidence": [
             "scripts/validate-capability-taxonomy-v2.mjs",
@@ -247,31 +247,47 @@
       "id": "C306",
       "title": "Derive scoped paths, mode grouping and conflict states",
       "specAcceptance": "Detect multiple modes, preview and inferred conditional, scope-specific removal, contradiction and explicit negative vs unknown; no global support flag; derive per-capability mode groups in canonical profile, distinct IDs per applicable mode with overlap and explicit unverified placeholders; Stable deterministic ordering regardless of input order; no positive from parent mapping, ordinary fixes/security, missing or stale evidence; Fixture tests cover all mode/evidence/lifecycle combinations, conflict and no-evidence cases, preserved legacy workflow outputs.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c306-01",
           "criterion": "Detect multiple modes, preview and inferred conditional, scope-specific removal, contradiction and explicit negative vs unknown; no global support flag; derive per-capability mode groups in canonical profile, distinct IDs per applicable mode with overlap and explicit unverified placeholders",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/capability-assessment.ts",
+            "tests/capability-assessment-selectors.test.mjs",
+            "docs/engineering/phase3-capability-atlas/c306-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/34#issuecomment-8256362944",
+            "https://github.com/divya88ssn/agentwatch/commit/1672e6ac303baf1fbc0e8223a5d929cc041c8af0"
+          ]
         },
         {
           "id": "c306-02",
           "criterion": "Stable deterministic ordering regardless of input order; no positive from parent mapping, ordinary fixes/security, missing or stale evidence",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/capability-assessment.ts",
+            "tests/capability-assessment-selectors.test.mjs",
+            "docs/engineering/phase3-capability-atlas/c306-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/34#issuecomment-8256362944",
+            "https://github.com/divya88ssn/agentwatch/commit/1672e6ac303baf1fbc0e8223a5d929cc041c8af0"
+          ]
         },
         {
           "id": "c306-03",
           "criterion": "Fixture tests cover all mode/evidence/lifecycle combinations, conflict and no-evidence cases, preserved legacy workflow outputs",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/capability-assessment.ts",
+            "tests/capability-assessment-selectors.test.mjs",
+            "docs/engineering/phase3-capability-atlas/c306-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/34#issuecomment-8256362944",
+            "https://github.com/divya88ssn/agentwatch/commit/1672e6ac303baf1fbc0e8223a5d929cc041c8af0"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify C306 per F3-02; wait for verified C305 before execution."
-      ]
+      "remaining": []
     },
     {
       "id": "C307",
@@ -336,13 +352,13 @@
     {
       "id": "C309",
       "title": "Freeze three separate research matrices and pilot protocol",
-      "specAcceptance": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21×18 canonical profile cells (378), separate 21×24 granular (504) and at least 21×7 control (147) with target-kind keys; Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims; Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes.",
+      "specAcceptance": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21\u00d718 canonical profile cells (378), separate 21\u00d724 granular (504) and at least 21\u00d77 control (147) with target-kind keys; Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims; Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c309-01",
-          "criterion": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21×18 canonical profile cells (378), separate 21×24 granular (504) and at least 21×7 control (147) with target-kind keys",
+          "criterion": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21\u00d718 canonical profile cells (378), separate 21\u00d724 granular (504) and at least 21\u00d77 control (147) with target-kind keys",
           "status": "pending",
           "evidence": []
         },
@@ -606,13 +622,13 @@
     {
       "id": "C318",
       "title": "Integrate agent profiles and granular/control evidence",
-      "specAcceptance": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21×18 skeletons and nonexclusive mode summaries; Every material claim reviewed, all canonical IDs/URLs/lineage validated; no overwrite of release, legacy mapping, workflow or use-case data; Report actual reviewed/partial/unavailable/unreviewed and scoped assertions; exact feature tree validators and CI pass, no runtime adoption claim.",
+      "specAcceptance": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21\u00d724 leaf cells and 21\u00d7frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21\u00d718 skeletons and nonexclusive mode summaries; Every material claim reviewed, all canonical IDs/URLs/lineage validated; no overwrite of release, legacy mapping, workflow or use-case data; Report actual reviewed/partial/unavailable/unreviewed and scoped assertions; exact feature tree validators and CI pass, no runtime adoption claim.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c318-01",
-          "criterion": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21×18 skeletons and nonexclusive mode summaries",
+          "criterion": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21\u00d724 leaf cells and 21\u00d7frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21\u00d718 skeletons and nonexclusive mode summaries",
           "status": "pending",
           "evidence": []
         },
