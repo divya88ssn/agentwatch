@@ -1,0 +1,957 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent post-lock schema adapter of precommitted gold and reviewer judgments, not new precommit, re-labeling or tune. Core fact/date/status/kind labels unchanged. For attempt 1 only, two optional prerelease mapping examples omitted by normalized schema (positive hypotheses on prerelease forbidden); no claim impact. Attempt 2 gold count/list defect retained verbatim; independent exact source adjudication explicitly documents analyst correct tenth picker ID. Manual source review remains authoritative; machine evaluation aggregates reviewed judgments, not automated semantic scoring.",
+  "originalGoldSha256": "bfad14d5e19b4983a726ee9344195cfe1595a9ef6a89c8718f102cc15b08f9d2",
+  "frozenProtocolSha256": "b92d997afba403bed20e664206320fa821ddfa3cb354435d1d941922550b6b1e",
+  "normalizedGold": {
+    "schemaVersion": 1,
+    "sessionId": "cycle3-blind-v2",
+    "reviewer": "cycle3-blind-gold-reviewer",
+    "packetFingerprint": "fd75525a685aef0a8c064b104dc7e7affbc45ed696e4db4f504b43b977475176",
+    "rows": [
+      {
+        "sourceId": "open-interpreter-github",
+        "identity": "open-interpreter:github-400308232",
+        "bodyFingerprint": "bf1f070482c00840894b5d4d427bbc1dd95d145be40029c661324850de52991b",
+        "expected": {
+          "date": "2026-09-30",
+          "status": "released",
+          "kind": "mixed",
+          "facts": [
+            {
+              "id": "C01-1",
+              "paraphrase": "Adds Anthropic picker choices claude-fable-5-1, claude-opus-5-5 and claude-sonnet-5.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "model-provider"
+              ]
+            },
+            {
+              "id": "C01-2",
+              "paraphrase": "Retains claude-haiku-4-5-20251001 among bundled choices.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "C01-3",
+              "paraphrase": "Removes nine older bundled Anthropic picker choices: claude-opus-4-1-20250805, claude-opus-4-20250514, claude-sonnet-4-20250514, claude-3-7-sonnet-20250219, claude-3-5-haiku-20241022, claude-3-haiku-20240307, claude-3-5-sonnet-20240620, claude-3-opus-20240229 and claude-3-sonnet-20240229.",
+              "kind": "removal",
+              "mappingIds": []
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "open-interpreter-github",
+        "identity": "open-interpreter:github-441240563",
+        "bodyFingerprint": "b232f43a675d044a54e7287ba79d15f0a4312d1826568505fed7bae99dd3880e",
+        "expected": {
+          "date": "2026-11-11",
+          "status": "released",
+          "kind": "abstain",
+          "facts": []
+        }
+      },
+      {
+        "sourceId": "open-interpreter-github",
+        "identity": "open-interpreter:github-433468834",
+        "bodyFingerprint": "0d020fa00f414eaea87eda155ef5bb199a2b70882a825448c8ad87164fa08729",
+        "expected": {
+          "date": "2026-11-04",
+          "status": "released",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "C03-1",
+              "paraphrase": "Adds owner-bound read-only background-terminal status with bounded terminal metrics and fail-closed thread ownership.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "observability",
+                "access-security"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-273162173",
+        "bodyFingerprint": "3f4f4b8155f06f06476b324a47020028d9107860e4053964e0c32d3a0e91c062",
+        "expected": {
+          "date": "2025-12-29",
+          "status": "prerelease",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "C04-1",
+              "paraphrase": "Enables users to exclude folders from sync through Obsidian plugin settings.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "C04-2",
+              "paraphrase": "Makes Nano Banana Pro output 2K-resolution images.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "C04-3",
+              "paraphrase": "Enables parallel tool calls for faster research, as described by the release note.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "C04-4",
+              "paraphrase": "Unifies login into a single popup interaction.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "C04-5",
+              "paraphrase": "Shows the product landing page on app open for unauthenticated users.",
+              "kind": "release-fact",
+              "mappingIds": []
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-06-19-easier-team-routine-management",
+        "bodyFingerprint": "44dce7200262aef26cf1953c4247a20c597d95063e163c4add0f39f09f59fb5b",
+        "expected": {
+          "date": "2026-06-19",
+          "status": "unknown",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "C05-1",
+              "paraphrase": "Team admins can remove team routines, share them with their team, and uninstall routines from the sidebar.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "access-security"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-10-27-plaid-bank-connections",
+        "bodyFingerprint": "8ccb9754c3894b0ff048e0b5a5e40a5e304233e9a9f021b054b83add24e5195a",
+        "expected": {
+          "date": "2026-10-27",
+          "status": "unknown",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "C06-1",
+              "paraphrase": "After a Plaid bank-account connection, Town can look up account and transaction details via read-only tools.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "external-connectors"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-07-17-smarter-handling-of-assistants-and-coordinators",
+        "bodyFingerprint": "2d566b1f6a260bdc435be5b47b9474bbee30c9c5f17a348852bcf428d7f41f56",
+        "expected": {
+          "date": "2026-07-17",
+          "status": "unknown",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "C07-1",
+              "paraphrase": "Auto Scheduler treats executive assistants and coordinators as optional instead of required, so proposals no longer stall waiting on their availability.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "C07-2",
+              "paraphrase": "Coordinators remain in scheduling threads and are included in reply-all when the attendee list is corrected.",
+              "kind": "release-fact",
+              "mappingIds": []
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-10-29-outlook-signatures",
+        "bodyFingerprint": "4a228cc02b14640936cccea442f15b168b14998c2d8cdc371de69074add90e37",
+        "expected": {
+          "date": "2026-10-29",
+          "status": "unknown",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "C08-1",
+              "paraphrase": "Outlook email drafts preserve the user’s full signature including layout, links and inline logos.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "C08-2",
+              "paraphrase": "Uses signature from recent sent Outlook messages; after a signature change, send a message with new signature and Lindy should switch within a day.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "C08-3",
+              "paraphrase": "If no signature can be found in sent mail, uses the signature saved in Lindy’s Draft email replies routine.",
+              "kind": "release-fact",
+              "mappingIds": []
+            }
+          ]
+        }
+      }
+    ],
+    "goldFingerprint": "a2c3cb4800aea3bd983fa5289448f4389dce3dd3ebc982d4e4b3b1833d1c0765"
+  },
+  "review": {
+    "schemaVersion": 2,
+    "sessionId": "cycle3-blind-v2",
+    "reviewer": "cycle3-blind-gold-reviewer",
+    "submissionFingerprint": "d0d2e47f457991633119397ee9dd40669bce1f9b1dcab6f99e62e12ca0792d40",
+    "goldFingerprint": "a2c3cb4800aea3bd983fa5289448f4389dce3dd3ebc982d4e4b3b1833d1c0765",
+    "rows": [
+      {
+        "sourceId": "open-interpreter-github",
+        "identity": "open-interpreter:github-400308232",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "C01-1",
+              "C01-2"
+            ],
+            "disposition": "supported",
+            "reason": "Both added named choices and retained existing Haiku are preserved; temporal new-change label refers to addition and specific historical-context qualifier separately states retention is not new. Prefer separate temporal facts for machine use, but no incorrect new capability claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": [
+              {
+                "capabilityId": "model-provider",
+                "disposition": "supported",
+                "reason": "The official note explicitly changes selectable Anthropic models, with availability confined to the bundled picker."
+              }
+            ]
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "C01-3"
+            ],
+            "disposition": "supported",
+            "reason": "Exact source independently verifies TEN picker choices withdrawn; original sealed gold accidentally omitted claude-3-5-sonnet-20241022 and counted nine. Analyst ten-item list is more complete and correct. The original precommit remains byte-identical. Withdrawal limited to bundled picker, not underlying provider access.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "C01-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "C01-2",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "C01-3",
+            "factIds": [
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "open-interpreter-github",
+        "identity": "open-interpreter:github-441240563",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [],
+        "goldCoverage": []
+      },
+      {
+        "sourceId": "open-interpreter-github",
+        "identity": "open-interpreter:github-433468834",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "C03-1"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": [
+              {
+                "capabilityId": "observability",
+                "disposition": "supported",
+                "reason": "Background-terminal status and bounded metrics fit the documented task-state observation surface."
+              },
+              {
+                "capabilityId": "access-security",
+                "disposition": "supported",
+                "reason": "Owner-bound read access and fail-closed ownership constitute specifically documented authorization constraints."
+              }
+            ]
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "C03-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-273162173",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "C04-1"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "C04-2"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f3",
+            "goldIds": [
+              "C04-3"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f4",
+            "goldIds": [
+              "C04-4"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f5",
+            "goldIds": [
+              "C04-5"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "C04-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "C04-2",
+            "factIds": [
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "C04-3",
+            "factIds": [
+              "f3"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "C04-4",
+            "factIds": [
+              "f4"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "C04-5",
+            "factIds": [
+              "f5"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-06-19-easier-team-routine-management",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "C05-1"
+            ],
+            "disposition": "supported",
+            "reason": "Vendor says remove rather than delete; retain source-faithful remove wording for any promotion. At bounded admin/team operation level supported; no permanent deletion, user action execution or removal of product capability asserted.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "C05-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-10-27-plaid-bank-connections",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "C06-1"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": [
+              {
+                "capabilityId": "external-connectors",
+                "disposition": "supported",
+                "reason": "Plaid is explicitly the external connector and the documented operations are restricted to read-only lookup."
+              }
+            ]
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "C06-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-07-17-smarter-handling-of-assistants-and-coordinators",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "C07-1"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "C07-2"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "C07-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "C07-2",
+            "factIds": [
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-10-29-outlook-signatures",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "C08-1"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "C08-2"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f3",
+            "goldIds": [
+              "C08-3"
+            ],
+            "disposition": "supported",
+            "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "C08-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "C08-2",
+            "factIds": [
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "C08-3",
+            "factIds": [
+              "f3"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      }
+    ]
+  },
+  "result": {
+    "schemaVersion": 2,
+    "sessionId": "cycle3-blind-v2",
+    "packetFingerprint": "fd75525a685aef0a8c064b104dc7e7affbc45ed696e4db4f504b43b977475176",
+    "submissionFingerprint": "d0d2e47f457991633119397ee9dd40669bce1f9b1dcab6f99e62e12ca0792d40",
+    "goldFingerprint": "a2c3cb4800aea3bd983fa5289448f4389dce3dd3ebc982d4e4b3b1833d1c0765",
+    "reviewFingerprint": "7a0546cc2eb4aad37e6eda305a6fc6f64cd712a2c6f8617d7ad9b26865fbee38",
+    "producer": "cycle3-analyst",
+    "reviewer": "cycle3-blind-gold-reviewer",
+    "records": 8,
+    "sourceTypes": {
+      "structured-github-release": 4,
+      "official-web-record": 4
+    },
+    "metrics": {
+      "date": {
+        "count": 8,
+        "total": 8,
+        "rate": 1
+      },
+      "status": {
+        "count": 8,
+        "total": 8,
+        "rate": 1
+      },
+      "kind": {
+        "count": 8,
+        "total": 8,
+        "rate": 1
+      },
+      "abstentionDecision": {
+        "count": 8,
+        "total": 8,
+        "rate": 1
+      },
+      "factPrecision": {
+        "count": 15,
+        "total": 15,
+        "rate": 1
+      },
+      "factRecall": {
+        "count": 16,
+        "total": 16,
+        "rate": 1
+      },
+      "factPartialRecall": {
+        "count": 0,
+        "total": 16,
+        "rate": 0
+      },
+      "mappingPrecision": {
+        "count": 4,
+        "total": 4,
+        "rate": 1
+      },
+      "optionalMappingCoverage": {
+        "count": 4,
+        "total": 5,
+        "rate": 0.8
+      }
+    },
+    "counts": {
+      "submitted": 15,
+      "expected": 16,
+      "supported": 15,
+      "partial": 0,
+      "unsupported": 0,
+      "goldFull": 16,
+      "goldPartial": 0,
+      "goldMissing": 0,
+      "classificationErrors": 0,
+      "nonmaterialClassificationDifferences": 0,
+      "qualifierErrors": 0,
+      "mappings": 4,
+      "mappingSupported": 4,
+      "mappingUnsupported": 0,
+      "optionalMappingExpected": 5,
+      "optionalMappingCovered": 4,
+      "abstained": 1
+    },
+    "discrepancies": [],
+    "optionalMappingGaps": [
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-06-19-easier-team-routine-management",
+        "goldId": "C05-1",
+        "capabilityId": "access-security"
+      }
+    ],
+    "materialErrors": false,
+    "disposition": "sample-passed-not-publication-authorized",
+    "publication": "blocked"
+  },
+  "frozenComparison": {
+    "packetFingerprint": "fd75525a685aef0a8c064b104dc7e7affbc45ed696e4db4f504b43b977475176",
+    "goldFingerprint": "a2c3cb4800aea3bd983fa5289448f4389dce3dd3ebc982d4e4b3b1833d1c0765",
+    "rows": [
+      {
+        "sourceId": "open-interpreter-github",
+        "identity": "open-interpreter:github-400308232",
+        "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.54",
+        "date": "2026-09-30",
+        "status": "released",
+        "kind": "abstain",
+        "bodyFingerprint": "bf1f070482c00840894b5d4d427bbc1dd95d145be40029c661324850de52991b",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "open-interpreter-github",
+        "identity": "open-interpreter:github-441240563",
+        "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61",
+        "date": "2026-11-11",
+        "status": "released",
+        "kind": "abstain",
+        "bodyFingerprint": "b232f43a675d044a54e7287ba79d15f0a4312d1826568505fed7bae99dd3880e",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "open-interpreter-github",
+        "identity": "open-interpreter:github-433468834",
+        "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.59",
+        "date": "2026-11-04",
+        "status": "released",
+        "kind": "abstain",
+        "bodyFingerprint": "0d020fa00f414eaea87eda155ef5bb199a2b70882a825448c8ad87164fa08729",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-273162173",
+        "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.23",
+        "date": "2025-12-29",
+        "status": "prerelease",
+        "kind": "abstain",
+        "bodyFingerprint": "3f4f4b8155f06f06476b324a47020028d9107860e4053964e0c32d3a0e91c062",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-06-19-easier-team-routine-management",
+        "url": "https://www.town.com/updates#update-2026-06-19-easier-team-routine-management",
+        "date": "2026-06-19",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "44dce7200262aef26cf1953c4247a20c597d95063e163c4add0f39f09f59fb5b",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-10-27-plaid-bank-connections",
+        "url": "https://www.town.com/updates#update-2026-10-27-plaid-bank-connections",
+        "date": "2026-10-27",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "8ccb9754c3894b0ff048e0b5a5e40a5e304233e9a9f021b054b83add24e5195a",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-07-17-smarter-handling-of-assistants-and-coordinators",
+        "url": "https://www.town.com/updates#update-2026-07-17-smarter-handling-of-assistants-and-coordinators",
+        "date": "2026-07-17",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "2d566b1f6a260bdc435be5b47b9474bbee30c9c5f17a348852bcf428d7f41f56",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-10-29-outlook-signatures",
+        "url": "https://www.lindy.ai/changelog#2026-10-29-outlook-signatures",
+        "date": "2026-10-29",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "4a228cc02b14640936cccea442f15b168b14998c2d8cdc371de69074add90e37",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      }
+    ],
+    "report": {
+      "count": 8,
+      "metrics": {
+        "date": {
+          "correct": 8,
+          "total": 8
+        },
+        "status": {
+          "correct": 8,
+          "total": 8
+        },
+        "kind": {
+          "correct": 1,
+          "total": 8
+        },
+        "claimCount": {
+          "correct": 1,
+          "total": 8
+        }
+      },
+      "missing": 0,
+      "unsupported": 0,
+      "abstained": 8,
+      "discrepancies": [
+        {
+          "sourceId": "open-interpreter-github",
+          "identity": "open-interpreter:github-400308232",
+          "field": "kind",
+          "expected": "mixed",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "open-interpreter-github",
+          "identity": "open-interpreter:github-400308232",
+          "field": "claimCount",
+          "expected": 3,
+          "actual": 0
+        },
+        {
+          "sourceId": "open-interpreter-github",
+          "identity": "open-interpreter:github-433468834",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "open-interpreter-github",
+          "identity": "open-interpreter:github-433468834",
+          "field": "claimCount",
+          "expected": 1,
+          "actual": 0
+        },
+        {
+          "sourceId": "khoj-github",
+          "identity": "khoj:github-273162173",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "khoj-github",
+          "identity": "khoj:github-273162173",
+          "field": "claimCount",
+          "expected": 5,
+          "actual": 0
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-06-19-easier-team-routine-management",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-06-19-easier-team-routine-management",
+          "field": "claimCount",
+          "expected": 1,
+          "actual": 0
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-10-27-plaid-bank-connections",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-10-27-plaid-bank-connections",
+          "field": "claimCount",
+          "expected": 1,
+          "actual": 0
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-07-17-smarter-handling-of-assistants-and-coordinators",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-07-17-smarter-handling-of-assistants-and-coordinators",
+          "field": "claimCount",
+          "expected": 2,
+          "actual": 0
+        },
+        {
+          "sourceId": "lindy-notes",
+          "identity": "2026-10-29-outlook-signatures",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "lindy-notes",
+          "identity": "2026-10-29-outlook-signatures",
+          "field": "claimCount",
+          "expected": 3,
+          "actual": 0
+        }
+      ],
+      "review": "pending-independent-review",
+      "publication": "blocked"
+    },
+    "limitation": "Frozen rule count/metadata comparison only; matching counts alone do not establish semantic entailment."
+  }
+}

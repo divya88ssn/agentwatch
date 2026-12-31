@@ -1,0 +1,1029 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "blind-gold-reviewer",
+  "engineeringBaseline": "9ecfd22f0da4596d50fc9bc019097dd473477c6e",
+  "reviewedAt": "2026-12-30T23:56:48.697Z",
+  "sourcePacketSha256": "ea49ecec25615479f17295b23735b97576b8eb5b82ba935a60f0b6bac35b9d06",
+  "goldPrecommitSha256": "d4c28be99521c90bfb7b48b516835aab7698c5380e00cedac5cea3ee00ce9e4c",
+  "rubricPrecommitSha256": "56e6af08ba1aff9aabd7bd0a95847d9dbb449fd5a5ca119013aa4e1b535fed47",
+  "analystPacketSha256": "daf996aa07b1fae0665b53e378339eced9d8a54f3f7863b808fdceedf8c0415b",
+  "analystLockedSubmissionSha256": "87ca249be006b0acfea11ef74d0b0b2a58b1dd06641c9456b06b17510bfed2bd",
+  "analystSubmissionFingerprint": "aa75f5d7f7478b4626ff696c0bd1a654cd8efdeddeda6ba0da80dd2451d942fe",
+  "sourceTypes": {
+    "githubStructured": 5,
+    "officialWeb": 7
+  },
+  "selection": "Fresh purposive independently pre-labeled scope; 12 distinct record identities excluding prior calibration and holdout; five records from exact GitHub API identity/status/data checks (some explicit complete bounded section/paragraph) and seven from Town/Lindy official HTML complete entry body pilots. One truncated GitHub retrieve excluded; no full history or population accuracy inference.",
+  "sealedRubric": {
+    "identity": "exact once per packet record; no missing IDs or extra identities",
+    "date": "exact source publication date for the bounded record",
+    "status": "preserve original metadata; candidate override only with exact source-body support and rationale; never infer product GA from an API release flag or beta title",
+    "kind": "record-level expected kind and fact-level kind; explicitly separate fixes, changes, genuine scoped removals, corrections, and abstentions",
+    "factRecall": "count each precommitted material atomic fact at most once, as full, partial, or missing; partial if essential limiting qualifier or component omitted; semantically equivalent faithful splits/merges may be aligned without double-counting",
+    "claimPrecision": "classify each proposed claim as fully supported, partial/overstated, unsupported, or duplicate; count only supported nonduplicates as full; accurate paraphrase permitted, provenance containment alone insufficient",
+    "mapping": "optional conditional hypotheses only; assess semantic entailment, status/rollout limits, taxonomy identity, and no positive gain from fixes/removals/prereleases or title or workflow execution; absence not an error",
+    "negative": "abstain from material change where scoped body is only process documentation; no invented feature or smoke result",
+    "review": "reviewed label-to-draft adjudication independent of producer; discrepancies explicitly reported, no tune/retry on this sample; factual claims remain candidate-only"
+  },
+  "proposedBoundedGate": {
+    "identityDateStatus": "all exact and supported",
+    "materialFacts": "zero unsupported factual assertions, zero unresolved material omissions or qualifier distortions",
+    "kind": "no material misclassification; non-material wording disagreements recorded",
+    "mappings": "zero unsupported proposed capability hypotheses; no positive capability or workflow assertion accepted from sample",
+    "negative": "all scoped negatives abstain from material feature claim",
+    "limits": "A bounded blind test is not population reliability, future date or operational verification. Any material error blocks autonomous use; independent review and owner publication gate remain mandatory."
+  },
+  "frozenRuleComparison": {
+    "extractorSha256": "765273e74b21dd3531587742b2500de4013982c9c7c5f37deb5c8a02cb5518f4",
+    "records": 12,
+    "dateCorrect": 12,
+    "statusCorrect": 11,
+    "kindCorrect": 1,
+    "abstentions": 12,
+    "expectedGoldFacts": 18,
+    "submittedFacts": 0,
+    "fullRecovered": 0,
+    "missingFacts": 18,
+    "unsupported": 0
+  },
+  "analystMetrics": {
+    "rows": 12,
+    "identityCorrect": 12,
+    "dateCorrect": 12,
+    "statusCorrect": 12,
+    "recordKindCorrect": 11,
+    "factKindCorrect": 19,
+    "submittedFacts": 21,
+    "goldFacts": 18,
+    "fullRecovered": 16,
+    "partialRecovered": 2,
+    "whollyMissing": 0,
+    "supportedClaims": 19,
+    "partialClaims": 2,
+    "unsupportedClaims": 0,
+    "mappingHypotheses": 7,
+    "supportedConditionalMappings": 7,
+    "negativeAbstained": 1,
+    "expectedNegatives": 1,
+    "factEvidenceSpansVerified": 21,
+    "statusEvidenceSpansVerified": 1
+  },
+  "rows": [
+    {
+      "sampleId": "B01",
+      "sourceId": "openclaw-github",
+      "identity": "openclaw:github-490825603",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3",
+      "bodyFingerprint": "58a4deddadaae5ee0bc55d71346321868dd0d8452d124db718aa8da9b5776bde",
+      "sourceType": "github release metadata + verified body",
+      "scope": "single complete Highlights bullet; no claim about rest of release",
+      "fullBodyFingerprint": "36e40c8004781b9af9600dd6ef25e04003e77482c160cd350526ba31dc390da1",
+      "bodyStart": 38,
+      "bodyEnd": 254,
+      "date": {
+        "expected": "2026-12-21",
+        "actual": "2026-12-21"
+      },
+      "status": {
+        "sourceMetadata": "prerelease",
+        "expected": "prerelease",
+        "actual": "prerelease",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B01-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "Quota exhaustion can trigger a compatible model fallback that uses saved tool outcomes to resume existing work, without repeating completed tasks or dropping delegated-task progress.",
+          "scope": "Prerelease Highlights bullet only; no general availability, execution success, provider coverage or durable cross-session memory claim.",
+          "evidenceSpanHashes": [
+            "12d36a5ea8a8994383c2a9d3efb6202eb2e738e85396938d079cf9a276025939"
+          ],
+          "goldIds": [
+            "B01-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "B02",
+      "sourceId": "hermes-github",
+      "identity": "hermes:github-496597561",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T205128Z-v1.1.1",
+      "bodyFingerprint": "148f0d0cb5bdc00906f4b8d8e3ed297d35aebdb223aff22b3c9fd2ed7f01573a",
+      "sourceType": "github release metadata + verified body",
+      "scope": "complete paragraph under Native install/chat smoke; no claim about rest of release",
+      "fullBodyFingerprint": "112d92d8234e5ede820593905478fc8fed71ebc024d3cff75fd711524eb4448d",
+      "bodyStart": 893,
+      "bodyEnd": 1218,
+      "date": {
+        "expected": "2026-12-24",
+        "actual": "2026-12-24"
+      },
+      "status": {
+        "sourceMetadata": "prerelease",
+        "expected": "prerelease",
+        "actual": "prerelease",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "abstain",
+        "actual": "abstain"
+      },
+      "abstention": {
+        "expected": true,
+        "actual": true,
+        "reason": "This paragraph describes how native smoke-test/download eligibility should be interpreted for a canary build; it does not establish a new Hermes end-user capability or a material change to the product."
+      },
+      "goldCoverage": [],
+      "judgments": []
+    },
+    {
+      "sampleId": "B03",
+      "sourceId": "khoj-github",
+      "identity": "khoj:github-301616197",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28",
+      "bodyFingerprint": "3a3b95185d872b39472cab17f7795549dca6f2197c02c54d26c9ae222dcebf1d",
+      "sourceType": "github release metadata + verified body",
+      "scope": "complete GitHub body; API marks published tag as released but version string contains beta",
+      "fullBodyFingerprint": "3a3b95185d872b39472cab17f7795549dca6f2197c02c54d26c9ae222dcebf1d",
+      "bodyStart": 0,
+      "bodyEnd": 318,
+      "date": {
+        "expected": "2026-03-26",
+        "actual": "2026-03-26"
+      },
+      "status": {
+        "sourceMetadata": "released",
+        "expected": "released",
+        "actual": "released",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "ordinary-fix",
+        "actual": "ordinary-fix"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B03-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "B03-2",
+          "draftFactIds": [
+            "f2"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "ordinary-fix",
+          "paraphrase": "Corrects a web-app issue affecting people who disabled memories and never selected a chat model.",
+          "scope": "Release API flags published; beta version string; ordinary fix, no claim that memory is newly introduced.",
+          "evidenceSpanHashes": [
+            "29a6fc165c0990ba4ba22af168f5871c80a9d543c81fa1f84e2cb0c25862fbcc"
+          ],
+          "goldIds": [
+            "B03-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "ordinary-fix",
+          "paraphrase": "Corrects display of the cloud-service deprecation banner.",
+          "scope": "Beta-named published tag; a display fix does not establish the actual shutdown date or completion.",
+          "evidenceSpanHashes": [
+            "a947f3cd8b7a9ead6970ffab260bb5ae64ee9d9addebb3b93cef0d20e2cd396a"
+          ],
+          "goldIds": [
+            "B03-2"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "B04",
+      "sourceId": "khoj-github",
+      "identity": "khoj:github-301268865",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.26",
+      "bodyFingerprint": "97acabb1c7ab4fe71ee775e823384dcc1175f1233d1717bec1f21852248f21ce",
+      "sourceType": "github release metadata + verified body",
+      "scope": "complete Improve section only; later Fix and contributor sections deliberately excluded; API release flag does not imply product GA",
+      "fullBodyFingerprint": "d7289b566fef86464f1076ed523f0e6fe7834e4cdd1e7cbfe7f6750c0413040c",
+      "bodyStart": 0,
+      "bodyEnd": 289,
+      "date": {
+        "expected": "2026-03-25",
+        "actual": "2026-03-25"
+      },
+      "status": {
+        "sourceMetadata": "released",
+        "expected": "released",
+        "actual": "released",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "mixed",
+        "actual": "mixed"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B04-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "B04-2",
+          "draftFactIds": [
+            "f2"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "B04-3",
+          "draftFactIds": [
+            "f3"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "The web app upgrades to Next.js 15; the release note reports a faster and more dependable experience.",
+          "scope": "Beta-named published tag; vendor-reported improvement, no measured speed/reliability or agent capability proof.",
+          "evidenceSpanHashes": [
+            "28caea74e5ec45707977ab60e4978e2b31c0e2295e9ba3f54a0f6cdc7ec7dcb3"
+          ],
+          "goldIds": [
+            "B04-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "documentation",
+          "paraphrase": "A web-app banner informs cloud customers that the cloud offering is planned for deprecation.",
+          "scope": "Announcement/notice only; cloud deprecation is upcoming, no actual shutdown or timing established.",
+          "evidenceSpanHashes": [
+            "f332ef64c3c1225cc68c61ef85d99cf7c6b754db9b06cf3435978461ea9f0dd5"
+          ],
+          "goldIds": [
+            "B04-2"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "nonmaterial-mismatch",
+          "material": false,
+          "reason": "Notice of forthcoming cloud-service deprecation is supported and carefully limited; labeled documentation although adding an in-product notice is a release fact.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f3",
+          "kind": "removal",
+          "paraphrase": "Cloud subscription initiation from web-app settings is disabled.",
+          "scope": "Only subscription via that settings surface; not evidence that existing subscriptions, all channels or cloud service are withdrawn.",
+          "evidenceSpanHashes": [
+            "9df9e27830f9e7f90d6450ae631283aa42116fafc005b9e837530d958ae397e8"
+          ],
+          "goldIds": [
+            "B04-3"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "B05",
+      "sourceId": "khoj-github",
+      "identity": "khoj:github-289185360",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.25",
+      "bodyFingerprint": "23da20132b27092d50cc49dc97a1c07158fb51619124feaab7bfad05393aa0ed",
+      "sourceType": "github release metadata + verified body",
+      "scope": "first two complete What’s Changed bullets only; no claim about rest of release",
+      "fullBodyFingerprint": "122af5b1add1c6c3e384d312f0be01cc6ee00d70c12380534edef640af598994",
+      "bodyStart": 0,
+      "bodyEnd": 239,
+      "date": {
+        "expected": "2026-02-22",
+        "actual": "2026-02-22"
+      },
+      "status": {
+        "sourceMetadata": "released",
+        "expected": "released",
+        "actual": "released",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B05-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "B05-2",
+          "draftFactIds": [
+            "f2"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "The release notes list a long-term memory feature for Khoj.",
+          "scope": "Beta-named published tag; note does not specify retention, cross-session persistence, controls, scope or rollout.",
+          "evidenceSpanHashes": [
+            "af0ad6ce631051a7b04eb17411027dcd55966def1c87431b959193b1f43cc5da"
+          ],
+          "goldIds": [
+            "B05-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "release-fact",
+          "paraphrase": "The Obsidian batch-sync experience adds progress and storage-consumption information in settings.",
+          "scope": "Beta-named published tag; no successful sync measurement, generalized agent observability or broader file-access capability asserted.",
+          "evidenceSpanHashes": [
+            "704051c19691a6ca277f9b035ba4fc9e521a5bc6a641b1bebca26878fbd60120"
+          ],
+          "goldIds": [
+            "B05-2"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "B06",
+      "sourceId": "town-updates",
+      "identity": "update-2026-05-18-a2a-collaboration-is-generally-available",
+      "url": "https://www.town.com/updates#update-2026-05-18-a2a-collaboration-is-generally-available",
+      "bodyFingerprint": "29c178991205caa2be07765f1ec55720f8e7cec95a613523f707d4d94164d90f",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "29c178991205caa2be07765f1ec55720f8e7cec95a613523f707d4d94164d90f",
+      "bodyStart": 0,
+      "bodyEnd": 73,
+      "date": {
+        "expected": "2026-05-18",
+        "actual": "2026-05-18"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "released",
+        "actual": "released",
+        "overrideEvidenceSha256": "29c178991205caa2be07765f1ec55720f8e7cec95a613523f707d4d94164d90f"
+      },
+      "kind": {
+        "expected": "correction",
+        "actual": "correction"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B06-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "correction",
+          "paraphrase": "The beta-grant prerequisite for collaboration on tasks between agents has been removed, broadening access to that existing functionality.",
+          "scope": "Specific agent-to-agent collaboration beta gate, not evidence of task success, all customers or wider cross-agent orchestration.",
+          "evidenceSpanHashes": [
+            "29c178991205caa2be07765f1ec55720f8e7cec95a613523f707d4d94164d90f"
+          ],
+          "goldIds": [
+            "B06-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "B07",
+      "sourceId": "town-updates",
+      "identity": "update-2026-04-19-more-robust-whatsapp-webhooks",
+      "url": "https://www.town.com/updates#update-2026-04-19-more-robust-whatsapp-webhooks",
+      "bodyFingerprint": "e0436d7da679431ef9bc066b5bfa2c9bd353744048f4564a659570ddda0a7078",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "e0436d7da679431ef9bc066b5bfa2c9bd353744048f4564a659570ddda0a7078",
+      "bodyStart": 0,
+      "bodyEnd": 87,
+      "date": {
+        "expected": "2026-04-19",
+        "actual": "2026-04-19"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "unknown",
+        "actual": "unknown",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "ordinary-fix",
+        "actual": "ordinary-fix"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B07-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "ordinary-fix",
+          "paraphrase": "Webhook processing now tolerates WhatsApp messages lacking contact-profile metadata without the reported crash.",
+          "scope": "Ordinary processing fix; no new WhatsApp integration or general crash-resilience claim.",
+          "evidenceSpanHashes": [
+            "e0436d7da679431ef9bc066b5bfa2c9bd353744048f4564a659570ddda0a7078"
+          ],
+          "goldIds": [
+            "B07-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "B08",
+      "sourceId": "town-updates",
+      "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+      "url": "https://www.town.com/updates#update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+      "bodyFingerprint": "db300db25d627f224fc887ba9b7a6eacf06abcce9a23008e598870c988c66d87",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "db300db25d627f224fc887ba9b7a6eacf06abcce9a23008e598870c988c66d87",
+      "bodyStart": 0,
+      "bodyEnd": 114,
+      "date": {
+        "expected": "2026-04-02",
+        "actual": "2026-04-02"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "unknown",
+        "actual": "unknown",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "mixed"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B08-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "partial"
+        },
+        {
+          "goldFactId": "B08-2",
+          "draftFactIds": [
+            "f2"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "Auto-inbox now suppresses automatic replies to promotional senders and messages from people who have not contacted the user before.",
+          "scope": "Specific automatic-reply exclusion; no blanket safety, approval boundary, or successful message filtering proof.",
+          "evidenceSpanHashes": [
+            "3154f7b78bfd909560767faf0ccb7e7b935b33a646a927d23608517ef77a5209"
+          ],
+          "goldIds": [
+            "B08-1"
+          ],
+          "semantic": "partial",
+          "kindDisposition": "match",
+          "material": true,
+          "reason": "Promotional emails is the official message category; promotional senders broadens a condition to sender-level classification not established. New-sender condition preserved.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "removal",
+          "paraphrase": "Legacy workflows that have been retired are hidden in the auto-inbox experience.",
+          "scope": "The note describes hiding retired workflows only; not deletion, data loss, or a new product-wide feature removal.",
+          "evidenceSpanHashes": [
+            "16f083cc92c0e1c1ed99ce0e6576e90aef32f189da324b6b41afcb0ea63df85e"
+          ],
+          "goldIds": [
+            "B08-2"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "material-mismatch",
+          "material": true,
+          "reason": "Factual description accurately says hiding already-retired workflows, not new withdrawal. Removal kind nonetheless misclassifies a visibility change, which could trigger loss of capability history.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "B09",
+      "sourceId": "town-updates",
+      "identity": "update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+      "url": "https://www.town.com/updates#update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+      "bodyFingerprint": "14c749f77f1faf2eadb2644ef2218f03df288298100549c8b136aa2f6a0d91e8",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "14c749f77f1faf2eadb2644ef2218f03df288298100549c8b136aa2f6a0d91e8",
+      "bodyStart": 0,
+      "bodyEnd": 387,
+      "date": {
+        "expected": "2026-12-10",
+        "actual": "2026-12-10"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "unknown",
+        "actual": "unknown",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B09-1",
+          "draftFactIds": [
+            "f1",
+            "f2"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "B09-2",
+          "draftFactIds": [
+            "f3"
+          ],
+          "coverage": "partial"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "For urgent situations, Town can contact the user by text or email with the situation and a suggested response.",
+          "scope": "Vendor describes urgent notifications; no independent timing, delivery or trigger-accuracy proof.",
+          "evidenceSpanHashes": [
+            "83ba2eec424b3c7e21b8c3c3f5b2b057add4958623b1bf1647d302a40b307dd5"
+          ],
+          "goldIds": [
+            "B09-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": [
+            {
+              "capabilityId": "notifications",
+              "disposition": "supported-conditional",
+              "reason": "Explicit outbound text/email notifications about urgent issues; actual delivery is untested.",
+              "reviewerNote": "Exact official evidence supports this limited hypothesis; no production capability certification."
+            }
+          ]
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "release-fact",
+          "paraphrase": "The recipient may approve a proposed plan by replying affirmatively to the urgent message.",
+          "scope": "Approval described, not proof that every action requires it or an approved plan executes successfully.",
+          "evidenceSpanHashes": [
+            "0dd00b2337b1596cad482fbf3505984b20b0d71099bcb0d9cdd238015a24d865"
+          ],
+          "goldIds": [
+            "B09-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": [
+            {
+              "capabilityId": "human-approval",
+              "disposition": "supported-conditional",
+              "reason": "Affirmative reply is a documented action-plan approval interface, scoped to the urgent notification flow.",
+              "reviewerNote": "Exact official evidence supports this limited hypothesis; no production capability certification."
+            }
+          ]
+        },
+        {
+          "draftFactId": "f3",
+          "kind": "release-fact",
+          "paraphrase": "The main thread keeps up to three current priorities derived during the day from named communication and calendar sources and meeting notes; priorities can be started, snoozed or dismissed.",
+          "scope": "No evidence of prioritization quality, exact refresh frequency, observation of completed work or connector setup.",
+          "evidenceSpanHashes": [
+            "0acf1b9ec0fdbe57565c854930c9c885fa6ded1dc5d4dda25fe6392255f3810c"
+          ],
+          "goldIds": [
+            "B09-2"
+          ],
+          "semantic": "partial",
+          "kindDisposition": "match",
+          "material": true,
+          "reason": "Top priorities, time context and user controls retained, but email and Slack channels are not explicitly retained; the source-scoped list matters, and generic named communication sources does not preserve it.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "B10",
+      "sourceId": "lindy-notes",
+      "identity": "2026-12-04-share-with-teammates",
+      "url": "https://www.lindy.ai/changelog#2026-12-04-share-with-teammates",
+      "bodyFingerprint": "9c8ff5ef5fffda5b87cd9ac97e49fd7f3f850802ee1d67330e0864d626a87c2f",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "9c8ff5ef5fffda5b87cd9ac97e49fd7f3f850802ee1d67330e0864d626a87c2f",
+      "bodyStart": 0,
+      "bodyEnd": 299,
+      "date": {
+        "expected": "2026-12-04",
+        "actual": "2026-12-04"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "unknown",
+        "actual": "unknown",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B10-1",
+          "draftFactIds": [
+            "f1",
+            "f2"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "A skill or file can be made visible to selected workspace colleagues rather than shared with the entire workspace.",
+          "scope": "Documented sharing scope control, not verification that authorization is enforced in practice.",
+          "evidenceSpanHashes": [
+            "3eb4b052f6d099d15b99c0ed3e19f609c2c4dd6ed8eb044c8473a333fbed38f7"
+          ],
+          "goldIds": [
+            "B10-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": [
+            {
+              "capabilityId": "access-security",
+              "disposition": "supported-conditional",
+              "reason": "Selective visibility establishes a documented sharing/authorization control; enforcement not independently tested.",
+              "reviewerNote": "Exact official evidence supports this limited hypothesis; no production capability certification."
+            }
+          ]
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "release-fact",
+          "paraphrase": "Recipients find shared items in their incoming-shares area and choose whether to adopt a received skill.",
+          "scope": "Only documented recipient interaction, not evidence that an imported skill executes or that files are modified.",
+          "evidenceSpanHashes": [
+            "40d85ba8733d57a95170adaec8015a6b59e1e1aa21561cbaa31010b49e75b9a3"
+          ],
+          "goldIds": [
+            "B10-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "B11",
+      "sourceId": "lindy-notes",
+      "identity": "2026-12-04-usage-date-ranges",
+      "url": "https://www.lindy.ai/changelog#2026-12-04-usage-date-ranges",
+      "bodyFingerprint": "c713fed661e16ede6b34e70169691c359e3572a64feb7cdedd07c6daaf0a85ad",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "c713fed661e16ede6b34e70169691c359e3572a64feb7cdedd07c6daaf0a85ad",
+      "bodyStart": 0,
+      "bodyEnd": 241,
+      "date": {
+        "expected": "2026-12-04",
+        "actual": "2026-12-04"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "unknown",
+        "actual": "unknown",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B11-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "The Usage view supports a custom period from one day to as many as 400 days, and its chart, member filtering and thread detail adapt to that period.",
+          "scope": "Usage-view feature only; dimensions beyond those mentioned and accuracy of metrics not established.",
+          "evidenceSpanHashes": [
+            "44ec0f16191ca76e50740dd42e1f190d2e53cb9ef411f353241049486afbd016"
+          ],
+          "goldIds": [
+            "B11-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Custom one-to-400-day period encompasses weekly range; the source does not establish a distinct preset, so week wording omission is non-material given same user capability.",
+          "mappings": [
+            {
+              "capabilityId": "observability",
+              "disposition": "supported-conditional",
+              "reason": "The documented usage chart and thread-level drill-down provide a conditional observation surface; underlying agent trace detail and metric accuracy unknown.",
+              "reviewerNote": "Exact official evidence supports this limited hypothesis; no production capability certification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sampleId": "B12",
+      "sourceId": "lindy-notes",
+      "identity": "2026-11-20-lindy-mcp",
+      "url": "https://www.lindy.ai/changelog#2026-11-20-lindy-mcp",
+      "bodyFingerprint": "984871b501c9863149aed0f79a1feefe236ff084d0459d956e99732987946716",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "984871b501c9863149aed0f79a1feefe236ff084d0459d956e99732987946716",
+      "bodyStart": 0,
+      "bodyEnd": 447,
+      "date": {
+        "expected": "2026-11-20",
+        "actual": "2026-11-20"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "unknown",
+        "actual": "unknown",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "B12-1",
+          "draftFactIds": [
+            "f1",
+            "f2"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "B12-2",
+          "draftFactIds": [
+            "f3"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "An MCP-compatible external AI app, including Claude or Codex, can connect to Lindy and initiate tasks, monitor progress and manage personal routines and skills.",
+          "scope": "Named and MCP-compatible clients only; no verified task execution, progress completeness, all client support or existing credentials.",
+          "evidenceSpanHashes": [
+            "d95b16a505052b0254a358b8a5c572d148f6d5124b69e00b81a8d51c6cae8eca"
+          ],
+          "goldIds": [
+            "B12-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": [
+            {
+              "capabilityId": "external-connectors",
+              "disposition": "supported-conditional",
+              "reason": "The vendor describes connection to compatible external AI applications through MCP; actual connection has not been exercised.",
+              "reviewerNote": "Exact official evidence supports this limited hypothesis; no production capability certification."
+            }
+          ]
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "release-fact",
+          "paraphrase": "Connected AI clients can search meeting information and files through Lindy.",
+          "scope": "Search only; no claim of file writing, access beyond authorized workspace, or successful retrieval.",
+          "evidenceSpanHashes": [
+            "985351b563f419597f50ee8d59889dd67baad797a3936d20c28c13134d086c18"
+          ],
+          "goldIds": [
+            "B12-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": [
+            {
+              "capabilityId": "file-access",
+              "disposition": "supported-conditional",
+              "reason": "The stated operation includes file search; no additional file operations inferred.",
+              "reviewerNote": "Exact official evidence supports this limited hypothesis; no production capability certification."
+            }
+          ]
+        },
+        {
+          "draftFactId": "f3",
+          "kind": "release-fact",
+          "paraphrase": "Connecting an AI app requires workspace selection, review of requested permissions and approval in Lindy; approval decisions remain there.",
+          "scope": "Connection setup and approval described; no assertion that all subsequent actions are secured or that approval enforcement was tested.",
+          "evidenceSpanHashes": [
+            "bf3f968b9f986b68ef10b8a6d8245d2ac34a4a07e0cc08854916610ecfa6c84e"
+          ],
+          "goldIds": [
+            "B12-2"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+          "mappings": [
+            {
+              "capabilityId": "human-approval",
+              "disposition": "supported-conditional",
+              "reason": "Connection approval and ongoing approval location are explicitly stated; no independent control test.",
+              "reviewerNote": "Exact official evidence supports this limited hypothesis; no production capability certification."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "disposition": "review-blocked",
+  "publication": "blocked",
+  "remaining": "Improve general qualifier fidelity and visibility-vs-withdrawal distinction; verify new contract hash, then fresh separately sealed blind evaluation. Never tune/retry or relabel this sealed run. No claim of autonomous extraction efficacy or production readiness."
+}
