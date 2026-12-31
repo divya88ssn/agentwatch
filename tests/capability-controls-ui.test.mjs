@@ -1,0 +1,87 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import ts from 'typescript';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const json=n=>JSON.parse(read('data/'+n+'.json'));
+const compile=(module,imports={})=>{
+ let source=ts.transpileModule(read('src/'+module+'.ts'),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText;
+ for(const [key,value] of Object.entries(imports))source=source.replaceAll("'./"+key+"'",JSON.stringify(value)).replaceAll('"./'+key+'"',JSON.stringify(value));
+ return 'data:text/javascript;base64,'+Buffer.from(source).toString('base64');
+};
+const contract=compile('capability-assessment-contract'),profile=compile('capability-profile'),assessment=compile('capability-assessment',{'capability-assessment-contract':contract,'capability-profile':profile});
+const detail=compile('capability-evidence-detail',{'capability-assessment':assessment});
+const view=compile('capability-atlas-view',{'capability-assessment-contract':contract,'capability-assessment':assessment,'capability-evidence-detail':detail});
+const distribution=compile('capability-mode-distribution',{'capability-assessment-contract':contract});
+const controls=compile('capability-controls-view',{'capability-assessment-contract':contract,'capability-assessment':assessment,'capability-atlas-view':view,'capability-mode-distribution':distribution});
+const {defaultAtlasFilters:f}=await import(view);
+const {projectCanonicalProfiles,scopedPathKey}=await import(assessment);
+const {orderedControlGroups,visibleControlProbes,controlCell,profileModeDistribution}=await import(controls);
+const {buildRouteContext,parseRoute,atlasHash,returnAtlasRoute,evidenceForRoute}=await import(compile('atlas-routing',{'capability-assessment-contract':contract,'capability-assessment':assessment,'capability-evidence-detail':detail}));
+const catalog=json('catalog'),legacy=json('capabilities'),taxonomy=json('capability-taxonomy-v2'),records=json('capability-assessments').records,coverage=json('capability-assessment-coverage').cells,releases=json('releases'),workflows=json('workflows'),lens=json('controllability-lens');
+const context={catalog,legacy,taxonomy,releases,changes:json('changes'),mappings:json('mappings'),market:json('market-coverage')};
+const ctx=buildRouteContext(catalog,legacy,taxonomy,releases,workflows,records,lens);
+const probe=lens.probes.find(p=>p.id==='model-provider-edit');
+const fixture=records.find(r=>r.agentId==='hermes'&&r.controlProbeId===probe.id);
+test('C313 all seven frozen groups, ordered exact probes/actions and explicit model-provider facet; filter conjunction',()=>{
+ assert.equal(orderedControlGroups(lens).length,7);
+ assert.deepEqual(visibleControlProbes(lens,'all','all').map(p=>[p.id,p.targetKind,p.targetId,p.action]),lens.probes.map(p=>[p.id,p.targetKind,p.targetId,p.action]));
+ assert.equal(lens.probes.length,7);assert.equal(probe.targetKind,'facet');assert.equal(probe.targetId,'platform-model-provider');
+ assert.deepEqual(visibleControlProbes(lens,probe.groupId,'edit'),[probe]);
+ assert.deepEqual(visibleControlProbes(lens,probe.groupId,'inspect'),[]);
+ assert.deepEqual(visibleControlProbes(lens,'all','import'),[]);
+});
+test('C313 same exact control action across two agents uses C306; generic capability and wrong action cannot establish control',()=>{
+ const hermes=controlCell(records,coverage,'hermes',probe,f),claw=controlCell(records,coverage,'openclaw',probe,f);
+ for(const [agent,cell] of [['hermes',hermes],['openclaw',claw]]){
+  assert.deepEqual(cell.assessment.query,{agentId:agent,targetKind:'facet',targetId:probe.targetId,controlProbeId:probe.id,controlAction:'edit'});
+  assert(cell.assessment.paths.length>0);
+  assert(cell.assessment.paths.every(p=>p.active.every(r=>r.controlProbeId===probe.id&&r.controlAction==='edit')));
+ }
+ const general={...fixture,id:'synthetic-general',controlProbeId:undefined,controlAction:undefined};
+ const wrong={...fixture,id:'synthetic-wrong',controlAction:'inspect'};
+ const syntheticCoverage={...coverage.find(c=>c.agentId==='hermes'&&c.controlProbeId===probe.id),status:'not-attempted',checkedAt:null,lastSuccessAt:null,reviewRef:null,sourceChecks:[],assessmentIds:[]};
+ const unknown=controlCell([general,wrong],[syntheticCoverage],'hermes',probe,f);
+ assert.equal(unknown.assessment.paths.length,0);assert(unknown.groups.find(g=>g.mode==='unverified').placeholder);assert.equal(unknown.groups.find(g=>g.mode==='configurable').items.length,0);
+ assert.equal(controlCell([fixture],[],'hermes',probe,{...f,lifecycle:'planned',mode:fixture.mode}).hasMatch,false);
+ const scoped=controlCell([fixture],[],'hermes',probe,{...f,scopeValue:'non-matching-deployment'});
+ assert(scoped.groups.find(g=>g.mode==='unverified').items.length);assert.equal(scoped.groups.find(g=>g.mode===fixture.mode).items.length,0);
+});
+test('C313 standalone and explicit control-agent route, exact probe/action scoped path and safe route/back',()=>{
+ const preset={kind:'controls',agentId:'hermes'};
+ assert.deepEqual(parseRoute(atlasHash(preset),ctx),{view:'capability',atlas:preset});
+ const route={kind:'detail',agentId:'hermes',targetKind:probe.targetKind,targetId:probe.targetId,controlProbeId:probe.id,controlAction:probe.action,pathKey:scopedPathKey(fixture),mode:fixture.mode,from:'controls'};
+ assert.deepEqual(parseRoute(atlasHash(route),ctx),{view:'capability',atlas:route});
+ assert.deepEqual(returnAtlasRoute(route),{kind:'controls'});
+ const model=evidenceForRoute(context,records,coverage,route);assert.equal(model.state,'resolved');assert.equal(model.query.controlProbeId,probe.id);assert.equal(model.query.controlAction,probe.action);
+ assert.equal(model.paths[0].modes[0].records[0].record.id,fixture.id);
+ assert.equal(model.paths[0].modes[0].records[0].references[0].link.href,fixture.evidenceRefs[0].url);
+ const malformed=['#atlas-v2/controls/agent/unknown','#atlas-v2/controls/model-provider-edit/unknown','#atlas-v2/controls/trace-access-inspect/hermes/path/'+encodeURIComponent(route.pathKey),'#atlas-v2/facet/platform-model-provider/hermes/path/'+encodeURIComponent(route.pathKey),'#atlas-v2/controls/model-provider-edit/hermes/path/'+encodeURIComponent(route.pathKey)+'/mode/unsupported','#atlas-v2/controls/model-provider-edit/hermes/from/compare'];
+ for(const h of malformed)assert.deepEqual(parseRoute(h,ctx),{view:'capability'},h);
+ assert.equal(evidenceForRoute(context,records,coverage,{...route,controlAction:undefined}).state,'unresolved');
+});
+test('C313 canonical distribution distinct IDs, overlap, filtered buckets and denominator; no control or leaf inflation',()=>{
+ const base=records.find(r=>r.agentId==='hermes'&&r.targetKind==='legacy'&&r.targetId==='persistent-memory');
+ const native={...base,id:'synthetic-native',pathKey:'native-one',mode:'native',evidenceState:'documented-direct',lifecycle:'released'};
+ const native2={...native,id:'synthetic-native-two',pathKey:'native-two'};
+ const configurable={...native,id:'synthetic-config',pathKey:'config',mode:'configurable',evidenceState:'documented-conditional'};
+ const planned={...native,id:'synthetic-planned',pathKey:'planned',mode:'integration-dependent',lifecycle:'planned'};
+ const withdrawn={...native,id:'synthetic-withdrawn',pathKey:'withdrawn',mode:'custom-build-required',lifecycle:'removed-withdrawn'};
+ const data=[native,native2,configurable,planned,withdrawn,fixture];
+ const p=projectCanonicalProfiles(catalog,legacy,data,[]).get('hermes');
+ const all=profileModeDistribution(p,f,'all');
+ assert.equal(all.full.fullDenominator,18);assert.equal(all.filtered.visibleDenominator,18);
+ assert.equal(all.full.currentCounts.native,1);assert.equal(all.full.currentCounts.configurable,1);
+ assert.equal(all.full.counts.planned['integration-dependent'],1);
+ assert.equal(all.full.currentCounts['integration-dependent'],0);
+ assert.equal(all.full.counts.withdrawn['custom-build-required'],1);
+ assert.equal(all.full.currentCounts['custom-build-required'],0);
+ assert(all.full.nonexclusive);assert.equal(all.full.themes.length,6);
+ const filtered=profileModeDistribution(p,{...f,mode:'native',evidence:'documented-direct',lifecycle:'released'},'all');
+ assert.equal(filtered.filtered.visibleDenominator,1);assert.equal(filtered.filtered.currentCounts.native,1);
+ assert.equal(filtered.filtered.currentCounts.configurable,0);assert.equal(filtered.filtered.counts.planned['integration-dependent'],0);
+ assert.equal(filtered.filtered.counts.withdrawn['custom-build-required'],0);
+ const future=profileModeDistribution(p,{...f,mode:'integration-dependent',lifecycle:'planned'},'all');
+ assert.equal(future.filtered.visibleDenominator,1);assert.equal(future.filtered.counts.planned['integration-dependent'],1);
+ assert.equal(future.filtered.currentCounts['integration-dependent'],0);
+});

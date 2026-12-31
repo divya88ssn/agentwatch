@@ -602,31 +602,56 @@
       "id": "C313",
       "title": "Implement profile mode distribution and controllability comparison",
       "specAcceptance": "Reserved controls route and seven groups, filters by group/action/agent/evidence/scope; same canonical assessment data no duplicate support flags; link standalone controllability from agent profile and preserve comparison with multiple agents; canonical-profile mode counts per agent/theme with overlap and visible/full denominator, filters/reset; Control path detail shows explicit permissions/constraints/source and unknown or conditional states, no portability or quality score; UI and schema fixture tests validate target/action/probe references/filters, screen-reader labels, route/back and representative two-agent evidence comparison.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c313-01",
           "criterion": "Reserved controls route and seven groups, filters by group/action/agent/evidence/scope; same canonical assessment data no duplicate support flags; link standalone controllability from agent profile and preserve comparison with multiple agents; canonical-profile mode counts per agent/theme with overlap and visible/full denominator, filters/reset",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c313-verification.md",
+            "src/capability-controls-view.ts",
+            "src/CapabilityAtlas.tsx",
+            "src/CapabilityPathDetail.tsx",
+            "src/atlas-routing.ts",
+            "tests/capability-controls-ui.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/51#issuecomment-8258403614",
+            "https://github.com/divya88ssn/agentwatch/commit/3f46d73c720dfaffac7b72f36e33bf946cefd523"
+          ]
         },
         {
           "id": "c313-02",
           "criterion": "Control path detail shows explicit permissions/constraints/source and unknown or conditional states, no portability or quality score",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c313-verification.md",
+            "src/capability-controls-view.ts",
+            "src/CapabilityAtlas.tsx",
+            "src/CapabilityPathDetail.tsx",
+            "src/atlas-routing.ts",
+            "tests/capability-controls-ui.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/51#issuecomment-8258403614",
+            "https://github.com/divya88ssn/agentwatch/commit/3f46d73c720dfaffac7b72f36e33bf946cefd523"
+          ]
         },
         {
           "id": "c313-03",
           "criterion": "UI and schema fixture tests validate target/action/probe references/filters, screen-reader labels, route/back and representative two-agent evidence comparison",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c313-verification.md",
+            "src/capability-controls-view.ts",
+            "src/CapabilityAtlas.tsx",
+            "src/CapabilityPathDetail.tsx",
+            "src/atlas-routing.ts",
+            "tests/capability-controls-ui.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/51#issuecomment-8258403614",
+            "https://github.com/divya88ssn/agentwatch/commit/3f46d73c720dfaffac7b72f36e33bf946cefd523"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify C313 per F3-04; wait for C308,C310,C311,C312."
-      ]
+      "remaining": []
     },
     {
       "id": "C314",
@@ -978,51 +1003,55 @@
       "title": "Run bounded actual source/candidate rehearsal and handoff",
       "specAcceptance": "Actual bounded official-source attempt and candidate comparison at pinned accepted input; repeat and reproduce no-change or material diff; source/current checks have actual date/time; verify affected canonical/granular/control path and derived mode grouping against exact candidate evidence; Failure/partial recovery replay uses legitimate fixture or observed error labeled correctly, retains prior data and last-success; no scheduled-run claim; Independent semantic review and report of exact scopes, limitations and approved/nonapproved sources; Monday audit and use-case boundary unchanged.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c320-01",
           "criterion": "Actual bounded official-source attempt and candidate comparison at pinned accepted input; repeat and reproduce no-change or material diff; source/current checks have actual date/time; verify affected canonical/granular/control path and derived mode grouping against exact candidate evidence",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c320-verification.md",
             "docs/engineering/phase3-capability-atlas/c320-rehearsal-2026-12-31.json",
             "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-actual.json",
             "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-partial-fixture.json",
             "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-failure-fixture.json",
-            "docs/engineering/source-refresh/README.md"
+            "docs/engineering/source-refresh/README.md",
+            "https://github.com/divya88ssn/agentwatch/pull/52#issuecomment-8258439231",
+            "https://github.com/divya88ssn/agentwatch/commit/c5d8b2aec1e8cbd509db0475967b7caefd9f7e99"
           ]
         },
         {
           "id": "c320-02",
           "criterion": "Failure/partial recovery replay uses legitimate fixture or observed error labeled correctly, retains prior data and last-success; no scheduled-run claim",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c320-verification.md",
             "docs/engineering/phase3-capability-atlas/c320-rehearsal-2026-12-31.json",
             "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-actual.json",
             "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-partial-fixture.json",
             "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-failure-fixture.json",
-            "docs/engineering/source-refresh/README.md"
+            "docs/engineering/source-refresh/README.md",
+            "https://github.com/divya88ssn/agentwatch/pull/52#issuecomment-8258439231",
+            "https://github.com/divya88ssn/agentwatch/commit/c5d8b2aec1e8cbd509db0475967b7caefd9f7e99"
           ]
         },
         {
           "id": "c320-03",
           "criterion": "Independent semantic review and report of exact scopes, limitations and approved/nonapproved sources; Monday audit and use-case boundary unchanged",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c320-verification.md",
             "docs/engineering/phase3-capability-atlas/c320-rehearsal-2026-12-31.json",
             "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-actual.json",
             "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-partial-fixture.json",
             "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-failure-fixture.json",
-            "docs/engineering/source-refresh/README.md"
+            "docs/engineering/source-refresh/README.md",
+            "https://github.com/divya88ssn/agentwatch/pull/52#issuecomment-8258439231",
+            "https://github.com/divya88ssn/agentwatch/commit/c5d8b2aec1e8cbd509db0475967b7caefd9f7e99"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head review of actual source entailment, deterministic receipt and synthetic recovery labels, exact scope/mode projections, data invariants and existing Monday/use-case boundary; reconcile C320 only after review."
-      ]
+      "remaining": []
     },
     {
       "id": "C321",
