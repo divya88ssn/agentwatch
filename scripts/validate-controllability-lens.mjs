@@ -2,7 +2,7 @@ import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 const groupIds=['instructions-configuration','context-memory','skills-expertise','execution-integrations','visibility-evaluation','governance-deployment','portability-conditions'];
 const actions=['inspect','edit','export','import','execute','test','approve','rollback'];
-const frozenHash='762032e74e5b149acb57a02752aeb4791a181f7037431179c087e663b87dd97c';
+const frozenHash='dbedc5ff3cf3c1d075cf9463de0ee1e584f96812dcc39647a3c817a21cf9e726';
 const assert=(ok,message)=>{if(!ok)throw new Error(message);};
 const fields=(obj,keys)=>obj&&typeof obj==='object'&&!Array.isArray(obj)&&Object.keys(obj).sort().join('|')===[...keys].sort().join('|');
 const nonempty=value=>typeof value==='string'&&value.trim()===value&&value.length>0&&value.length<=8192;

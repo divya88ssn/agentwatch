@@ -22,6 +22,8 @@ test('C308 frozen lens seven ordered groups and typed representative actions, mo
  assert.equal(probes.size,7);assert.equal(lens.groups.length,7);
  for(const p of lens.probes){assert(p.definition&&p.exclusions&&p.evidenceRequired&&p.rationale);}
  assert.equal(probe.targetKind,'facet');assert.equal(probe.targetId,'platform-model-provider');assert.equal(probe.action,'edit');
+ const skill=probes.get('skill-authoring-edit');
+ assert.equal(skill.action,'edit');assert.match(skill.definition,/Modify an existing/);assert.match(skill.evidenceRequired,/modification of an existing/);assert.match(skill.exclusions,/Creation or authoring alone/);assert.match(skill.exclusions,/immutable create-only/);assert.match(skill.exclusions,/generic configuration/);
  const change=(transform,regex)=>{const d=structuredClone(lens);transform(d);assert.throws(()=>validateControlLens(d,context.legacy,context.taxonomy),regex);};
  change(d=>d.groups.pop(),/seven/);
  change(d=>d.groups[1]=d.groups[0],/group/);
