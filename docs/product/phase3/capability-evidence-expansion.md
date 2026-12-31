@@ -6,6 +6,8 @@
 
 Deliver broader and deeper comparative capability intelligence for all 21 agents in the 12 domains, enabling users to determine **WHAT** capabilities are documented in each agent/category and **HOW** each is delivered or realized: native, configurable/customizable, integration-dependent, custom-build required, explicitly unsupported, or unverified. A native path is not necessarily editable; configurable is one analytical mode, not the whole goal. Each record must identify actual agent, granular target, exact path, documented scope, lifecycle, evidence quality, source/check/review and constraints. Use category as a comparison of named agents, not an aggregate support claim. Preserve the current domain overlay, drilldown, comparison, historical six-theme/18 canonical rows and separate controllability lens. Users should see which path is suitable for a contemplated workflow, what prerequisites matter, and where evidence remains insufficient.
 
+Apply the [de facto implementation-mode overlay contract](implementation-mode-overlay.md): re-read primary official sources for both granular capability and implementation mechanism, separate ordinary access from required configuration and paired scoped evidence. Weekly incremental overlay refresh is a proposed later handoff to the existing official-source audit after independently reviewed implementation and approved source/scope; the staged initial backfill is separate. No current overlay refresh or schedule change implied.
+
 ## Starting baseline and success definition
 
 [CVR-01 baseline](../../engineering/phase3-capability-atlas/capability-visibility-review-baseline.md) and [CVR-02/03 actual evidence](../../engineering/phase3-capability-atlas/capability-visibility-review-gap-report.md) establish:
