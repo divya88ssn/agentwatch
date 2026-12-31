@@ -758,45 +758,49 @@
       "title": "Implement candidate-only assessment path refresh",
       "specAcceptance": "Normalize and compare exact accepted scope/source inputs with material change, explicit correction/removal, no-change/partial/failure distinctions and retained history; refresh precise agent/target-kind/path identity and scope without reclassifying unrelated profile or companion records; Candidate path only; reject stale base/fingerprint, invalid scope/evidence or duplicate/no-op correction and unreviewed promotion; Offline tests verify deterministic repeat, preserved last-success and history, failed/retry/no-change behavior; no schedule/source scope activation.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c319-01",
           "criterion": "Normalize and compare exact accepted scope/source inputs with material change, explicit correction/removal, no-change/partial/failure distinctions and retained history; refresh precise agent/target-kind/path identity and scope without reclassifying unrelated profile or companion records",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "scripts/capability-assessment-candidates.mjs",
             "tests/capability-assessment-candidates.test.mjs",
             "data/backfill/phase3/candidates/README.md",
-            "docs/engineering/phase3-capability-atlas/c319-verification.md"
+            "docs/engineering/phase3-capability-atlas/c319-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/43#issuecomment-8257574145",
+            "https://github.com/divya88ssn/agentwatch/commit/c663aa6d26b82fb2d0829ae8bac4d394ee4e21bc"
           ]
         },
         {
           "id": "c319-02",
           "criterion": "Candidate path only; reject stale base/fingerprint, invalid scope/evidence or duplicate/no-op correction and unreviewed promotion",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "scripts/capability-assessment-candidates.mjs",
             "tests/capability-assessment-candidates.test.mjs",
             "data/backfill/phase3/candidates/README.md",
-            "docs/engineering/phase3-capability-atlas/c319-verification.md"
+            "docs/engineering/phase3-capability-atlas/c319-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/43#issuecomment-8257574145",
+            "https://github.com/divya88ssn/agentwatch/commit/c663aa6d26b82fb2d0829ae8bac4d394ee4e21bc"
           ]
         },
         {
           "id": "c319-03",
           "criterion": "Offline tests verify deterministic repeat, preserved last-success and history, failed/retry/no-change behavior; no schedule/source scope activation",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "scripts/capability-assessment-candidates.mjs",
             "tests/capability-assessment-candidates.test.mjs",
             "data/backfill/phase3/candidates/README.md",
-            "docs/engineering/phase3-capability-atlas/c319-verification.md"
+            "docs/engineering/phase3-capability-atlas/c319-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/43#issuecomment-8257574145",
+            "https://github.com/divya88ssn/agentwatch/commit/c663aa6d26b82fb2d0829ae8bac4d394ee4e21bc"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head review and integration; C320 actual bounded source rehearsal separate."
-      ]
+      "remaining": []
     },
     {
       "id": "C320",

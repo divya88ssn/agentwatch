@@ -15,3 +15,9 @@ Revised author verification: targeted 6/6, full CI 160/160, six validators/build
 Combined integration-base preparation: merged accepted C314 feature base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` into candidate branch; scoped C319 partial and C314 verified rows both retained. C314 contract/tests/docs and corrected C319 code/tests unchanged; conflict resolved by concatenating durable findings in feature order. Independent combined-head review still pending.
 
 Combined-tree author CI: 166/166 tests, six validators/build and strict-default task/phase text+JSON passed. C314 remains 3/3; C319 partial; no additional feature or P3 product credit.
+
+## Independent reconciliation
+
+Independent exact combined-head PASS `c663aa6d26b82fb2d0829ae8bac4d394ee4e21bc` (tree `e1f25ef6d2d674564a2231f6ebcc5bfe664a26be`), including explicit null control pair fix and accepted C314 base: [review disposition](https://github.com/divya88ssn/agentwatch/pull/43#issuecomment-8257574145). C319 alone reconciled 3/3; prior and C314 rows unchanged, code/tests and accepted datasets unchanged. C320 actual-source rehearsal, no P3 gates, source scope or scheduling changes.
+
+Ledger-only reconciliation combined CI: 166/166 tests, all six validators and production build; strict-default task/phase text+JSON passed. C319 verified, C314 and every other prior row unchanged. Product and operational gates remain separate.
