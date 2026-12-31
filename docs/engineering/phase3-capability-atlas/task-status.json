@@ -446,30 +446,45 @@
       "id": "C310",
       "title": "Research and review three agent profiles and companion targets",
       "specAcceptance": "All frozen leaf/control targets for Hermes/OpenClaw/Dots checked or honestly blocked with actual source/scope/check date or not-attempted reason; pilot 54 canonical, 72 granular and at least 21 control cells separately, reviewed scoped path classifications and unknowns; Every material scoped positive/negative/conditional/removal assertion linked to official evidence and exact candidate revision; independent semantic review with corrections or downgrade; Pilot integrated into approved feature branch only after validators/CI and exact-head reviewer; coverage and unresolved gaps explicit, no tested claims.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "partial",
       "acceptance": [
         {
           "id": "c310-01",
           "criterion": "All frozen leaf/control targets for Hermes/OpenClaw/Dots checked or honestly blocked with actual source/scope/check date or not-attempted reason; pilot 54 canonical, 72 granular and at least 21 control cells separately, reviewed scoped path classifications and unknowns",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c310-verification.md",
+            "data/capability-assessments.json",
+            "data/capability-assessment-coverage.json",
+            "https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257239363"
+          ]
         },
         {
           "id": "c310-02",
           "criterion": "Every material scoped positive/negative/conditional/removal assertion linked to official evidence and exact candidate revision; independent semantic review with corrections or downgrade",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c310-verification.md",
+            "data/capability-assessments.json",
+            "data/capability-assessment-coverage.json",
+            "https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257239363"
+          ]
         },
         {
           "id": "c310-03",
           "criterion": "Pilot integrated into approved feature branch only after validators/CI and exact-head reviewer; coverage and unresolved gaps explicit, no tested claims",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c310-verification.md",
+            "data/capability-assessments.json",
+            "data/capability-assessment-coverage.json",
+            "https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257239363"
+          ]
         }
       ],
       "remaining": [
-        "Implement and independently verify C310 per F3-05; wait for verified C307,C309 before execution."
+        "Independent review of exact integrated candidate tree: compare immutable source packets, all 87 assessment records, 147 pilot cells and 882 untouched cells; verify exact-head CI and coverage/disposition counts before marking criteria passed or merging to the feature branch."
       ]
     },
     {
