@@ -1,0 +1,1232 @@
+{
+  "schemaVersion": 1,
+  "waveId": "depth",
+  "laneId": "self-hosted",
+  "classification": "author source access ledger, not review or publication",
+  "mainVerified": "028413a6c2f631fb7e5ffd3ad2c79bca048a8a32",
+  "candidateFingerprint": "bc95b77b18c1d52ce628fd4f8e09402613aa63bf4e5f69302444766f33fade8e",
+  "canonicalSourceIdentities": 14,
+  "sourceRequests": 78,
+  "successfulHttpResponses": 75,
+  "failedHttpResponses": 3,
+  "sourceRequestsLedger": [
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-github",
+      "url": "https://github.com/openclaw/openclaw/releases",
+      "effective": "https://github.com/openclaw/openclaw/releases",
+      "checkedAt": "2026-12-31T22:06:02.449Z",
+      "statusCode": "200",
+      "size": 1418333,
+      "extractedTextLines": 476,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases",
+      "effective": "https://docs.openclaw.ai/releases",
+      "checkedAt": "2026-12-31T22:06:02.325Z",
+      "statusCode": "200",
+      "size": 251835,
+      "extractedTextLines": 76,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-github",
+      "url": "https://github.com/NousResearch/hermes-agent/releases",
+      "effective": "https://github.com/NousResearch/hermes-agent/releases",
+      "checkedAt": "2026-12-31T22:06:01.614Z",
+      "statusCode": "200",
+      "size": 827442,
+      "extractedTextLines": 427,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs",
+      "effective": "https://hermesagent.com/docs",
+      "checkedAt": "2026-12-31T22:06:01.943Z",
+      "statusCode": "200",
+      "size": 286180,
+      "extractedTextLines": 57,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "nod",
+      "sourceId": "nod-announce",
+      "url": "https://blog.n8n.io/meet-nod/",
+      "effective": "https://blog.n8n.io/meet-nod/",
+      "checkedAt": "2026-12-31T22:06:01.618Z",
+      "statusCode": "200",
+      "size": 32350,
+      "extractedTextLines": 55,
+      "usedDispositionTargets": [
+        "app-creation",
+        "behavior-evaluation",
+        "content-ingestion",
+        "email-interface",
+        "event-execution",
+        "semantic-retrieval",
+        "trace-access",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "nod",
+      "sourceId": "nod-docs",
+      "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+      "effective": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+      "checkedAt": "2026-12-31T22:06:01.452Z",
+      "statusCode": "200",
+      "size": 70097,
+      "extractedTextLines": 43,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "app-creation",
+        "content-ingestion",
+        "email-interface",
+        "event-execution",
+        "mcp-client",
+        "task-decomposition",
+        "task-planning",
+        "task-resumption",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "url": "https://github.com/n8n-io/nod/releases",
+      "effective": "https://github.com/n8n-io/nod/releases",
+      "checkedAt": "2026-12-31T22:06:01.647Z",
+      "statusCode": "200",
+      "size": 604053,
+      "extractedTextLines": 329,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "app-creation",
+        "behavior-evaluation",
+        "content-ingestion",
+        "event-execution",
+        "feedback-refinement",
+        "mcp-client",
+        "semantic-retrieval",
+        "skill-authoring",
+        "task-decomposition",
+        "task-planning",
+        "task-resumption"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "khoj",
+      "sourceId": "khoj-github",
+      "url": "https://github.com/khoj-ai/khoj/releases",
+      "effective": "https://github.com/khoj-ai/khoj/releases",
+      "checkedAt": "2026-12-31T22:06:01.694Z",
+      "statusCode": "200",
+      "size": 378452,
+      "extractedTextLines": 86,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "background-execution",
+        "browser-execution",
+        "email-interface",
+        "event-execution",
+        "feedback-refinement",
+        "file-operations",
+        "parallel-agents",
+        "procedural-memory",
+        "recurring-execution",
+        "skill-authoring",
+        "task-decomposition",
+        "task-planning",
+        "task-resumption",
+        "trace-access",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "khoj",
+      "sourceId": "khoj-dev",
+      "url": "https://docs.khoj.dev/contributing/development/",
+      "effective": "https://docs.khoj.dev/contributing/development/",
+      "checkedAt": "2026-12-31T22:06:02.032Z",
+      "statusCode": "200",
+      "size": 55789,
+      "extractedTextLines": 129,
+      "usedDispositionTargets": [
+        "app-connectors",
+        "app-creation",
+        "background-execution",
+        "behavior-evaluation",
+        "feedback-refinement",
+        "file-operations",
+        "semantic-retrieval",
+        "skill-authoring",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "open-interpreter",
+      "sourceId": "open-interpreter-github",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases",
+      "effective": "https://github.com/openinterpreter/openinterpreter/releases",
+      "checkedAt": "2026-12-31T22:06:01.486Z",
+      "statusCode": "200",
+      "size": 439488,
+      "extractedTextLines": 40,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "app-connectors",
+        "app-creation",
+        "background-execution",
+        "behavior-evaluation",
+        "content-ingestion",
+        "email-interface",
+        "event-execution",
+        "feedback-refinement",
+        "file-operations",
+        "long-term-memory",
+        "mcp-client",
+        "parallel-agents",
+        "procedural-memory",
+        "recurring-execution",
+        "semantic-retrieval",
+        "skill-authoring",
+        "task-decomposition",
+        "task-planning",
+        "task-resumption",
+        "trace-access",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "open-interpreter",
+      "sourceId": "open-interpreter-repo",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "effective": "https://github.com/openinterpreter/openinterpreter",
+      "checkedAt": "2026-12-31T22:06:01.349Z",
+      "statusCode": "200",
+      "size": 360237,
+      "extractedTextLines": 128,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "app-connectors",
+        "app-creation",
+        "background-execution",
+        "behavior-evaluation",
+        "content-ingestion",
+        "email-interface",
+        "event-execution",
+        "feedback-refinement",
+        "file-operations",
+        "long-term-memory",
+        "mcp-client",
+        "parallel-agents",
+        "procedural-memory",
+        "recurring-execution",
+        "semantic-retrieval",
+        "skill-authoring",
+        "task-decomposition",
+        "task-planning",
+        "task-resumption",
+        "trace-access",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-notes",
+      "url": "https://github.com/nanocoai/nanoclaw/blob/main/CHANGELOG.md",
+      "effective": "https://github.com/nanocoai/nanoclaw/blob/main/CHANGELOG.md",
+      "checkedAt": "2026-12-31T22:06:01.572Z",
+      "statusCode": "200",
+      "size": 869020,
+      "extractedTextLines": 409,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "app-creation",
+        "behavior-evaluation",
+        "browser-execution",
+        "content-ingestion",
+        "feedback-refinement",
+        "long-term-memory",
+        "mcp-client",
+        "parallel-agents",
+        "procedural-memory",
+        "semantic-retrieval",
+        "skill-authoring",
+        "task-decomposition",
+        "task-planning",
+        "task-resumption",
+        "trace-access",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-repo",
+      "url": "https://github.com/nanocoai/nanoclaw",
+      "effective": "https://github.com/nanocoai/nanoclaw",
+      "checkedAt": "2026-12-31T22:06:05.455Z",
+      "statusCode": "200",
+      "size": 433644,
+      "extractedTextLines": 207,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "app-connectors",
+        "app-creation",
+        "behavior-evaluation",
+        "browser-execution",
+        "content-ingestion",
+        "email-interface",
+        "feedback-refinement",
+        "file-operations",
+        "long-term-memory",
+        "parallel-agents",
+        "procedural-memory",
+        "semantic-retrieval",
+        "task-decomposition",
+        "task-planning",
+        "task-resumption",
+        "trace-access",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "url": "https://github.com/nanocoai/nanoclaw/releases",
+      "effective": "https://github.com/nanocoai/nanoclaw/releases",
+      "checkedAt": "2026-12-31T22:06:05.744Z",
+      "statusCode": "200",
+      "size": 599457,
+      "extractedTextLines": 84,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/skills",
+      "effective": "https://hermesagent.com/docs/user-guide/features/skills",
+      "checkedAt": "2026-12-31T22:06:05.683Z",
+      "statusCode": "200",
+      "size": 853153,
+      "extractedTextLines": 392,
+      "usedDispositionTargets": [
+        "app-creation",
+        "content-ingestion",
+        "feedback-refinement",
+        "skill-authoring"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/memory",
+      "effective": "https://hermesagent.com/docs/user-guide/features/memory",
+      "checkedAt": "2026-12-31T22:06:05.734Z",
+      "statusCode": "200",
+      "size": 509682,
+      "extractedTextLines": 213,
+      "usedDispositionTargets": [
+        "long-term-memory",
+        "procedural-memory"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/memory-providers",
+      "effective": "https://hermesagent.com/docs/user-guide/features/memory-providers",
+      "checkedAt": "2026-12-31T22:06:05.626Z",
+      "statusCode": "200",
+      "size": 645015,
+      "extractedTextLines": 310,
+      "usedDispositionTargets": [
+        "semantic-retrieval"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/tools",
+      "effective": "https://hermesagent.com/docs/user-guide/features/tools",
+      "checkedAt": "2026-12-31T22:06:05.565Z",
+      "statusCode": "200",
+      "size": 445910,
+      "extractedTextLines": 121,
+      "usedDispositionTargets": [
+        "app-connectors",
+        "app-creation",
+        "file-operations"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/browser",
+      "effective": "https://hermesagent.com/docs/user-guide/features/browser",
+      "checkedAt": "2026-12-31T22:06:05.426Z",
+      "statusCode": "200",
+      "size": 522332,
+      "extractedTextLines": 196,
+      "usedDispositionTargets": [
+        "browser-execution"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+      "effective": "https://hermesagent.com/docs/user-guide/features/delegation",
+      "checkedAt": "2026-12-31T22:06:05.683Z",
+      "statusCode": "200",
+      "size": 756841,
+      "extractedTextLines": 314,
+      "usedDispositionTargets": [
+        "background-execution",
+        "behavior-evaluation",
+        "parallel-agents",
+        "task-decomposition"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/cron",
+      "effective": "https://hermesagent.com/docs/user-guide/features/cron",
+      "checkedAt": "2026-12-31T22:06:05.562Z",
+      "statusCode": "200",
+      "size": 1144966,
+      "extractedTextLines": 541,
+      "usedDispositionTargets": [
+        "event-execution",
+        "recurring-execution",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/mcp",
+      "effective": "https://hermesagent.com/docs/user-guide/features/mcp",
+      "checkedAt": "2026-12-31T22:06:05.548Z",
+      "statusCode": "200",
+      "size": 845967,
+      "extractedTextLines": 363,
+      "usedDispositionTargets": [
+        "mcp-client"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/profiles",
+      "effective": "https://hermesagent.com/docs/user-guide/profiles",
+      "checkedAt": "2026-12-31T22:06:05.349Z",
+      "statusCode": "200",
+      "size": 515992,
+      "extractedTextLines": 163,
+      "usedDispositionTargets": [
+        "app-creation",
+        "chat-interface"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/sessions",
+      "effective": "https://hermesagent.com/docs/user-guide/sessions",
+      "checkedAt": "2026-12-31T22:06:05.750Z",
+      "statusCode": "200",
+      "size": 859658,
+      "extractedTextLines": 414,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/configuration",
+      "effective": "https://hermesagent.com/docs/user-guide/configuration",
+      "checkedAt": "2026-12-31T22:06:07.478Z",
+      "statusCode": "200",
+      "size": 2486370,
+      "extractedTextLines": 1252,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/messaging",
+      "effective": "https://hermesagent.com/docs/user-guide/messaging",
+      "checkedAt": "2026-12-31T22:06:07.577Z",
+      "statusCode": "200",
+      "size": 840729,
+      "extractedTextLines": 428,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/bot-mode",
+      "effective": "https://hermesagent.com/docs/user-guide/bot-mode",
+      "checkedAt": "2026-12-31T22:06:07.391Z",
+      "statusCode": "200",
+      "size": 587087,
+      "extractedTextLines": 212,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/personality",
+      "effective": "https://hermesagent.com/docs/user-guide/features/personality",
+      "checkedAt": "2026-12-31T22:06:07.310Z",
+      "statusCode": "200",
+      "size": 364914,
+      "extractedTextLines": 154,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/context-files",
+      "effective": "https://hermesagent.com/docs/user-guide/features/context-files",
+      "checkedAt": "2026-12-31T22:06:07.261Z",
+      "statusCode": "200",
+      "size": 360232,
+      "extractedTextLines": 101,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/security",
+      "effective": "https://hermesagent.com/docs/user-guide/security",
+      "checkedAt": "2026-12-31T22:06:07.422Z",
+      "statusCode": "200",
+      "size": 944133,
+      "extractedTextLines": 564,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/email",
+      "effective": "https://hermesagent.com/docs/user-guide/features/email",
+      "checkedAt": "2026-12-31T22:06:07.626Z",
+      "statusCode": "404",
+      "size": 208193,
+      "extractedTextLines": 0,
+      "usedDispositionTargets": [],
+      "status": "HTTP failure, not used as evidence",
+      "limitation": "Unsuccessful product-scope descendant lookup; use exact linked official pages when available. No unsupported inference."
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/hooks",
+      "effective": "https://hermesagent.com/docs/user-guide/features/hooks",
+      "checkedAt": "2026-12-31T22:06:07.521Z",
+      "statusCode": "200",
+      "size": 1972580,
+      "extractedTextLines": 845,
+      "usedDispositionTargets": [
+        "event-execution"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/email-gateway",
+      "effective": "https://hermesagent.com/docs/user-guide/features/email-gateway",
+      "checkedAt": "2026-12-31T22:06:07.470Z",
+      "statusCode": "404",
+      "size": 208209,
+      "extractedTextLines": 0,
+      "usedDispositionTargets": [],
+      "status": "HTTP failure, not used as evidence",
+      "limitation": "Unsuccessful product-scope descendant lookup; use exact linked official pages when available. No unsupported inference."
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/features/evaluation",
+      "effective": "https://hermesagent.com/docs/user-guide/features/evaluation",
+      "checkedAt": "2026-12-31T22:06:07.582Z",
+      "statusCode": "404",
+      "size": 208203,
+      "extractedTextLines": 0,
+      "usedDispositionTargets": [],
+      "status": "HTTP failure, not used as evidence",
+      "limitation": "Unsuccessful product-scope descendant lookup; use exact linked official pages when available. No unsupported inference."
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.12.24",
+      "effective": "https://docs.openclaw.ai/releases/2026.12.24",
+      "checkedAt": "2026-12-31T22:06:08.671Z",
+      "statusCode": "200",
+      "size": 994651,
+      "extractedTextLines": 1924,
+      "usedDispositionTargets": [
+        "app-creation",
+        "email-interface"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.11.10",
+      "effective": "https://docs.openclaw.ai/releases/2026.11.10",
+      "checkedAt": "2026-12-31T22:06:08.754Z",
+      "statusCode": "200",
+      "size": 2879476,
+      "extractedTextLines": 9052,
+      "usedDispositionTargets": [
+        "browser-execution"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.10.5",
+      "effective": "https://docs.openclaw.ai/releases/2026.10.5",
+      "checkedAt": "2026-12-31T22:06:08.423Z",
+      "statusCode": "200",
+      "size": 1272946,
+      "extractedTextLines": 1667,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.10.1",
+      "effective": "https://docs.openclaw.ai/releases/2026.10.1",
+      "checkedAt": "2026-12-31T22:06:08.680Z",
+      "statusCode": "200",
+      "size": 1423766,
+      "extractedTextLines": 1789,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "email-interface",
+        "parallel-agents",
+        "task-decomposition",
+        "task-planning"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.9.6",
+      "effective": "https://docs.openclaw.ai/releases/2026.9.6",
+      "checkedAt": "2026-12-31T22:06:08.429Z",
+      "statusCode": "200",
+      "size": 1854254,
+      "extractedTextLines": 3398,
+      "usedDispositionTargets": [
+        "app-connectors",
+        "recurring-execution",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.9.5",
+      "effective": "https://docs.openclaw.ai/releases/2026.9.5",
+      "checkedAt": "2026-12-31T22:06:08.703Z",
+      "statusCode": "200",
+      "size": 2306556,
+      "extractedTextLines": 4938,
+      "usedDispositionTargets": [
+        "email-interface",
+        "file-operations",
+        "parallel-agents",
+        "task-decomposition",
+        "task-planning"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-github",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+      "effective": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+      "checkedAt": "2026-12-31T22:06:10.650Z",
+      "statusCode": "200",
+      "size": 165466,
+      "extractedTextLines": 23,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-github",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "effective": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
+      "checkedAt": "2026-12-31T22:06:10.562Z",
+      "statusCode": "200",
+      "size": 166860,
+      "extractedTextLines": 23,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-github",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17",
+      "effective": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17",
+      "checkedAt": "2026-12-31T22:06:10.690Z",
+      "statusCode": "200",
+      "size": 167899,
+      "extractedTextLines": 23,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-github",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
+      "effective": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
+      "checkedAt": "2026-12-31T22:06:10.828Z",
+      "statusCode": "200",
+      "size": 636288,
+      "extractedTextLines": 536,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-github",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
+      "effective": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
+      "checkedAt": "2026-12-31T22:06:10.651Z",
+      "statusCode": "200",
+      "size": 165013,
+      "extractedTextLines": 22,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-github",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "effective": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "checkedAt": "2026-12-31T22:06:10.599Z",
+      "statusCode": "200",
+      "size": 160260,
+      "extractedTextLines": 26,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-github",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "effective": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "checkedAt": "2026-12-31T22:06:10.680Z",
+      "statusCode": "200",
+      "size": 160444,
+      "extractedTextLines": 26,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-github",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "effective": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "checkedAt": "2026-12-31T22:06:10.759Z",
+      "statusCode": "200",
+      "size": 543981,
+      "extractedTextLines": 310,
+      "usedDispositionTargets": [
+        "app-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-github",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "effective": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "checkedAt": "2026-12-31T22:06:10.479Z",
+      "statusCode": "200",
+      "size": 156935,
+      "extractedTextLines": 22,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-github",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "effective": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "checkedAt": "2026-12-31T22:06:10.482Z",
+      "statusCode": "200",
+      "size": 155421,
+      "extractedTextLines": 20,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4",
+      "effective": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4",
+      "checkedAt": "2026-12-31T22:06:10.686Z",
+      "statusCode": "200",
+      "size": 171059,
+      "extractedTextLines": 52,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.0",
+      "effective": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.0",
+      "checkedAt": "2026-12-31T22:06:10.599Z",
+      "statusCode": "200",
+      "size": 169764,
+      "extractedTextLines": 49,
+      "usedDispositionTargets": [
+        "behavior-evaluation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.17",
+      "effective": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.17",
+      "checkedAt": "2026-12-31T22:06:17.116Z",
+      "statusCode": "200",
+      "size": 175927,
+      "extractedTextLines": 50,
+      "usedDispositionTargets": [
+        "task-planning",
+        "task-resumption",
+        "trace-access"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "khoj",
+      "sourceId": "khoj-github",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "effective": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0",
+      "checkedAt": "2026-12-31T22:06:17.047Z",
+      "statusCode": "200",
+      "size": 155666,
+      "extractedTextLines": 27,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "app-connectors",
+        "app-creation",
+        "background-execution",
+        "behavior-evaluation",
+        "browser-execution",
+        "email-interface",
+        "event-execution",
+        "feedback-refinement",
+        "file-operations",
+        "parallel-agents",
+        "procedural-memory",
+        "recurring-execution",
+        "semantic-retrieval",
+        "skill-authoring",
+        "task-decomposition",
+        "task-planning",
+        "task-resumption",
+        "trace-access",
+        "workflow-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "khoj",
+      "sourceId": "khoj-github",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/1.42.10",
+      "effective": "https://github.com/khoj-ai/khoj/releases/tag/1.42.10",
+      "checkedAt": "2026-12-31T22:06:17.134Z",
+      "statusCode": "200",
+      "size": 149866,
+      "extractedTextLines": 3,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "khoj",
+      "sourceId": "khoj-github",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/1.42.9",
+      "effective": "https://github.com/khoj-ai/khoj/releases/tag/1.42.9",
+      "checkedAt": "2026-12-31T22:06:17.041Z",
+      "statusCode": "200",
+      "size": 147844,
+      "extractedTextLines": 5,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "khoj",
+      "sourceId": "khoj-github",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/1.42.8",
+      "effective": "https://github.com/khoj-ai/khoj/releases/tag/1.42.8",
+      "checkedAt": "2026-12-31T22:06:17.175Z",
+      "statusCode": "200",
+      "size": 147711,
+      "extractedTextLines": 4,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "khoj",
+      "sourceId": "khoj-github",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/1.42.7",
+      "effective": "https://github.com/khoj-ai/khoj/releases/tag/1.42.7",
+      "checkedAt": "2026-12-31T22:06:17.179Z",
+      "statusCode": "200",
+      "size": 155642,
+      "extractedTextLines": 10,
+      "usedDispositionTargets": [
+        "semantic-retrieval"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "open-interpreter",
+      "sourceId": "open-interpreter-github",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71",
+      "effective": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71",
+      "checkedAt": "2026-12-31T22:06:17.130Z",
+      "statusCode": "200",
+      "size": 152855,
+      "extractedTextLines": 4,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "mcp-client",
+        "parallel-agents",
+        "task-decomposition",
+        "task-planning"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "open-interpreter",
+      "sourceId": "open-interpreter-github",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70",
+      "effective": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70",
+      "checkedAt": "2026-12-31T22:06:17.007Z",
+      "statusCode": "200",
+      "size": 150743,
+      "extractedTextLines": 6,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "open-interpreter",
+      "sourceId": "open-interpreter-github",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65",
+      "effective": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65",
+      "checkedAt": "2026-12-31T22:06:17.175Z",
+      "statusCode": "200",
+      "size": 150935,
+      "extractedTextLines": 8,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "mcp-client",
+        "parallel-agents",
+        "task-decomposition",
+        "task-planning"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "open-interpreter",
+      "sourceId": "open-interpreter-github",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64",
+      "effective": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64",
+      "checkedAt": "2026-12-31T22:06:17.090Z",
+      "statusCode": "200",
+      "size": 150615,
+      "extractedTextLines": 6,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "open-interpreter",
+      "sourceId": "open-interpreter-github",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61",
+      "effective": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61",
+      "checkedAt": "2026-12-31T22:06:17.234Z",
+      "statusCode": "200",
+      "size": 159924,
+      "extractedTextLines": 6,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+      "effective": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+      "checkedAt": "2026-12-31T22:06:17.246Z",
+      "statusCode": "200",
+      "size": 365887,
+      "extractedTextLines": 300,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "app-creation",
+        "behavior-evaluation",
+        "content-ingestion",
+        "feedback-refinement",
+        "long-term-memory",
+        "parallel-agents",
+        "semantic-retrieval",
+        "task-decomposition",
+        "task-planning",
+        "task-resumption"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0",
+      "effective": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.10.0",
+      "checkedAt": "2026-12-31T22:06:20.066Z",
+      "statusCode": "200",
+      "size": 234471,
+      "extractedTextLines": 128,
+      "usedDispositionTargets": [
+        "browser-execution",
+        "trace-access"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "nanoclaw",
+      "sourceId": "nanoclaw-github",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2.4.0",
+      "effective": "https://github.com/nanocoai/nanoclaw/releases/tag/v2.4.0",
+      "checkedAt": "2026-12-31T22:06:19.962Z",
+      "statusCode": "200",
+      "size": 238383,
+      "extractedTextLines": 137,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.2",
+      "effective": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.2",
+      "checkedAt": "2026-12-31T22:06:19.934Z",
+      "statusCode": "200",
+      "size": 175960,
+      "extractedTextLines": 55,
+      "usedDispositionTargets": [
+        "agent-delegation",
+        "mcp-client",
+        "task-decomposition",
+        "trace-access"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "nod",
+      "sourceId": "nod-github",
+      "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.3",
+      "effective": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.3",
+      "checkedAt": "2026-12-31T22:06:19.853Z",
+      "statusCode": "200",
+      "size": 173475,
+      "extractedTextLines": 65,
+      "usedDispositionTargets": [
+        "semantic-retrieval"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.12.9",
+      "effective": "https://docs.openclaw.ai/releases/2026.12.9",
+      "checkedAt": "2026-12-31T22:09:17.143Z",
+      "statusCode": "200",
+      "size": 803763,
+      "extractedTextLines": 1324,
+      "usedDispositionTargets": [
+        "app-creation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.12.1",
+      "effective": "https://docs.openclaw.ai/releases/2026.12.1",
+      "checkedAt": "2026-12-31T22:09:17.163Z",
+      "statusCode": "200",
+      "size": 2428271,
+      "extractedTextLines": 7531,
+      "usedDispositionTargets": [
+        "app-creation",
+        "task-decomposition",
+        "task-planning"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.12.21",
+      "effective": "https://docs.openclaw.ai/releases/2026.12.21",
+      "checkedAt": "2026-12-31T22:09:17.186Z",
+      "statusCode": "200",
+      "size": 1224136,
+      "extractedTextLines": 2755,
+      "usedDispositionTargets": [
+        "event-execution"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.12.18",
+      "effective": "https://docs.openclaw.ai/releases/2026.12.18",
+      "checkedAt": "2026-12-31T22:09:17.151Z",
+      "statusCode": "200",
+      "size": 1500286,
+      "extractedTextLines": 3676,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.10.10",
+      "effective": "https://docs.openclaw.ai/releases/2026.10.10",
+      "checkedAt": "2026-12-31T22:09:17.182Z",
+      "statusCode": "200",
+      "size": 2038429,
+      "extractedTextLines": 3212,
+      "usedDispositionTargets": [
+        "behavior-evaluation"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.9.3",
+      "effective": "https://docs.openclaw.ai/releases/2026.9.3",
+      "checkedAt": "2026-12-31T22:09:17.106Z",
+      "statusCode": "200",
+      "size": 1141290,
+      "extractedTextLines": 2181,
+      "usedDispositionTargets": [
+        "semantic-retrieval"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.9.4",
+      "effective": "https://docs.openclaw.ai/releases/2026.9.4",
+      "checkedAt": "2026-12-31T22:09:17.029Z",
+      "statusCode": "200",
+      "size": 1088916,
+      "extractedTextLines": 1858,
+      "usedDispositionTargets": [
+        "feedback-refinement"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "openclaw",
+      "sourceId": "openclaw-notes",
+      "url": "https://docs.openclaw.ai/releases/2026.8.1",
+      "effective": "https://docs.openclaw.ai/releases/2026.8.1",
+      "checkedAt": "2026-12-31T22:09:17.108Z",
+      "statusCode": "200",
+      "size": 223784,
+      "extractedTextLines": 24,
+      "usedDispositionTargets": [],
+      "status": "HTTP success, source discovery/target search only, no asserted evidence"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/messaging/email",
+      "effective": "https://hermesagent.com/docs/user-guide/messaging/email",
+      "checkedAt": "2026-12-31T22:09:51.704Z",
+      "statusCode": "200",
+      "size": 361929,
+      "extractedTextLines": 112,
+      "usedDispositionTargets": [
+        "email-interface"
+      ],
+      "status": "HTTP success, inspected"
+    },
+    {
+      "agentId": "hermes",
+      "sourceId": "hermes-docs",
+      "url": "https://hermesagent.com/docs/user-guide/messaging/webhooks",
+      "effective": "https://hermesagent.com/docs/user-guide/messaging/webhooks",
+      "checkedAt": "2026-12-31T22:09:51.671Z",
+      "statusCode": "200",
+      "size": 693730,
+      "extractedTextLines": 315,
+      "usedDispositionTargets": [
+        "event-execution"
+      ],
+      "status": "HTTP success, inspected"
+    }
+  ]
+}

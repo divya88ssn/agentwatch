@@ -1,0 +1,985 @@
+{
+  "waveId": "depth",
+  "laneId": "self-hosted",
+  "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+  "packetSha256": "bc95b77b18c1d52ce628fd4f8e09402613aa63bf4e5f69302444766f33fade8e",
+  "reviewer": "cee04_gate_review",
+  "reviewedAt": "2026-12-31T22:13:24Z",
+  "outcome": "pass",
+  "reviewRef": "cee05-depth-oss-independent-review",
+  "dispositions": [
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-oss-independent-review"
+    }
+  ],
+  "materialPaths": [
+    {
+      "recordId": "hermes-cee05-email-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee05-event-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee05-event-execution-2",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee05-workflow-creation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee05-app-connectors",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee05-email-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee05-file-operations",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee05-mcp-client",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee05-skill-authoring",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nod-cee05-feedback-refinement",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nod-cee05-skill-authoring",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nod-cee05-workflow-creation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee05-agent-delegation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee05-app-connectors",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee05-behavior-evaluation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee05-browser-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee05-event-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee05-feedback-refinement",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee05-file-operations",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee05-recurring-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee05-semantic-retrieval",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee05-workflow-creation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    }
+  ],
+  "unresolvedKeys": [
+    "[\"hermes\",\"v2-leaf\",\"app-creation\"]",
+    "[\"khoj\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"khoj\",\"v2-leaf\",\"app-connectors\"]",
+    "[\"khoj\",\"v2-leaf\",\"app-creation\"]",
+    "[\"khoj\",\"v2-leaf\",\"background-execution\"]",
+    "[\"khoj\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"khoj\",\"v2-leaf\",\"browser-execution\"]",
+    "[\"khoj\",\"v2-leaf\",\"email-interface\"]",
+    "[\"khoj\",\"v2-leaf\",\"event-execution\"]",
+    "[\"khoj\",\"v2-leaf\",\"feedback-refinement\"]",
+    "[\"khoj\",\"v2-leaf\",\"file-operations\"]",
+    "[\"khoj\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"khoj\",\"v2-leaf\",\"procedural-memory\"]",
+    "[\"khoj\",\"v2-leaf\",\"recurring-execution\"]",
+    "[\"khoj\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"khoj\",\"v2-leaf\",\"skill-authoring\"]",
+    "[\"khoj\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"khoj\",\"v2-leaf\",\"task-planning\"]",
+    "[\"khoj\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"khoj\",\"v2-leaf\",\"trace-access\"]",
+    "[\"khoj\",\"v2-leaf\",\"workflow-creation\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"app-creation\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"browser-execution\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"content-ingestion\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"feedback-refinement\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"long-term-memory\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"procedural-memory\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"task-planning\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"trace-access\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"workflow-creation\"]",
+    "[\"nod\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"nod\",\"v2-leaf\",\"app-creation\"]",
+    "[\"nod\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"nod\",\"v2-leaf\",\"content-ingestion\"]",
+    "[\"nod\",\"v2-leaf\",\"email-interface\"]",
+    "[\"nod\",\"v2-leaf\",\"event-execution\"]",
+    "[\"nod\",\"v2-leaf\",\"mcp-client\"]",
+    "[\"nod\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"nod\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"nod\",\"v2-leaf\",\"task-planning\"]",
+    "[\"nod\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"nod\",\"v2-leaf\",\"trace-access\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"app-connectors\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"app-creation\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"background-execution\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"content-ingestion\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"email-interface\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"event-execution\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"feedback-refinement\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"file-operations\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"long-term-memory\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"mcp-client\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"procedural-memory\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"recurring-execution\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"skill-authoring\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"task-planning\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"trace-access\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"workflow-creation\"]",
+    "[\"openclaw\",\"v2-leaf\",\"app-creation\"]",
+    "[\"openclaw\",\"v2-leaf\",\"email-interface\"]",
+    "[\"openclaw\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"openclaw\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"openclaw\",\"v2-leaf\",\"task-planning\"]"
+  ]
+}
