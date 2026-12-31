@@ -131,3 +131,22 @@ test('v2 adjudicates split/merged gold atoms once, optional mapping outside gold
  const merged={...judgement,submissionFingerprint:one.submissionFingerprint,goldFingerprint:reverseGold.goldFingerprint,rows:[{...judgement.rows[0],kindDisposition:'correct',judgments:[{...judgement.rows[0].judgments[0],goldIds:['g1','g2'],kindDisposition:'correct'}],goldCoverage:['g1','g2'].map(goldId=>({goldId,factIds:['f1'],disposition:'full',reason:'Single claim covers both source atoms.'}))}]};
  const mergedOut=evaluateSession(packet,one,reverseGold,merged,catalog,taxonomy);assert.equal(mergedOut.counts.supported,1);assert.equal(mergedOut.counts.goldFull,2);assert.equal(mergedOut.metrics.factRecall.rate,1);
 });
+test('fresh v2 independent holdout fingerprint, source count and contract freeze evidence are retained',()=>{
+ const raw=readFileSync(new URL('../docs/engineering/source-refresh/analyst-cycle3-v2-submission.json',import.meta.url),'utf8'),s=JSON.parse(raw);
+ const m=JSON.parse(readFileSync(new URL('../docs/engineering/source-refresh/analyst-cycle3-v2-manifest.json',import.meta.url)));
+ const prior=JSON.parse(readFileSync(new URL('../docs/engineering/source-refresh/analyst-cycle3-manifest.json',import.meta.url)));
+ const {schemaVersion,sessionId,engineeringBaseline,catalogFingerprint,taxonomyFingerprint,manifest}=m;
+ assert.equal(digest({schemaVersion,sessionId,engineeringBaseline,catalogFingerprint,taxonomyFingerprint,manifest}),m.packetFingerprint);
+ assert.equal(digest(raw),m.lockedSubmissionFileSha256);const {submissionFingerprint,...submission}=s;
+ assert.equal(digest(submission),submissionFingerprint);assert.equal(s.packetFingerprint,m.packetFingerprint);
+ assert.equal(s.schemaVersion,2);assert.equal(s.rows.length,8);assert.equal(s.rows.reduce((n,r)=>n+r.facts.length,0),15);
+ assert.equal(manifest.filter(r=>r.sourceType==='structured-github-release').length,4);
+ const past=new Set(prior.manifest.map(r=>r.sourceId+'|'+r.identity));
+ for(const row of s.rows){
+  assert.equal(past.has(row.sourceId+'|'+row.identity),false);
+  const meta=manifest.find(m=>m.sourceId===row.sourceId&&m.identity===row.identity);
+  assert.equal(row.bodyFingerprint,meta.bodyFingerprint);assert.equal(row.originalStatus,meta.status);assert.equal(Object.hasOwn(row,'body'),false);
+ }
+ for(const [path,h] of Object.entries(m.frozenContractFingerprints))assert.equal(digest(readFileSync(new URL('../'+path,import.meta.url),'utf8')),h);
+ assert.equal(s.publication,'blocked');
+});
