@@ -2,7 +2,9 @@ import {readFileSync,existsSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 import {resolve} from 'node:path';
 
-export const streams=['source-refresh','use-case-registry'];
+export const legacyStreams=['source-refresh','use-case-registry'];
+export const phase3Stream='phase3-capability-atlas';
+export const streams=[...legacyStreams,phase3Stream];
 const impl=new Set(['not-started','in-progress','partial','implemented','blocked']);
 const verified=new Set(['not-run','partial','passed','failed','blocked']);
 const criterionStates=new Set(['pending','partial','passed','failed','blocked']);
@@ -39,6 +41,7 @@ export function validateLedger(ledger,spec,stream,expectedBaseline){
       criterionIds.add(c.id);
       if(c.status==='passed'&&!c.evidence.length)throw Error('Passed criterion needs evidence: '+t.id+'/'+c.id);
     }
+    if(stream===phase3Stream&&(t.acceptance.length!==3||t.acceptance.some((c,i)=>c.id!==t.id.toLowerCase()+'-0'+(i+1))||t.acceptance.map(c=>c.criterion).join('; ')+'.'!==t.specAcceptance))throw Error('Phase 3 decomposed criteria differ from canonical clause or IDs: '+t.id);
     const all=t.acceptance.every(c=>c.status==='passed');
     if(t.verification==='passed'&&(t.implementation!=='implemented'||!all))throw Error('Verification passed without implementation and all criteria: '+t.id);
     if(t.verification!=='passed'&&!t.remaining.length)throw Error('Unverified task needs remaining work: '+t.id);
@@ -55,15 +58,20 @@ export function summarize(ledger){
     remainingTasks:tasks.length-done.length,totalCriteria:criteria.length,passedCriteria:criteria.filter(c=>c.status==='passed').length,
     tasks:tasks.map(t=>({id:t.id,title:t.title,implementation:t.implementation,verification:t.verification,passed:t.acceptance.filter(c=>c.status==='passed').length,total:t.acceptance.length,remaining:t.remaining}))};
 }
+export function readPhase3Baseline(root){
+  const cycle=JSON.parse(readFileSync(resolve(root,'docs/engineering',phase3Stream,'tracking-baseline.json'),'utf8'));
+  if(cycle.schemaVersion!==1||cycle.workstream!==phase3Stream||!sha(cycle.baselineCommit)||!nonempty(cycle.cycleId)||cycle.status!=='registered')throw Error('Invalid Phase 3 tracking baseline');
+  return cycle;
+}
 export function loadStatus(root,{allowMissing=false}={}){
   const cycle=JSON.parse(readFileSync(resolve(root,'docs/engineering/task-tracking-cycle.json'),'utf8'));
   if(cycle.schemaVersion!==1||!sha(cycle.baselineCommit)||!nonempty(cycle.cycleId))throw Error('Invalid task tracking cycle baseline');
   const summaries=[];
   for(const stream of streams){
     const dir=resolve(root,'docs/engineering',stream),path=resolve(dir,'task-status.json');
-    if(!existsSync(path)){if(allowMissing)continue;throw Error('Missing task-status.json: '+stream)}
+    if(!existsSync(path)){if(allowMissing&&legacyStreams.includes(stream))continue;throw Error('Missing task-status.json: '+stream)}
     const ledger=JSON.parse(readFileSync(path,'utf8')),spec=readFileSync(resolve(dir,'tasks.md'),'utf8');
-    summaries.push(summarize(validateLedger(ledger,spec,stream,cycle.baselineCommit)));
+    summaries.push(summarize(validateLedger(ledger,spec,stream,stream===phase3Stream?readPhase3Baseline(root).baselineCommit:cycle.baselineCommit)));
   }
   return summaries;
 }

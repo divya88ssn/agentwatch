@@ -14,3 +14,9 @@ Future agents append stable findings IDs with source/test/PR/accepted SHA, affec
 
 ## December 31 owner clarification
 F3-F06: Agent-first canonical profile and within-capability mode grouping are the default; retain domain browser, agent comparison, evidence drilldown and controllability. Existing taxonomy is six themes/18 IDs; preserve all 18 rows per agent. F3-F07: 378 canonical cells in separate denominator; stable targetKind/targetId/path identity, no crosswalk transfer, nonexclusive distinct-ID mode counts. CI tests collisions, overlaps, all 18 unknown placeholders and outside-target leaves. Previous approved specification preserved in Git history; no implementation credit.
+
+## C301 implementation candidate — December 31, 2026
+
+- C301-F01: existing legacy two-stream task registration and Phase 1/2 product report do not contain Phase 3. The new registry reads the independent Phase 3 tracking baseline and separate product evidence ledger; Phase 3 task acceptance decomposition must reproduce the canonical clause exactly. Existing legacy report keys and counts retain their original meaning.
+- C301-F02: Phase 3 product requirements are a distinct object; strict report refuses a P3 gate marked passed before its mapped verified task prerequisites, even with a superficially nonempty evidence list. Phase 3 and explicitly expanded totals are separate from the legacy aggregate. Planned canonical 378, granular 504, and controls at least 147 targets are reported independently, with actual reviewed values null: this registration does not implement assessment collection/coverage.
+- C301-F03: scoped candidate tests include malformed/absent ledgers, mismatched baseline, duplicate, omitted or altered canonical task/criterion/requirement, and false completion. Actual commands and counts in [C301 evidence](c301-verification.md). Independent exact-head review remains pending; no feature or main merge, runtime, source research or schedule change claimed.

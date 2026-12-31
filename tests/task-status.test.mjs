@@ -30,3 +30,39 @@ test('present workstream ledgers conform to their specs; require both through re
  const root=fileURLToPath(new URL('..',import.meta.url));
  assert.doesNotThrow(()=>loadStatus(root,{allowMissing:true}));
 });
+
+import {mkdtempSync,cpSync,rmSync,readFileSync,writeFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+const actualRoot=fileURLToPath(new URL('..',import.meta.url));
+const p3='docs/engineering/phase3-capability-atlas/';
+function fixture(fn){
+ const root=mkdtempSync(join(tmpdir(),'phase3-ledger-'));
+ try{cpSync(join(actualRoot,'docs'),join(root,'docs'),{recursive:true});fn(root)}
+ finally{rmSync(root,{recursive:true,force:true})}
+}
+function mutate(root,path,fn){const p=join(root,path),v=JSON.parse(readFileSync(p));fn(v);writeFileSync(p,JSON.stringify(v))}
+test('Phase 3 is registered separately; strict prior stream status and counts retained',()=>{
+ const [source,registry,phase3]=loadStatus(actualRoot);
+ assert.deepEqual([source.totalTasks,registry.totalTasks,phase3.totalTasks],[15,7,22]);
+ assert.equal(source.totalCriteria+registry.totalCriteria,71);
+ assert.equal(phase3.totalCriteria,66);
+ assert.notEqual(phase3.baselineCommit,source.baselineCommit);
+ assert.equal(phase3.verifiedComplete+phase3.remainingTasks,22);
+});
+test('Phase 3 missing ledger is rejected even with legacy allowMissing; baseline must match',()=>{
+ fixture(root=>{rmSync(join(root,p3,'task-status.json'));assert.throws(()=>loadStatus(root,{allowMissing:true}),/Missing task-status/)});
+ fixture(root=>{mutate(root,p3+'task-status.json',v=>v.baselineCommit='a'.repeat(40));assert.throws(()=>loadStatus(root),/Invalid ledger header/)});
+ fixture(root=>{mutate(root,p3+'tracking-baseline.json',v=>v.status='proposed-registration-pending');assert.throws(()=>loadStatus(root),/Invalid Phase 3 tracking baseline/)});
+});
+test('Phase 3 rejects omitted, duplicated or altered task/criterion and false completion',()=>{
+ for(const [change,re] of [
+  [v=>v.tasks.pop(),/cover every spec task/],
+  [v=>v.tasks[1].id=v.tasks[0].id,/duplicate task/],
+  [v=>v.tasks[0].specAcceptance='changed',/differs from spec/],
+  [v=>v.tasks[0].acceptance.pop(),/decomposed criteria/],
+  [v=>v.tasks[0].acceptance[0].criterion='changed',/decomposed criteria/],
+  [v=>v.tasks[0].acceptance[0].id='different',/decomposed criteria/],
+  [v=>{v.tasks[0].implementation='implemented';v.tasks[0].verification='passed';v.tasks[0].remaining=[]},/all criteria/]
+ ])fixture(root=>{mutate(root,p3+'task-status.json',change);assert.throws(()=>loadStatus(root),re)});
+});

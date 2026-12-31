@@ -8,30 +8,42 @@
       "id": "C301",
       "title": "Register isolated Phase 3 tracking",
       "specAcceptance": "Phase 3 draft ledger and P3 rows validate against exact canonical acceptance and pinned independent baseline; registration uses revised agent-first spec and three separately labeled coverage denominators; Existing Phase 1/2 accepted counts, legacy 22-task aggregate, source/use-case ledgers and cycle baseline preserved; Phase 3 and expanded totals separately labeled; Tests reject malformed or omitted registered ledger, stale baseline, false completion and changed requirement; strict task and phase CLIs plus full CI pass.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "partial",
       "acceptance": [
         {
           "id": "c301-01",
           "criterion": "Phase 3 draft ledger and P3 rows validate against exact canonical acceptance and pinned independent baseline; registration uses revised agent-first spec and three separately labeled coverage denominators",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c301-verification.md",
+            "tests/task-status.test.mjs",
+            "tests/phase-status.test.mjs"
+          ]
         },
         {
           "id": "c301-02",
           "criterion": "Existing Phase 1/2 accepted counts, legacy 22-task aggregate, source/use-case ledgers and cycle baseline preserved; Phase 3 and expanded totals separately labeled",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c301-verification.md",
+            "tests/task-status.test.mjs",
+            "tests/phase-status.test.mjs"
+          ]
         },
         {
           "id": "c301-03",
           "criterion": "Tests reject malformed or omitted registered ledger, stale baseline, false completion and changed requirement; strict task and phase CLIs plus full CI pass",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c301-verification.md",
+            "tests/task-status.test.mjs",
+            "tests/phase-status.test.mjs"
+          ]
         }
       ],
       "remaining": [
-        "Implement and independently verify C301 per F3-06; requires authorized task assignment."
+        "Independent exact-head review and reviewer disposition before marking C301 passed."
       ]
     },
     {

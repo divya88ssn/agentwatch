@@ -72,3 +72,7 @@ Each lane records material source discoveries, review findings, corrections, lim
 ## Phase-level reporting
 
 [Phase-progress guidance](phase-progress.md) defines the denominator and scope. The phase CLI reports versioned product requirement gates, live task/criterion ledger ratios, and actual data coverage separately. Review changes to product gate dispositions and exact acceptance wording; do not inflate scores from counts of code, releases, sources, test cases or hours.
+
+## Phase 3 registration (C301 candidate)
+
+The separate `phase3-capability-atlas/tracking-baseline.json` pins the Phase 3 cycle. Its task and product ledgers are mandatory for strict reporting; the legacy baseline and ledgers are unchanged. Existing JSON `product`, `workstreams`, `overallBacklog` and `coverage` retain the legacy meaning. The task CLI lists the third separately pinned workstream; the phase CLI adds `phase3` (product gates, task groups and planned research targets) and `expandedBacklog` (legacy + Phase 3). The three planned coverage denominators do not establish support, coverage or operational verification; actual reviewed counts remain null until implemented with reviewed data. C301 blocks false passing of a Phase 3 product gate until its mapped task prerequisites are independently verified. Existing optional legacy sibling handling does not excuse missing registered Phase 3 evidence. Independent review of C301 itself remains pending until recorded by the coordinator.

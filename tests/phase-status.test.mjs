@@ -24,3 +24,46 @@ test('phase report integrates complete ledger, actual data coverage and product 
   assert.equal(s.coverage.agentsWithRecurringUseCaseSources.passed,new Set(sources.filter(e=>e.scope==='recurring-discovery-surface'&&e.access==='public').map(e=>e.agentId)).size);
   assert.ok(s.coverage.agentsWithRecurringUseCaseSources.passed>0);
 });
+
+import {mkdtempSync,cpSync,rmSync,writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {tmpdir} from 'node:os';
+const p3root=fileURLToPath(new URL('..',import.meta.url));
+const p3path='docs/engineering/phase3-capability-atlas/product-phase-status.json';
+function p3Fixture(change,re){
+ const root=mkdtempSync(join(tmpdir(),'phase3-product-'));
+ try{
+  cpSync(join(p3root,'docs'),join(root,'docs'),{recursive:true});
+  cpSync(join(p3root,'data'),join(root,'data'),{recursive:true});
+  const path=join(root,p3path),v=JSON.parse(readFileSync(path));if(change===null)rmSync(path);else{change(v);writeFileSync(path,JSON.stringify(v))}
+  assert.throws(()=>phaseStatus(root),re);
+ }finally{rmSync(root,{recursive:true,force:true})}
+}
+test('legacy phase ratios stay distinct; Phase 3 and expanded totals independently labeled',()=>{
+ const s=phaseStatus(p3root);
+ assert.equal(s.product.length,2);
+ assert.equal(s.workstreams.length,2);
+ assert.equal(s.overallBacklog.tasks.total,22);
+ assert.equal(s.overallBacklog.criteria.total,71);
+ assert.equal(s.phase3.product.id,'phase3');
+ assert.equal(s.phase3.product.requirements.total,6);
+ assert.equal(s.phase3.workstream.tasks.total,22);
+ assert.equal(s.phase3.workstream.criteria.total,66);
+ assert.equal(s.phase3.workstream.phases.reduce((n,p)=>n+p.tasks.total,0),22);
+ assert.equal(s.expandedBacklog.tasks.total,44);
+ assert.equal(s.expandedBacklog.criteria.total,137);
+ assert.equal(s.expandedBacklog.tasks.passed,s.overallBacklog.tasks.passed+s.phase3.workstream.tasks.passed);
+ assert.equal(s.expandedBacklog.criteria.passed,s.overallBacklog.criteria.passed+s.phase3.workstream.criteria.passed);
+ assert.deepEqual(s.phase3.researchTargets.canonical,{planned:378,actualReviewed:null});
+ assert.deepEqual(s.phase3.researchTargets.granular,{planned:504,actualReviewed:null});
+ assert.deepEqual(s.phase3.researchTargets.control,{plannedMinimum:147,actualReviewed:null});
+});
+test('Phase 3 product ledger required; rejects stale baseline, missing duplicate changed clauses and false completion',()=>{
+ p3Fixture(null,/ENOENT/);
+ p3Fixture(v=>v.baselineCommit='a'.repeat(40),/Invalid Phase 3 product evidence header/);
+ p3Fixture(v=>v.phases.push(v.phases[0]),/Invalid Phase 3 product evidence header/);
+ p3Fixture(v=>v.phases[0].requirements.pop(),/omits requirements/);
+ p3Fixture(v=>v.phases[0].requirements[1].id='P3-01',/Invalid requirement/);
+ p3Fixture(v=>v.phases[0].requirements[0].specAcceptance='changed',/Invalid requirement/);
+ p3Fixture(v=>{const r=v.phases[0].requirements[0];r.status='passed';r.evidence=['fixture'];r.remaining=''},/before verified task prerequisites/);
+});
