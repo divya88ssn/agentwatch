@@ -324,51 +324,55 @@
       "title": "Freeze control probes and profile distribution tests",
       "specAcceptance": "Seven control groups represented by stable probe IDs, exact action definitions/exclusions, allowed target IDs including model-provider facet and links; Probe-specific evidence required, generic capability cannot establish inspect/edit/export/replay/approval or portability; Freeze at least one representative probe per seven groups, including model-provider choice, before pilot; implement probe and target validation in the assessment validator wired into CI; independent review and negative fixtures; shared fixtures also verify profile mode grouping, distinct capability totals with nonexclusive overlap, same-mode duplicates and targetKind collision.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c308-01",
           "criterion": "Seven control groups represented by stable probe IDs, exact action definitions/exclusions, allowed target IDs including model-provider facet and links",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "data/controllability-lens.json",
             "scripts/validate-controllability-lens.mjs",
             "scripts/validate-capability-assessments.mjs",
             "src/capability-mode-distribution.ts",
             "tests/controllability-lens.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c308-verification.md"
+            "docs/engineering/phase3-capability-atlas/c308-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/35#issuecomment-8256600748",
+            "https://github.com/divya88ssn/agentwatch/commit/ee928ba1e58750e2744b431167f233f7e1ac7c49"
           ]
         },
         {
           "id": "c308-02",
           "criterion": "Probe-specific evidence required, generic capability cannot establish inspect/edit/export/replay/approval or portability",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "data/controllability-lens.json",
             "scripts/validate-controllability-lens.mjs",
             "scripts/validate-capability-assessments.mjs",
             "src/capability-mode-distribution.ts",
             "tests/controllability-lens.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c308-verification.md"
+            "docs/engineering/phase3-capability-atlas/c308-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/35#issuecomment-8256600748",
+            "https://github.com/divya88ssn/agentwatch/commit/ee928ba1e58750e2744b431167f233f7e1ac7c49"
           ]
         },
         {
           "id": "c308-03",
           "criterion": "Freeze at least one representative probe per seven groups, including model-provider choice, before pilot; implement probe and target validation in the assessment validator wired into CI; independent review and negative fixtures; shared fixtures also verify profile mode grouping, distinct capability totals with nonexclusive overlap, same-mode duplicates and targetKind collision",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "data/controllability-lens.json",
             "scripts/validate-controllability-lens.mjs",
             "scripts/validate-capability-assessments.mjs",
             "src/capability-mode-distribution.ts",
             "tests/controllability-lens.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c308-verification.md"
+            "docs/engineering/phase3-capability-atlas/c308-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/35#issuecomment-8256600748",
+            "https://github.com/divya88ssn/agentwatch/commit/ee928ba1e58750e2744b431167f233f7e1ac7c49"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head semantic and implementation review; integration remains separate."
-      ]
+      "remaining": []
     },
     {
       "id": "C309",
