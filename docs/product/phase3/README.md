@@ -4,6 +4,8 @@
 
 ## Outcome and scope: comparative capability intelligence
 
+The [implementation-mode overlay subfeature specification](implementation-mode-overlay.md) establishes the de facto six-mode classification contract, primary-source evidence protocol, detail dispositions, and intended weekly incremental refresh boundary. It refines future curation and acceptance without changing the accepted Phase 3 requirements. The [consolidated implementation-mode overlay task backlog](../../engineering/phase3-capability-atlas/implementation-mode-overlay-tasks.md) records all three streams (product/UI, initial evidence expansion, future incremental maintenance) and checkpoints; no new implementation authorized by this docs-only proposal.
+
 **Primary product goal: comparative capability intelligence across personal autonomous agents and agent categories.** The Atlas helps a researcher understand what each of the **21 personal autonomous agents** can do across capability domains and how each capability is delivered or realized, under which documented conditions. Domains answer **what** capabilities and functional areas are present or researched; implementation modes answer **how** a capability is realized, or whether qualifying support evidence is absent or explicitly negative. The two dimensions are complementary, not alternative taxonomies or rankings. Customizability is one analytical lens within this broader goal: configurable/customizable is one implementation mode, alongside native, integration-dependent, custom-build required, explicitly unsupported and unverified. Actual ability to edit, optimize or transfer behavior requires its own documented control evidence.
 
 Select one agent or a market category in the domain-first main panel. The 12 domains group 56 granular capabilities (plus the separate model/provider facet); the implementation-mode overlay filters individual attributed agent evidence within those same domain headings. The category view exposes differences between constituent agents rather than claiming all members support a capability. The historical sidebar preserves the six themes/18 canonical capabilities; the secondary canonical profile, side-by-side comparison, scoped drilldown and controllability lens remain available.
@@ -35,6 +37,10 @@ The original six Phase 3 feature contracts and canonical acceptance gates below 
 ## Post-acceptance capability visibility review
 
 Use the [bounded owner-review task backlog](../../engineering/phase3-capability-atlas/capability-visibility-review-tasks.md) to freeze the accepted underlying data inventory and review its domain/mode visibility in the actual updated UI. The review has explicit checkpoints before audit, implementation and publication; distinguish display defects from evidence gaps, and do not authorize new research or functionality by this backlog. The existing canonical Phase 3 acceptance gates and ledgers remain unchanged.
+
+## Proposed capability evidence expansion
+
+The completed [visibility review](../../engineering/phase3-capability-atlas/capability-visibility-review-status.md) identified underlying evidence gaps, not a confirmed presentation defect. [Proposed capability evidence expansion](capability-evidence-expansion.md) defines a separate staged WHAT×HOW research extension, with [exact task backlog and checkpoints](../../engineering/phase3-capability-atlas/evidence-expansion/tasks.md). Scope planning only: no research or coding authorized until explicit owner approval. Historical acceptance and frozen C309/C318 evidence remain unchanged.
 
 ## Delivery order
 
