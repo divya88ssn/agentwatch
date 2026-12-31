@@ -143,3 +143,17 @@ test('generic multi-product collections cannot authorize arbitrary descendant pa
  const release=context.releases.entries.find(e=>e.agentId==='siri'&&e.sourceId==='siri-newsroom');
  assert.ok(release); valid({...siri,evidenceRefs:[{sourceId:release.sourceId,url:release.url,kind:'official-release',releaseId:release.id,locator:'Synthetic fixture section'}]});
 });
+
+test('C305/C308 evidence href requires explicit absolute HTTPS authority before WHATWG normalization',()=>{
+ const host='hermesagent.com/docs/synthetic-fixture';
+ for(const url of [
+   'https:'+host,'https:/'+host,'https:///'+host,'https:////'+host,
+   'https://\\'+host,'https:\\'+host,
+   'https://hermesagent.com/\t/docs/synthetic-fixture',
+   'https://hermesagent.com/docs/synthetic-fixture\u0000',
+   'https://hermesagent.com/docs/synthetic-fixture\u007f',
+   'http://'+host,'//'+host,'https://@'+host
+ ]) invalid(/URL|Invalid text/,record({evidenceRefs:[ref({url})]}));
+ // Explicit absolute HTTPS remains accepted, including source locator fragment.
+ valid(record({evidenceRefs:[ref({url:'https://'+host+'#exact-section'})]}));
+});

@@ -60,6 +60,11 @@ function timestamp(value, path) {
   return ms;
 }
 function urlValue(value) {
+  // WHATWG standalone parsing repairs https:host and https:/host, while a
+  // browser resolving those strings against an HTTPS app base can treat them
+  // as same-origin paths. Require an explicit nonempty HTTPS authority first.
+  check(/^https:\/\/[^/?#@\\\s\x00-\x1f\x7f]+(?:[/?#]|$)/i.test(value) &&
+    !/[\x00-\x1f\x7f\\\s]/.test(value),'Unsafe absolute HTTPS URL '+value);
   let url;
   try { url = new URL(value); } catch { throw new Error('Malformed URL '+value); }
   check(url.protocol==='https:' && !url.username && !url.password && !url.port &&
