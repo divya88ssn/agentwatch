@@ -294,42 +294,46 @@
       "title": "Link legacy history and source-level evidence",
       "specAcceptance": "Every displayed material observation resolves exact source/locator, scope and review; related legacy history and current docs labeled separately; exact agent plus canonical/granular/control target and concrete path evidence drilldown; No synthetic history migration or new positive leaf inferred; supersession retains prior evidence and source dates; Tests reject dangling or cross-agent refs and preserve prior release IDs/date/status/mappings, source links and coverage semantics.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c307-01",
           "criterion": "Every displayed material observation resolves exact source/locator, scope and review; related legacy history and current docs labeled separately; exact agent plus canonical/granular/control target and concrete path evidence drilldown",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "src/capability-evidence-detail.ts",
             "tests/capability-evidence-detail.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c307-verification.md"
+            "docs/engineering/phase3-capability-atlas/c307-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/36#issuecomment-8256591184",
+            "https://github.com/divya88ssn/agentwatch/commit/15d6872dd0e8eb1b565cd73bab07899f0c85767c"
           ]
         },
         {
           "id": "c307-02",
           "criterion": "No synthetic history migration or new positive leaf inferred; supersession retains prior evidence and source dates",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "src/capability-evidence-detail.ts",
             "tests/capability-evidence-detail.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c307-verification.md"
+            "docs/engineering/phase3-capability-atlas/c307-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/36#issuecomment-8256591184",
+            "https://github.com/divya88ssn/agentwatch/commit/15d6872dd0e8eb1b565cd73bab07899f0c85767c"
           ]
         },
         {
           "id": "c307-03",
           "criterion": "Tests reject dangling or cross-agent refs and preserve prior release IDs/date/status/mappings, source links and coverage semantics",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "src/capability-evidence-detail.ts",
             "tests/capability-evidence-detail.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c307-verification.md"
+            "docs/engineering/phase3-capability-atlas/c307-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/36#issuecomment-8256591184",
+            "https://github.com/divya88ssn/agentwatch/commit/15d6872dd0e8eb1b565cd73bab07899f0c85767c"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head review of C307 source and detail join helpers, fixtures and all criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "C308",
