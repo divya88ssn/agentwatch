@@ -1,0 +1,1102 @@
+{
+  "waveId": "remaining-breadth",
+  "laneId": "managed",
+  "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+  "packetSha256": "8cec04c965b381be0eddc6bce6b6285d057a6f041d82aeadff94d5599c8d44d3",
+  "reviewer": "cee04-publication-gate-independent-managed",
+  "reviewedAt": "2026-12-31T23:15:41.960Z",
+  "outcome": "pass",
+  "reviewRef": "cee09-managed-independent-review",
+  "dispositions": [
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "duet",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "grok-bot",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "manus-cue",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "perplexity",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "siri",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    },
+    {
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-managed-independent-review"
+    }
+  ],
+  "materialPaths": [
+    {
+      "recordId": "cee-remaining-dots-conditional-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-dots-dashboard-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-dots-messaging-interface-1",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-dots-messaging-interface-2",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-dots-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-dots-skill-reuse",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-dots-voice-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-duet-dashboard-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-duet-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-duet-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-duet-schedule-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-duet-voice-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-grok-bot-api-integration",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-grok-bot-conditional-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-grok-bot-dashboard-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-grok-bot-database-creation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-grok-bot-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-grok-bot-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-grok-bot-skill-reuse",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-grok-bot-voice-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-manus-cue-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-manus-cue-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-manus-cue-schedule-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-manus-cue-voice-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-muse-dashboard-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-muse-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-muse-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-perplexity-api-integration",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-perplexity-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-perplexity-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-perplexity-schedule-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-perplexity-skill-reuse",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-perplexity-voice-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-siri-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-siri-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-siri-voice-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-spark-conditional-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-spark-dashboard-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-spark-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-spark-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-spark-schedule-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-spark-skill-reuse",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    }
+  ],
+  "unresolvedKeys": [
+    "[\"dots\",\"v2-leaf\",\"api-creation\"]",
+    "[\"dots\",\"v2-leaf\",\"api-integration\"]",
+    "[\"dots\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"dots\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"dots\",\"v2-leaf\",\"database-creation\"]",
+    "[\"dots\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"dots\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"dots\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"dots\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"dots\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"dots\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"dots\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"dots\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"duet\",\"v2-leaf\",\"api-creation\"]",
+    "[\"duet\",\"v2-leaf\",\"api-integration\"]",
+    "[\"duet\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"duet\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"duet\",\"v2-leaf\",\"database-creation\"]",
+    "[\"duet\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"duet\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"duet\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"duet\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"duet\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"duet\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"duet\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"duet\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"duet\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"grok-bot\",\"v2-leaf\",\"api-creation\"]",
+    "[\"grok-bot\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"grok-bot\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"grok-bot\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"grok-bot\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"grok-bot\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"manus-cue\",\"v2-leaf\",\"api-creation\"]",
+    "[\"manus-cue\",\"v2-leaf\",\"api-integration\"]",
+    "[\"manus-cue\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"manus-cue\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"manus-cue\",\"v2-leaf\",\"database-creation\"]",
+    "[\"manus-cue\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"manus-cue\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"manus-cue\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"manus-cue\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"manus-cue\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"muse\",\"v2-leaf\",\"api-creation\"]",
+    "[\"muse\",\"v2-leaf\",\"api-integration\"]",
+    "[\"muse\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"muse\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"muse\",\"v2-leaf\",\"database-creation\"]",
+    "[\"muse\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"muse\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"muse\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"muse\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"muse\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"muse\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"muse\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"muse\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"muse\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"perplexity\",\"v2-leaf\",\"api-creation\"]",
+    "[\"perplexity\",\"v2-leaf\",\"api-integration\"]",
+    "[\"perplexity\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"perplexity\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"perplexity\",\"v2-leaf\",\"database-creation\"]",
+    "[\"perplexity\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"perplexity\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"perplexity\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"perplexity\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"perplexity\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"perplexity\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"perplexity\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"perplexity\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"perplexity\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"siri\",\"v2-leaf\",\"api-creation\"]",
+    "[\"siri\",\"v2-leaf\",\"api-integration\"]",
+    "[\"siri\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"siri\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"siri\",\"v2-leaf\",\"database-creation\"]",
+    "[\"siri\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"siri\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"siri\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"siri\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"siri\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"siri\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"siri\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"siri\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"siri\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"spark\",\"v2-leaf\",\"api-creation\"]",
+    "[\"spark\",\"v2-leaf\",\"api-integration\"]",
+    "[\"spark\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"spark\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"spark\",\"v2-leaf\",\"database-creation\"]",
+    "[\"spark\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"spark\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"spark\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"spark\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"spark\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"spark\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"spark\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"spark\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"spark\",\"v2-leaf\",\"webhook-integration\"]"
+  ]
+}
