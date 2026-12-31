@@ -102,3 +102,21 @@ test('C319 new path and material change are separate, repeat base-bound candidat
  const changedBase={...base,assessments:{...base.assessments,records:[...base.assessments.records,observation]}};
  assert.throws(()=>validateCandidate(candidate(),changedBase,context),/fingerprint/);
 });
+
+test('C319 explicit null control pair never aliases a non-control path; valid paired probe retains typed identity',()=>{
+ for(const classification of ['no-change','partial','material-change']){
+  const sourceChecks=classification==='partial'?checks.map(s=>({...s,status:'partial'})):checks;
+  const observation=classification==='material-change'?correct():null;
+  for(const pair of [{controlProbeId:null,controlAction:null},{controlProbeId:'',controlAction:''},{controlProbeId:'model-provider-edit',controlAction:null},{controlProbeId:'model-provider-edit'},{controlAction:'edit'}]){
+   invalid({classification,target:{...target,...pair},sourceChecks,observation},/target\/control pair/);
+  }
+ }
+ assert.equal(valid({}).promotionAllowed,false);
+ // An exact real frozen control target is separate even while unresolved; the
+ // fictional source receipt is not an actual vendor action or capability claim.
+ const control=base.coverage.cells.find(c=>c.agentId==='dots'&&c.controlProbeId==='model-provider-edit');
+ const ctrlTarget={agentId:control.agentId,targetKind:control.targetKind,targetId:control.targetId,controlProbeId:control.controlProbeId,controlAction:control.controlAction,pathKey:'synthetic-scoped-control',scope:target.scope};
+ const receipt=valid({classification:'partial',target:ctrlTarget,sourceChecks:checks.map(c=>({...c,status:'partial'}))});
+ assert.equal(receipt.target.controlProbeId,'model-provider-edit');assert.equal(receipt.target.controlAction,'edit');assert.equal(receipt.promotionAllowed,false);
+ invalid({classification:'partial',target:{...ctrlTarget,controlAction:'inspect'},sourceChecks:checks.map(c=>({...c,status:'partial'}))},/frozen/);
+});

@@ -32,7 +32,7 @@ export function validateCandidate(input,base,context=loadAssessmentContext()){
  assert(['new-observation','material-change','explicit-correction','explicit-removal','no-change','partial','failure','needs-analyst'].includes(input.classification),'Invalid classification');
  assert(text(input.searchScope)&&Array.isArray(input.limitations)&&input.limitations.every(text)&&new Set(input.limitations).size===input.limitations.length&&text(input.nextAction),'Missing bounded search scope, limitations or next action');
  const t=input.target,keys=['agentId','targetKind','targetId','pathKey','scope'];
- assert(fields(t,keys)||fields(t,[...keys,'controlProbeId','controlAction']),'Invalid precise typed path target');
+ assert(fields(t,keys)||(fields(t,[...keys,'controlProbeId','controlAction'])&&text(t.controlProbeId)&&/^[a-zA-Z0-9][a-zA-Z0-9._:-]{0,199}$/.test(t.controlProbeId)&&['inspect','edit','export','import','execute','test','approve','rollback'].includes(t.controlAction)),'Invalid precise typed path target/control pair');
  const s=t.scope;assert(fields(s,[...scopeFields,'prerequisites','permissions'])&&text(s.product)&&scopeFields.slice(1).every(k=>s[k]===null||text(s[k]))&&['prerequisites','permissions'].every(k=>Array.isArray(s[k])&&s[k].every(text)&&new Set(s[k].map(norm)).size===s[k].length)&&text(t.pathKey)&&/^[a-zA-Z0-9][a-zA-Z0-9._:-]{0,199}$/.test(t.pathKey),'Invalid path scope');
  const agent=context.catalog.agents.find(a=>a.id===t.agentId);assert(agent&&(s.product===agent.name||s.product===agent.id),'Unknown agent or exact product scope mismatch');
  validateCoverage(base.coverage,base.assessments,'full',context);
