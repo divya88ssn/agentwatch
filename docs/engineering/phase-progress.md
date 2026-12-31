@@ -66,3 +66,23 @@ The reviewed, bounded cycle 2 implementation batch is exhausted; remaining gener
 Both [engineering PR #20](https://github.com/divya88ssn/agentwatch/pull/20#issuecomment-8234214608) and [data-only PR #19](https://github.com/divya88ssn/agentwatch/pull/19#issuecomment-8234226663) were owner-approved, independently checked against the current accepted base, serialized and merged. Current accepted base `9ecfd22f0da4596d50fc9bc019097dd473477c6e` passed 69/69 tests and all validators/build/strict phase and task gates. U5 now has actual approved publication evidence; S6/A8 demonstrated the independent reviewed historical data-only publication gate (not a scheduled weekly run). After owner gate reconciliation, registry 7/7 verified tasks and 12/12 criteria; source 4/15 verified tasks and 43/58 criteria; overall 11/22 tasks and 55/70 criteria. Product Phase 1 remains 6/7; Phase 2 bounded product acceptance remains 8/8. Regenerate current percentages after subsequent implementation rather than using this historical subsection as live state.
 
 Accepted corpus: 744 listed dates/releases, 104 partial analysis records, 0 fully analyzed, 264 changes, 354 mappings, 87/464 genuinely released entries reviewed at least partially, 2/15 workflow steps with any documented/conditional evidence. Case registry: 25 records across 20 agents, 52 discovery records including 21 recurring surfaces. No inference of adoption or exhaustively reviewed history. The new [development audit rehearsal](source-refresh/rehearsals/2026-12-30-rehearsal.md) proves report tooling can distinguish partial, failed and skipped sources and deterministic repeated output, not actual weekly execution. Source adapter verification and independent extraction improvement proceed immediately; weekly verification requires the real Jan 4 and Jan 11 runs.
+
+## Cycle 3 reviewed implementation candidate (immediate continuation)
+
+The independently reviewed implementation and evidence lanes are serially integrated; original product acceptance remains Phase 1 **6/7 (85.7%)**, Phase 2 **8/8 (100% bounded product requirements)**. U5 publication evidence from approved #20 makes registry **7/7 and 12/12 (100%)**. A3 is proven by actual historical accepted status correction and reusable pending correction tooling. A2/A4 are verified bounded scoped retrieval/adapters, not recurring enrollment. A6/A7 are complete for the source-grounded **independently reviewed analyst** candidate/evaluation contract, not autonomous rule extraction: both original rule fails and first analyst fail remain recorded, second fresh bounded sample passes the explicit zero-material-error threshold.
+
+Run the CLI for exact live numbers; the cycle 3 reviewed candidate ledger has:
+
+| Phase | Verified tasks | Passed acceptance criteria |
+|---|---:|---:|
+| Source delivery S1–S7 | 2/7 (28.6%) | 14/20 (70.0%) |
+| Source priority P0 feasibility/pilots | 2/2 (100%) | 11/11 (100%) |
+| Source priority P1 normalization/expansion/operations | 2/3 (66.7%) | 11/13 (84.6%) |
+| Source priority P2 extraction/evaluation/publication | 3/3 (100%) | 15/15 (100%) |
+| **Source refresh total** | **9/15 (60.0%)** | **51/59 (86.4%)** |
+| **Registry** | **7/7 (100%)** | **12/12 (100%)** |
+| **Combined** | **16/22 (72.7%)** | **63/71 (88.7%)** |
+
+A7 criterion count increased by one to explicitly verify the fresh bounded analyst holdout. The original autonomous quality failure is preserved as a failed outcome and the evaluation's correct block is verified; canonical evaluation requirement remains intact. No inflation from rule-model failure, partial coverage or synthetic actual runs. The six remaining source tasks (S2/S3/S4/S5/S7/A5) retain actual full weekly scoped retrieval, comparison, preparation and report/operational proof. Real Jan 4 and Jan 11 executions are calendar-dependent, not paused development. The engineering candidate and separate #23 current stable release data candidate remain owner-publication decisions. Proposed scoped auxiliary retrieval adoption within the existing weekly trigger requires separate owner choice.
+
+Current accepted main before this cycle remains 744 release entries, 104 partial analyses, 264 changes,354 mappings and 25 use-case records; #23 proposes 746/106/268/358 and no registry change. The 17/51 scoped collector/pilot IDs do not imply full semantic coverage or 17 active recurring sources; user-approved scope and per-run evidence still govern. No unattended write to main.

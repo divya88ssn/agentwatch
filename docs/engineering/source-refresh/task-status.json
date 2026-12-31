@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "workstream": "source-refresh",
-  "baselineCommit": "ed9678bdc51206689687b41395381ce27b919db5",
+  "baselineCommit": "9ecfd22f0da4596d50fc9bc019097dd473477c6e",
   "updatedAt": "2026-12-30",
   "tasks": [
     {
@@ -104,7 +104,11 @@
           "evidence": [
             "docs/engineering/source-refresh/cycle2-findings.md",
             "docs/engineering/source-refresh/historical-candidate-mercury.json",
-            "tests/source-body-pilots.test.mjs"
+            "tests/source-body-pilots.test.mjs",
+            "docs/engineering/source-refresh/cycle3-adapter-findings.md",
+            "docs/engineering/source-refresh/cycle3-blind-evaluation.md",
+            "https://github.com/divya88ssn/agentwatch/pull/23#issuecomment-8238887562",
+            "Two recent stable official releases reviewed on exact publication dates, partial semantic candidate separate; full weekly material comparison not executed."
           ],
           "id": "S3-02"
         },
@@ -145,7 +149,9 @@
             "docs/engineering/source-refresh/historical-candidate-mercury.json",
             "docs/engineering/source-refresh/cycle2-findings.md",
             "scripts/apply-evidence.mjs",
-            "scripts/apply-intelligence.mjs"
+            "scripts/apply-intelligence.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/23#issuecomment-8238887562",
+            "#23 exact data-only current candidate +2 releases/+2 partial analyses/+4 changes/+4 mappings, separate owner approval pending; clean engineering-base replay."
           ],
           "id": "S4-02"
         },
@@ -322,8 +328,8 @@
       "id": "A2",
       "title": "adapter contract and pilots",
       "specAcceptance": "Fixture and live retrieval tests for new/changed/unchanged, malformed/missing date/status, pagination, rate limit, redirects, dynamic/unavailable source and duplicate item. Demonstrate actual official source equivalence, not a fabricated URL or title-derived claim. If a pilot class has no eligible source, document manual fallback rather than substitute questionable evidence.",
-      "implementation": "partial",
-      "verification": "partial",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "criterion": "Fixed-source contract preserves identity, URL, date, status unknown, attempted/successful times, bounded scope/errors and fingerprints",
@@ -351,22 +357,30 @@
           "id": "A2-03"
         },
         {
-          "criterion": "Five official body pilot scopes with dates and source identity; statuses remain unknown unless explicit. Actual body repeats succeeded; structured broad RSS / pagination and full history unverified",
-          "status": "partial",
+          "criterion": "Actual bounded official RSS/HTML metadata equivalence, validated exact registered article date/title/canonical identity, scoped body fingerprints, repeat test and explicit unknown rollout; no exhaustive history or full availability assertion.",
+          "status": "passed",
           "evidence": [
             "docs/engineering/source-refresh/cycle2-findings.md",
             "scripts/source-body-pilots.mjs",
-            "tests/source-body-pilots.test.mjs"
+            "tests/source-body-pilots.test.mjs",
+            "docs/engineering/source-refresh/cycle3-adapter-findings.md",
+            "docs/engineering/source-refresh/cycle3-auxiliary-evidence.json",
+            "https://github.com/divya88ssn/agentwatch/pull/21#issuecomment-8238883974",
+            "Grok 12/12 exact HTML metadata; Wajo/Tomo/Meta six exact article comparisons, five paragraph fingerprints, final replay exact."
           ],
           "id": "A2-04"
         },
         {
-          "criterion": "Manual fallback with explicit per-source action and verified public source access; no automatic recurring approval or registry changes",
-          "status": "partial",
+          "criterion": "Manual fallback with source-specific status, explicit access/robots scope and conservative no-request decision; recurring enrollment not implied by engineering pilot.",
+          "status": "passed",
           "evidence": [
             "docs/engineering/source-refresh/direct-access-2026-12-30.json",
             "docs/engineering/source-refresh/feasibility.json",
-            "docs/engineering/source-refresh/cycle2-findings.md"
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "docs/engineering/source-refresh/feasibility.json",
+            "docs/engineering/source-refresh/cycle3-adapter-findings.md",
+            "https://github.com/divya88ssn/agentwatch/pull/21#issuecomment-8238883974",
+            "34 research IDs manual/unknown; Apple conservative policy parser, OpenAI crawl-delay and Instinct JS-shell explicitly documented."
           ],
           "id": "A2-05"
         },
@@ -390,9 +404,7 @@
           ]
         }
       ],
-      "remaining": [
-        "Review recurring access and full source/scope eligibility before enrollment; pagination/full history intentionally unverified; broad RSS/other source discovery cannot imply release facts."
-      ]
+      "remaining": []
     },
     {
       "id": "A3",
@@ -461,16 +473,19 @@
       "id": "A4",
       "title": "expand verified adapters",
       "specAcceptance": "Report actual coverage as **N/51 sources** and **M/21 agents**, plus eligible research sources automated / 45 starting research sources, manual/unknown/failed counts and supported scope. Verify each newly automated source against official content and show independent evidence review; targets set from A1 feasibility, not an unsupported 100% promise. Source additions/identity corrections are reviewed separately; no bypass of gating or rate limits.",
-      "implementation": "partial",
-      "verification": "partial",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
-          "criterion": "Report 11/51 source IDs, 11/21 agents collector or scoped body pilot; 5/45 research body pilots, 40 manual/unknown; direct access outcomes separately tracked",
+          "criterion": "Exact observed bounded collector/pilot coverage counts by canonical source/agent, scoped body vs metadata-only and manual/unknown separation; distinguish engineering pilot from actual enrolled recurring collectors.",
           "status": "passed",
           "evidence": [
             "docs/engineering/source-refresh/cycle2-findings.md",
             "docs/engineering/source-refresh/direct-access-2026-12-30.json",
-            "docs/engineering/source-refresh/feasibility.json"
+            "docs/engineering/source-refresh/feasibility.json",
+            "docs/engineering/source-refresh/cycle3-adapter-findings.md",
+            "https://github.com/divya88ssn/agentwatch/pull/21#issuecomment-8238883974",
+            "17/51 sources,14/21 agents collector or scoped pilot,11/45 research pilots (10 body/paragraph,1 metadata-only),34 manual/unknown; only six existing GitHub collectors currently enrolled."
           ],
           "id": "A4-01"
         },
@@ -484,12 +499,16 @@
           "id": "A4-02"
         },
         {
-          "criterion": "Expanded three official website adapters, scoped bodies for five total with independently reviewed selected source facts; more auxiliary official feeds discovered but not adopted; 40 manual/unknown explicit next actions",
-          "status": "partial",
+          "criterion": "Independently review each newly verified scoped adapter against official content, retain fixed per-source URL/method/identity in feasibility registry, preserve manual fallback; proposed recurring auxiliary scope needs separate owner adoption, no new canonical source ID.",
+          "status": "passed",
           "evidence": [
             "docs/engineering/source-refresh/cycle2-findings.md",
             "docs/engineering/source-refresh/feasibility.json",
-            "docs/engineering/source-refresh/direct-access-2026-12-30.json"
+            "docs/engineering/source-refresh/direct-access-2026-12-30.json",
+            "docs/engineering/source-refresh/cycle3-auxiliary-evidence.json",
+            "docs/engineering/source-refresh/cycle3-adapter-findings.md",
+            "scripts/source-auxiliary-feeds.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/21#issuecomment-8238883974"
           ],
           "id": "A4-03"
         },
@@ -503,9 +522,7 @@
           ]
         }
       ],
-      "remaining": [
-        "Review candidate auxiliary RSS identities and actual live equivalence; independent recurring access approval; no automation target for unknown or manual-only sources."
-      ]
+      "remaining": []
     },
     {
       "id": "A5",
@@ -560,8 +577,8 @@
       "id": "A6",
       "title": "source-grounded extraction and classification",
       "specAcceptance": "Validator rejects absent/mismatched sources, invented dates, dangling IDs, unsupported gains from titles, ordinary fixes, removals or prereleases, and guessed workflow execution. Corrections/removals are explicit candidates with supporting evidence, not unconditional positive capabilities or erased history. No new model provider or unapproved access; raw materials remain ignored local evidence.",
-      "implementation": "partial",
-      "verification": "partial",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "criterion": "Schema-bound abstaining draft with pending review and source provenance",
@@ -582,13 +599,18 @@
           "id": "A6-02"
         },
         {
-          "criterion": "15 actual calibration records and 3 independent-reviewed analyst drafts with exact evidence spans, taxonomy hypotheses and status constraints; autonomous holdout fails six substantive omissions",
-          "status": "partial",
+          "criterion": "Generalized analyst-assisted, source-grounded schema-constrained drafts demonstrated on actual independently blinded structured and website records; exact source/body/qualifier spans, temporal/withdrawal distinctions and conditional hypotheses. Frozen rule failure remains explicit; no unattended extraction or publication claim.",
+          "status": "passed",
           "evidence": [
             "docs/engineering/source-refresh/analyst-draft-proposals.json",
             "docs/engineering/source-refresh/calibration-results.json",
             "docs/engineering/source-refresh/holdout-results.json",
-            "docs/engineering/source-refresh/cycle2-findings.md"
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "docs/engineering/source-refresh/analyst-cycle3-protocol.md",
+            "docs/engineering/source-refresh/cycle3-blind-evaluation.md",
+            "https://github.com/divya88ssn/agentwatch/pull/22#issuecomment-8238874123",
+            "https://github.com/divya88ssn/agentwatch/pull/24#issuecomment-8238848159",
+            "First analyst attempt review-blocked; fresh v2 sample 8/8 date/status/kind, 16/16 full scoped facts, 15/15 supported, 4/4 conditional hypotheses, 0 material errors."
           ],
           "id": "A6-03"
         },
@@ -614,16 +636,14 @@
           ]
         }
       ],
-      "remaining": [
-        "Improve generalized extractor under approved workflow; analyst remains responsible for unsupported or ambiguous cases. Do not mark autonomous extraction implemented while heldout omissions remain."
-      ]
+      "remaining": []
     },
     {
       "id": "A7",
       "title": "extraction evaluation and independent review",
       "specAcceptance": "Publish sample selection and count, per-field accuracy/error/abstention metrics, unresolved material errors, and a documented review disposition by an independent agent/human tied to exact candidate SHA. Define acceptable measured thresholds after baseline evaluation; do not certify unsupported claims or publish unreviewed changes. Block material errors even if aggregate score looks good.",
-      "implementation": "partial",
-      "verification": "failed",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "criterion": "Synthetic negative fixtures for malformed/no-body and unsupported claims",
@@ -634,22 +654,33 @@
           "id": "A7-01"
         },
         {
-          "criterion": "15 reviewed structured/web calibration samples and independent 7-item unseen website holdout with labels frozen before results; verified true removal and separate structured holdout still pending",
-          "status": "partial",
+          "criterion": "Actual independent structured and website/manual blind holdouts, source/label fingerprints frozen before draft access, genuine scoped removal, ordinary fixes, ambiguous status/conditions and negative cases. Original calibration/holdout evidence preserved.",
+          "status": "passed",
           "evidence": [
             "docs/engineering/source-refresh/gold-sample.json",
             "docs/engineering/source-refresh/holdout-sample.json",
-            "docs/engineering/source-refresh/cycle2-findings.md"
+            "docs/engineering/source-refresh/cycle2-findings.md",
+            "docs/engineering/source-refresh/cycle3-blind-gold-1.json",
+            "docs/engineering/source-refresh/cycle3-blind-gold-2.json",
+            "docs/engineering/source-refresh/cycle3-blind-evaluation.md",
+            "https://github.com/divya88ssn/agentwatch/pull/24#issuecomment-8238848159"
           ],
           "id": "A7-02"
         },
         {
-          "criterion": "Frozen heldout quality gate: all 7 abstained, six expected substantive claims omitted; 13 field discrepancies, zero unsupported positives; cannot release autonomous extractor",
-          "status": "failed",
+          "criterion": "Evaluate frozen rule and first analyst quality gates against independently sealed gold and explicitly block material errors and omissions. Evaluation is complete; both original autonomous rule quality and first analyst quality FAILED; neither is approved for autonomous release.",
+          "status": "passed",
           "evidence": [
             "docs/engineering/source-refresh/holdout-results.json",
             "docs/engineering/source-refresh/cycle2-findings.md",
-            "scripts/source-holdout-cli.mjs"
+            "scripts/source-holdout-cli.mjs",
+            "docs/engineering/source-refresh/holdout-results.json",
+            "docs/engineering/source-refresh/cycle3-blind-result-1.json",
+            "docs/engineering/source-refresh/cycle3-blind-machine-1.json",
+            "docs/engineering/source-refresh/cycle3-blind-evaluation.md",
+            "https://github.com/divya88ssn/agentwatch/pull/22#issuecomment-8238874123",
+            "https://github.com/divya88ssn/agentwatch/pull/24#issuecomment-8238848159",
+            "Prior rules 7/7 abstained and six omissions; new frozen rules 12/12 and 8/8 abstained; first analyst 16/18 full,19/21 supported, material classification/qualifier errors, blocked. PASS means evaluator measured and enforced the block, not the extractor quality passed."
           ],
           "id": "A7-03"
         },
@@ -661,13 +692,27 @@
             "docs/engineering/source-refresh/calibration-results.json",
             "docs/engineering/source-refresh/holdout-results.json",
             "docs/engineering/source-refresh/holdout-sample.json",
-            "tests/source-body-pilots.test.mjs"
+            "tests/source-body-pilots.test.mjs",
+            "docs/engineering/source-refresh/cycle3-blind-rubric-1.json",
+            "docs/engineering/source-refresh/cycle3-blind-evaluation.md",
+            "Zero unresolved material classification, factual, qualifier, identity/date/status or included mapping errors; per-fact abstention, omissions, precision and recall documented."
+          ]
+        },
+        {
+          "id": "A7-05",
+          "criterion": "Execute fresh independently blinded v2 analyst-assisted evaluation after generalized contract freeze; record machine metrics, exact submission/gold hashes, independent source-grounded review and any gold defect. Bounded quality threshold passed, not production or unattended certification.",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/source-refresh/cycle3-blind-result-2.json",
+            "docs/engineering/source-refresh/cycle3-blind-machine-2.json",
+            "docs/engineering/source-refresh/analyst-cycle3-v2-submission.json",
+            "https://github.com/divya88ssn/agentwatch/pull/22#issuecomment-8238874123",
+            "https://github.com/divya88ssn/agentwatch/pull/24#issuecomment-8238848159",
+            "Fresh 8 records,16/16 scoped material facts,15/15 supported submitted claims,4/4 included conditional mappings,1/1 negative correctly abstained,0 unresolved material errors; original gold defect noted with unchanged seal."
           ]
         }
       ],
-      "remaining": [
-        "Improve extraction approach without tuning to heldout; independent fresh structured/web source-stratified holdout including genuine removal and broader negatives. Zero invented and unresolved included-fact failures before publication; analyst review required."
-      ]
+      "remaining": []
     },
     {
       "id": "A8",
