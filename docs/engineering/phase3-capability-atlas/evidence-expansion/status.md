@@ -1,19 +1,18 @@
-# CEE status — E1 accepted / CEE-02 engineering candidate
+# CEE status — E2 pilot candidate, awaiting E3
 
-December 31, 2026. Separate from original Phase 3, CVR and IMO historical acceptance. Counts below are planned research work keys, not capability support.
+December 31, 2026. Separate from original Phase 3, CVR and IMO historical acceptance. Counts are research disposition coverage, not runtime support.
+- E0 owner approved foundation start; [PR63 accepted](https://github.com/divya88ssn/agentwatch/pull/63#issuecomment-8264361557).
+- CEE-01 accepted [PR64](https://github.com/divya88ssn/agentwatch/pull/64#issuecomment-8264599081); immutable [manifest](cee-v1-freeze.json) and [contract](cee-v1-contract.md).
+- CEE-02 accepted main c24b3b6918eedd4a9ddc096fa98c7dcd6f1d3b31, [actual merge and CI](https://github.com/divya88ssn/agentwatch/pull/67#issuecomment-8265451046); 206/206 tests, seven validators/build and prior UI regression. IMO-04 foundation complete.
+- CEE-03 source research and independent semantic review complete for exact bounded 27-key **candidate**. CEE-04 candidate composition and isolated UI checks complete; combined exact-tree PR review and owner E3 publication gate remain. [Pilot candidate report](pilot/README.md).
+- CEE-05–11 and residual IMO-07–12 not started; later wave start and publication gates remain. Existing source audit schedule unchanged.
 
-- E0: owner approved evidence foundation start after Checkpoint 1, [PR63 accepted](https://github.com/divya88ssn/agentwatch/pull/63#issuecomment-8264361557).
-- CEE-01: accepted on main `7bb03a4a6c383e9db23b82b18a5bbf98c2f4550f`, tree `a3629e07902d108b13e3c2f2c6873d6c2dbbcb8c`. [PR64 actual main CI and E1 owner authorization](https://github.com/divya88ssn/agentwatch/pull/64#issuecomment-8264599081). [Immutable manifest](cee-v1-freeze.json), [contract and checks](cee-v1-contract.md).
-- CEE-02: engineering candidate; [author verification and actual browser evidence](cee02-verification.md) passed 206/206 tests and full CI; independent combined exact-head review and owner publication decision pending. Accepted overlay is empty, no synthetic fixture published. No source retrieval, new source registration or source scope expansion; no research work started. Use `npm run cee-status -- --json` for separate versioned research-disposition report ([actual initial report](cee02-status.json)).
-- CEE-03–11 and category subtasks: not started. Pilot E2 and later gates unchanged. Advancing to pilot research requires explicit owner authorization after accepted and independently verified CEE-02.
-- IMO-04 foundation engineering candidate only; IMO-05–12 not started. Existing source audit schedule and original Phase 3 accepted ledger unchanged.
+| Frozen wave | Planned | Candidate attempted | Candidate accessed | Candidate independently reviewed | Candidate new material cells | Access blocked | Accepted |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Pilot | 27 | 27 | 27 | 27 | 8 | 0 | 0 |
+| Depth | 425 | 0 | 0 | 0 | 0 | 0 | 0 |
+| High breadth | 366 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Remaining breadth | 291 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | 1109 | 27 | 27 | 27 | 8 | 0 | 0 |
 
-| Frozen wave | Planned | Attempted | Accessed | Independently reviewed | Material | Blocked |
-|---|---:|---:|---:|---:|---:|---:|
-| Pilot | 27 | 0 | 0 | 0 | 0 | 0 |
-| Depth | 425 | 0 | 0 | 0 | 0 | 0 |
-| High breadth | 366 | 0 | 0 | 0 | 0 | 0 |
-| Remaining breadth | 291 | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **1,109** | **0** | **0** | **0** | **0** | **0** |
-
-All 1,109 are planned but not attempted; none is independently reviewed, material or blocked. No accepted new dispositions and no accepted research wave. Baseline 504 original reviewed leaf dispositions and 116 material cells remain unchanged; that is not CEE completion. The generic facet (21 cells), controls (147) and canonical (378) are outside CEE scope.
+Candidate 11 documented dispositions (three unchanged paths), seven checked no qualifying and nine partial; 11 new candidate paths. 1,082 of expansion keys remain unattempted. Accepted `npm run cee-status -- --json` remains zero expansion dispositions and 1,109 planned unaccepted; baseline 504 reviewed granular cells/116 material remain unchanged. Candidate research progress is not publication progress. E3 requires separately owner-approved promotion, actual integrated CI, and no new sources unless separately reviewed and approved.

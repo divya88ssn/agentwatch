@@ -1,0 +1,87 @@
+{
+  "waveId": "pilot",
+  "laneId": "emerging",
+  "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+  "packetSha256": "5e0ac4cca6cbae50dd44037dd8ea4fce5fa5104fe16f205a081f183cb92ba7b1",
+  "reviewer": "cee03_review_poke",
+  "reviewedAt": "2026-12-31T21:09:08Z",
+  "outcome": "pass",
+  "reviewRef": "cee03-pilot-poke-independent-review",
+  "dispositions": [
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "partial",
+      "reviewRef": "cee03-pilot-poke-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "outcome": "partial",
+      "reviewRef": "cee03-pilot-poke-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee03-pilot-poke-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "short-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee03-pilot-poke-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "source-citations",
+      "outcome": "partial",
+      "reviewRef": "cee03-pilot-poke-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee03-pilot-poke-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "partial",
+      "reviewRef": "cee03-pilot-poke-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "terminal-execution",
+      "outcome": "partial",
+      "reviewRef": "cee03-pilot-poke-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "partial",
+      "reviewRef": "cee03-pilot-poke-independent-review"
+    }
+  ],
+  "materialPaths": [],
+  "unresolvedKeys": [
+    "[\"poke\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"poke\",\"v2-leaf\",\"approval-gates\"]",
+    "[\"poke\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"poke\",\"v2-leaf\",\"short-term-memory\"]",
+    "[\"poke\",\"v2-leaf\",\"source-citations\"]",
+    "[\"poke\",\"v2-leaf\",\"task-planning\"]",
+    "[\"poke\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"poke\",\"v2-leaf\",\"terminal-execution\"]",
+    "[\"poke\",\"v2-leaf\",\"trace-access\"]"
+  ]
+}

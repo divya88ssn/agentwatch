@@ -1,0 +1,101 @@
+{
+  "waveId": "pilot",
+  "laneId": "managed",
+  "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+  "packetSha256": "4ce984c741f25fd582586b1616759c280fe4360185280fe7858630035756bb0a",
+  "reviewer": "cee03-review-dots",
+  "reviewedAt": "2026-12-31T21:09:11Z",
+  "outcome": "pass",
+  "reviewRef": "cee03-pilot-dots-independent-review",
+  "dispositions": [
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee03-pilot-dots-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-dots-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-dots-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "short-term-memory",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee03-pilot-dots-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "source-citations",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee03-pilot-dots-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee03-pilot-dots-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee03-pilot-dots-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "terminal-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee03-pilot-dots-independent-review"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee03-pilot-dots-independent-review"
+    }
+  ],
+  "materialPaths": [
+    {
+      "recordId": "cee-pilot-dots-approval-gates-auto-review",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-pilot-dots-approval-gates-custom-instructions",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-pilot-dots-schedule-execution-scheduled-tasks",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    }
+  ],
+  "unresolvedKeys": [
+    "[\"dots\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"dots\",\"v2-leaf\",\"short-term-memory\"]",
+    "[\"dots\",\"v2-leaf\",\"source-citations\"]",
+    "[\"dots\",\"v2-leaf\",\"task-planning\"]",
+    "[\"dots\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"dots\",\"v2-leaf\",\"terminal-execution\"]",
+    "[\"dots\",\"v2-leaf\",\"trace-access\"]"
+  ]
+}
