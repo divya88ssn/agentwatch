@@ -1112,31 +1112,52 @@
       "id": "C322",
       "title": "Owner-reviewed Phase 3 publication and reconciliation",
       "specAcceptance": "Owner approves exact reviewed feature/data PR sequence, serialized merge with expected head and actual integration tree; separate data-only publication when appropriate; Post-merge fetch actual accepted SHA/tree, full CI and strict phase/task gates (no prior workflow/provenance regressions); record PR/reviewer evidence; Reconcile all actual completed criteria and Phase 3 requirement gates with exact evidence; keep remaining source audit live gates independent, no new schedule or deployment; reconcile canonical profile, granular/control coverage, six revised product requirements and actual mode-specific evidence separately.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c322-01",
           "criterion": "Owner approves exact reviewed feature/data PR sequence, serialized merge with expected head and actual integration tree; separate data-only publication when appropriate",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c322-verification.md",
+            "https://github.com/divya88ssn/agentwatch/commit/a82d3224ff79bde3109429e7f77aba4ad84a144c",
+            "https://github.com/divya88ssn/agentwatch/pull/55#issuecomment-8259767502",
+            "https://github.com/divya88ssn/agentwatch/pull/55#issuecomment-8259057178",
+            "https://github.com/divya88ssn/agentwatch/pull/55"
+          ]
         },
         {
           "id": "c322-02",
           "criterion": "Post-merge fetch actual accepted SHA/tree, full CI and strict phase/task gates (no prior workflow/provenance regressions); record PR/reviewer evidence",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c322-verification.md",
+            "https://github.com/divya88ssn/agentwatch/commit/a82d3224ff79bde3109429e7f77aba4ad84a144c",
+            "https://github.com/divya88ssn/agentwatch/pull/55#issuecomment-8259767502",
+            "https://github.com/divya88ssn/agentwatch/pull/55#issuecomment-8259057178",
+            "docs/engineering/phase3-capability-atlas/c321-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/54#issuecomment-8258888017",
+            "https://github.com/divya88ssn/agentwatch/pull/54#issuecomment-8258991753"
+          ]
         },
         {
           "id": "c322-03",
           "criterion": "Reconcile all actual completed criteria and Phase 3 requirement gates with exact evidence; keep remaining source audit live gates independent, no new schedule or deployment; reconcile canonical profile, granular/control coverage, six revised product requirements and actual mode-specific evidence separately",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c322-verification.md",
+            "https://github.com/divya88ssn/agentwatch/commit/a82d3224ff79bde3109429e7f77aba4ad84a144c",
+            "https://github.com/divya88ssn/agentwatch/pull/55#issuecomment-8259767502",
+            "https://github.com/divya88ssn/agentwatch/pull/55#issuecomment-8259057178",
+            "docs/engineering/phase3-capability-atlas/product-phase-status.json",
+            "docs/engineering/phase3-capability-atlas/c318-verification.md",
+            "docs/engineering/phase3-capability-atlas/c320-verification.md",
+            "docs/engineering/source-refresh/README.md"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify C322 per F3-06; wait for verified C321 before execution."
-      ]
+      "remaining": []
     }
   ]
 }
