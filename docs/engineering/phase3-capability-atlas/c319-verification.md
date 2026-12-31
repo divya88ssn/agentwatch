@@ -11,3 +11,7 @@ Actual author verification: npm ci; targeted C319 tests 5/5; full `npm run ci` 1
 Independent review blocker at author head `8de03ec64ac8b737ca22b72883ffdac1f4621060` ([review](https://github.com/divya88ssn/agentwatch/pull/43#issuecomment-8257494563)): explicit null controlProbeId/controlAction could alias absence when building a target key. Revised target guard now accepts either both properties absent, or exact nonempty valid probe ID/action with a matching frozen control cell. All three no-change/partial/material-change classifications reject null, empty, malformed and unpaired values; normal non-control and correctly typed control receipt still work; mismatched action fails frozen identity. No other production paths changed. Fresh independent review pending.
 
 Revised author verification: targeted 6/6, full CI 160/160, six validators/build, strict-default task/phase text and JSON passed. C319 remains partial for fresh independent review.
+
+Combined integration-base preparation: merged accepted C314 feature base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` into candidate branch; scoped C319 partial and C314 verified rows both retained. C314 contract/tests/docs and corrected C319 code/tests unchanged; conflict resolved by concatenating durable findings in feature order. Independent combined-head review still pending.
+
+Combined-tree author CI: 166/166 tests, six validators/build and strict-default task/phase text+JSON passed. C314 remains 3/3; C319 partial; no additional feature or P3 product credit.
