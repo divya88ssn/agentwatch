@@ -25,4 +25,4 @@ Verdict: **PASS — nine dispositions, no material assertion** (candidate semant
 | terminal-execution | PASS — website creation and separate product cloud machine don't establish shell commands | none |
 | trace-access | PASS — no exact trace/log access on source | none |
 
-Totals: 9 attempted, 9 accessed, 9 independently reviewed, 9 partial/unresolved, 0 material, 0 blocked by source access. No correction required. This review does not assert exact combined repository tree or owner decision; integrator must bind actual candidate tree and publication gate separately. 
+Totals: 9 attempted, 9 accessed, 9 independently reviewed, 9 partial/unresolved, 0 material, 0 blocked by source access. No correction required. This review does not assert exact combined repository tree or owner decision; integrator must bind actual candidate tree and publication gate separately.
