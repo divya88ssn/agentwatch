@@ -26,7 +26,7 @@ test('actual checked-in documentary dataset is shape-valid',()=>{
 test('separate native and integration paths and typed leaf/facet/control records',()=>{
  valid(fixture,record({id:'synthetic-b',mode:'integration-dependent',pathKey:'slack',scope:{...fixture.scope,prerequisites:['Authorized account','Configured Slack target']}}),
  record({id:'synthetic-c',targetKind:'v2-leaf',targetId:'recurring-execution'}),
- record({id:'synthetic-d',targetKind:'facet',targetId:'platform-model-provider',controlProbeId:'fixture-probe',controlAction:'inspect'}));
+ record({id:'synthetic-d',targetKind:'facet',targetId:'platform-model-provider',controlProbeId:'model-provider-edit',controlAction:'edit',evidenceNote:'Probe model-provider-edit/edit: fictional exact model selection mechanism.',limitations:['Fictional deployment only']}));
  // The same canonical path may have separately scoped versions and modes.
  valid(fixture,record({id:'synthetic-b',scope:{...fixture.scope,version:'fixture-2'},lifecycle:'beta-preview'}),
  record({id:'synthetic-c',mode:'configurable',evidenceState:'documented-conditional'}));

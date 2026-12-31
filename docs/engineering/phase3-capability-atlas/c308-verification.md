@@ -1,0 +1,21 @@
+# C308 — frozen controllability probes and mode distribution (author candidate)
+
+Base `efdda5ca74e14602a4caa3d3b69914ced978aa12`. Freeze exactly seven ordered representative probes (one per group; single exact action/typed target per probe) for the bounded C309 pilot. Not an exhaustive inventory, capability claim, score, runtime test, deployment or scheduler change.
+
+| Group | Probe ID | Typed target | Action |
+|---|---|---|---|
+| Instructions and configuration | profile-instruction-edit | v2-leaf:agent-profiles | edit |
+| Context and memory | long-term-memory-inspect | v2-leaf:long-term-memory | inspect |
+| Skills and expertise | skill-authoring-edit | v2-leaf:skill-authoring | edit |
+| Execution and integrations | model-provider-edit | facet:platform-model-provider | edit |
+| Visibility and evaluation | trace-access-inspect | v2-leaf:trace-access | inspect |
+| Governance and deployment | approval-gates-approve | v2-leaf:approval-gates | approve |
+| Portability conditions | skill-export | v2-leaf:skill-reuse | export |
+
+The definitions, evidence criteria, exclusions and selection rationale reside in `data/controllability-lens.json`, SHA256 `762032e74e5b149acb57a02752aeb4791a181f7037431179c087e663b87dd97c`. C305's existing assessment validator loads and validates the lens even when the assessment dataset is empty; no separate scheduler or duplicate support table. All material control observations must be directly/conditionally documented, have explicit independent official evidence locator (contextual change/observation alone insufficient), exact canonical product/scope, a nonempty limitation list, and an evidence-note declaration `Probe <probe-id>/<action>: <action-specific explanation>`. Reusing a generic capability rationale verbatim under a new header is rejected. The same official source can substantiate different reviewed assertions with distinct explanations; no crosswalk inference. Unknown stays unknown and can have no evidence. The machine validates record structure and provenance, not natural-language truth: independent reviewer must check exact action in the original official source against the probe definition and exclusions; the declaration is not itself evidence.
+
+`summarizeCanonicalProfileModes(profile,visible?)` consumes C306 canonical-only rows and per-mode qualifications. Distinct canonical IDs per mode and per theme/profile, nonexclusive overlap; full and visible denominators separate. Released, conditional, preview, planned, withdrawn and unknown buckets separate; current display membership excludes planned/withdrawn and includes explicit unknown placeholders, not a score. A planned alternate with same mode as a current record remains in C306 drilldown rather than receiving unqualified second credit. Scope mismatch, conflict, stale/failed and unresolved evidence produce unknown, not unsupported. Historical withdrawal may be displayed separately; no current support credit. Existing legacy selector, taxonomy, assessment contract and datasets unchanged.
+
+C308 fixture changes: the pre-existing C305 synthetic arbitrary control ID now uses the frozen model-provider edit probe, valid scoped action evidence and limitation; this replaces a previously permissive fixture, not production evidence. Dedicated tests reject missing/duplicate/invalid probes, action and target mismatch, facet/legacy substitution, source-less/adjacent/inferred/copy-relabel claims, positive and negative without probe-specific declaration, generic scope, and invalid contract fields; test zero 18 unknowns, overlapping modes, duplicate paths, target kind/control isolation, current vs planned/withdrawn, conditional/preview, filters and scope/freshness/conflict. C309 owns frozen coverage manifest and research; C313 owns controls UI. No actual control assertions.
+
+Author verification: `npm ci --cache /tmp/c303-npm-cache --no-audit --no-fund` succeeded. Targeted C308+C305 tests 14/14; full `npm run ci` 133/133 tests, five validators (including C305 assessment+control lens), TypeScript and Vite production build passed. Strict-default task and phase text and JSON CLIs passed; no `--allow-missing`. Phase 3 remains 6/22 verified tasks and 18/66 verified criteria pending independent C308 review. Product gates 0/6; no coverage or source claims.

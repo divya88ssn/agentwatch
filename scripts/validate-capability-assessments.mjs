@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
+import { frozenControlLens,validateControlLens,validateControlRecord } from './validate-controllability-lens.mjs';
 
 const root = new URL('../', import.meta.url);
 const json = path => JSON.parse(readFileSync(new URL(path, root), 'utf8'));
@@ -101,12 +102,13 @@ function registeredPage(ref, source) {
 }
 export function loadAssessmentContext() {
   return {catalog:json('data/catalog.json'),legacy:json('data/capabilities.json'),taxonomy:json('data/capability-taxonomy-v2.json'),
-    releases:json('data/releases.json'),changes:json('data/changes.json'),mappings:json('data/mappings.json'),market:json('data/market-coverage.json')};
+    lens:frozenControlLens(),releases:json('data/releases.json'),changes:json('data/changes.json'),mappings:json('data/mappings.json'),market:json('data/market-coverage.json')};
 }
 export function validateAssessments(dataset, context=loadAssessmentContext()) {
   shape(dataset,defs.assessmentDataset,'dataset');
   const agents=new Map(context.catalog.agents.map(a=>[a.id,a]));
   const targets=new Map([['legacy',context.legacy.capabilities],['v2-leaf',context.taxonomy.leaves],['facet',context.taxonomy.facets]].map(([kind,rows])=>[kind,new Set(rows.map(r=>r.id))]));
+  const probes=validateControlLens(context.lens??frozenControlLens(),context.legacy,context.taxonomy);
   const releases=new Map(context.releases.entries.map(r=>[r.id,r]));
   const changes=new Map(context.changes.changes.map(c=>[c.id,c]));
   const observations=new Map(context.market.agents.flatMap(a=>a.observations.map(o=>[o.id,{...o,agentId:a.agentId}])));
@@ -118,6 +120,7 @@ export function validateAssessments(dataset, context=loadAssessmentContext()) {
     check(agents.has(r.agentId),'Unknown agent '+p);
     const agent=agents.get(r.agentId);
     check(targets.get(r.targetKind)?.has(r.targetId),'Unknown/mismatched typed target '+p);
+    validateControlRecord(r,probes);
     check(r.scope.product===agent.name || r.scope.product===agent.id,'Scope product must be exact catalog identity '+p);
     for(const list of [r.scope.prerequisites,r.scope.permissions,r.limitations]) check(uniqueSorted(list.map(normalized)).length===list.length,'Duplicate scope or limitation entry '+p);
     for(const k of ['pathTitle','reviewRef']) check(r[k].length<=512,'Excessive '+k+' '+p);
@@ -178,6 +181,14 @@ export function validateAssessments(dataset, context=loadAssessmentContext()) {
   // provenance or a changed evidence rationale and distinct review disposition.
   // Semantic verification of that evidence remains mandatory.
   const normalizedNote = note => normalized(note).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  // A copied generic rationale with only the required probe/action header is
+  // still inherited evidence, not a separate action-specific review.
+  const genericNotes=new Set(dataset.records.filter(r=>!r.controlProbeId&&substantive(r)).map(r=>stable([r.agentId,normalizedNote(r.evidenceNote)])));
+  for(const r of dataset.records.filter(r=>r.controlProbeId&&substantive(r))){
+    const prefix='Probe '+r.controlProbeId+'/'+r.controlAction+': ';
+    check(!genericNotes.has(stable([r.agentId,normalizedNote(r.evidenceNote.slice(prefix.length))])),
+      'Control assertion cannot copy a generic capability evidence note '+r.id);
+  }
   const newer = (a,b) => a!==null && b!==null && timestamp(a,'correction date')>timestamp(b,'prior date');
   const independentKeys = r => r.evidenceRefs.filter(ref=>ref.locator&&!ref.changeId&&!ref.observationId&&!bareSource(agents.get(r.agentId).sources.find(source=>source.id===ref.sourceId))).map(refKey);
   for(const r of dataset.records) for(const oldId of r.supersedes??[]) {
