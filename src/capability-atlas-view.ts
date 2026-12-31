@@ -20,6 +20,23 @@ export function scopeSelection(filters:AtlasFilters):ScopeSelection|undefined{
 export function visibleAgents(catalog:Pick<Catalog,'agents'>,category:string,query:string){
  return catalog.agents.filter(a=>(category==='all'||a.categoryId===category)&&[a.name,a.provider].join(' ').toLowerCase().includes(query.trim().toLowerCase()));
 }
+/** An explicit agent hash is authoritative over old mounted filters.
+ * Retain compatible category/search independently; clear only the exclusion. */
+export function reconcileExplicitAgentFilters(catalog:Pick<Catalog,'agents'>,agentId:string|undefined,category:string,query:string){
+ if(!agentId)return {category,query};
+ const requested=catalog.agents.find(a=>a.id===agentId);
+ if(!requested)return {category,query};
+ return {category:category==='all'||requested.categoryId===category?category:'all',
+   query:visibleAgents(catalog,'all',query).some(a=>a.id===agentId)?query:''};
+}
+/** User-driven filters may change a selection, but never leave an explicit
+ * agent hash pointing at a different visible agent. Null means no route update;
+ * empty agentId means the generic selector with zero matches. */
+export function agentRouteForFilter(catalog:Pick<Catalog,'agents'>,explicitId:string|undefined,category:string,query:string):{kind:'agents';agentId?:string}|null{
+ if(!explicitId)return null;
+ const visible=visibleAgents(catalog,category,query);
+ return visible.some(a=>a.id===explicitId)?null:{kind:'agents',agentId:visible[0]?.id};
+}
 export function selectedComparisonAgents(catalog:Pick<Catalog,'agents'>,selected:readonly string[],category:string,query:string) {
  const set=new Set(selected);return visibleAgents(catalog,category,query).filter(a=>set.has(a.id));
 }

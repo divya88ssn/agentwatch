@@ -9,7 +9,7 @@ import {atlasHash} from './atlas-routing';
 import type {AtlasRoute,AtlasDetailRoute,AtlasOrigin} from './atlas-routing';
 import {CapabilityPathDetail} from './CapabilityPathDetail';
 import {summarizeCanonicalProfileModes} from './capability-mode-distribution';
-import {canonicalProfile,canonicalTargets,domainTargets,defaultAtlasFilters,displayModeCounts,evaluateAtlasCell,presentAssessment,resolveAtlasPathRecords,scopeSelection,selectedComparisonAgents,visibleAgents,targetKey,modeLabel,evidenceLabel,lifecycleLabel,statusLabel} from './capability-atlas-view';
+import {canonicalProfile,canonicalTargets,domainTargets,reconcileExplicitAgentFilters,agentRouteForFilter,defaultAtlasFilters,displayModeCounts,evaluateAtlasCell,presentAssessment,resolveAtlasPathRecords,scopeSelection,selectedComparisonAgents,visibleAgents,targetKey,modeLabel,evidenceLabel,lifecycleLabel,statusLabel} from './capability-atlas-view';
 import type {AtlasCell,AtlasFilters,AtlasTarget,PathDisplay} from './capability-atlas-view';
 import './capability-atlas.css';
 type Props={route:AtlasRoute;navigateAtlas:(route:AtlasRoute)=>void;catalog:Catalog;legacy:CapabilitiesDataset;taxonomy:TaxonomyV2;records:AssessmentRecord[];coverage:CoverageCell[];evidenceContext:EvidenceDetailContext;openHistorical:(id:string)=>void};
@@ -74,13 +74,16 @@ export function CapabilityAtlas({route,navigateAtlas,catalog,legacy,taxonomy,rec
  const initialAgent=route.kind==='agents'?route.agentId:route.kind==='detail'?route.agentId:undefined;
  const view:View=route.kind==='detail'?(route.from==='compare'?'compare':route.from==='domains'?'domains':'agents'):route.kind==='controls'?'agents':route.kind;
  const [agentId,setAgentId]=useState(initialAgent??catalog.agents[0].id),[category,setCategory]=useState('all'),[query,setQuery]=useState('');
+ const explicitAgent=route.kind==='agents'?route.agentId:undefined;
+ const effective=reconcileExplicitAgentFilters(catalog,explicitAgent,category,query);
+ useEffect(()=>{if(explicitAgent){setAgentId(explicitAgent);setCategory(effective.category);setQuery(effective.query)}},[explicitAgent]);
  const lastTrigger=useRef<string|null>(null), previousDetail=useRef(false);
  function openDetail(detail:AtlasDetailRoute,id:string){lastTrigger.current=id;navigateAtlas(detail)}
- useEffect(()=>{const was=previousDetail.current;previousDetail.current=route.kind==='detail';if(route.kind==='agents'&&route.agentId)setAgentId(route.agentId);if(route.kind==='detail')setAgentId(route.agentId);if(was&&route.kind!=='detail'&&lastTrigger.current){const id=lastTrigger.current;requestAnimationFrame(()=>requestAnimationFrame(()=>{document.getElementById(id)?.focus()}))}},[route]);
+ useEffect(()=>{const was=previousDetail.current;previousDetail.current=route.kind==='detail';if(route.kind==='detail')setAgentId(route.agentId);if(was&&route.kind!=='detail'&&lastTrigger.current){const id=lastTrigger.current;requestAnimationFrame(()=>requestAnimationFrame(()=>{document.getElementById(id)?.focus()}))}},[route]);
  const [filters,setFilters]=useState({...defaultAtlasFilters}),[theme,setTheme]=useState('all'),[domain,setDomain]=useState(taxonomy.domains[0].id),[comparisonKind,setComparisonKind]=useState<'canonical'|'granular'>('canonical'),[comparisonGroup,setComparisonGroup]=useState('all'),[comparisonTarget,setComparisonTarget]=useState('all');
  const [selected,setSelected]=useState<string[]>([...new Set([...catalog.agents.slice(0,2).map(a=>a.id),...(route.kind==='detail'&&route.from==='compare'?[route.agentId]:[])])]);
- const agents=visibleAgents(catalog,category,query);
- const agent=agents.find(a=>a.id===agentId)??agents[0];
+ const agents=visibleAgents(catalog,effective.category,effective.query);
+ const agent=agents.find(a=>a.id===(explicitAgent??agentId))??agents[0];
  const chosen=useMemo(()=>selectedComparisonAgents(catalog,selected,category,query),[catalog,selected,category,query]);
  const canonical=useMemo(()=>canonicalTargets(legacy),[legacy]);
  const domains=useMemo(()=>domainTargets(taxonomy),[taxonomy]);
@@ -99,6 +102,11 @@ export function CapabilityAtlas({route,navigateAtlas,catalog,legacy,taxonomy,rec
  const matrixGroups=comparisonKind==='canonical'?canonical:domains;
  const comparisonTargets=matrixGroups.filter(g=>comparisonGroup==='all'||g.id===comparisonGroup).flatMap(g=>g.targets).filter(t=>comparisonTarget==='all'||targetKey(t)===comparisonTarget);
  const matrix=useMemo(()=>view==='compare'?comparisonTargets.map(target=>({target,cells:chosen.map(a=>({agent:a,cell:evaluateAtlasCell(records,coverage,a.id,target,filters)}))})).filter(r=>r.cells.some(c=>c.cell.hasMatch)):[],[view,comparisonKind,comparisonGroup,comparisonTarget,chosen,records,coverage,filters]);
+ function updateAgentFilters(nextCategory:string,nextQuery:string){
+  setCategory(nextCategory);setQuery(nextQuery);
+  const next=agentRouteForFilter(catalog,explicitAgent,nextCategory,nextQuery);
+  if(next){if(next.agentId)setAgentId(next.agentId);navigateAtlas(next)}
+ }
  function clear(){setFilters({...defaultAtlasFilters});setTheme('all');setCategory('all');setQuery('');setComparisonGroup('all');setComparisonTarget('all')}
  function toggle(id:string){setSelected(s=>s.includes(id)?s.filter(x=>x!==id):[...s,id])}
  if(route.kind==='detail')return <CapabilityPathDetail route={route} context={evidenceContext} records={records} coverage={coverage} scope={scopeSelection(filters)} onReturn={navigateAtlas}/>;
@@ -107,7 +115,7 @@ export function CapabilityAtlas({route,navigateAtlas,catalog,legacy,taxonomy,rec
   <div className="eyebrow">CAPABILITY ATLAS / SCOPED EVIDENCE</div><h2 className="detail-heading">Explore agent capabilities</h2>
   <p className="positioning">Compare documented implementation paths, not scores or live tests. Missing evidence is unknown, never a claim of absence.</p>
   <nav aria-label="Capability Atlas views" className="atlas-v2-nav">{(['agents','domains','compare'] as const).map(v=><button className="atlas-v2-btn" aria-pressed={view===v} key={v} onClick={()=>navigateAtlas(v==='agents'?{kind:'agents',agentId}:v==='domains'?{kind:'domains'}:{kind:'compare'})}>{v==='agents'?'Agents':v==='domains'?'Browse by domain':'Compare'}</button>)}</nav>
-  <fieldset className="atlas-v2-filters"><legend>Agent selection</legend><label>Category<select aria-label="Category" value={category} onChange={e=>setCategory(e.target.value)}><option value="all">All categories</option>{catalog.categories.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label><label>Search agents<input aria-label="Search agents" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Name or provider"/></label>
+  <fieldset className="atlas-v2-filters"><legend>Agent selection</legend><label>Category<select aria-label="Category" value={effective.category} onChange={e=>updateAgentFilters(e.target.value,effective.query)}><option value="all">All categories</option>{catalog.categories.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label><label>Search agents<input aria-label="Search agents" type="search" value={effective.query} onChange={e=>updateAgentFilters(effective.category,e.target.value)} placeholder="Name or provider"/></label>
   {view!=='compare'&&<label>Agent<select aria-label="Agent" value={agent?.id??''} onChange={e=>{setAgentId(e.target.value);if(view==='agents')navigateAtlas({kind:'agents',agentId:e.target.value})}}>{!agent&&<option value="">No matching agents</option>}{agents.map(a=><option key={a.id} value={a.id}>{a.name}</option>)}</select></label>}
   <button className="atlas-v2-btn" onClick={clear}>Reset all filters</button><p className="small-note" role="status">{agents.length} / {catalog.agents.length} agents match the category and search.</p></fieldset>
   <FilterPanel filters={filters} setFilters={setFilters} records={records}/>

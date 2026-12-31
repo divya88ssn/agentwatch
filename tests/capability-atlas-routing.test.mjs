@@ -12,6 +12,7 @@ const compile=(module,imports={})=>{
 const contract=compile('capability-assessment-contract'),profile=compile('capability-profile'),assessment=compile('capability-assessment',{'capability-assessment-contract':contract,'capability-profile':profile});
 const detail=compile('capability-evidence-detail',{'capability-assessment':assessment});
 const {scopedPathKey}=await import(assessment);
+const {reconcileExplicitAgentFilters,agentRouteForFilter,visibleAgents}=await import(compile('capability-atlas-view',{'capability-assessment-contract':contract,'capability-assessment':assessment,'capability-evidence-detail':detail}));
 const {buildRouteContext,parseRoute,routeHash,atlasHash,returnAtlasRoute,evidenceForRoute}=await import(compile('atlas-routing',{'capability-assessment-contract':contract,'capability-assessment':assessment,'capability-evidence-detail':detail}));
 const catalog=json('catalog'),legacy=json('capabilities'),taxonomy=json('capability-taxonomy-v2'),records=json('capability-assessments').records,coverage=json('capability-assessment-coverage').cells,releases=json('releases'),workflows=json('workflows');
 const context={catalog,legacy,taxonomy,releases,changes:json('changes'),mappings:json('mappings'),market:json('market-coverage')};
@@ -64,4 +65,27 @@ test('C312 resolved detail uses exact C307 qualified mode/source; crosswalk and 
  const forged={...r,evidenceRefs:[{...r.evidenceRefs[0],url:'https://user@hermesagent.com/docs'}]};
  const unsafe=evidenceForRoute(context,[forged],coverage,detailRoute(forged));assert.equal(unsafe.paths[0].modes[0].resolution,'unresolved');assert(unsafe.paths[0].modes[0].records[0].references.every(ref=>ref.state==='unresolved'));
  const out=evidenceForRoute(context,records,coverage,detailRoute(r),{deployment:'cloud'});assert.equal(out.paths[0].applicability,'outside-scope');assert.equal(out.paths[0].modes[0].documentedCurrent,false);
+});
+
+test('C312 explicit route agent wins over incompatible mounted category/search; filter change routes to fallback or generic empty selector',()=>{
+ for(const [category,query,expected] of [
+  ['managed','',{category:'all',query:''}],
+  ['self-hosted','Dots',{category:'self-hosted',query:''}],
+  ['managed','Hermes',{category:'all',query:'Hermes'}],
+  ['self-hosted','Hermes',{category:'self-hosted',query:'Hermes'}],
+  ['managed','Dots',{category:'all',query:''}],
+ ]){
+  const f=reconcileExplicitAgentFilters(catalog,'hermes',category,query);
+  assert.deepEqual(f,expected);
+  assert(visibleAgents(catalog,f.category,f.query).some(a=>a.id==='hermes'));
+ }
+ assert.deepEqual(reconcileExplicitAgentFilters(catalog,undefined,'managed','Dots'),{category:'managed',query:'Dots'});
+ const fallback=agentRouteForFilter(catalog,'hermes','managed','');
+ assert.equal(fallback.kind,'agents');
+ assert.equal(fallback.agentId,visibleAgents(catalog,'managed','')[0].id);
+ assert.deepEqual(parse(atlasHash(fallback)).atlas,fallback);
+ assert.equal(agentRouteForFilter(catalog,'hermes','self-hosted','Hermes'),null);
+ const empty=agentRouteForFilter(catalog,'hermes','all','zz-no-such-agent');
+ assert.deepEqual(empty,{kind:'agents',agentId:undefined});assert.equal(atlasHash(empty),'#capability');
+ assert.equal(agentRouteForFilter(catalog,undefined,'managed','Dots'),null);
 });
