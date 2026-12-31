@@ -66,3 +66,27 @@ test('Phase 3 rejects omitted, duplicated or altered task/criterion and false co
   [v=>{v.tasks[0].implementation='implemented';v.tasks[0].verification='passed';v.tasks[0].remaining=[]},/all criteria/]
  ])fixture(root=>{mutate(root,p3+'task-status.json',change);assert.throws(()=>loadStatus(root),re)});
 });
+function markVerified(t){
+ t.implementation='implemented';t.verification='passed';t.remaining=[];
+ for(const c of t.acceptance){c.status='passed';c.evidence=['reviewed-fixture']}
+}
+test('Phase 3 passed criterion cannot inflate counts without task implementation and verification',()=>{
+ fixture(root=>{mutate(root,p3+'task-status.json',v=>{const c=v.tasks[1].acceptance[0];c.status='passed';c.evidence=['fixture']});assert.throws(()=>loadStatus(root),/without active implementation and verification: C302/)});
+ fixture(root=>{mutate(root,p3+'task-status.json',v=>{markVerified(v.tasks[0]);const t=v.tasks[1];t.implementation='in-progress';t.acceptance[0].status='passed';t.acceptance[0].evidence=['fixture']});assert.throws(()=>loadStatus(root),/without active implementation and verification: C302/)});
+});
+test('Phase 3 mandatory dependencies prevent verified or partially started downstream work',()=>{
+ fixture(root=>{mutate(root,p3+'task-status.json',v=>markVerified(v.tasks[1]));assert.throws(()=>loadStatus(root),/requires verified prerequisite: C302 -> C301/)});
+ fixture(root=>{mutate(root,p3+'task-status.json',v=>v.tasks[1].implementation='in-progress');assert.throws(()=>loadStatus(root),/requires verified prerequisite: C302 -> C301/)});
+ fixture(root=>{mutate(root,p3+'task-status.json',v=>{markVerified(v.tasks[0]);markVerified(v.tasks[1]);markVerified(v.tasks[2]);markVerified(v.tasks[4])});assert.throws(()=>loadStatus(root),/requires verified prerequisite: C305 -> C304/)});
+ fixture(root=>{mutate(root,p3+'task-status.json',v=>{markVerified(v.tasks[0]);markVerified(v.tasks[1]);v.tasks[2].implementation='partial';v.tasks[2].verification='partial';v.tasks[2].acceptance[0].status='passed';v.tasks[2].acceptance[0].evidence=['fixture'];v.tasks.reverse()});const s=loadStatus(root)[2];assert.equal(s.verifiedComplete,2);assert.equal(s.passedCriteria,7)});
+ fixture(root=>{mutate(root,p3+'task-status.json',v=>{v.tasks[1].implementation='blocked';v.tasks[1].verification='blocked';v.tasks[1].acceptance[0].status='blocked'});assert.equal(loadStatus(root)[2].verifiedComplete,0)});
+});
+test('Phase 3 canonical dependency graph rejects unknown, duplicate, malformed, rootless and cyclic dependency rows',()=>{
+ for(const [from,to,error] of [
+  ['| C301 | capability_taxonomy_curator |','| C999 | capability_taxonomy_curator |',/Invalid Phase 3 dependencies/],
+  ['| C301 | capability_taxonomy_curator |','| C301,C301 | capability_taxonomy_curator |',/Invalid Phase 3 dependencies/],
+  ['| C301 | capability_taxonomy_curator |','| C301;C303 | capability_taxonomy_curator |',/Invalid Phase 3 dependencies/],
+  ['| C301 | capability_taxonomy_curator |','| – | capability_taxonomy_curator |',/Invalid Phase 3 dependencies/],
+  ['| C301 | capability_taxonomy_curator |','| C303 | capability_taxonomy_curator |',/Cyclic Phase 3 dependency/]
+ ])fixture(root=>{const path=join(root,p3,'tasks.md');const original=readFileSync(path,'utf8');const updated=original.replace(from,to);assert.notEqual(original,updated);writeFileSync(path,updated);assert.throws(()=>loadStatus(root),error)});
+});

@@ -28,6 +28,34 @@ export function taskDefinitions(spec){
   return definitions;
 }
 export const taskIds=spec=>[...taskDefinitions(spec).keys()];
+// Phase 3 alone uses its canonical verified-dependency column as an execution gate.
+export function phase3Dependencies(spec,definitions=taskDefinitions(spec)){
+  const graph=new Map();
+  for(const line of spec.split(/\r?\n/)){
+    const m=line.match(/^\s*\|\s*(C3\d{2})\b/);
+    if(!m)continue;
+    const cells=line.trim().split(/(?<!\\)\|/).slice(1,-1).map(x=>x.trim());
+    const id=m[1],cell=cells[4];
+    if(cells.length!==8||cells[0]!==id||!definitions.has(id)||!cell)throw Error('Invalid Phase 3 dependency row: '+id);
+    const deps=cell==='–'?[]:cell.split(',').map(x=>x.trim());
+    if((id==='C301'&&deps.length)||(id!=='C301'&&!deps.length)||deps.some(d=>!/^C3\d{2}$/.test(d)||!definitions.has(d))||new Set(deps).size!==deps.length)throw Error('Invalid Phase 3 dependencies: '+id);
+    graph.set(id,deps);
+  }
+  if(!graph.has('C301')||graph.size!==definitions.size)throw Error('Missing canonical Phase 3 dependency rows');
+  const visiting=new Set(),visited=new Set();
+  function visit(id){
+    if(visiting.has(id))throw Error('Cyclic Phase 3 dependency: '+id);
+    if(visited.has(id))return;
+    if(!graph.has(id))throw Error('Unknown Phase 3 dependency: '+id);
+    visiting.add(id);
+    for(const dep of graph.get(id))visit(dep);
+    visiting.delete(id);visited.add(id);
+  }
+  for(const id of graph.keys())visit(id);
+  return graph;
+}
+const taskIsVerified=t=>t.implementation==='implemented'&&t.verification==='passed'&&t.acceptance.every(c=>c.status==='passed');
+
 export function validateLedger(ledger,spec,stream,expectedBaseline){
   if(!ledger||ledger.schemaVersion!==1||ledger.workstream!==stream||!streams.includes(stream)||!sha(ledger.baselineCommit)||!sha(expectedBaseline)||ledger.baselineCommit!==expectedBaseline||!iso(ledger.updatedAt)||!Array.isArray(ledger.tasks))throw Error('Invalid ledger header: '+stream);
   const expected=taskDefinitions(spec),seen=new Set();
@@ -48,6 +76,15 @@ export function validateLedger(ledger,spec,stream,expectedBaseline){
     if(t.verification==='passed'&&t.remaining.length)throw Error('Verified task has remaining work: '+t.id);
   }
   if(seen.size!==expected.size)throw Error('Ledger must cover every spec task exactly once: '+stream);
+  if(stream===phase3Stream){
+    const graph=phase3Dependencies(spec,expected),byId=new Map(ledger.tasks.map(t=>[t.id,t]));
+    for(const t of ledger.tasks){
+      const passed=t.acceptance.some(c=>c.status==='passed');
+      if(passed&&(!['in-progress','partial','implemented'].includes(t.implementation)||!['partial','passed'].includes(t.verification)))throw Error('Passed Phase 3 criterion without active implementation and verification: '+t.id);
+      const started=['in-progress','partial','implemented'].includes(t.implementation)||['partial','passed','failed'].includes(t.verification)||t.acceptance.some(c=>['partial','passed','failed'].includes(c.status));
+      if(started)for(const dep of graph.get(t.id))if(!taskIsVerified(byId.get(dep)))throw Error('Phase 3 task requires verified prerequisite: '+t.id+' -> '+dep);
+    }
+  }
   return ledger;
 }
 export function summarize(ledger){
