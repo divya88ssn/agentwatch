@@ -42,7 +42,7 @@
       "checkedAt": "2026-12-31T14:40:04.223Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-session-context",
@@ -83,48 +83,7 @@
       "checkedAt": "2026-12-31T14:40:04.541Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
-    },
-    {
-      "id": "hermes-c310-legacy-state-recovery",
-      "agentId": "hermes",
-      "targetKind": "legacy",
-      "targetId": "state-recovery",
-      "pathKey": "official-legacy-state-recovery",
-      "pathTitle": "CLI Session Resume",
-      "pathSummary": "CLI continue/resume loads a saved conversation from SQLite; terminal-aware continuation selects a prior session.",
-      "scope": {
-        "product": "hermes",
-        "version": null,
-        "plan": null,
-        "platform": "CLI",
-        "geography": null,
-        "deployment": "Self-hosted Hermes Agent",
-        "prerequisites": [
-          "Access to saved session"
-        ],
-        "permissions": []
-      },
-      "mode": "native",
-      "evidenceState": "documented-direct",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "CLI continue/resume loads a saved conversation from SQLite; terminal-aware continuation selects a prior session.",
-      "limitations": [
-        "This restores conversation history, not guaranteed in-flight process or atomic task state."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "hermes-docs",
-          "url": "https://hermesagent.com/docs/user-guide/sessions",
-          "kind": "official-doc",
-          "locator": "CLI Session Resume"
-        }
-      ],
-      "checkedAt": "2026-12-31T14:40:04.541Z",
-      "sourcePublishedAt": null,
-      "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-scheduled-tasks",
@@ -165,7 +124,7 @@
       "checkedAt": "2026-12-31T14:40:04.222Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-notifications",
@@ -174,26 +133,26 @@
       "targetId": "notifications",
       "pathKey": "official-legacy-notifications",
       "pathTitle": "Delivery options",
-      "pathSummary": "Cron delivers final results to an explicitly chosen connected messaging destination or local inbox.",
+      "pathSummary": "Cron can deliver final task results to a configured Telegram home channel or specific Telegram chat as a notification.",
       "scope": {
         "product": "hermes",
         "version": null,
         "plan": null,
-        "platform": null,
+        "platform": "Telegram",
         "geography": null,
         "deployment": "Self-hosted Hermes Agent",
         "prerequisites": [
-          "Configured scheduler and destination channel"
+          "Configured Hermes scheduler; connected Telegram gateway and authorized delivery target"
         ],
         "permissions": []
       },
-      "mode": "configurable",
+      "mode": "integration-dependent",
       "evidenceState": "documented-conditional",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "Cron delivers final results to an explicitly chosen connected messaging destination or local inbox.",
+      "evidenceNote": "Cron can deliver final task results to a configured Telegram home channel or specific Telegram chat as a notification.",
       "limitations": [
-        "Successful external delivery requires a configured route; local saving is not external notification."
+        "Successful external delivery requires a configured and authorized Telegram route; local file saving is not external notification."
       ],
       "evidenceRefs": [
         {
@@ -206,7 +165,7 @@
       "checkedAt": "2026-12-31T14:40:04.222Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-web-research",
@@ -247,7 +206,7 @@
       "checkedAt": "2026-12-31T14:40:07.013Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-external-connectors",
@@ -288,7 +247,7 @@
       "checkedAt": "2026-12-31T14:40:04.504Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-file-access",
@@ -329,7 +288,7 @@
       "checkedAt": "2026-12-31T14:40:07.013Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-tool-execution",
@@ -370,7 +329,7 @@
       "checkedAt": "2026-12-31T14:40:07.013Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-coding-delegation",
@@ -411,7 +370,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-multi-agent-coordination",
@@ -452,7 +411,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-evaluation-review",
@@ -493,7 +452,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-human-approval",
@@ -534,7 +493,7 @@
       "checkedAt": "2026-12-31T14:40:04.223Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-access-security",
@@ -575,7 +534,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-observability",
@@ -616,7 +575,7 @@
       "checkedAt": "2026-12-31T14:40:04.222Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-model-provider",
@@ -657,7 +616,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-legacy-interface-access",
@@ -665,17 +624,17 @@
       "targetKind": "legacy",
       "targetId": "interface-access",
       "pathKey": "official-legacy-interface-access",
-      "pathTitle": "How Sessions Work",
-      "pathSummary": "CLI and supported messaging platforms save conversations as named sessions.",
+      "pathTitle": "How Sessions Work; CLI Session Resume",
+      "pathSummary": "CLI users can interact with Hermes through saved conversational sessions and resume previous named conversations.",
       "scope": {
         "product": "hermes",
         "version": null,
         "plan": null,
-        "platform": null,
+        "platform": "CLI",
         "geography": null,
         "deployment": "Self-hosted Hermes Agent",
         "prerequisites": [
-          "CLI or configured messaging gateway"
+          "Hermes CLI installed"
         ],
         "permissions": []
       },
@@ -683,22 +642,22 @@
       "evidenceState": "documented-direct",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "CLI and supported messaging platforms save conversations as named sessions.",
+      "evidenceNote": "CLI users can interact with Hermes through saved conversational sessions and resume previous named conversations.",
       "limitations": [
-        "Gateway interfaces require channel configuration."
+        "The native path is CLI only; messaging gateway interfaces require separate channel configuration."
       ],
       "evidenceRefs": [
         {
           "sourceId": "hermes-docs",
           "url": "https://hermesagent.com/docs/user-guide/sessions",
           "kind": "official-doc",
-          "locator": "How Sessions Work"
+          "locator": "How Sessions Work; CLI Session Resume"
         }
       ],
       "checkedAt": "2026-12-31T14:40:04.541Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-content-ingestion",
@@ -739,7 +698,48 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-semantic-retrieval",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "pathKey": "official-v2-leaf-semantic-retrieval",
+      "pathTitle": "Available Providers \u2014 Honcho",
+      "pathSummary": "The Honcho plugin exposes honcho_search, a semantic search tool over its external persistent user-modeling memory.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Installed and activated Honcho plugin; Honcho API key or authorized self-hosted instance"
+        ],
+        "permissions": []
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The Honcho plugin exposes honcho_search, a semantic search tool over its external persistent user-modeling memory.",
+      "limitations": [
+        "Separate provider, not native built-in semantic retrieval; one external provider at a time; cloud or self-hosted storage and configuration constraints apply."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory-providers",
+          "kind": "official-doc",
+          "locator": "Available Providers \u2014 Honcho"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:18.251Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-long-term-memory",
@@ -747,7 +747,7 @@
       "targetKind": "v2-leaf",
       "targetId": "long-term-memory",
       "pathKey": "official-v2-leaf-long-term-memory",
-      "pathTitle": "Changes made while a chat is open",
+      "pathTitle": "How It Works; Changes made while a chat is open",
       "pathSummary": "Persisted memory survives sessions; external edits generate a model-only change notice on the next message in most open chats.",
       "scope": {
         "product": "hermes",
@@ -774,13 +774,13 @@
           "sourceId": "hermes-docs",
           "url": "https://hermesagent.com/docs/user-guide/features/memory",
           "kind": "official-doc",
-          "locator": "Changes made while a chat is open"
+          "locator": "How It Works; Changes made while a chat is open"
         }
       ],
       "checkedAt": "2026-12-31T14:40:04.223Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-procedural-memory",
@@ -821,7 +821,7 @@
       "checkedAt": "2026-12-31T14:40:04.223Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-task-planning",
@@ -862,7 +862,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-task-decomposition",
@@ -870,8 +870,8 @@
       "targetKind": "v2-leaf",
       "targetId": "task-decomposition",
       "pathKey": "official-v2-leaf-task-decomposition",
-      "pathTitle": "Parallel Batch",
-      "pathSummary": "Separate task goals can be passed in a batch to distinct subagents with task-specific context.",
+      "pathTitle": "Parallel Batch; Cost strategy: frontier planner, inexpensive workers",
+      "pathSummary": "A planning parent decomposes work into bounded task goals and task-specific context, which it provides in a batch to distinct child agents.",
       "scope": {
         "product": "hermes",
         "version": null,
@@ -888,22 +888,22 @@
       "evidenceState": "documented-direct",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "Separate task goals can be passed in a batch to distinct subagents with task-specific context.",
+      "evidenceNote": "A planning parent decomposes work into bounded task goals and task-specific context, which it provides in a batch to distinct child agents.",
       "limitations": [
-        "This documents explicit scoped decomposition, not autonomous success for arbitrary goals."
+        "This documents a scoped parent-to-worker decomposition pattern, not autonomous success for arbitrary goals."
       ],
       "evidenceRefs": [
         {
           "sourceId": "hermes-docs",
           "url": "https://hermesagent.com/docs/user-guide/features/delegation",
           "kind": "official-doc",
-          "locator": "Parallel Batch"
+          "locator": "Parallel Batch; Cost strategy: frontier planner, inexpensive workers"
         }
       ],
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-browser-execution",
@@ -911,40 +911,40 @@
       "targetKind": "v2-leaf",
       "targetId": "browser-execution",
       "pathKey": "official-v2-leaf-browser-execution",
-      "pathTitle": "How browser_exec works",
-      "pathSummary": "Browser tool executes Python using browser helpers for persistent browser interaction, navigation, form and screenshot operations.",
+      "pathTitle": "Browser Automation; How browser_exec works",
+      "pathSummary": "The default packaged local headless Chromium needs no separate setup or API key; browser_exec operates it using browser helpers for navigation, page interaction and screenshots.",
       "scope": {
         "product": "hermes",
         "version": null,
         "plan": null,
-        "platform": null,
+        "platform": "Local packaged Chromium",
         "geography": null,
         "deployment": "Self-hosted Hermes Agent",
         "prerequisites": [
-          "Hermes installation; enabled applicable toolset"
+          "Hermes installation with browser toolset enabled"
         ],
         "permissions": []
       },
-      "mode": "configurable",
-      "evidenceState": "documented-conditional",
+      "mode": "native",
+      "evidenceState": "documented-direct",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "Browser tool executes Python using browser helpers for persistent browser interaction, navigation, form and screenshot operations.",
+      "evidenceNote": "The default packaged local headless Chromium needs no separate setup or API key; browser_exec operates it using browser helpers for navigation, page interaction and screenshots.",
       "limitations": [
-        "Requires configured browser backend and authorized page access; no live browser operation tested."
+        "Requires the enabled browser toolset and authorized page access; no live browser operation tested; cloud/attached browsers are separate configurations."
       ],
       "evidenceRefs": [
         {
           "sourceId": "hermes-docs",
           "url": "https://hermesagent.com/docs/user-guide/features/browser",
           "kind": "official-doc",
-          "locator": "How browser_exec works"
+          "locator": "Browser Automation; How browser_exec works"
         }
       ],
       "checkedAt": "2026-12-31T14:40:18.397Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-file-operations",
@@ -985,7 +985,7 @@
       "checkedAt": "2026-12-31T14:40:07.013Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-mcp-client",
@@ -1026,7 +1026,7 @@
       "checkedAt": "2026-12-31T14:40:04.504Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-app-connectors",
@@ -1067,7 +1067,7 @@
       "checkedAt": "2026-12-31T14:40:07.013Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-recurring-execution",
@@ -1108,7 +1108,7 @@
       "checkedAt": "2026-12-31T14:40:04.222Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-agent-delegation",
@@ -1149,7 +1149,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-parallel-agents",
@@ -1190,7 +1190,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-skill-authoring",
@@ -1231,7 +1231,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-feedback-refinement",
@@ -1272,7 +1272,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-background-execution",
@@ -1280,8 +1280,8 @@
       "targetKind": "v2-leaf",
       "targetId": "background-execution",
       "pathKey": "official-v2-leaf-background-execution",
-      "pathTitle": "Completion delivery",
-      "pathSummary": "Background child tasks run independently and deliver a completion back to parent conversation.",
+      "pathTitle": "Subagent Delegation (intro); Batch Mode Details; Completion delivery",
+      "pathSummary": "Top-level delegation runs in the background on foreground sessions that can receive a later message: Hermes returns a handle so the conversation continues and later delivers the result.",
       "scope": {
         "product": "hermes",
         "version": null,
@@ -1298,63 +1298,22 @@
       "evidenceState": "documented-direct",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "Background child tasks run independently and deliver a completion back to parent conversation.",
+      "evidenceNote": "Top-level delegation runs in the background on foreground sessions that can receive a later message: Hermes returns a handle so the conversation continues and later delivers the result.",
       "limitations": [
-        "Durability and lifetime depend on delegation settings and host state; not guaranteed across all failures."
+        "One-shot runs, cron, Kanban workers, stateless API, inline gateway chats and full background pools wait inside the call; durability varies by host/session."
       ],
       "evidenceRefs": [
         {
           "sourceId": "hermes-docs",
           "url": "https://hermesagent.com/docs/user-guide/features/delegation",
           "kind": "official-doc",
-          "locator": "Completion delivery"
+          "locator": "Subagent Delegation (intro); Batch Mode Details; Completion delivery"
         }
       ],
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
-    },
-    {
-      "id": "hermes-c310-v2-leaf-task-resumption",
-      "agentId": "hermes",
-      "targetKind": "v2-leaf",
-      "targetId": "task-resumption",
-      "pathKey": "official-v2-leaf-task-resumption",
-      "pathTitle": "CLI Session Resume",
-      "pathSummary": "The CLI can load prior named conversation state on resumption.",
-      "scope": {
-        "product": "hermes",
-        "version": null,
-        "plan": null,
-        "platform": "CLI",
-        "geography": null,
-        "deployment": "Self-hosted Hermes Agent",
-        "prerequisites": [
-          "Existing saved CLI session"
-        ],
-        "permissions": []
-      },
-      "mode": "native",
-      "evidenceState": "documented-direct",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "The CLI can load prior named conversation state on resumption.",
-      "limitations": [
-        "Conversation recovery only; no guarantee that interrupted tool work/side effects resume."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "hermes-docs",
-          "url": "https://hermesagent.com/docs/user-guide/sessions",
-          "kind": "official-doc",
-          "locator": "CLI Session Resume"
-        }
-      ],
-      "checkedAt": "2026-12-31T14:40:04.541Z",
-      "sourcePublishedAt": null,
-      "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-trace-access",
@@ -1395,7 +1354,7 @@
       "checkedAt": "2026-12-31T14:40:04.541Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-behavior-evaluation",
@@ -1436,7 +1395,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-v2-leaf-chat-interface",
@@ -1477,7 +1436,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "id": "hermes-c310-profile-instruction-edit",
@@ -1505,7 +1464,7 @@
       "assertion": "positive",
       "evidenceNote": "Probe profile-instruction-edit/edit: Named agent owner can modify its SOUL.md file independently of other agents; docs locate the per-agent persona and instructions.",
       "limitations": [
-        "Requires writable local agent home; not an instruction versioning or remote API claim."
+        "Requires writable local agent home; changes take effect cleanly on a new session, while existing sessions may retain old prompt state. Not instruction versioning or a remote API claim."
       ],
       "evidenceRefs": [
         {
@@ -1518,7 +1477,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
       "controlProbeId": "profile-instruction-edit",
       "controlAction": "edit"
     },
@@ -1561,7 +1520,7 @@
       "checkedAt": "2026-12-31T14:40:04.223Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
       "controlProbeId": "long-term-memory-inspect",
       "controlAction": "inspect"
     },
@@ -1604,7 +1563,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
       "controlProbeId": "skill-authoring-edit",
       "controlAction": "edit"
     },
@@ -1647,7 +1606,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
       "controlProbeId": "model-provider-edit",
       "controlAction": "edit"
     },
@@ -1690,7 +1649,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
       "controlProbeId": "trace-access-inspect",
       "controlAction": "inspect"
     },
@@ -1733,7 +1692,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
       "controlProbeId": "approval-gates-approve",
       "controlAction": "approve"
     },
@@ -1763,7 +1722,7 @@
       "assertion": "positive",
       "evidenceNote": "Probe skill-export/export: Profile backup export creates a portable tar.gz containing skills; import recreates the profile on another Hermes machine.",
       "limitations": [
-        "Whole-agent archive, not standalone skill-only export; user review and authorization needed; machine-specific approvals and credentials excluded."
+        "Whole-agent archive, not standalone skill-only export. API keys and selected machine-specific fields/approvals are stripped, but other .env/config values may copy; review the archive before authorized sharing/import."
       ],
       "evidenceRefs": [
         {
@@ -1776,7 +1735,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
       "controlProbeId": "skill-export",
       "controlAction": "export"
     }
@@ -1801,13 +1760,13 @@
       "searchScope": "How It Works",
       "limitations": [
         "Memory capacity is bounded; disk writes must actually occur; stores can be disabled.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-persistent-memory"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -1828,13 +1787,13 @@
       "searchScope": "How Sessions Work",
       "limitations": [
         "Conversation compression may split session lineage; not unlimited model context.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-session-context"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -1849,19 +1808,17 @@
           "url": "https://hermesagent.com/docs/user-guide/sessions",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:04.541Z",
-          "note": "Examined section: CLI Session Resume. CLI continue/resume loads a saved conversation from SQLite; terminal-aware continuation selects a prior session."
+          "note": "CLI Session Resume restores conversation history and working directory, not evidence of recovering interrupted task state or checkpoints; interrupted API work outcome remains unknown."
         }
       ],
-      "searchScope": "CLI Session Resume",
+      "searchScope": "CLI Session Resume restores conversation history and working directory, not evidence of recovering interrupted task state or checkpoints; interrupted API work outcome remains unknown.",
       "limitations": [
-        "This restores conversation history, not guaranteed in-flight process or atomic task state.",
-        "Candidate assertion awaits independent semantic review."
+        "CLI Session Resume restores conversation history and working directory, not evidence of recovering interrupted task state or checkpoints; interrupted API work outcome remains unknown.",
+        "Bounded search incomplete; independent review pending."
       ],
-      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
-      "assessmentIds": [
-        "hermes-c310-legacy-state-recovery"
-      ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "nextAction": "Further bounded source research and independent disposition review.",
+      "assessmentIds": [],
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -1882,13 +1839,13 @@
       "searchScope": "Creating scheduled tasks",
       "limitations": [
         "Scheduling relies on configured scheduler and delivery; no execution was observed.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-scheduled-tasks"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -1903,17 +1860,17 @@
           "url": "https://hermesagent.com/docs/user-guide/features/cron",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:04.222Z",
-          "note": "No qualifying generic non-clock trigger checked; cron recurrence is clock-driven."
+          "note": "What cron can do now documents a webhook route with cron_job set as a lead for external event-triggered execution; exact route authentication, permissions and configuration were not checked within this pass."
         }
       ],
-      "searchScope": "No qualifying generic non-clock trigger checked; cron recurrence is clock-driven.",
+      "searchScope": "What cron can do now documents a webhook route with cron_job set as a lead for external event-triggered execution; exact route authentication, permissions and configuration were not checked within this pass.",
       "limitations": [
-        "No qualifying generic non-clock trigger checked; cron recurrence is clock-driven.",
+        "What cron can do now documents a webhook route with cron_job set as a lead for external event-triggered execution; exact route authentication, permissions and configuration were not checked within this pass.",
         "Bounded search incomplete; independent review pending."
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -1928,19 +1885,19 @@
           "url": "https://hermesagent.com/docs/user-guide/features/cron",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:04.222Z",
-          "note": "Examined section: Delivery options. Cron delivers final results to an explicitly chosen connected messaging destination or local inbox."
+          "note": "Examined section: Delivery options. Cron can deliver final task results to a configured Telegram home channel or specific Telegram chat as a notification."
         }
       ],
       "searchScope": "Delivery options",
       "limitations": [
-        "Successful external delivery requires a configured route; local saving is not external notification.",
-        "Candidate assertion awaits independent semantic review."
+        "Successful external delivery requires a configured and authorized Telegram route; local file saving is not external notification.",
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-notifications"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -1961,13 +1918,13 @@
       "searchScope": "Available Tools",
       "limitations": [
         "Tool access requires enabled toolset and provider configuration; no citation quality or successful searches tested.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-web-research"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -1988,13 +1945,13 @@
       "searchScope": "Quick start",
       "limitations": [
         "Server must be authorized and compatible; tool availability depends on server.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-external-connectors"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2015,13 +1972,13 @@
       "searchScope": "Available Tools",
       "limitations": [
         "Authority depends on execution backend and filesystem permissions.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-file-access"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2042,13 +1999,13 @@
       "searchScope": "Using Toolsets",
       "limitations": [
         "Availability depends on configured enabled toolsets and execution backend.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-tool-execution"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2069,13 +2026,13 @@
       "searchScope": "Multi-File Refactoring",
       "limitations": [
         "A delegated agent is a Hermes child; not proof of external coding-agent integration.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-coding-delegation"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2096,13 +2053,13 @@
       "searchScope": "Parallel Batch",
       "limitations": [
         "Parallel children and depth are bounded by configuration; no distributed coordination guarantee.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-multi-agent-coordination"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2123,13 +2080,13 @@
       "searchScope": "The /review Command",
       "limitations": [
         "Documentary review capability only, not validated evaluation metrics.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-evaluation-review"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2150,13 +2107,13 @@
       "searchScope": "Controlling memory writes (write_approval)",
       "limitations": [
         "Default gate off; this is a memory write boundary, not a global prohibition on direct file edits.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-human-approval"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2177,13 +2134,13 @@
       "searchScope": "Safety: token locks",
       "limitations": [
         "Profile separation is not a hard sandbox; token locks are not general identity authorization.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-access-security"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2204,13 +2161,13 @@
       "searchScope": "Execution history",
       "limitations": [
         "This is cron execution history, not generalized distributed traces.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-observability"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2231,13 +2188,13 @@
       "searchScope": "Configuring agents",
       "limitations": [
         "Model eligibility and credentials depend on the chosen provider.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-model-provider"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2252,19 +2209,19 @@
           "url": "https://hermesagent.com/docs/user-guide/sessions",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:04.541Z",
-          "note": "Examined section: How Sessions Work. CLI and supported messaging platforms save conversations as named sessions."
+          "note": "Examined section: How Sessions Work; CLI Session Resume. CLI users can interact with Hermes through saved conversational sessions and resume previous named conversations."
         }
       ],
-      "searchScope": "How Sessions Work",
+      "searchScope": "How Sessions Work; CLI Session Resume",
       "limitations": [
-        "Gateway interfaces require channel configuration.",
-        "Candidate assertion awaits independent semantic review."
+        "The native path is CLI only; messaging gateway interfaces require separate channel configuration.",
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-legacy-interface-access"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2285,13 +2242,13 @@
       "searchScope": "Large sources become knowledge-base skills",
       "limitations": [
         "Agent-mediated distillation, not a general ingestion engine or verbatim archive.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-content-ingestion"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2306,17 +2263,19 @@
           "url": "https://hermesagent.com/docs/user-guide/features/memory-providers",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:18.251Z",
-          "note": "Provider catalog describes external options, but exact semantic retrieval implementation path and provider-specific query scopes require further focused check."
+          "note": "Examined section: Available Providers \u2014 Honcho. The Honcho plugin exposes honcho_search, a semantic search tool over its external persistent user-modeling memory."
         }
       ],
-      "searchScope": "Provider catalog describes external options, but exact semantic retrieval implementation path and provider-specific query scopes require further focused check.",
+      "searchScope": "Available Providers \u2014 Honcho",
       "limitations": [
-        "Provider catalog describes external options, but exact semantic retrieval implementation path and provider-specific query scopes require further focused check.",
-        "Bounded search incomplete; independent review pending."
+        "Separate provider, not native built-in semantic retrieval; one external provider at a time; cloud or self-hosted storage and configuration constraints apply.",
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
-      "nextAction": "Further bounded source research and independent disposition review.",
-      "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-semantic-retrieval"
+      ],
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2331,19 +2290,19 @@
           "url": "https://hermesagent.com/docs/user-guide/features/memory",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:04.223Z",
-          "note": "Examined section: Changes made while a chat is open. Persisted memory survives sessions; external edits generate a model-only change notice on the next message in most open chats."
+          "note": "Examined section: How It Works; Changes made while a chat is open. Persisted memory survives sessions; external edits generate a model-only change notice on the next message in most open chats."
         }
       ],
-      "searchScope": "Changes made while a chat is open",
+      "searchScope": "How It Works; Changes made while a chat is open",
       "limitations": [
         "System prompt snapshot stays frozen until next session or compaction; Codex app-server chats get no incremental notice and pick changes up in new sessions; notice is not visible to users.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-long-term-memory"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2364,13 +2323,13 @@
       "searchScope": "Long references that can never fit",
       "limitations": [
         "Not every procedure is stored automatically; actual successful skill write is required.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-procedural-memory"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2391,13 +2350,13 @@
       "searchScope": "Using Skills",
       "limitations": [
         "Plan creation does not execute the plan.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-task-planning"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2412,19 +2371,19 @@
           "url": "https://hermesagent.com/docs/user-guide/features/delegation",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:04.528Z",
-          "note": "Examined section: Parallel Batch. Separate task goals can be passed in a batch to distinct subagents with task-specific context."
+          "note": "Examined section: Parallel Batch; Cost strategy: frontier planner, inexpensive workers. A planning parent decomposes work into bounded task goals and task-specific context, which it provides in a batch to distinct child agents."
         }
       ],
-      "searchScope": "Parallel Batch",
+      "searchScope": "Parallel Batch; Cost strategy: frontier planner, inexpensive workers",
       "limitations": [
-        "This documents explicit scoped decomposition, not autonomous success for arbitrary goals.",
-        "Candidate assertion awaits independent semantic review."
+        "This documents a scoped parent-to-worker decomposition pattern, not autonomous success for arbitrary goals.",
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-task-decomposition"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2439,19 +2398,19 @@
           "url": "https://hermesagent.com/docs/user-guide/features/browser",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:18.397Z",
-          "note": "Examined section: How browser_exec works. Browser tool executes Python using browser helpers for persistent browser interaction, navigation, form and screenshot operations."
+          "note": "Examined section: Browser Automation; How browser_exec works. The default packaged local headless Chromium needs no separate setup or API key; browser_exec operates it using browser helpers for navigation, page interaction and screenshots."
         }
       ],
-      "searchScope": "How browser_exec works",
+      "searchScope": "Browser Automation; How browser_exec works",
       "limitations": [
-        "Requires configured browser backend and authorized page access; no live browser operation tested.",
-        "Candidate assertion awaits independent semantic review."
+        "Requires the enabled browser toolset and authorized page access; no live browser operation tested; cloud/attached browsers are separate configurations.",
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-browser-execution"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2472,13 +2431,13 @@
       "searchScope": "Available Tools",
       "limitations": [
         "No unrestricted filesystem access; backend permissions apply.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-file-operations"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2499,13 +2458,13 @@
       "searchScope": "How Hermes registers MCP tools",
       "limitations": [
         "Not an MCP server claim; server authentication, filters and availability apply.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-mcp-client"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2526,13 +2485,13 @@
       "searchScope": "Phone access through Hermes Mobile",
       "limitations": [
         "Per-agent phone permissions must be granted; device-side asynchronous execution and expiry; documented for 0.23.6 and newer.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-app-connectors"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2553,13 +2512,13 @@
       "searchScope": "Creating scheduled tasks",
       "limitations": [
         "Requires running scheduler; missed runs and delivery are subject to configured job policy.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-recurring-execution"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2574,17 +2533,17 @@
           "url": "https://hermesagent.com/docs/user-guide/features/cron",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:04.222Z",
-          "note": "Clock-based scheduling is documented; generic non-clock event trigger was not established."
+          "note": "What cron can do now describes firing a cron job through an external webhook rather than a clock. Event-Triggered Cron Jobs link is a direct lead; exact authentication and permissions remain unchecked."
         }
       ],
-      "searchScope": "Clock-based scheduling is documented; generic non-clock event trigger was not established.",
+      "searchScope": "What cron can do now describes firing a cron job through an external webhook rather than a clock. Event-Triggered Cron Jobs link is a direct lead; exact authentication and permissions remain unchecked.",
       "limitations": [
-        "Clock-based scheduling is documented; generic non-clock event trigger was not established.",
+        "What cron can do now describes firing a cron job through an external webhook rather than a clock. Event-Triggered Cron Jobs link is a direct lead; exact authentication and permissions remain unchecked.",
         "Bounded search incomplete; independent review pending."
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2605,13 +2564,13 @@
       "searchScope": "Single Task",
       "limitations": [
         "Tool and execution privileges are constrained by the delegation settings.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-agent-delegation"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2632,13 +2591,13 @@
       "searchScope": "Parallel Batch",
       "limitations": [
         "Concurrency limits and resource costs apply.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-parallel-agents"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2659,13 +2618,13 @@
       "searchScope": "Agent-Managed Skills (skill_manage tool)",
       "limitations": [
         "Approval and scanner settings can restrict creation; no claim of quality.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-skill-authoring"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2686,13 +2645,13 @@
       "searchScope": "When the background review runs",
       "limitations": [
         "Review may be disabled and observed corrections do not guarantee improvement.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-feedback-refinement"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2707,19 +2666,19 @@
           "url": "https://hermesagent.com/docs/user-guide/features/delegation",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:04.528Z",
-          "note": "Examined section: Completion delivery. Background child tasks run independently and deliver a completion back to parent conversation."
+          "note": "Examined section: Subagent Delegation (intro); Batch Mode Details; Completion delivery. Top-level delegation runs in the background on foreground sessions that can receive a later message: Hermes returns a handle so the conversation continues and later delivers the result."
         }
       ],
-      "searchScope": "Completion delivery",
+      "searchScope": "Subagent Delegation (intro); Batch Mode Details; Completion delivery",
       "limitations": [
-        "Durability and lifetime depend on delegation settings and host state; not guaranteed across all failures.",
-        "Candidate assertion awaits independent semantic review."
+        "One-shot runs, cron, Kanban workers, stateless API, inline gateway chats and full background pools wait inside the call; durability varies by host/session.",
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-background-execution"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2734,19 +2693,17 @@
           "url": "https://hermesagent.com/docs/user-guide/sessions",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:04.541Z",
-          "note": "Examined section: CLI Session Resume. The CLI can load prior named conversation state on resumption."
+          "note": "CLI Session Resume loads a saved conversation; its scope does not establish resumption of interrupted task work or external side effects."
         }
       ],
-      "searchScope": "CLI Session Resume",
+      "searchScope": "CLI Session Resume loads a saved conversation; its scope does not establish resumption of interrupted task work or external side effects.",
       "limitations": [
-        "Conversation recovery only; no guarantee that interrupted tool work/side effects resume.",
-        "Candidate assertion awaits independent semantic review."
+        "CLI Session Resume loads a saved conversation; its scope does not establish resumption of interrupted task work or external side effects.",
+        "Bounded search incomplete; independent review pending."
       ],
-      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
-      "assessmentIds": [
-        "hermes-c310-v2-leaf-task-resumption"
-      ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "nextAction": "Further bounded source research and independent disposition review.",
+      "assessmentIds": [],
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2771,7 +2728,7 @@
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2796,7 +2753,7 @@
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2817,13 +2774,13 @@
       "searchScope": "Traces (HF Agent Trace Viewer)",
       "limitations": [
         "Export is not complete runtime observability; default redaction applies; do not upload.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-trace-access"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2844,13 +2801,13 @@
       "searchScope": "The /review Command",
       "limitations": [
         "Evaluation is qualitative review rather than scored controlled behavior testing.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-behavior-evaluation"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2871,13 +2828,13 @@
       "searchScope": "From the dashboard",
       "limitations": [
         "Requires the dashboard and local configured agent.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-v2-leaf-chat-interface"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2902,7 +2859,7 @@
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2924,14 +2881,14 @@
       ],
       "searchScope": "Configuring agents",
       "limitations": [
-        "Requires writable local agent home; not an instruction versioning or remote API claim.",
-        "Candidate assertion awaits independent semantic review."
+        "Requires writable local agent home; changes take effect cleanly on a new session, while existing sessions may retain old prompt state. Not instruction versioning or a remote API claim.",
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-profile-instruction-edit"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2954,13 +2911,13 @@
       "searchScope": "Troubleshooting: \"I told it to remember, and the next session it forgot\"",
       "limitations": [
         "Inspect only the correct agent home and authorized local files; raw files are not necessarily redacted.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-long-term-memory-inspect"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -2983,13 +2940,13 @@
       "searchScope": "Actions",
       "limitations": [
         "Optional write approval stages tool-route edits; locked skills cannot be modified by agent; generic tools are not covered by write approval alone.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-skill-authoring-edit"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -3012,13 +2969,13 @@
       "searchScope": "Configuring agents",
       "limitations": [
         "Provider/model access and credentials remain necessary; does not establish choice of every provider.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-model-provider-edit"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -3041,13 +2998,13 @@
       "searchScope": "Live Transcripts",
       "limitations": [
         "Scoped to subagent runs; long lines truncate, credentials are redacted and old logs pruned; host file permission required.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-trace-access-inspect"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -3070,13 +3027,13 @@
       "searchScope": "Gating agent skill writes (skills.write_approval)",
       "limitations": [
         "Gate is off by default and excludes generic file and terminal edits; not a global change-control boundary.",
-        "Candidate assertion awaits independent semantic review."
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-approval-gates-approve"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     },
     {
       "agentId": "hermes",
@@ -3098,14 +3055,14 @@
       ],
       "searchScope": "Sharing an agent",
       "limitations": [
-        "Whole-agent archive, not standalone skill-only export; user review and authorization needed; machine-specific approvals and credentials excluded.",
-        "Candidate assertion awaits independent semantic review."
+        "Whole-agent archive, not standalone skill-only export. API keys and selected machine-specific fields/approvals are stripped, but other .env/config values may copy; review the archive before authorized sharing/import.",
+        "Corrected candidate assertion awaits independent exact-head semantic re-review."
       ],
       "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
       "assessmentIds": [
         "hermes-c310-skill-export"
       ],
-      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
     }
   ]
 }
