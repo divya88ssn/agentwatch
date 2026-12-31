@@ -396,7 +396,7 @@
     },
     {
       "id": "C314",
-      "title": "Partition and validate three recurring research matrices",
+      "title": "Partition and validate three full-roster research matrices",
       "specAcceptance": "Freeze approved pilot and data contract; all 21 agents partitioned exactly 8 managed, 6 OSS, 7 emerging including pinned pilot IDs; Each lane uses same 24 leaf probes and frozen control targets, explicit disposition/check scope and dedup keys; non-pilot scope intact; every lane also researches same 18 canonical IDs per agent for 144/108/126 cells, separate from granular/control targets; Cross-lane validation rejects overlaps, missing cells, invalid source attribution and denominator drift; pilot reuse counted once.",
       "implementation": "not-started",
       "verification": "not-run",
