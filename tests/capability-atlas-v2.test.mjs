@@ -99,3 +99,19 @@ test('C311 rendered path source links use C307 exact reviewed source resolution;
   const row=result.records.get(actual.id);assert(row===undefined||row.resolution==='unresolved');assert(!row?.references.some(r=>r.state==='resolved'),JSON.stringify(ref));
  }
 });
+
+test('Domain-first compact overlay uses scoped qualifications, keeps exact matching mode and never treats omissions as unsupported',async()=>{
+ const {summarizeDomainCell}=await import(compile('capability-atlas-view',{'capability-assessment-contract':contract,'capability-assessment':assessment,'capability-evidence-detail':detail}));
+ const context={catalog,legacy,taxonomy,releases:json('releases'),changes:json('changes'),mappings:json('mappings'),market:json('market-coverage')};
+ const groups=domainTargets(taxonomy);
+ const leaf=groups.flatMap(g=>g.targets).find(x=>x.targetKind==='v2-leaf'&&x.targetId==='long-term-memory');
+ const all=summarizeDomainCell(records,coverage,'hermes',leaf,f,context);
+ assert(all.some(x=>x.mode==='native'));
+ assert.deepEqual(summarizeDomainCell(records,coverage,'hermes',leaf,{...f,mode:'native'},context),all.filter(x=>x.mode==='native'));
+ const empty=summarizeDomainCell([],[],'hermes',leaf,f,context);
+ assert.deepEqual(empty,[{mode:'unverified',label:'Unverified'}]);
+ assert.deepEqual(summarizeDomainCell([],[],'hermes',leaf,{...f,mode:'unsupported'},context),[]);
+ const r=records.find(r=>r.agentId==='hermes'&&r.targetId===leaf.targetId&&r.targetKind===leaf.targetKind&&!r.controlProbeId);
+ const invalid={...r,evidenceRefs:r.evidenceRefs.map(e=>({...e,url:'https://evil.invalid'}))};
+ assert(summarizeDomainCell([invalid],[],'hermes',leaf,f,context).every(x=>x.mode==='unverified'));
+});
