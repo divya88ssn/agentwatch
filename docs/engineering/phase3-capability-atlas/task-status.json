@@ -217,7 +217,7 @@
     {
       "id": "C308",
       "title": "Freeze controllability probe/action taxonomy",
-      "specAcceptance": "Seven control groups represented by stable probe IDs, exact action definitions/exclusions, allowed target IDs including model-provider facet and links; Probe-specific evidence required, generic capability cannot establish inspect/edit/export/replay/approval or portability; Freeze at least one representative probe per seven groups, including model-provider choice, before pilot; independent review and validation tests.",
+      "specAcceptance": "Seven control groups represented by stable probe IDs, exact action definitions/exclusions, allowed target IDs including model-provider facet and links; Probe-specific evidence required, generic capability cannot establish inspect/edit/export/replay/approval or portability; Freeze at least one representative probe per seven groups, including model-provider choice, before pilot; implement probe and target validation in the assessment validator wired into CI; independent review and negative fixtures.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
@@ -235,19 +235,19 @@
         },
         {
           "id": "c308-03",
-          "criterion": "Freeze at least one representative probe per seven groups, including model-provider choice, before pilot; independent review and validation tests",
+          "criterion": "Freeze at least one representative probe per seven groups, including model-provider choice, before pilot; implement probe and target validation in the assessment validator wired into CI; independent review and negative fixtures",
           "status": "pending",
           "evidence": []
         }
       ],
       "remaining": [
-        "Implement and independently verify C308 per F3-04; wait for verified C304 before execution."
+        "Implement and independently verify C308 per F3-04; wait for verified C305 before execution."
       ]
     },
     {
       "id": "C309",
       "title": "Freeze bounded research manifest and pilot protocol",
-      "specAcceptance": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims; Coverage validator fixtures reject fabricated reviewed state, missing/duplicate cells, invalid source identity and unreviewed denominator changes.",
+      "specAcceptance": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims; Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
@@ -265,7 +265,7 @@
         },
         {
           "id": "c309-03",
-          "criterion": "Coverage validator fixtures reject fabricated reviewed state, missing/duplicate cells, invalid source identity and unreviewed denominator changes",
+          "criterion": "Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes",
           "status": "pending",
           "evidence": []
         }
@@ -517,13 +517,13 @@
     {
       "id": "C318",
       "title": "Integrate reviewed market baseline and report coverage",
-      "specAcceptance": "Deterministically integrate nonoverlapping reviewed batches including pilot once; 21×24 leaf cells and 21×frozen controls separately reconciled, explicit unknown/unreviewed; Every material claim reviewed, all canonical IDs/URLs/lineage validated; no overwrite of release, legacy mapping, workflow or use-case data; Report actual reviewed/partial/unavailable/unreviewed and scoped assertions; exact feature tree validators and CI pass, no runtime adoption claim.",
+      "specAcceptance": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; Every material claim reviewed, all canonical IDs/URLs/lineage validated; no overwrite of release, legacy mapping, workflow or use-case data; Report actual reviewed/partial/unavailable/unreviewed and scoped assertions; exact feature tree validators and CI pass, no runtime adoption claim.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c318-01",
-          "criterion": "Deterministically integrate nonoverlapping reviewed batches including pilot once; 21×24 leaf cells and 21×frozen controls separately reconciled, explicit unknown/unreviewed",
+          "criterion": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed",
           "status": "pending",
           "evidence": []
         },
