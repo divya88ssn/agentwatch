@@ -35,7 +35,7 @@ Base: `cc305ce09be06fe44075c690cb5722b8dff9e79a`; frozen scope v1; OpenClaw (ope
 | legacy/notifications | documented | Not a guarantee for all channels or independent background alerts. |
 | legacy/web-research | documented | No claim of independent factual accuracy. Saved reports retained for seven days. |
 | legacy/external-connectors | partial | Example calendar recommendation and install flow do not show an authorized connector actually connected. |
-| legacy/file-access | documented | Supported applications only; no blanket workspace authorization or file operation set. |
+| legacy/file-access | partial | The release documents user-side MCP Apps file view/edit and approvals, not agent file execution; no qualifying agent-specific file operation assertion. |
 | legacy/tool-execution | documented | No evidence that arbitrary commands or all tools execute. |
 | legacy/coding-delegation | documented | Steering does not undo edits; incompatible agents queue messages; app account charges can apply. |
 | legacy/multi-agent-coordination | partial | Role setup and coordinator choice alone do not establish actual distinct agent coordination. |
@@ -52,8 +52,8 @@ Base: `cc305ce09be06fe44075c690cb5722b8dff9e79a`; frozen scope v1; OpenClaw (ope
 | v2-leaf/task-planning | partial | Combined actions alone do not establish structured task plan. |
 | v2-leaf/task-decomposition | partial | Combining actions does not show defined subtask boundaries. |
 | v2-leaf/browser-execution | partial | Live page updates and user controls documented; precise agent operation mechanism and scope not fully established in excerpt. |
-| v2-leaf/file-operations | documented | Scope only viewing or editing supported workspace files; no assumption of deletion or arbitrary paths. |
-| v2-leaf/mcp-client | documented | MCP Apps app interaction only; no claim of all MCP resource or tool types. |
+| v2-leaf/file-operations | partial | The release documents user-side MCP Apps file view/edit and approvals, not agent file execution; no qualifying agent-specific file operation assertion. |
+| v2-leaf/mcp-client | documented | MCP Apps host-client interaction only; no claim of autonomous invocation of arbitrary MCP resources or tools. |
 | v2-leaf/app-connectors | partial | Plugin recommendation/installation does not prove named connector is authorized and connected. |
 | v2-leaf/recurring-execution | partial | Scheduled work described through fixes; recurrence policy details not established. |
 | v2-leaf/event-execution | partial | MCP event automation mentioned in prerelease permission fix only. |
@@ -89,6 +89,10 @@ Frozen release sources omit the primary task-specific documentation collection. 
 | openclaw-automation-docs | https://docs.openclaw.ai/automation | Recurrence, event triggers, workflow creation, execution and reporting. |
 
 Proposed retrieval: manual public HTTPS product-documentation check, after source-registry and versioned freeze approval; feasibility beyond navigation leads not tested. Overlap: release pages describe feature introductions, while product docs would be needed for current operating mechanisms and permission scope. No changes to existing sources, schedule, catalog, or accepted data.
+
+## Review correction (revision of C310 candidate)
+
+Initial independent review reopened the original 12 sources and identified that two file claims conflated user-side MCP Apps interactions with agent execution. Both candidate records were removed and their cells downgraded to partial, with original source checks retained and no last-success date. The MCP client statement is separately scoped to host-client connectivity and supported app resources/approval, not arbitrary autonomous invocation. Corrected candidate has 23 provisional positives (10 canonical, 9 granular, 4 controls), 26 partial and zero negatives. All references remain provisional pending fresh exact-head review.
 
 ## Verification
 

@@ -882,97 +882,13 @@
       "reviewRef": "pending-author-review:C310-openclaw"
     },
     {
-      "id": "c310-openclaw-legacy-file-access",
-      "agentId": "openclaw",
-      "targetKind": "legacy",
-      "targetId": "file-access",
-      "pathKey": "openclaw-mcp-apps-workspace-files",
-      "pathTitle": "MCP Apps workspace files",
-      "pathSummary": "Use compatible connected apps to view or edit scoped workspace files.",
-      "scope": {
-        "product": "OpenClaw",
-        "version": "2026.10.1",
-        "plan": null,
-        "platform": null,
-        "geography": null,
-        "deployment": null,
-        "prerequisites": [
-          "MCP Apps enabled and compatible server configured."
-        ],
-        "permissions": []
-      },
-      "mode": "integration-dependent",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "The release explicitly identifies viewing or editing workspace files using supported enabled apps.",
-      "limitations": [
-        "Supported applications only; no blanket workspace authorization or file operation set.",
-        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "openclaw-notes",
-          "url": "https://docs.openclaw.ai/releases/2026.10.1",
-          "kind": "official-release",
-          "locator": "New and expanded features > MCP Apps with conversations and files (lines 672–674)"
-        }
-      ],
-      "checkedAt": "2026-12-31T14:40:27Z",
-      "sourcePublishedAt": null,
-      "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
-    },
-    {
-      "id": "c310-openclaw-v2-leaf-file-operations",
-      "agentId": "openclaw",
-      "targetKind": "v2-leaf",
-      "targetId": "file-operations",
-      "pathKey": "openclaw-mcp-apps-file-operations",
-      "pathTitle": "MCP Apps file operations",
-      "pathSummary": "View or edit workspace files inside supported MCP Apps.",
-      "scope": {
-        "product": "OpenClaw",
-        "version": "2026.10.1",
-        "plan": null,
-        "platform": null,
-        "geography": null,
-        "deployment": null,
-        "prerequisites": [
-          "MCP Apps enabled and compatible server configured."
-        ],
-        "permissions": []
-      },
-      "mode": "integration-dependent",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "The enabled compatible app can operate on workspace files using its documented view/edit surface; this is more than an attachment list.",
-      "limitations": [
-        "Scope only viewing or editing supported workspace files; no assumption of deletion or arbitrary paths.",
-        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "openclaw-notes",
-          "url": "https://docs.openclaw.ai/releases/2026.10.1",
-          "kind": "official-release",
-          "locator": "New and expanded features > MCP Apps with conversations and files (lines 672–674)"
-        }
-      ],
-      "checkedAt": "2026-12-31T14:40:27Z",
-      "sourcePublishedAt": null,
-      "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
-    },
-    {
       "id": "c310-openclaw-v2-leaf-mcp-client",
       "agentId": "openclaw",
       "targetKind": "v2-leaf",
       "targetId": "mcp-client",
       "pathKey": "openclaw-mcp-apps-connection",
-      "pathTitle": "MCP Apps connection",
-      "pathSummary": "Configure a compatible MCP server and work with its app beside the conversation.",
+      "pathTitle": "MCP Apps host-client connection",
+      "pathSummary": "Enable a compatible MCP server in the host and interact with its supported app tools/resources alongside chat.",
       "scope": {
         "product": "OpenClaw",
         "version": "2026.10.1",
@@ -989,9 +905,9 @@
       "evidenceState": "documented-conditional",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "The note identifies OpenClaw using enabled MCP Apps from a compatible configured server and interacting with its forms and supported file UI; this is a client-side interaction with the server.",
+      "evidenceNote": "The release identifies OpenClaw hosting the client-side connection to an enabled compatible server and working with its app, subject to available resources and approvals. This is scoped host-client connectivity, not proof that the autonomous agent may invoke arbitrary MCP tools or resources.",
       "limitations": [
-        "MCP Apps app interaction only; no claim of all MCP resource or tool types.",
+        "MCP Apps host-client interaction only; no claim of autonomous invocation of arbitrary MCP resources or tools.",
         "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
       ],
       "evidenceRefs": [
@@ -1261,27 +1177,25 @@
       "agentId": "openclaw",
       "targetKind": "legacy",
       "targetId": "file-access",
-      "status": "documented",
+      "status": "partial",
       "checkedAt": "2026-12-31T14:40:27Z",
-      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
       "sourceChecks": [
         {
           "sourceId": "openclaw-notes",
           "url": "https://docs.openclaw.ai/releases/2026.10.1",
-          "status": "checked",
+          "status": "partial",
           "checkedAt": "2026-12-31T14:40:27Z",
-          "note": "New and expanded features > MCP Apps with conversations and files (lines 672–674)"
+          "note": "New and expanded features > MCP Apps with conversations and files (lines 672–674); candidate downgraded after independent review of user-side file interaction, not agent execution."
         }
       ],
-      "searchScope": "New and expanded features > MCP Apps with conversations and files (lines 672–674); version 2026.10.1; scoped documentary support only, author candidate pending semantic review.",
+      "searchScope": "New and expanded features > MCP Apps with conversations and files (lines 672–689); bounded documentary review of user-facing app file operations versus agent file execution.",
       "limitations": [
-        "Supported applications only; no blanket workspace authorization or file operation set.",
-        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+        "The note documents user-side supported MCP App file view/edit and in-app approval, not agent file read/write or manipulation.",
+        "Frozen release-only scope leaves agent-specific file operation and permission mechanism unverified."
       ],
-      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
-      "assessmentIds": [
-        "c310-openclaw-legacy-file-access"
-      ],
+      "nextAction": "Seek approved product-specific documentation for agent-driven file operations and permission scope; do not infer agent support from user-side file actions.",
+      "assessmentIds": [],
       "reviewRef": "pending-author-review:C310-openclaw"
     },
     {
@@ -1706,27 +1620,25 @@
       "agentId": "openclaw",
       "targetKind": "v2-leaf",
       "targetId": "file-operations",
-      "status": "documented",
+      "status": "partial",
       "checkedAt": "2026-12-31T14:40:27Z",
-      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
       "sourceChecks": [
         {
           "sourceId": "openclaw-notes",
           "url": "https://docs.openclaw.ai/releases/2026.10.1",
-          "status": "checked",
+          "status": "partial",
           "checkedAt": "2026-12-31T14:40:27Z",
-          "note": "New and expanded features > MCP Apps with conversations and files (lines 672–674)"
+          "note": "New and expanded features > MCP Apps with conversations and files (lines 672–674); candidate downgraded after independent review of user-side file interaction, not agent execution."
         }
       ],
-      "searchScope": "New and expanded features > MCP Apps with conversations and files (lines 672–674); version 2026.10.1; scoped documentary support only, author candidate pending semantic review.",
+      "searchScope": "New and expanded features > MCP Apps with conversations and files (lines 672–689); bounded documentary review of user-facing app file operations versus agent file execution.",
       "limitations": [
-        "Scope only viewing or editing supported workspace files; no assumption of deletion or arbitrary paths.",
-        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+        "The note documents user-side supported MCP App file view/edit and in-app approval, not agent file read/write or manipulation.",
+        "Frozen release-only scope leaves agent-specific file operation and permission mechanism unverified."
       ],
-      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
-      "assessmentIds": [
-        "c310-openclaw-v2-leaf-file-operations"
-      ],
+      "nextAction": "Seek approved product-specific documentation for agent-driven file operations and permission scope; do not infer agent support from user-side file actions.",
+      "assessmentIds": [],
       "reviewRef": "pending-author-review:C310-openclaw"
     },
     {
@@ -1747,7 +1659,7 @@
       ],
       "searchScope": "New and expanded features > MCP Apps with conversations and files (lines 672–674); version 2026.10.1; scoped documentary support only, author candidate pending semantic review.",
       "limitations": [
-        "MCP Apps app interaction only; no claim of all MCP resource or tool types.",
+        "MCP Apps host-client interaction only; no claim of autonomous invocation of arbitrary MCP resources or tools.",
         "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
       ],
       "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
