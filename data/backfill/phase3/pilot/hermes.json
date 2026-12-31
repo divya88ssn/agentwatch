@@ -42,7 +42,7 @@
       "checkedAt": "2026-12-31T14:40:04.223Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-session-context",
@@ -83,7 +83,7 @@
       "checkedAt": "2026-12-31T14:40:04.541Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-scheduled-tasks",
@@ -124,7 +124,7 @@
       "checkedAt": "2026-12-31T14:40:04.222Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-notifications",
@@ -165,7 +165,7 @@
       "checkedAt": "2026-12-31T14:40:04.222Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-web-research",
@@ -206,7 +206,7 @@
       "checkedAt": "2026-12-31T14:40:07.013Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-external-connectors",
@@ -247,7 +247,7 @@
       "checkedAt": "2026-12-31T14:40:04.504Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-file-access",
@@ -288,7 +288,7 @@
       "checkedAt": "2026-12-31T14:40:07.013Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-tool-execution",
@@ -329,7 +329,7 @@
       "checkedAt": "2026-12-31T14:40:07.013Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-coding-delegation",
@@ -370,7 +370,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-multi-agent-coordination",
@@ -411,7 +411,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-evaluation-review",
@@ -452,7 +452,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-human-approval",
@@ -493,7 +493,7 @@
       "checkedAt": "2026-12-31T14:40:04.223Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-access-security",
@@ -534,7 +534,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-observability",
@@ -575,7 +575,7 @@
       "checkedAt": "2026-12-31T14:40:04.222Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-model-provider",
@@ -616,7 +616,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-legacy-interface-access",
@@ -657,7 +657,7 @@
       "checkedAt": "2026-12-31T14:40:04.541Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-content-ingestion",
@@ -698,7 +698,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-semantic-retrieval",
@@ -739,7 +739,7 @@
       "checkedAt": "2026-12-31T14:40:18.251Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-long-term-memory",
@@ -780,7 +780,7 @@
       "checkedAt": "2026-12-31T14:40:04.223Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-procedural-memory",
@@ -821,7 +821,7 @@
       "checkedAt": "2026-12-31T14:40:04.223Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-task-planning",
@@ -862,7 +862,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-task-decomposition",
@@ -903,7 +903,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-browser-execution",
@@ -944,7 +944,7 @@
       "checkedAt": "2026-12-31T14:40:18.397Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-file-operations",
@@ -985,7 +985,7 @@
       "checkedAt": "2026-12-31T14:40:07.013Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-mcp-client",
@@ -1026,7 +1026,7 @@
       "checkedAt": "2026-12-31T14:40:04.504Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-app-connectors",
@@ -1067,7 +1067,7 @@
       "checkedAt": "2026-12-31T14:40:07.013Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-recurring-execution",
@@ -1108,7 +1108,7 @@
       "checkedAt": "2026-12-31T14:40:04.222Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-agent-delegation",
@@ -1149,7 +1149,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-parallel-agents",
@@ -1190,7 +1190,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-skill-authoring",
@@ -1231,7 +1231,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-feedback-refinement",
@@ -1272,7 +1272,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-background-execution",
@@ -1313,7 +1313,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-trace-access",
@@ -1354,7 +1354,7 @@
       "checkedAt": "2026-12-31T14:40:04.541Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-behavior-evaluation",
@@ -1395,7 +1395,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-v2-leaf-chat-interface",
@@ -1436,7 +1436,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "id": "hermes-c310-profile-instruction-edit",
@@ -1477,7 +1477,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a",
       "controlProbeId": "profile-instruction-edit",
       "controlAction": "edit"
     },
@@ -1520,7 +1520,7 @@
       "checkedAt": "2026-12-31T14:40:04.223Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a",
       "controlProbeId": "long-term-memory-inspect",
       "controlAction": "inspect"
     },
@@ -1563,7 +1563,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a",
       "controlProbeId": "skill-authoring-edit",
       "controlAction": "edit"
     },
@@ -1606,7 +1606,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a",
       "controlProbeId": "model-provider-edit",
       "controlAction": "edit"
     },
@@ -1649,7 +1649,7 @@
       "checkedAt": "2026-12-31T14:40:04.528Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a",
       "controlProbeId": "trace-access-inspect",
       "controlAction": "inspect"
     },
@@ -1692,7 +1692,7 @@
       "checkedAt": "2026-12-31T14:40:04.510Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a",
       "controlProbeId": "approval-gates-approve",
       "controlAction": "approve"
     },
@@ -1735,7 +1735,7 @@
       "checkedAt": "2026-12-31T14:40:04.284Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only",
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a",
       "controlProbeId": "skill-export",
       "controlAction": "export"
     }
@@ -1766,7 +1766,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-persistent-memory"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -1793,7 +1793,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-session-context"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -1818,7 +1818,7 @@
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -1845,7 +1845,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-scheduled-tasks"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -1870,7 +1870,7 @@
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -1897,7 +1897,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-notifications"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -1924,7 +1924,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-web-research"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -1951,7 +1951,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-external-connectors"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -1978,7 +1978,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-file-access"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2005,7 +2005,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-tool-execution"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2032,7 +2032,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-coding-delegation"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2059,7 +2059,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-multi-agent-coordination"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2086,7 +2086,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-evaluation-review"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2113,7 +2113,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-human-approval"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2140,7 +2140,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-access-security"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2167,7 +2167,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-observability"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2194,7 +2194,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-model-provider"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2221,7 +2221,7 @@
       "assessmentIds": [
         "hermes-c310-legacy-interface-access"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2248,7 +2248,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-content-ingestion"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2275,7 +2275,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-semantic-retrieval"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2302,7 +2302,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-long-term-memory"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2329,7 +2329,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-procedural-memory"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2356,7 +2356,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-task-planning"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2383,7 +2383,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-task-decomposition"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2410,7 +2410,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-browser-execution"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2437,7 +2437,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-file-operations"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2464,7 +2464,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-mcp-client"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2491,7 +2491,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-app-connectors"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2518,7 +2518,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-recurring-execution"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2543,7 +2543,7 @@
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2570,7 +2570,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-agent-delegation"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2597,7 +2597,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-parallel-agents"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2624,7 +2624,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-skill-authoring"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2651,7 +2651,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-feedback-refinement"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2678,7 +2678,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-background-execution"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2703,7 +2703,7 @@
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2728,7 +2728,7 @@
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2753,7 +2753,7 @@
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2780,7 +2780,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-trace-access"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2807,7 +2807,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-behavior-evaluation"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2834,7 +2834,7 @@
       "assessmentIds": [
         "hermes-c310-v2-leaf-chat-interface"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2859,7 +2859,7 @@
       ],
       "nextAction": "Further bounded source research and independent disposition review.",
       "assessmentIds": [],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2888,7 +2888,7 @@
       "assessmentIds": [
         "hermes-c310-profile-instruction-edit"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2917,7 +2917,7 @@
       "assessmentIds": [
         "hermes-c310-long-term-memory-inspect"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2946,7 +2946,7 @@
       "assessmentIds": [
         "hermes-c310-skill-authoring-edit"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -2975,7 +2975,7 @@
       "assessmentIds": [
         "hermes-c310-model-provider-edit"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -3004,7 +3004,7 @@
       "assessmentIds": [
         "hermes-c310-trace-access-inspect"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -3033,7 +3033,7 @@
       "assessmentIds": [
         "hermes-c310-approval-gates-approve"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     },
     {
       "agentId": "hermes",
@@ -3062,7 +3062,7 @@
       "assessmentIds": [
         "hermes-c310-skill-export"
       ],
-      "reviewRef": "PENDING independent semantic re-review \u2014 C310 Hermes corrected candidate author only"
+      "reviewRef": "Independent semantic acceptance: https://github.com/divya88ssn/agentwatch/pull/39#issuecomment-8257174438 \u2014 reviewed exact head 5ab91f10eae70d5468b02fa3ab8c836c9165469a"
     }
   ]
 }
