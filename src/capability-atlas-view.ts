@@ -2,13 +2,15 @@
 import { IMPLEMENTATION_MODES } from './capability-assessment-contract';
 import type { AssessmentRecord, CoverageCell, EvidenceState, ImplementationMode, Lifecycle } from './capability-assessment-contract';
 import { groupAssessmentModes, projectCanonicalProfiles, selectCapabilityAssessment } from './capability-assessment';
-import type { AssessedPath, CapabilityAssessment, ScopeSelection, ModeDetail } from './capability-assessment';
+import type { AssessedPath, CapabilityAssessment, ScopeSelection, ModeDetail, SelectionOptions } from './capability-assessment';
 import type { TaxonomyV2 } from './capability-profile';
 import type { Catalog, CapabilitiesDataset } from './types';
 import {buildCapabilityEvidenceDetail} from './capability-evidence-detail';
 import type {EvidenceDetailContext,RecordEvidenceDetail} from './capability-evidence-detail';
 
-export type AtlasFilters = {mode:'all'|ImplementationMode;evidence:'all'|EvidenceState;lifecycle:'all'|Lifecycle;scopeField:'deployment'|'platform'|'plan'|'version'|'geography';scopeValue:string};
+export type EvidenceAgePolicy={asOf:string;maxAgeDays:7|30|90};
+export const AGE_DISPLAY_CUTOFFS=[7,30,90] as const;
+export type AtlasFilters = {mode:'all'|ImplementationMode;evidence:'all'|EvidenceState;lifecycle:'all'|Lifecycle;scopeField:'deployment'|'platform'|'plan'|'version'|'geography';scopeValue:string;agePolicy?:EvidenceAgePolicy};
 export const defaultAtlasFilters:AtlasFilters={mode:'all',evidence:'all',lifecycle:'all',scopeField:'deployment',scopeValue:''};
 export const modeLabel:Record<ImplementationMode,string>={native:'Native',configurable:'Configurable','integration-dependent':'Integration-dependent','custom-build-required':'Custom-build required',unsupported:'Explicitly unsupported',unverified:'Unverified'};
 export const evidenceLabel:Record<EvidenceState,string>={'documented-direct':'Documented direct','documented-conditional':'Documented conditional','analyst-inferred':'Analyst inferred','reproducibly-tested':'Reproducibly tested',unknown:'Unknown'};
@@ -16,6 +18,18 @@ export const lifecycleLabel:Record<Lifecycle,string>={released:'Released','beta-
 export const statusLabel:Record<ModeDetail['status'],string>={documented:'Documented',conditional:'Conditional',preview:'Preview',planned:'Planned — not released',withdrawn:'Withdrawn — not current',unsupported:'Explicit scoped negative',unverified:'Unverified',conflicting:'Conflicting'};
 export function scopeSelection(filters:AtlasFilters):ScopeSelection|undefined{
  return filters.scopeValue?{[filters.scopeField]:filters.scopeValue}:undefined;
+}
+// Display-only age policy. No ambient clock in projections; the UI captures UTC
+// once at selection. Default does not age-expire reviewed evidence.
+export function createEvidenceAgePolicy(days:number,snapshot:string):EvidenceAgePolicy|undefined{
+ if(!AGE_DISPLAY_CUTOFFS.includes(days as EvidenceAgePolicy['maxAgeDays'])||!Number.isFinite(Date.parse(snapshot)))return undefined;
+ return {maxAgeDays:days as EvidenceAgePolicy['maxAgeDays'],asOf:new Date(snapshot).toISOString()};
+}
+export function atlasSelectionOptions(filters:AtlasFilters):SelectionOptions{
+ return {scope:scopeSelection(filters),...(filters.agePolicy??{})};
+}
+export function agePolicyLabel(policy?:EvidenceAgePolicy):string{
+ return policy?'Display cutoff: '+policy.maxAgeDays+' days · UTC snapshot '+policy.asOf+'. Older reviewed evidence flagged stale, not unsupported. No source recheck or schedule implied.':'No age cutoff (display policy only). Reviewed evidence is shown as recorded, not a current source recheck.';
 }
 export function visibleAgents(catalog:Pick<Catalog,'agents'>,category:string,query:string){
  return catalog.agents.filter(a=>(category==='all'||a.categoryId===category)&&[a.name,a.provider].join(' ').toLowerCase().includes(query.trim().toLowerCase()));
@@ -94,10 +108,10 @@ export function presentAssessment(assessment:CapabilityAssessment,filters:AtlasF
  return {assessment,groups,hasMatch:groups.some(g=>g.items.length||g.placeholder!==null),coverageLabel:coverageLabel(assessment)};
 }
 export function canonicalProfile(catalog:Pick<Catalog,'agents'>,legacy:CapabilitiesDataset,records:AssessmentRecord[],coverage:CoverageCell[],agentId:string,filters:AtlasFilters){
- return projectCanonicalProfiles(catalog,legacy,records,coverage,{scope:scopeSelection(filters)}).get(agentId);
+ return projectCanonicalProfiles(catalog,legacy,records,coverage,atlasSelectionOptions(filters)).get(agentId);
 }
 export function evaluateAtlasCell(records:AssessmentRecord[],coverage:CoverageCell[],agentId:string,target:AtlasTarget,filters:AtlasFilters){
- return presentAssessment(selectCapabilityAssessment(records,coverage,{agentId,targetKind:target.targetKind,targetId:target.targetId},{scope:scopeSelection(filters)}),filters);
+ return presentAssessment(selectCapabilityAssessment(records,coverage,{agentId,targetKind:target.targetKind,targetId:target.targetId},atlasSelectionOptions(filters)),filters);
 }
 /** Mode counts are distinct displayed target IDs; one row can qualify in multiple
  * groups, and a known scoped path may coexist with a partial/unknown remainder. */

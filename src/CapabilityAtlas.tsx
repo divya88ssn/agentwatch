@@ -10,7 +10,7 @@ import type {AtlasRoute,AtlasDetailRoute,AtlasOrigin} from './atlas-routing';
 import {CapabilityPathDetail} from './CapabilityPathDetail';
 import {controlCell,visibleControlProbes,profileModeDistribution} from './capability-controls-view';
 import type {ControlLens} from './capability-controls-view';
-import {canonicalProfile,canonicalTargets,domainTargets,reconcileExplicitAgentFilters,agentRouteForFilter,defaultAtlasFilters,evaluateAtlasCell,presentAssessment,resolveAtlasPathRecords,scopeSelection,selectedComparisonAgents,visibleAgents,targetKey,modeLabel,evidenceLabel,lifecycleLabel,statusLabel} from './capability-atlas-view';
+import {canonicalProfile,canonicalTargets,domainTargets,reconcileExplicitAgentFilters,agentRouteForFilter,defaultAtlasFilters,AGE_DISPLAY_CUTOFFS,createEvidenceAgePolicy,agePolicyLabel,evaluateAtlasCell,presentAssessment,resolveAtlasPathRecords,scopeSelection,selectedComparisonAgents,visibleAgents,targetKey,modeLabel,evidenceLabel,lifecycleLabel,statusLabel} from './capability-atlas-view';
 import type {AtlasCell,AtlasFilters,AtlasTarget,PathDisplay} from './capability-atlas-view';
 import './capability-atlas.css';
 type Props={route:AtlasRoute;navigateAtlas:(route:AtlasRoute)=>void;controlLens:ControlLens;catalog:Catalog;legacy:CapabilitiesDataset;taxonomy:TaxonomyV2;records:AssessmentRecord[];coverage:CoverageCell[];evidenceContext:EvidenceDetailContext;openHistorical:(id:string)=>void};
@@ -37,7 +37,8 @@ function DetailLink({route,open,children,suffix='',label}:{route:AtlasDetailRout
 function PathCard({item,assessment,context,origin,open,groupMode}:{item:PathDisplay;assessment:CapabilityAssessment;context:EvidenceDetailContext;origin:AtlasOrigin;open:OpenDetail;groupMode:ImplementationMode}){
  const {path,detail,records,reason}=item;
  const qualification=resolveAtlasPathRecords(context,assessment,item);
- const status=qualification.unresolved?'unverified':detail?.status??path.status;
+ const freshness=detail?.freshness??path.freshness;
+ const status=qualification.unresolved||freshness==='stale'?'unverified':detail?.status??path.status;
  const route:AtlasDetailRoute={kind:'detail',agentId:assessment.query.agentId,targetKind:assessment.query.targetKind,targetId:assessment.query.targetId,pathKey:path.key,mode:detail?.mode,from:origin,...(assessment.query.controlProbeId&&assessment.query.controlAction?{controlProbeId:assessment.query.controlProbeId,controlAction:assessment.query.controlAction}:{})};
  return <div className="atlas-v2-path"><DetailLink route={route} open={open} suffix={'-'+groupMode} label={'Open scoped path details: '+route.agentId+' · '+(route.controlProbeId??route.targetId)+' · '+(route.mode??'all modes')+' · '+path.pathKey}>Open scoped path details →</DetailLink><div className="atlas-v2-badges"><span className="atlas-v2-chip">{statusLabel[status]}</span><span className="atlas-v2-chip">{detail?.freshness??path.freshness}</span><span className="atlas-v2-chip">{path.applicability.replaceAll('-',' ')}</span></div>
   <p className="small-note">{qualification.reason??reason}</p>
@@ -64,7 +65,8 @@ function FilterPanel({filters,setFilters,records}:{filters:AtlasFilters;setFilte
   <label>Lifecycle<select aria-label="Lifecycle" value={filters.lifecycle} onChange={e=>set('lifecycle',e.target.value as AtlasFilters['lifecycle'])}><option value="all">All lifecycle states</option>{LIFECYCLES.map(m=><option key={m} value={m}>{lifecycleLabel[m]}</option>)}</select></label>
   <label>Scope field<select aria-label="Scope field" value={filters.scopeField} onChange={e=>setFilters({...filters,scopeField:e.target.value as AtlasFilters['scopeField'],scopeValue:''})}>{(['deployment','platform','plan','version','geography'] as const).map(x=><option key={x} value={x}>{x[0].toUpperCase()+x.slice(1)}</option>)}</select></label>
   <label>Scope value<select aria-label="Scope value" value={filters.scopeValue} onChange={e=>set('scopeValue',e.target.value)}><option value="">All scopes</option>{scopeOptions.map(v=><option key={v} value={v}>{v}</option>)}</select></label>
-  <button className="atlas-v2-btn" onClick={()=>setFilters({...defaultAtlasFilters})}>Reset path filters</button>
+  <label>Evidence age display policy<select aria-label="Evidence age display policy" value={filters.agePolicy?.maxAgeDays??''} onChange={e=>set('agePolicy',e.target.value?createEvidenceAgePolicy(Number(e.target.value),new Date().toISOString()):undefined)}><option value="">No age cutoff</option>{AGE_DISPLAY_CUTOFFS.map(days=><option key={days} value={days}>Flag older than {days} days</option>)}</select></label>
+  <button className="atlas-v2-btn" onClick={()=>setFilters({...defaultAtlasFilters})}>Reset path filters</button><p className="small-note atlas-v2-age-status" role="status">{agePolicyLabel(filters.agePolicy)}</p>
   <p className="small-note">Scope filters retain unresolved prerequisites and different scopes as unverified, not unsupported. Lifecycle and evidence filters refer to the same scoped record.</p>
  </fieldset>
 }
@@ -126,7 +128,7 @@ export function CapabilityAtlas({route,navigateAtlas,controlLens,catalog,legacy,
  function clear(){setFilters({...defaultAtlasFilters});setTheme('all');setCategory('all');setQuery('');setComparisonGroup('all');setComparisonTarget('all');setControlGroup('all');setControlAction('all')}
  function toggle(id:string){setSelected(s=>s.includes(id)?s.filter(x=>x!==id):[...s,id])}
  function toggleControl(id:string){setControlSelected(s=>s.includes(id)?s.filter(x=>x!==id):[...s,id]);if(explicitControl===id&&controlSelected.includes(id))navigateAtlas({kind:'controls'})}
- if(route.kind==='detail')return <CapabilityPathDetail controlLens={controlLens} route={route} context={evidenceContext} records={records} coverage={coverage} scope={scopeSelection(filters)} onReturn={navigateAtlas}/>;
+ if(route.kind==='detail')return <CapabilityPathDetail controlLens={controlLens} route={route} context={evidenceContext} records={records} coverage={coverage} scope={scopeSelection(filters)} agePolicy={filters.agePolicy} onReturn={navigateAtlas}/>;
  return <div className="atlas-v2">
   <div className="eyebrow">CAPABILITY ATLAS / SCOPED EVIDENCE</div><h2 className="detail-heading">Explore agent capabilities</h2>
   <p className="positioning">Compare documented implementation paths, not scores or live tests. Missing evidence is unknown, never a claim of absence.</p>
