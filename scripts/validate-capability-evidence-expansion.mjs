@@ -115,7 +115,10 @@ function validatePacket(packet,inputs,parent,projected){
    }else check(d.lastSuccessAt===priorSuccess,'Partial/failure/conflict must retain previous last success');
    if(['unavailable','checked-no-qualifying-evidence','partial'].includes(d.outcome))check(!d.assessmentIds.some(id=>byRecord.get(id)?.assertion==='negative'),'Unsupported from incomplete evidence');
    if(['unavailable','checked-no-qualifying-evidence'].includes(d.outcome))check(d.assessmentIds.length===0,'No qualifying/unavailable cannot add material');
-   if(d.outcome==='documented')check(d.assessmentIds.length>0||previous?.assessmentIds.some(id=>{const r=priorRecords.get(id);return r&&r.assertion!=='unknown'&&['documented-direct','documented-conditional'].includes(r.evidenceState)}),'Documented without material');
+   if(d.outcome==='documented'&&!d.assessmentIds.length){
+    const previousMaterial=(previous?.assessmentIds??[]).map(id=>priorRecords.get(id)).filter(r=>r&&r.assertion!=='unknown'&&['documented-direct','documented-conditional'].includes(r.evidenceState));
+    check(previousMaterial.length>0&&previousMaterial.some(r=>r.evidenceRefs.every(ref=>d.sourceChecks.some(c=>c.status==='checked'&&c.sourceId===ref.sourceId&&c.url===ref.url&&c.locator===ref.locator))),'Documented no-change requires exact prior material source and locator recheck');
+   }
    if(d.outcome==='partial')check(d.sourceChecks.some(c=>c.status!=='checked')||d.limitations.length>0,'Partial requires incomplete source or explicit unresolved qualification');
    if(d.outcome==='conflicting')check(d.limitations.length>0&&d.nextAction&&d.sourceChecks.some(c=>c.status==='checked'),'Conflict requires explicit unresolved qualification and successful source check');
   }
@@ -131,7 +134,12 @@ function validatePacket(packet,inputs,parent,projected){
   check(dep?.includes(e.dependency),'Mode/dependency mismatch');
   check(r.mode==='native'?!e.required||e.dependency==='built-in'||e.dependency==='ordinary-access':e.required,'Required/optional mode mismatch');
   if(e.dependency==='optional-setting')check(!e.required,'Optional setting cannot be required');
-  for(const ref of r.evidenceRefs){sourceFor(inputs,r.agentId,ref.sourceId,ref.url);check(ref.locator&&!ref.changeId&&!ref.observationId&&ref.kind!=='reproducible-test','Non-primary evidence reference');}
+  for(const field of ['sourcePublishedAt','observedEventDate'])check(r[field]===null||[e.capabilityEvidence,e.mechanismEvidence].some(part=>part[field]===r[field]),'Record date lacks paired source provenance');
+  for(const ref of r.evidenceRefs){
+   sourceFor(inputs,r.agentId,ref.sourceId,ref.url);
+   check(ref.locator&&!ref.changeId&&!ref.observationId&&ref.kind!=='reproducible-test','Non-primary evidence reference');
+   check(d.sourceChecks.some(c=>c.status==='checked'&&c.sourceId===ref.sourceId&&c.url===ref.url&&(!c.locator||c.locator===ref.locator)&&date(c.checkedAt,'reference check')<=date(r.checkedAt,'record check')),'Displayed evidence lacks a successful exact source check');
+  }
  }
  const operations=packet.operations;check(operations.length===packet.records.length+packet.dispositions.length,'Operation coverage mismatch');
  unique(operations.map(o=>o.kind==='disposition'?key(o):o.recordId),'operation identity');
