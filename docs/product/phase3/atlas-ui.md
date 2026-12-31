@@ -1,6 +1,6 @@
 # F3-03 — Agent-first profile, domain browser and side-by-side comparison
 
-**Requirement P3-03.** Roadmap C3-04. Tasks C311–C312; C321 independent QA. Original Phase 3 contract, revised Dec 31. The accepted [domain-first main-panel amendment](domain-first-ux-amendment.md) supersedes the default presentation described in the original user journeys below; canonical profile, comparison, drilldown, controllability, and historical navigation remain available. The [Phase 3 product goal](README.md#outcome-and-scope) clarifies the existing implementation-mode and domain dimensions without changing canonical acceptance or expanding scope.
+**Requirement P3-03.** Roadmap C3-04. Tasks C311–C312; C321 independent QA. Original Phase 3 contract, revised Dec 31. The accepted [domain-first main-panel amendment](domain-first-ux-amendment.md) supersedes the default presentation described in the original user journeys below; canonical profile, comparison, drilldown, controllability, and historical navigation remain available. The [Phase 3 product goal](README.md#outcome-and-scope-comparative-capability-intelligence) clarifies broad comparative capability intelligence: domains explain what, implementation modes explain how and customizability is one analytical lens, not the sole objective. No change to canonical acceptance or feature scope.
 
 ## User journeys
 
