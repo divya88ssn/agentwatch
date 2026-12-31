@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "stageApproved": true,
+  "owner": "divya88ssn",
+  "ownerDecisionRef": "https://github.com/divya88ssn/agentwatch/pull/80#issuecomment-8267904601",
+  "approvedAt": "2026-12-31T23:21:35Z",
+  "waveId": "remaining-breadth",
+  "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+  "parentOverlaySha256": "9ee867df3af7a2dc43fc6e37198829f774529e11557c4db4d690f2ccb9883fef",
+  "priorReceiptsSha256": "fb4b6f6f5f27395ff44f5671d3fb9657473f76904b0d324f5adc2ac92336fafe",
+  "packetSha256s": [
+    "8cec04c965b381be0eddc6bce6b6285d057a6f041d82aeadff94d5599c8d44d3",
+    "a2491de07bf8522dbeb67eb60d8c7b14782b52772862e79ef1707d793e40c563",
+    "d658899b74bdc2ad96f69b6be13933c788648b69e1f26728676f589d77227f7a"
+  ],
+  "reviewSha256s": [
+    "f4f725937d7ca3318892b79824489c22f3cccc3d181811e7aed8ff9a0fee91c3",
+    "0a80cfae3f144adb35d471381c39e76a9f40ec260b8ea245540264677a4edf08",
+    "d8b185b7f0e3e6b9e3495a788317eb99b213543ad32661793e82e04d6bb64d44"
+  ],
+  "reviewedHead": "7c21a523b53f000827307a870156003fed087e9a",
+  "reviewedTree": "412b938a8ea264249a4c6c96e0f48b2ac0179316",
+  "composedSha256": "46daf63209f7ad8aab4f1dfcbfeb1023ec40be37c9c6fd1a0a1d50002a26642a"
+}
