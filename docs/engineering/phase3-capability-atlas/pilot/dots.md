@@ -1,6 +1,6 @@
 # C310 ChatGPT dots pilot — candidate author log
 
-Candidate base: `cc305ce09be06fe44075c690cb5722b8dff9e79a`. Agent: ChatGPT dots (dots, managed). Author: C310 dots research lane. **Independent review pending at candidate PR head.** All structural `documented` dispositions and review-reference strings are provisional author candidates, not completed independent review. No runtime or account inspection was performed.
+Candidate base: `cc305ce09be06fe44075c690cb5722b8dff9e79a`. Agent: ChatGPT dots (dots, managed). Author: C310 dots research lane. **Independent semantic review passed for corrected head `d6ed42837f803cfe93a341a4544ece24d4300510`.** See [review comment](https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667). The accepted review is bound on all 22 records and 49 checked cells. This candidate-only reconciliation changes review references, not claim content or source-check dates; exact reconciliation head requires a final no-semantic-change check before integration. No runtime or account inspection was performed.
 
 ## Actual bounded source retrieval
 
@@ -78,8 +78,8 @@ The JSON candidate is the detailed reviewable evidence log, with exact source, s
 
 ## Candidate revision following independent review feedback
 
-The initial candidate drew four requested corrections: downgrade granular file operations to no qualifying evidence (permissioned access alone does not prove manipulation); retain legacy local file access in narrowly scoped terms; strengthen the coding-session handoff with documented code/test outcome and result lookup; qualify the memory inspection and retention statements to avoid negative or guaranteed retention claims. These changes refer to the original recorded page checks; no new source retrieval or altered check timestamp is claimed. The corrected candidate still needs independent re-review at its exact new head.
+The initial candidate drew four requested corrections: downgrade granular file operations to no qualifying evidence (permissioned access alone does not prove manipulation); retain legacy local file access in narrowly scoped terms; strengthen the coding-session handoff with documented code/test outcome and result lookup; qualify the memory inspection and retention statements to avoid negative or guaranteed retention claims. These changes refer to the original recorded page checks; no new source retrieval or altered check timestamp is claimed. Independent re-review passed for corrected head d6ed42837f803cfe93a341a4544ece24d4300510 (linked above).
 
 ## Structural validation
 
-Scratch pilot envelope includes 147 frozen cells with this candidate's 49 cells substituted and remaining Hermes/OpenClaw baseline cells not attempted; the global reviewed manifest is unchanged. Structural gate is not semantic acceptance. Independent reviewer must verify each proposed claim and gap, then replace pending author refs at an exact candidate revision.
+Scratch pilot envelope includes 147 frozen cells with this candidate's 49 cells substituted and remaining Hermes/OpenClaw baseline cells not attempted; the global reviewed manifest is unchanged. Structural gate is not semantic acceptance. The independent reviewer verified the corrected candidate’s claims and gaps at the exact linked revision. All 22 authored positive records and 27 no-evidence dispositions are maintained unchanged; no unsupported or tested claims. This review-reference-only revision remains candidate-only, with final no-semantic-change verification required.

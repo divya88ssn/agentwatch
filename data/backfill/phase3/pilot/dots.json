@@ -42,7 +42,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-session-context",
@@ -83,7 +83,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-scheduled-tasks",
@@ -125,7 +125,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-notifications",
@@ -166,7 +166,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-web-research",
@@ -207,7 +207,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-external-connectors",
@@ -250,7 +250,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-file-access",
@@ -293,7 +293,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-tool-execution",
@@ -334,7 +334,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-coding-delegation",
@@ -377,7 +377,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-human-approval",
@@ -420,7 +420,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-access-security",
@@ -463,7 +463,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-observability",
@@ -504,7 +504,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-legacy-interface-access",
@@ -545,7 +545,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-v2-leaf-long-term-memory",
@@ -586,7 +586,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-v2-leaf-browser-execution",
@@ -627,7 +627,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-v2-leaf-app-connectors",
@@ -670,7 +670,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-v2-leaf-recurring-execution",
@@ -712,7 +712,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-v2-leaf-background-execution",
@@ -753,7 +753,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-v2-leaf-chat-interface",
@@ -794,7 +794,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-v2-leaf-email-interface",
@@ -837,7 +837,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "id": "dots-c310-v2-leaf-profile-instruction-edit",
@@ -881,7 +881,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author",
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)",
       "controlProbeId": "profile-instruction-edit",
       "controlAction": "edit"
     },
@@ -926,7 +926,7 @@
       "checkedAt": "2026-12-31T14:40:14Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author",
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)",
       "controlProbeId": "approval-gates-approve",
       "controlAction": "approve"
     }
@@ -956,7 +956,7 @@
       "assessmentIds": [
         "dots-c310-legacy-persistent-memory"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -982,7 +982,7 @@
       "assessmentIds": [
         "dots-c310-legacy-session-context"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1020,7 +1020,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1046,7 +1046,7 @@
       "assessmentIds": [
         "dots-c310-legacy-scheduled-tasks"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1084,7 +1084,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1110,7 +1110,7 @@
       "assessmentIds": [
         "dots-c310-legacy-notifications"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1136,7 +1136,7 @@
       "assessmentIds": [
         "dots-c310-legacy-web-research"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1162,7 +1162,7 @@
       "assessmentIds": [
         "dots-c310-legacy-external-connectors"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1188,7 +1188,7 @@
       "assessmentIds": [
         "dots-c310-legacy-file-access"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1214,7 +1214,7 @@
       "assessmentIds": [
         "dots-c310-legacy-tool-execution"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1240,7 +1240,7 @@
       "assessmentIds": [
         "dots-c310-legacy-coding-delegation"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1278,7 +1278,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1316,7 +1316,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1342,7 +1342,7 @@
       "assessmentIds": [
         "dots-c310-legacy-human-approval"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1368,7 +1368,7 @@
       "assessmentIds": [
         "dots-c310-legacy-access-security"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1394,7 +1394,7 @@
       "assessmentIds": [
         "dots-c310-legacy-observability"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1432,7 +1432,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1458,7 +1458,7 @@
       "assessmentIds": [
         "dots-c310-legacy-interface-access"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1496,7 +1496,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1534,7 +1534,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1560,7 +1560,7 @@
       "assessmentIds": [
         "dots-c310-v2-leaf-long-term-memory"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1598,7 +1598,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1636,7 +1636,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1674,7 +1674,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1700,7 +1700,7 @@
       "assessmentIds": [
         "dots-c310-v2-leaf-browser-execution"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1738,7 +1738,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1776,7 +1776,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1802,7 +1802,7 @@
       "assessmentIds": [
         "dots-c310-v2-leaf-app-connectors"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1828,7 +1828,7 @@
       "assessmentIds": [
         "dots-c310-v2-leaf-recurring-execution"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1866,7 +1866,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1904,7 +1904,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1942,7 +1942,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -1980,7 +1980,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2018,7 +2018,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2044,7 +2044,7 @@
       "assessmentIds": [
         "dots-c310-v2-leaf-background-execution"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2082,7 +2082,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2120,7 +2120,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2158,7 +2158,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2196,7 +2196,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2234,7 +2234,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2260,7 +2260,7 @@
       "assessmentIds": [
         "dots-c310-v2-leaf-chat-interface"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2286,7 +2286,7 @@
       "assessmentIds": [
         "dots-c310-v2-leaf-email-interface"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2314,7 +2314,7 @@
       "assessmentIds": [
         "dots-c310-v2-leaf-profile-instruction-edit"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2354,7 +2354,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2394,7 +2394,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2434,7 +2434,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2474,7 +2474,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2502,7 +2502,7 @@
       "assessmentIds": [
         "dots-c310-v2-leaf-approval-gates-approve"
       ],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     },
     {
       "agentId": "dots",
@@ -2542,7 +2542,7 @@
       ],
       "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/38#issuecomment-8257108667 (reviewed head d6ed42837f803cfe93a341a4544ece24d4300510)"
     }
   ]
 }
