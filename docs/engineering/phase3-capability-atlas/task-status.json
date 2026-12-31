@@ -99,7 +99,7 @@
     {
       "id": "C303",
       "title": "Implement taxonomy validator and canonical agent profile skeleton",
-      "specAcceptance": "Validator rejects duplicate/orphan/invalid references, missing old IDs, enum/rationale errors and conflicts with legacy IDs; Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21×18 canonical profile skeleton rows with exact theme ordering and explicit unknowns; New taxonomy validator integrated into full CI; existing tests and strict ledgers pass.",
+      "specAcceptance": "Validator rejects duplicate/orphan/invalid references, missing old IDs, enum/rationale errors and conflicts with legacy IDs; Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21\u00d718 canonical profile skeleton rows with exact theme ordering and explicit unknowns; New taxonomy validator integrated into full CI; existing tests and strict ledgers pass.",
       "implementation": "implemented",
       "verification": "passed",
       "acceptance": [
@@ -118,7 +118,7 @@
         },
         {
           "id": "c303-02",
-          "criterion": "Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21×18 canonical profile skeleton rows with exact theme ordering and explicit unknowns",
+          "criterion": "Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21\u00d718 canonical profile skeleton rows with exact theme ordering and explicit unknowns",
           "status": "passed",
           "evidence": [
             "scripts/validate-capability-taxonomy-v2.mjs",
@@ -393,13 +393,13 @@
     {
       "id": "C309",
       "title": "Freeze three separate research matrices and pilot protocol",
-      "specAcceptance": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21×18 canonical profile cells (378), separate 21×24 granular (504) and at least 21×7 control (147) with target-kind keys; Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims; Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes.",
+      "specAcceptance": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21\u00d718 canonical profile cells (378), separate 21\u00d724 granular (504) and at least 21\u00d77 control (147) with target-kind keys; Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims; Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes.",
       "implementation": "implemented",
       "verification": "passed",
       "acceptance": [
         {
           "id": "c309-01",
-          "criterion": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21×18 canonical profile cells (378), separate 21×24 granular (504) and at least 21×7 control (147) with target-kind keys",
+          "criterion": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21\u00d718 canonical profile cells (378), separate 21\u00d724 granular (504) and at least 21\u00d77 control (147) with target-kind keys",
           "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c309-verification.md",
@@ -495,31 +495,53 @@
       "id": "C311",
       "title": "Implement agent-first profile plus domain and side-by-side comparison",
       "specAcceptance": "Browse 12 domains and model-provider facet; select all or several agents and filter by category, mode, evidence state, lifecycle and scope; default agent-wise selector followed by six existing themes and all 18 canonical capability rows then implementation-mode paths; preserve companion domain and multi-agent comparisons; Render scoped paths, unknown/partial/conflict/unreviewed and out-of-scope; truthful denominators and accessible labels without ranking; Deterministic UI tests for filter combinations, all 21 agent identities, empty results and representative matrix cells.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c311-01",
           "criterion": "Browse 12 domains and model-provider facet; select all or several agents and filter by category, mode, evidence state, lifecycle and scope; default agent-wise selector followed by six existing themes and all 18 canonical capability rows then implementation-mode paths; preserve companion domain and multi-agent comparisons",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c311-verification.md",
+            "src/CapabilityAtlas.tsx",
+            "src/capability-atlas-view.ts",
+            "src/capability-atlas.css",
+            "tests/capability-atlas-v2.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/44#issuecomment-8257599172",
+            "https://github.com/divya88ssn/agentwatch/commit/84ab401db7f40ea7a291c06c38fc445d8853b91f"
+          ]
         },
         {
           "id": "c311-02",
           "criterion": "Render scoped paths, unknown/partial/conflict/unreviewed and out-of-scope; truthful denominators and accessible labels without ranking",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c311-verification.md",
+            "src/CapabilityAtlas.tsx",
+            "src/capability-atlas-view.ts",
+            "src/capability-atlas.css",
+            "tests/capability-atlas-v2.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/44#issuecomment-8257599172",
+            "https://github.com/divya88ssn/agentwatch/commit/84ab401db7f40ea7a291c06c38fc445d8853b91f"
+          ]
         },
         {
           "id": "c311-03",
           "criterion": "Deterministic UI tests for filter combinations, all 21 agent identities, empty results and representative matrix cells",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c311-verification.md",
+            "src/CapabilityAtlas.tsx",
+            "src/capability-atlas-view.ts",
+            "src/capability-atlas.css",
+            "tests/capability-atlas-v2.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/44#issuecomment-8257599172",
+            "https://github.com/divya88ssn/agentwatch/commit/84ab401db7f40ea7a291c06c38fc445d8853b91f"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify C311 per F3-03; wait for verified C303,C306,C310 before execution."
-      ]
+      "remaining": []
     },
     {
       "id": "C312",
@@ -726,13 +748,13 @@
     {
       "id": "C318",
       "title": "Integrate agent profiles and granular/control evidence",
-      "specAcceptance": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21×18 skeletons and nonexclusive mode summaries; Every material claim reviewed, all canonical IDs/URLs/lineage validated; no overwrite of release, legacy mapping, workflow or use-case data; Report actual reviewed/partial/unavailable/unreviewed and scoped assertions; exact feature tree validators and CI pass, no runtime adoption claim.",
+      "specAcceptance": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21\u00d724 leaf cells and 21\u00d7frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21\u00d718 skeletons and nonexclusive mode summaries; Every material claim reviewed, all canonical IDs/URLs/lineage validated; no overwrite of release, legacy mapping, workflow or use-case data; Report actual reviewed/partial/unavailable/unreviewed and scoped assertions; exact feature tree validators and CI pass, no runtime adoption claim.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c318-01",
-          "criterion": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21×18 skeletons and nonexclusive mode summaries",
+          "criterion": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21\u00d724 leaf cells and 21\u00d7frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21\u00d718 skeletons and nonexclusive mode summaries",
           "status": "pending",
           "evidence": []
         },
@@ -757,31 +779,50 @@
       "id": "C319",
       "title": "Implement candidate-only assessment path refresh",
       "specAcceptance": "Normalize and compare exact accepted scope/source inputs with material change, explicit correction/removal, no-change/partial/failure distinctions and retained history; refresh precise agent/target-kind/path identity and scope without reclassifying unrelated profile or companion records; Candidate path only; reject stale base/fingerprint, invalid scope/evidence or duplicate/no-op correction and unreviewed promotion; Offline tests verify deterministic repeat, preserved last-success and history, failed/retry/no-change behavior; no schedule/source scope activation.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c319-01",
           "criterion": "Normalize and compare exact accepted scope/source inputs with material change, explicit correction/removal, no-change/partial/failure distinctions and retained history; refresh precise agent/target-kind/path identity and scope without reclassifying unrelated profile or companion records",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "scripts/capability-assessment-candidates.mjs",
+            "tests/capability-assessment-candidates.test.mjs",
+            "data/backfill/phase3/candidates/README.md",
+            "docs/engineering/phase3-capability-atlas/c319-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/43#issuecomment-8257574145",
+            "https://github.com/divya88ssn/agentwatch/commit/c663aa6d26b82fb2d0829ae8bac4d394ee4e21bc"
+          ]
         },
         {
           "id": "c319-02",
           "criterion": "Candidate path only; reject stale base/fingerprint, invalid scope/evidence or duplicate/no-op correction and unreviewed promotion",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "scripts/capability-assessment-candidates.mjs",
+            "tests/capability-assessment-candidates.test.mjs",
+            "data/backfill/phase3/candidates/README.md",
+            "docs/engineering/phase3-capability-atlas/c319-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/43#issuecomment-8257574145",
+            "https://github.com/divya88ssn/agentwatch/commit/c663aa6d26b82fb2d0829ae8bac4d394ee4e21bc"
+          ]
         },
         {
           "id": "c319-03",
           "criterion": "Offline tests verify deterministic repeat, preserved last-success and history, failed/retry/no-change behavior; no schedule/source scope activation",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "scripts/capability-assessment-candidates.mjs",
+            "tests/capability-assessment-candidates.test.mjs",
+            "data/backfill/phase3/candidates/README.md",
+            "docs/engineering/phase3-capability-atlas/c319-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/43#issuecomment-8257574145",
+            "https://github.com/divya88ssn/agentwatch/commit/c663aa6d26b82fb2d0829ae8bac4d394ee4e21bc"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify C319 per F3-06; wait for verified C305,C307,C310 before execution."
-      ]
+      "remaining": []
     },
     {
       "id": "C320",
