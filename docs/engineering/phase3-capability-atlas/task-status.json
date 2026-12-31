@@ -1057,30 +1057,51 @@
       "id": "C321",
       "title": "Integrated agent-first, domain, comparison and control QA",
       "specAcceptance": "Run full offline CI, new validators and strict task/phase CLIs; verify exact merged feature tree, no unintended legacy/data/provenance/schedule changes; Actual graphical QA all 21 agent routes at 320/375/768/1024/1440 plus all domains, representative control groups and unknown/conflict/stale/filter cases; check focus/source/back links and no page-wide overflow; all 21 default agent profiles show 18 canonical rows in six themes and mode groups, overlap, filter/reset/switch, all 12 domains, side-by-side comparison and controllability; Independent reviewer checks requirement-by-task evidence and exact source claims; block high-impact findings, remediate and re-review updated head.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "partial",
       "acceptance": [
         {
           "id": "c321-01",
           "criterion": "Run full offline CI, new validators and strict task/phase CLIs; verify exact merged feature tree, no unintended legacy/data/provenance/schedule changes",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c321-verification.md",
+            "docs/engineering/phase3-capability-atlas/browser-qa/final-f7ff8fb2-results.json",
+            "docs/engineering/phase3-capability-atlas/browser-qa/final-f7ff8fb2-synthetic-conflict-results.json",
+            "docs/engineering/phase3-capability-atlas/browser-qa/final-f7ff8fb2-age-detail-results.json",
+            "scripts/capability-atlas-browser-qa.py",
+            "https://github.com/divya88ssn/agentwatch/pull/53#issuecomment-8258704752"
+          ]
         },
         {
           "id": "c321-02",
           "criterion": "Actual graphical QA all 21 agent routes at 320/375/768/1024/1440 plus all domains, representative control groups and unknown/conflict/stale/filter cases; check focus/source/back links and no page-wide overflow; all 21 default agent profiles show 18 canonical rows in six themes and mode groups, overlap, filter/reset/switch, all 12 domains, side-by-side comparison and controllability",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c321-verification.md",
+            "docs/engineering/phase3-capability-atlas/browser-qa/final-f7ff8fb2-results.json",
+            "docs/engineering/phase3-capability-atlas/browser-qa/final-f7ff8fb2-synthetic-conflict-results.json",
+            "docs/engineering/phase3-capability-atlas/browser-qa/final-f7ff8fb2-age-detail-results.json",
+            "scripts/capability-atlas-browser-qa.py",
+            "https://github.com/divya88ssn/agentwatch/pull/53#issuecomment-8258704752"
+          ]
         },
         {
           "id": "c321-03",
           "criterion": "Independent reviewer checks requirement-by-task evidence and exact source claims; block high-impact findings, remediate and re-review updated head",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c321-verification.md",
+            "docs/engineering/phase3-capability-atlas/browser-qa/final-f7ff8fb2-results.json",
+            "docs/engineering/phase3-capability-atlas/browser-qa/final-f7ff8fb2-synthetic-conflict-results.json",
+            "docs/engineering/phase3-capability-atlas/browser-qa/final-f7ff8fb2-age-detail-results.json",
+            "scripts/capability-atlas-browser-qa.py",
+            "https://github.com/divya88ssn/agentwatch/pull/53#issuecomment-8258704752"
+          ]
         }
       ],
       "remaining": [
-        "Implement and independently verify C321 per F3-03/F3-04/F3-06; wait for verified C312,C313,C318,C320 before execution."
+        "Independent exact-head QA review, graphical reproduction and source-evidence check; reconcile C321 only after independent PASS. C322 owner publication is separate."
       ]
     },
     {

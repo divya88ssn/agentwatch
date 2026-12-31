@@ -1,0 +1,24 @@
+{
+  "base": "43af6183af36a6ac1e9d9f84b9062f5dcc981480",
+  "baseTree": "0e465a943a046083eed82695f97955d895098a8c",
+  "browserVersion": "158.0.8127.0",
+  "syntheticConflictFixture": true,
+  "checks": [
+    {
+      "check": "320/synthetic-conflict",
+      "result": "pass",
+      "observed": "Synthetic mutually contradictory scoped path only; no vendor fact"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "320-SYNTHETIC-conflict.png",
+      "sha256": "932bbcc34488bc6533101134291fa2e5199c042b840072af7a1a838565563aec"
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "summary": {
+    "pass": 1
+  }
+}
