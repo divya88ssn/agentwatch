@@ -1,0 +1,53 @@
+[
+  {
+    "category": "managed",
+    "before": {
+      "category": "managed",
+      "search": "no-match-zzzz",
+      "mode": "native"
+    },
+    "after": {
+      "category": "all",
+      "search": "",
+      "mode": "all",
+      "agent": "dots",
+      "groupCount": 13,
+      "cells": 57
+    },
+    "pass": true
+  },
+  {
+    "category": "self-hosted",
+    "before": {
+      "category": "self-hosted",
+      "search": "no-match-zzzz",
+      "mode": "native"
+    },
+    "after": {
+      "category": "all",
+      "search": "",
+      "mode": "all",
+      "agent": "dots",
+      "groupCount": 13,
+      "cells": 57
+    },
+    "pass": true
+  },
+  {
+    "category": "emerging",
+    "before": {
+      "category": "emerging",
+      "search": "no-match-zzzz",
+      "mode": "native"
+    },
+    "after": {
+      "category": "all",
+      "search": "",
+      "mode": "all",
+      "agent": "dots",
+      "groupCount": 13,
+      "cells": 57
+    },
+    "pass": true
+  }
+]
