@@ -26,3 +26,5 @@ F3-F06: Agent-first canonical profile and within-capability mode grouping are th
 
 ### C302 author candidate — December 31, 2026
 Additive taxonomy with 12 domains, 56 specified leaves, one explicit model-provider facet and 18 unique scoped legacy crosswalk links. Exact candidate and legacy file hashes, relation decisions and test-fixture limitations are in [C302 verification](c302-verification.md). No support inferred by association; independent review required before integration.
+
+- C302-F01: independent exact-head semantic definition, crosswalk, typed identity/collision and freeze-hash review PASS for `e91a61371d9d54d16b10da262479ecb0cd0d6355` ([disposition](https://github.com/divya88ssn/agentwatch/pull/30#issuecomment-8255709120)); frozen bytes unchanged. C302 verification reconciled; C301 unchanged, no P3 product gate or coverage credit. Next: integrate independently verified C302 and start C303/C304 from the accepted integration head.
