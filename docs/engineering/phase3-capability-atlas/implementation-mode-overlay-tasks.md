@@ -1,5 +1,7 @@
 # Implementation-mode overlay — consolidated implementation backlog
 
+**Live execution status:** see [dated CEE/IMO status](evidence-expansion/status.md). The original task specification below preserves the proposed baseline, not the latest acceptance state.
+
 **Saved owner-review scope, December 31, 2026; proposed/not started.** The owner agreed six definitions, requested an interactive grouping-rationale widget and clarified source/weekly-refresh rules. Read [dated owner reviewer feedback and correction patterns](reviewer-feedback-2026-12-31.md) before designing or implementing; map relevant RF3 feedback IDs to checkpoint evidence. [De facto subfeature specification](../../product/phase3/implementation-mode-overlay.md) is the product contract; [CEE detailed evidence-expansion backlog](evidence-expansion/tasks.md) specifies versioned engineering and exact cohort stages. This is a consolidated 12-task implementation view across three streams, **not** a second CEE ledger or a rewrite of the accepted Phase 3 22-task/66-criterion ledger. Definitions agreement is documented; this PR only saves specification/backlog, not implementation, new research, source registration, publication, or schedule changes. All implementation tasks below proposed/not started pending appropriate owner authorization. IDs remain stable in subsequent status records.
 
 ## Stream 1 — Product contract and UI clarity

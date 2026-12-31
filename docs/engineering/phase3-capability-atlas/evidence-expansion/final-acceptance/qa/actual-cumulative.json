@@ -1,0 +1,799 @@
+{
+  "classification": "actual accepted main",
+  "composedFingerprint": "46daf63209f7ad8aab4f1dfcbfeb1023ec40be37c9c6fd1a0a1d50002a26642a",
+  "workKeys": 1109,
+  "originalNonWorkDocumented": 67,
+  "depthKeys": 437,
+  "breadthKeys": 672,
+  "records": 630,
+  "coverageCells": 1701,
+  "canonical": 378,
+  "controls": 147,
+  "genericFacetsOutsideScope": 21,
+  "all": {
+    "planned": 1176,
+    "reviewed": 1176,
+    "material": 422,
+    "documentaryReleasedOrPreview": 413,
+    "plannedOnly": 3,
+    "unknownNoMaterial": 754,
+    "dispositions": {
+      "checked-no-qualifying-evidence": 147,
+      "documented": 330,
+      "partial": 699
+    },
+    "modesOfPositivePaths": {
+      "configurable": 91,
+      "custom-build-required": 3,
+      "integration-dependent": 97,
+      "native": 238
+    },
+    "lifecycles": {
+      "beta-preview": 70,
+      "planned": 3,
+      "released": 350,
+      "unknown": 6
+    }
+  },
+  "byAgent": {
+    "dots": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 22,
+      "documentaryReleasedOrPreview": 22,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 34,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 7,
+        "documented": 9,
+        "partial": 40
+      },
+      "modesOfPositivePaths": {
+        "configurable": 6,
+        "integration-dependent": 3,
+        "native": 15
+      },
+      "lifecycles": {
+        "beta-preview": 2,
+        "released": 22
+      }
+    },
+    "duet": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 21,
+      "documentaryReleasedOrPreview": 21,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 35,
+      "dispositions": {
+        "documented": 6,
+        "partial": 50
+      },
+      "modesOfPositivePaths": {
+        "configurable": 4,
+        "integration-dependent": 2,
+        "native": 15
+      },
+      "lifecycles": {
+        "beta-preview": 1,
+        "released": 20
+      }
+    },
+    "muse": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 18,
+      "documentaryReleasedOrPreview": 18,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 38,
+      "dispositions": {
+        "documented": 5,
+        "partial": 51
+      },
+      "modesOfPositivePaths": {
+        "configurable": 3,
+        "integration-dependent": 3,
+        "native": 12
+      },
+      "lifecycles": {
+        "beta-preview": 2,
+        "released": 16
+      }
+    },
+    "spark": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 27,
+      "documentaryReleasedOrPreview": 27,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 29,
+      "dispositions": {
+        "documented": 8,
+        "partial": 48
+      },
+      "modesOfPositivePaths": {
+        "configurable": 10,
+        "integration-dependent": 3,
+        "native": 14
+      },
+      "lifecycles": {
+        "beta-preview": 19,
+        "released": 8
+      }
+    },
+    "grok-bot": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 29,
+      "documentaryReleasedOrPreview": 29,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 27,
+      "dispositions": {
+        "documented": 29,
+        "partial": 27
+      },
+      "modesOfPositivePaths": {
+        "configurable": 6,
+        "integration-dependent": 8,
+        "native": 15
+      },
+      "lifecycles": {
+        "released": 29
+      }
+    },
+    "perplexity": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 29,
+      "documentaryReleasedOrPreview": 26,
+      "plannedOnly": 3,
+      "unknownNoMaterial": 27,
+      "dispositions": {
+        "documented": 2,
+        "partial": 54
+      },
+      "modesOfPositivePaths": {
+        "configurable": 4,
+        "integration-dependent": 11,
+        "native": 14
+      },
+      "lifecycles": {
+        "planned": 3,
+        "released": 26
+      }
+    },
+    "manus-cue": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 22,
+      "documentaryReleasedOrPreview": 22,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 34,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 34,
+        "documented": 22
+      },
+      "modesOfPositivePaths": {
+        "configurable": 7,
+        "integration-dependent": 3,
+        "native": 12
+      },
+      "lifecycles": {
+        "beta-preview": 10,
+        "released": 12
+      }
+    },
+    "siri": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 7,
+      "documentaryReleasedOrPreview": 7,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 49,
+      "dispositions": {
+        "documented": 2,
+        "partial": 54
+      },
+      "modesOfPositivePaths": {
+        "native": 7
+      },
+      "lifecycles": {
+        "beta-preview": 7
+      }
+    },
+    "openclaw": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 46,
+      "documentaryReleasedOrPreview": 46,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 10,
+      "dispositions": {
+        "documented": 46,
+        "partial": 10
+      },
+      "modesOfPositivePaths": {
+        "configurable": 15,
+        "integration-dependent": 9,
+        "native": 24
+      },
+      "lifecycles": {
+        "beta-preview": 3,
+        "released": 45
+      }
+    },
+    "hermes": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 52,
+      "documentaryReleasedOrPreview": 52,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 4,
+      "dispositions": {
+        "documented": 52,
+        "partial": 4
+      },
+      "modesOfPositivePaths": {
+        "configurable": 12,
+        "custom-build-required": 2,
+        "integration-dependent": 10,
+        "native": 31
+      },
+      "lifecycles": {
+        "released": 55
+      }
+    },
+    "nod": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 26,
+      "documentaryReleasedOrPreview": 26,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 30,
+      "dispositions": {
+        "documented": 26,
+        "partial": 30
+      },
+      "modesOfPositivePaths": {
+        "configurable": 1,
+        "integration-dependent": 4,
+        "native": 21
+      },
+      "lifecycles": {
+        "beta-preview": 26
+      }
+    },
+    "khoj": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 9,
+      "documentaryReleasedOrPreview": 9,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 47,
+      "dispositions": {
+        "documented": 9,
+        "partial": 47
+      },
+      "modesOfPositivePaths": {
+        "configurable": 2,
+        "integration-dependent": 2,
+        "native": 5
+      },
+      "lifecycles": {
+        "released": 9
+      }
+    },
+    "open-interpreter": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 7,
+      "documentaryReleasedOrPreview": 5,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 49,
+      "dispositions": {
+        "documented": 7,
+        "partial": 49
+      },
+      "modesOfPositivePaths": {
+        "integration-dependent": 2,
+        "native": 5
+      },
+      "lifecycles": {
+        "released": 5,
+        "unknown": 2
+      }
+    },
+    "nanoclaw": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 25,
+      "documentaryReleasedOrPreview": 21,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 31,
+      "dispositions": {
+        "documented": 25,
+        "partial": 31
+      },
+      "modesOfPositivePaths": {
+        "configurable": 5,
+        "custom-build-required": 1,
+        "integration-dependent": 8,
+        "native": 11
+      },
+      "lifecycles": {
+        "released": 21,
+        "unknown": 4
+      }
+    },
+    "instinct": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 0,
+      "documentaryReleasedOrPreview": 0,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 56,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 27,
+        "partial": 29
+      },
+      "modesOfPositivePaths": {},
+      "lifecycles": {}
+    },
+    "poke": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 5,
+      "documentaryReleasedOrPreview": 5,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 51,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 10,
+        "documented": 5,
+        "partial": 41
+      },
+      "modesOfPositivePaths": {
+        "configurable": 1,
+        "integration-dependent": 2,
+        "native": 2
+      },
+      "lifecycles": {
+        "released": 5
+      }
+    },
+    "alien": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 10,
+      "documentaryReleasedOrPreview": 10,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 46,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 21,
+        "documented": 10,
+        "partial": 25
+      },
+      "modesOfPositivePaths": {
+        "configurable": 4,
+        "integration-dependent": 2,
+        "native": 4
+      },
+      "lifecycles": {
+        "released": 10
+      }
+    },
+    "fo": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 0,
+      "documentaryReleasedOrPreview": 0,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 56,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 15,
+        "partial": 41
+      },
+      "modesOfPositivePaths": {},
+      "lifecycles": {}
+    },
+    "town": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 31,
+      "documentaryReleasedOrPreview": 31,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 25,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 3,
+        "documented": 31,
+        "partial": 22
+      },
+      "modesOfPositivePaths": {
+        "configurable": 7,
+        "integration-dependent": 9,
+        "native": 15
+      },
+      "lifecycles": {
+        "released": 31
+      }
+    },
+    "lindy": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 31,
+      "documentaryReleasedOrPreview": 31,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 25,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 4,
+        "documented": 31,
+        "partial": 21
+      },
+      "modesOfPositivePaths": {
+        "configurable": 4,
+        "integration-dependent": 13,
+        "native": 14
+      },
+      "lifecycles": {
+        "released": 31
+      }
+    },
+    "tomo": {
+      "planned": 56,
+      "reviewed": 56,
+      "material": 5,
+      "documentaryReleasedOrPreview": 5,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 51,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 26,
+        "documented": 5,
+        "partial": 25
+      },
+      "modesOfPositivePaths": {
+        "integration-dependent": 3,
+        "native": 2
+      },
+      "lifecycles": {
+        "released": 5
+      }
+    }
+  },
+  "byDomain": {
+    "knowledge-management": {
+      "planned": 126,
+      "reviewed": 126,
+      "material": 33,
+      "documentaryReleasedOrPreview": 32,
+      "plannedOnly": 1,
+      "unknownNoMaterial": 93,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 23,
+        "documented": 25,
+        "partial": 78
+      },
+      "modesOfPositivePaths": {
+        "configurable": 4,
+        "integration-dependent": 14,
+        "native": 15
+      },
+      "lifecycles": {
+        "beta-preview": 2,
+        "planned": 1,
+        "released": 30
+      }
+    },
+    "memory": {
+      "planned": 105,
+      "reviewed": 105,
+      "material": 37,
+      "documentaryReleasedOrPreview": 37,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 68,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 9,
+        "documented": 28,
+        "partial": 68
+      },
+      "modesOfPositivePaths": {
+        "configurable": 8,
+        "integration-dependent": 1,
+        "native": 28
+      },
+      "lifecycles": {
+        "beta-preview": 8,
+        "released": 29
+      }
+    },
+    "reasoning": {
+      "planned": 84,
+      "reviewed": 84,
+      "material": 16,
+      "documentaryReleasedOrPreview": 16,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 68,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 13,
+        "documented": 8,
+        "partial": 63
+      },
+      "modesOfPositivePaths": {
+        "configurable": 7,
+        "native": 9
+      },
+      "lifecycles": {
+        "beta-preview": 5,
+        "released": 11
+      }
+    },
+    "execution": {
+      "planned": 84,
+      "reviewed": 84,
+      "material": 35,
+      "documentaryReleasedOrPreview": 34,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 49,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 10,
+        "documented": 31,
+        "partial": 43
+      },
+      "modesOfPositivePaths": {
+        "configurable": 4,
+        "integration-dependent": 6,
+        "native": 26
+      },
+      "lifecycles": {
+        "beta-preview": 4,
+        "released": 31,
+        "unknown": 1
+      }
+    },
+    "integration": {
+      "planned": 105,
+      "reviewed": 105,
+      "material": 38,
+      "documentaryReleasedOrPreview": 38,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 67,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 15,
+        "documented": 35,
+        "partial": 55
+      },
+      "modesOfPositivePaths": {
+        "configurable": 1,
+        "integration-dependent": 34,
+        "native": 3
+      },
+      "lifecycles": {
+        "beta-preview": 3,
+        "released": 35
+      }
+    },
+    "automation": {
+      "planned": 84,
+      "reviewed": 84,
+      "material": 37,
+      "documentaryReleasedOrPreview": 35,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 47,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 3,
+        "documented": 30,
+        "partial": 51
+      },
+      "modesOfPositivePaths": {
+        "configurable": 15,
+        "custom-build-required": 3,
+        "integration-dependent": 10,
+        "native": 10
+      },
+      "lifecycles": {
+        "beta-preview": 4,
+        "released": 32,
+        "unknown": 2
+      }
+    },
+    "orchestration": {
+      "planned": 84,
+      "reviewed": 84,
+      "material": 24,
+      "documentaryReleasedOrPreview": 24,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 60,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 9,
+        "documented": 20,
+        "partial": 55
+      },
+      "modesOfPositivePaths": {
+        "configurable": 13,
+        "integration-dependent": 1,
+        "native": 10
+      },
+      "lifecycles": {
+        "beta-preview": 8,
+        "released": 16
+      }
+    },
+    "learning": {
+      "planned": 84,
+      "reviewed": 84,
+      "material": 26,
+      "documentaryReleasedOrPreview": 26,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 58,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 15,
+        "documented": 22,
+        "partial": 47
+      },
+      "modesOfPositivePaths": {
+        "configurable": 5,
+        "integration-dependent": 1,
+        "native": 20
+      },
+      "lifecycles": {
+        "beta-preview": 6,
+        "released": 20
+      }
+    },
+    "persistence": {
+      "planned": 63,
+      "reviewed": 63,
+      "material": 24,
+      "documentaryReleasedOrPreview": 23,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 39,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 7,
+        "documented": 21,
+        "partial": 35
+      },
+      "modesOfPositivePaths": {
+        "configurable": 2,
+        "integration-dependent": 1,
+        "native": 22
+      },
+      "lifecycles": {
+        "beta-preview": 2,
+        "released": 22,
+        "unknown": 1
+      }
+    },
+    "system-creation": {
+      "planned": 84,
+      "reviewed": 84,
+      "material": 16,
+      "documentaryReleasedOrPreview": 16,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 68,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 18,
+        "documented": 12,
+        "partial": 54
+      },
+      "modesOfPositivePaths": {
+        "configurable": 5,
+        "integration-dependent": 2,
+        "native": 9
+      },
+      "lifecycles": {
+        "beta-preview": 1,
+        "released": 15
+      }
+    },
+    "governance": {
+      "planned": 147,
+      "reviewed": 147,
+      "material": 56,
+      "documentaryReleasedOrPreview": 54,
+      "plannedOnly": 2,
+      "unknownNoMaterial": 91,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 21,
+        "documented": 40,
+        "partial": 86
+      },
+      "modesOfPositivePaths": {
+        "configurable": 20,
+        "integration-dependent": 3,
+        "native": 36
+      },
+      "lifecycles": {
+        "beta-preview": 9,
+        "planned": 2,
+        "released": 48
+      }
+    },
+    "interaction": {
+      "planned": 126,
+      "reviewed": 126,
+      "material": 80,
+      "documentaryReleasedOrPreview": 78,
+      "plannedOnly": 0,
+      "unknownNoMaterial": 46,
+      "dispositions": {
+        "checked-no-qualifying-evidence": 4,
+        "documented": 58,
+        "partial": 64
+      },
+      "modesOfPositivePaths": {
+        "configurable": 7,
+        "integration-dependent": 24,
+        "native": 50
+      },
+      "lifecycles": {
+        "beta-preview": 18,
+        "released": 61,
+        "unknown": 2
+      }
+    }
+  },
+  "waves": [
+    {
+      "waveId": "pilot",
+      "planned": 27,
+      "attempted": 27,
+      "accessed": 27,
+      "reviewed": 27,
+      "newMaterial": 8,
+      "newPaths": 11,
+      "blocked": 0,
+      "outcomes": {
+        "checked-no-qualifying-evidence": 7,
+        "documented": 11,
+        "partial": 9
+      },
+      "sourceChecks": 50
+    },
+    {
+      "waveId": "depth",
+      "planned": 425,
+      "attempted": 425,
+      "accessed": 425,
+      "reviewed": 425,
+      "newMaterial": 65,
+      "newPaths": 66,
+      "blocked": 0,
+      "outcomes": {
+        "checked-no-qualifying-evidence": 54,
+        "documented": 88,
+        "partial": 283
+      },
+      "sourceChecks": 1135
+    },
+    {
+      "waveId": "high-breadth",
+      "planned": 366,
+      "attempted": 366,
+      "accessed": 366,
+      "reviewed": 366,
+      "newMaterial": 126,
+      "newPaths": 128,
+      "blocked": 0,
+      "outcomes": {
+        "checked-no-qualifying-evidence": 49,
+        "documented": 86,
+        "partial": 231
+      },
+      "sourceChecks": 981
+    },
+    {
+      "waveId": "remaining-breadth",
+      "planned": 291,
+      "attempted": 291,
+      "accessed": 291,
+      "reviewed": 291,
+      "newMaterial": 107,
+      "newPaths": 108,
+      "blocked": 0,
+      "outcomes": {
+        "checked-no-qualifying-evidence": 37,
+        "documented": 78,
+        "partial": 176
+      },
+      "sourceChecks": 777
+    }
+  ]
+}

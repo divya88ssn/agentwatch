@@ -1,0 +1,53 @@
+{
+  "actualSha": "15aacf7d12e4ec1517ef293be7be66ad362c2a7f",
+  "checkedAt": "2026-12-31T23:29:22.737172+00:00",
+  "compositionFingerprint": "46daf63209f7ad8aab4f1dfcbfeb1023ec40be37c9c6fd1a0a1d50002a26642a",
+  "browserBuildFiles": [
+    {
+      "path": "index.html",
+      "sha256": "f5f096cc6eb0af5158f514c7fc2cf0ef55a9c1cccf303df9e61f9f1e88573c15"
+    },
+    {
+      "path": "assets/index-Coxx_Sl1.js",
+      "sha256": "ac731279ec890baa4cc74b46dc0f8bcd946bbd005ac0dd9dc772b069869c0ff6"
+    },
+    {
+      "path": "assets/index-DuJ-jweN.css",
+      "sha256": "3c583c9b73091b78bbd11f7bd6d60c31f68cacbd8c1a958b6b5974c24c5d5cf3"
+    }
+  ],
+  "allDetail": {
+    "routes": 1197,
+    "passed": 1197,
+    "leafRoutes": 1176,
+    "facetRoutes": 21,
+    "checks": 8379,
+    "sha256": "aeb91880d3791b85fbbc77ffeaa46e0736988fd3cb554951f598ca8c1aa39af8"
+  },
+  "dom": {
+    "cases": 200,
+    "observations": 11067,
+    "discrepancies": 0,
+    "sha256": "4eb0d574d533a2618fd22fff708aa89a6669c9ca6d12ff3b37ec1f0e3f12c1be"
+  },
+  "scopedRecordDrilldowns": {
+    "records": 429,
+    "fields": 12013,
+    "sha256": "0acc150cf1f64b829667f357dc56e4dc5d7f3ca6b75182a14190276c8b574254"
+  },
+  "remainingDetails": {
+    "routes": 291,
+    "passed": 291,
+    "sha256": "2f510ade895dbdeea6e3a1093693120d621c23ed782412fe951e7bcf4d062bff"
+  },
+  "pageErrors": 0,
+  "blockedExternalRequests": 0,
+  "CI": {
+    "tests": 211,
+    "passed": 211,
+    "validators": 7,
+    "buildPassed": true,
+    "logSha256": "f2eabd4a7ea9c30aded42b2ec8f3baaa99afa4ece0ebe2280a2ab5d7f25a3b47"
+  },
+  "rawReportSha256": "78e9cdc979c95a798857d0e11eeb3ad5e1e13a08fc6b826568e8dbab27dd522c"
+}
