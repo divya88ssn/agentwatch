@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "workstream": "phase3-capability-atlas",
-  "cycleId": "agentwatch-phase3-planning-2026-12-30",
-  "baselineCommit": "ef6bc9a263aea62852b2521ceaf79310f93970a1",
+  "cycleId": "agentwatch-phase3-agent-first-2026-12-31",
+  "baselineCommit": "426686c896e5b6d981ce6468af70f145d544bcda",
   "status": "proposed-registration-pending"
 }

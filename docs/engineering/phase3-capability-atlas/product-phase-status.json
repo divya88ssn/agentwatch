@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-30",
-  "evidenceCommit": "ef6bc9a263aea62852b2521ceaf79310f93970a1",
+  "asOf": "2026-12-31",
+  "evidenceCommit": "426686c896e5b6d981ce6468af70f145d544bcda",
   "phases": [
     {
       "id": "phase3",
@@ -9,21 +9,21 @@
       "requirements": [
         {
           "id": "P3-01",
-          "specAcceptance": "All 12 domains, explicit model/provider facet, stable 18 legacy IDs and reviewed crosswalk; no inherited positive child evidence; old mappings/routes/workflows unchanged.",
+          "specAcceptance": "All 12 domains, model/provider facet, stable 18 legacy IDs in six existing themes and reviewed crosswalk; 18 rows per agent; no inherited support in either direction; old mappings/routes/workflows unchanged.",
           "status": "pending",
           "evidence": [],
           "remaining": "Implement and independently verify the mapped feature and exact acceptance gate; no owner-approved implementation yet."
         },
         {
           "id": "P3-02",
-          "specAcceptance": "Validated orthogonal implementation mode, scope, evidence and lifecycle; deterministic conflict/negative/stale/unknown handling; source-level links; no unsupported claims from absence or patch-only records.",
+          "specAcceptance": "Explicit agent/target/path identities and validated orthogonal implementation mode, scope, evidence and lifecycle; nonexclusive distinct mode counts; deterministic conflict/negative/stale/unknown handling; source-level links; no unsupported claims from absence or patch-only records.",
           "status": "pending",
           "evidence": [],
           "remaining": "Implement and independently verify the mapped feature and exact acceptance gate; no owner-approved implementation yet."
         },
         {
           "id": "P3-03",
-          "specAcceptance": "Filter/deep-link drilldown, explicit coverage and unknown states, original sources and legacy routes; responsive accessible interaction and truthful comparison.",
+          "specAcceptance": "Agent-first selector and all 18 canonical rows under existing six themes, paths grouped by six modes; additional 12-domain browser and selectable 1–21 agent comparison; nonexclusive mode counts, filter/deep-link drilldown, unknowns, sources and legacy routes; accessible responsive UI.",
           "status": "pending",
           "evidence": [],
           "remaining": "Implement and independently verify the mapped feature and exact acceptance gate; no owner-approved implementation yet."
@@ -37,7 +37,7 @@
         },
         {
           "id": "P3-05",
-          "specAcceptance": "Three-agent pilot independently reviewed; frozen baseline matrix across 8 managed, 6 OSS, 7 emerging; per-cell/source outcome, review provenance and explicit unknown/unreviewed; no manufactured quotas.",
+          "specAcceptance": "Three-agent pilot independently reviewed; three separate matrices across 8 managed, 6 OSS, 7 emerging: 378 canonical profile cells, 504 granular leaf cells and at least 147 control cells; per-cell/source outcome, review provenance and explicit unknown/unreviewed; no manufactured quotas.",
           "status": "pending",
           "evidence": [],
           "remaining": "Implement and independently verify the mapped feature and exact acceptance gate; no owner-approved implementation yet."

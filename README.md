@@ -36,3 +36,5 @@ No vendor roadmap means unknown, not an inferred release date; release evidence 
 ## Proposed product evolution (Phase 3 and beyond)
 
 See the [product vision](docs/product/vision.md), [Phase 3–7 roadmap](docs/product/roadmap.md), [Phase 3 feature specifications and acceptance gates](docs/product/phase3/README.md), and [Phase 3 engineering backlog and draft status ledger](docs/engineering/phase3-capability-atlas/README.md). These are proposed work, not implemented capabilities; existing task/phase progress remains distinct. No new scheduler or runtime/deployment is introduced by the specifications.
+
+Phase 3 revised UX: choose agent first, view all existing 18 capabilities under six headings and implementation-mode paths; domain browser, side-by-side comparison, evidence drilldown and controllability remain companion views using shared evidence.

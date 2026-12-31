@@ -1,6 +1,6 @@
 # AgentWatch — proposed product evolution and phased implementation roadmap
 
-**Proposed product roadmap, December 30, 2026 (Eastern).** Owner requested repository storage; detailed implementation and main publication remain separately gated.
+**Proposed product roadmap, December 30, 2026 (Eastern); Phase 3 UX revised December 31.** Owner requested repository storage; detailed implementation and main publication remain separately gated.
 **Inputs:** Owner-supplied curated ideas, December 30, 2026 (10 pages); accepted AgentWatch repository [ef6bc9a](https://github.com/divya88ssn/agentwatch/tree/ef6bc9a263aea62852b2521ceaf79310f93970a1).
 **Scope:** Translate all seven idea clusters into one coherent intelligence product, distinguish existing extensions from new features, and sequence implementation by evidence dependencies. Commercial claims in the supplied document are research leads, not newly verified market facts.
 
@@ -23,7 +23,7 @@ Controllability and expertise portability cut across each layer. Consider them a
 | Layer | Existing implementation | Gap and proposed relationship |
 |---|---|---|
 | Platform landscape | Agent Explorer; 21 agents in three categories, 51 canonical official sources, dated release/roadmap UI | Retain; enrich product identity, deployment/access scope and cross-tab deep links |
-| Technical capability | Capability Atlas: 18 capabilities across six themes; release facts, source-backed mappings, current documented observations; five Workflow Explorer templates | Extend taxonomy; separate technical control surfaces and implementation mode from evidence confidence and availability; make comparison more decision-useful |
+| Technical capability | Capability Atlas: 18 capabilities across six themes; release facts, source-backed mappings, current documented observations; five Workflow Explorer templates | Default agent profile uses existing six themes/18 capabilities grouped by mode; retain expanded domain browser, comparison and controls |
 | Observed use | Use-case Registry: 25 cases, 52 discovery sources; 11 community reports, 7 vendor reports, 7 tutorials, 20/21 agent coverage | Extend with workflow patterns, user/segment, current alternatives, customization burden, frequency, pains and outcomes when evidenced; explicitly show unknowns |
 | Commercial landscape | No dedicated registry in current app | New Commercial Intelligence Registry for commercial products/services, business models, customer segments and independently distinguishable market signals |
 | Opportunity discovery | No dedicated research/decision workspace | New Opportunity Atlas with evidence-linked, falsifiable opportunities, competitor analysis, counterevidence and validation plans |
@@ -79,17 +79,17 @@ Show not just whether a feature exists but what an independent product can actua
 All gates below are **proposed**, not claimed complete. Phase numbers continue the existing product roadmap. Preserve Phase 1/2 ledgers. [Phase 3 specification](phase3/README.md) and [detailed engineering backlog](../engineering/phase3-capability-atlas/tasks.md) decompose the six roadmap epics; these are the implementation handoff, not a second overlapping task ledger.
 
 ### Phase 3 — Expand the Capability Atlas and controllability lens (highest priority)
-**Objective:** Compare the 21 existing platforms on horizontal capabilities at the depth necessary to assess independent extensions, optimization and portability.
+**Objective:** Agent-first profile for each of 21 existing platforms under six existing themes and 18 canonical capabilities, grouped by implementation mode. Preserve 12-domain granular browser, side-by-side filterable comparison, source drilldown and separate controllability comparison for optimization/portability research.
 
 **Existing feature extensions:** Capability Atlas, Agent Explorer, Workflow Explorer, source tracking. **New subview:** Controllability & Behavioral Optimization comparison, not a new runtime.
 
 | Task | Proposed acceptance gate |
 |---|---|
-| C3-01 Taxonomy crosswalk and schema | All 18 current IDs preserved or explicitly version-migrated; all 12 proposed domains plus model choice represented; separate definitions for knowledge, memory, learning and persistence; no automatic positive inference on split IDs |
-| C3-02 Scoped evidence model | Mode, confidence, lifecycle, plan/version/scope, authoritative URL/date and limitations are separately validated; conflicting/missing/negative evidence handled; historical data unchanged |
-| C3-03 Initial three-agent research pilot | Suggested Hermes, OpenClaw and one managed agent (Dots); compare high-value control/memory/skills/governance cells against primary documentation; exact sources or explicit unknowns; independent review of each new material claim |
-| C3-04 Comparative UI and control lens | Filter by domain, implementation mode, scope, evidence and agent; direct links from cell to evidence; accessible responsive UI, prior links/behavior retained |
-| C3-05 Extend researched baseline to 21 agents | Every roster agent assessed against the same bounded matrix, source or explicit unknown/partial per cell; no unsupported rankings; report the fraction substantively assessed separately from matrix completion |
+| C3-01 Taxonomy crosswalk and schema | All 18 current IDs and six theme assignments/order preserved in each agent profile; all 12 proposed domains plus model choice represented; separate definitions for knowledge, memory, learning and persistence; no automatic positive inference on split IDs |
+| C3-02 Scoped evidence model | Explicit agent/target/path identity, six modes, confidence/lifecycle/scope/source and limitations independently validated; profile mode counts nonexclusive; conflicting/missing/negative evidence handled; historical data unchanged |
+| C3-03 Initial three-agent research pilot | Suggested Hermes, OpenClaw and one managed agent (Dots); review all 18 canonical capability targets per agent, 24 frozen leaf targets and control probes against primary documentation; exact sources or explicit unknowns; independent review of each new material claim |
+| C3-04 Comparative UI and control lens | Default agent then existing theme/capability and mode groups; retain additional domain browser, comparison and controllability; filter by domain, mode, scope, evidence and agent; direct links from cell to evidence; accessible responsive UI, prior links/behavior retained |
+| C3-05 Extend researched baseline to 21 agents | Every roster agent assessed across three matrices (378 canonical, 504 granular, ≥147 control cells separately), source or explicit unknown/partial per cell; no unsupported rankings; report the fraction substantively assessed separately from matrix completion |
 | C3-06 Refresh and regression | Update source registry only for official relevant new sources, evaluate feasibility; reconcile with existing weekly audit without expanding live scheduler scope or claiming coverage until approved and observed; validators, CI, semantic review and owner gate |
 
 Prioritize memory/knowledge/learning, control surfaces, integration, observability/evaluation and governance within C3-03 before exhaustive backfill. No attempt to test all 21 runtimes at this stage.
