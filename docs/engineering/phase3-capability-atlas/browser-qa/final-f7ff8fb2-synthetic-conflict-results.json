@@ -1,0 +1,60 @@
+{
+  "base": "f7ff8fb2e3633a4b09464e1f2193cb440c14f259",
+  "baseTree": "ec918e0bdb39f15b4175dc9c4c4dbe10131c590c",
+  "browserVersion": "158.0.8127.0",
+  "syntheticConflictFixture": true,
+  "checks": [
+    {
+      "check": "320/synthetic-conflict",
+      "result": "pass",
+      "observed": "Synthetic mutually contradictory scoped path only; no vendor fact"
+    },
+    {
+      "check": "375/synthetic-conflict",
+      "result": "pass",
+      "observed": "Synthetic mutually contradictory scoped path only; no vendor fact"
+    },
+    {
+      "check": "768/synthetic-conflict",
+      "result": "pass",
+      "observed": "Synthetic mutually contradictory scoped path only; no vendor fact"
+    },
+    {
+      "check": "1024/synthetic-conflict",
+      "result": "pass",
+      "observed": "Synthetic mutually contradictory scoped path only; no vendor fact"
+    },
+    {
+      "check": "1440/synthetic-conflict",
+      "result": "pass",
+      "observed": "Synthetic mutually contradictory scoped path only; no vendor fact"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "320-SYNTHETIC-conflict.png",
+      "sha256": "ba214e01416866b4ee882f83cf23d32f708c196da2320433c9fdf149ebed83a3"
+    },
+    {
+      "file": "375-SYNTHETIC-conflict.png",
+      "sha256": "26b82fe4f24d5bdbb9b9c0c902ee7e37e42025d617ab3a64c492969d7ba7da44"
+    },
+    {
+      "file": "768-SYNTHETIC-conflict.png",
+      "sha256": "5d13186a1cef4eb10713b0ff6e55398e6a1db3c546fd1ffe85e72d444fa5bf39"
+    },
+    {
+      "file": "1024-SYNTHETIC-conflict.png",
+      "sha256": "f52525630a9eb5b8cf5fbc7018cd9317befcde10c3f38ef40ebb1da97f59b44d"
+    },
+    {
+      "file": "1440-SYNTHETIC-conflict.png",
+      "sha256": "46adab2e0ecc05858cae3ea84c819666ce5a555b6c4652b24065c8995996852f"
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "summary": {
+    "pass": 5
+  }
+}

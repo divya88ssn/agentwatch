@@ -1,0 +1,29 @@
+# C318 deterministic integration candidate — December 31 2026
+
+Exact actual verified feature base `8c298282cad2029cbdcfb6d1c5fa7a7e33bfe302` / tree `5ad9797506f633342b34787db63375052bbb0550`. All C315–317 3/3 recorded in [reviewed ledger reconciliation](https://github.com/divya88ssn/agentwatch/pull/49#issuecomment-8257989507). [C318 receipt](contracts/c318-integration-v1.json) pins exact C310 prior canonical SHA-256 bytes, ordered 87 pilot IDs, C314 partition, three reviewed candidate packet/log hashes, independent semantic reviewRefs and exact head, final binding/prospective and actual merge reviews. Receipt hash pinned in script; mutable/nonempty reviewRef alone is not acceptance. No automatic retrieval, write or publication operation. Candidate rebuild reads only reviewed frozen sources; current branch canonical data explicitly generated in isolated candidate, pending independent review and owner publication.
+
+Reconstruction `node scripts/integrate-phase3-matrices.mjs rebuild` yields deterministic JSON on stdout, including both canonical datasets and report; `check` compares exact expected JSON bytes on disk. Retains prior assessment order and 87 byte-equivalent pilot records; prior 1,029 canonical key order reconstructed and prior C310 full coverage bytes hash verified, exact 147 pilot cells unchanged, 882 nonpilot rows replaced by disjoint independently reviewed cells. New 230 records append in manifest typed cell order then path/ID, no duplicate IDs. Frozen C314 validates each category and all siblings; strict C309 and C305 validate full candidate against prior C310 history. Reject altered packet, log, review binding, receipt, missing/extra sibling, pilot drift, invalid source or typed key, duplicate or reordered canonical rows. No source ID expansion or legacy dataset writes.
+
+| Axis | Reviewed bounded dispositions | Material scoped cells | Documented / partial / no qualifying |
+|---|---:|---:|---:|
+| Canonical | 378 | 166 | 111 / 262 / 5 |
+| Granular | 504 | 116 | 67 / 420 / 17 |
+| Controls | 147 | 35 | 21 / 121 / 5 |
+
+Reviewed disposition does not imply evidence completeness: 803 partial and 27 no qualifying remain unknown/qualified, not unsupported. 317 scoped documentary positives (87 immutable pilot and 230 new), zero negatives/runtime-tested; lifecycle 256 released-labeled, 42 beta-preview, 19 unknown, zero planned/withdrawn. Material cell count not released availability or runtime proof; no market ranking or sum across axes. C318 phase reporting remains planned/null until independently verified C318; thereafter checks deterministic exact accepted data before actual counts, separate legacy phase/report totals unchanged. P3 product requirements still pending.
+
+C306/C308 exact new corpus profile verification: all 21 profiles, 18 rows in six ordered themes (378 rows); canonical data only, no control/granular or crosswalk leakage. Aggregated nonexclusive mode memberships by C308 qualification (distinct IDs within agent/theme; may overlap across modes/buckets): released native 31; conditional native/configurable/integration-dependent 34/41/35; preview 18/4/3; unknown 267. Other modes/buckets zero. These are scoped qualified profile memberships, not platform readiness; unresolved aspects coexist alongside known evidence. No unverified→unsupported conversion. C308 synthetic overlap tests preserved.
+
+Only two canonical assessment/coverage datasets changed; releases, legacy capabilities/mappings/workflow, source registry, taxonomy, lens, use-case and market coverage unchanged. C320 actual bounded source rehearsal, C321 integrated graphical/CI QA and C322 owner publication separate. C318 author partial pending independent review.
+
+Author baseline checks: rebuilt twice byte-identically, exact `check` passed, targeted C318 + phase reports 8/8. Initial full suite found one stale pilot-only C311 test premise that a nonpilot agent was not attempted. Replaced only that unknown branch with an explicit synthetic not-attempted coverage fixture; original Hermes actual scoped evidence and unknown-not-unsupported assertions retained. Full CI 177/177, six validators, production build and strict default task/phase text+JSON pass on original pinned research base. C318 remains partial.
+
+Combined branch preparation merges independently verified C312 base `d921d30db78b302d65d5531fe9c19ac2ed644fe9` without force; C312 implementation/test and verified ledger preserved, C318 frozen original research receipt unchanged. Shared ledger/findings merged by task identity, C318 partial only. No route or app implementation changes in C318.
+
+Combined-tree author verification: 183/183 tests, all six validators and TypeScript/Vite production build, strict-default task/phase text + JSON and deterministic exact accepted-candidate rebuild check. C312 passed preserved, C318 partial; no P3 gate or runtime publication.
+
+## Independent reconciliation
+
+Independent exact combined-head PASS `1ca50cfb68952872e2f82c25bb280bd8b2f828bc` (tree `795fa5c459b71713ba1d94d5da2b9d17e38ce46e`): [review disposition](https://github.com/divya88ssn/agentwatch/pull/50#issuecomment-8258191787). Reconciled C318 only to 3/3 acceptance criteria; accepted candidate matrices, pinned reviewed receipts, rebuild/check/phase-report and tests unchanged. This activates the C318-gated verified research reporting for the exact integrated candidate; no P3 product gate, schedule, source, runtime or owner publication credit.
+
+Ledger-only reconciliation verification: exact rebuild/check, strict all-sibling validation, full CI 183/183 plus six validators/build, strict-default task/phase text and JSON all pass. Phase report now displays verified reviewed dispositions 378/378 canonical, 504/504 granular, 147/147 controls; material 166/116/35; 317 positive, zero negative, lifecycle 256 released-labeled/42 beta/19 unknown. Product gate remains pending. No data/code/test edits after independent review.
