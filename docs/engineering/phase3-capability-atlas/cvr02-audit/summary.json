@@ -1,0 +1,119 @@
+{
+  "auditedMain": "5feb21b89c9a5cc937dddb996baca4e065e8845a",
+  "auditedTree": "c69e55306df3443d887374d370f9e8885b43cbe7",
+  "auditDate": "2026-12-31",
+  "scope": "accepted actual corpus, read-only local Chromium; no runtime/vendor requests; no synthetic corpus audit",
+  "independentRawCells": 1197,
+  "rawSelectorDifferences": 0,
+  "primaryCases": 200,
+  "cellObservations": {
+    "expected": 10920,
+    "actual": 10920
+  },
+  "headingChecks": 2600,
+  "domDiscrepancies": 0,
+  "resetChecks": {
+    "passed": 3,
+    "total": 3
+  },
+  "materialGranularDetails": {
+    "passed": 116,
+    "total": 116,
+    "fieldChecksPassed": 3248,
+    "fieldChecksTotal": 3248
+  },
+  "walkthroughGroups": [
+    {
+      "name": "OSS Memory mode and detail/back/focus",
+      "passed": true
+    },
+    {
+      "name": "Managed Dots Integration positive and unverified",
+      "passed": true
+    },
+    {
+      "name": "Emerging unknown vs peer and actual empty modes",
+      "passed": true
+    },
+    {
+      "name": "Generic facet unknown and no control inference",
+      "passed": true
+    },
+    {
+      "name": "Dots reviewed no qualifying detail",
+      "passed": true
+    },
+    {
+      "name": "Historical navigation, compare, controllability, mobile direct details",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "blockedExternalRequests": [],
+  "files": {
+    "drilldown/drilldown-results.json.gz": {
+      "sha256": "a478cc9e99ed379aa9aef9a6d964710b594e67b15679c38d1982023306d246ba",
+      "bytes": 32295
+    },
+    "drilldown/verify-drilldowns.py": {
+      "sha256": "214bdab7bb1ce2941137df8e520129a91c6da15ab4ba449ffdd7d91decdd2265",
+      "bytes": 11507
+    },
+    "projection/audit.py": {
+      "sha256": "29315e3f1a8cde74833115fd7a9f93c294e2fb84e86655414fa2a6cfc575626c",
+      "bytes": 4699
+    },
+    "projection/dom-audit.json.gz": {
+      "sha256": "f9a8cb9ede02001560c11f8f024c46cfb7ffba03340fa235381fbd43f5872735",
+      "bytes": 39732
+    },
+    "projection/expected.json.gz": {
+      "sha256": "b09cb0ead0bdb8591c96bbf131bfab0cc3c13e98e88c58f7a3ea3cae7368725d",
+      "bytes": 14885
+    },
+    "projection/expected.mjs": {
+      "sha256": "65865a0ea9d05926b83c0d819555e1fcc7305f76621847475bdb8d4e3bd5561b",
+      "bytes": 3201
+    },
+    "projection/reset-audit.json": {
+      "sha256": "a2b47100c48ee08208c9f492635fdc42f4af35c6b4d42b33593288e84a608991",
+      "bytes": 954
+    },
+    "projection/reset.py": {
+      "sha256": "c245aa4956c7352a2a9932d6660c65ef7b198541ea4835e2c659d3eeea0da43d",
+      "bytes": 1640
+    },
+    "screenshots/control-facet-hermes.png": {
+      "sha256": "7fa83ed5584e66bd3a4b680c26cd51c359f52eaa37fe22ecfff05819dc7bf5bf",
+      "bytes": 142091
+    },
+    "screenshots/emerging-memory.png": {
+      "sha256": "07295e9b25799fbe1d3bbac07d12173fb24b401992b3ee303351994bc268ee5a",
+      "bytes": 102840
+    },
+    "screenshots/generic-facet-unknown.png": {
+      "sha256": "9a660ecbd049603694f91e951f20d0e9abc9925c9d1e628fe163171821fcfb1a",
+      "bytes": 155858
+    },
+    "screenshots/managed-dots-integration.png": {
+      "sha256": "47a57367c75ea9e0cd774bcba431ccfdd14be9da3a9cf7e90fab8a06cca81143",
+      "bytes": 123416
+    },
+    "screenshots/mobile-320-khoj-detail.png": {
+      "sha256": "aa5bcb15e6d5b0ab7db6402a1d33a97c397598619395b5dcaae084a4117e67a4",
+      "bytes": 49347
+    },
+    "screenshots/oss-khoj-detail.png": {
+      "sha256": "3a5a848446f64cd9f5559375058c905b6ccfd42c04381e06fb012a4d460b673d",
+      "bytes": 157173
+    },
+    "screenshots/oss-memory-all.png": {
+      "sha256": "e163868b43dcc3ce93bb5047ebd9049c4e6c794ad182d9bd60ab8ada3088c4e8",
+      "bytes": 152989
+    },
+    "screenshots/oss-openclaw-detail.png": {
+      "sha256": "d2b2378548203fc235ea9e6dbc415d30b7990717ff6c60afc44cbee0230ea301",
+      "bytes": 162131
+    }
+  }
+}
