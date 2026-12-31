@@ -16,3 +16,7 @@ December 31, 2026. Separate from original Phase 3, CVR and IMO historical accept
 | Total | 1109 | 27 | 27 | 27 | 8 | 0 | 0 |
 
 Candidate 11 documented dispositions (three unchanged paths), seven checked no qualifying and nine partial; 11 new candidate paths. 1,082 of expansion keys remain unattempted. Accepted `npm run cee-status -- --json` remains zero expansion dispositions and 1,109 planned unaccepted; baseline 504 reviewed granular cells/116 material remain unchanged. Candidate research progress is not publication progress. E3 requires separately owner-approved promotion, actual integrated CI, and no new sources unless separately reviewed and approved.
+
+## Publication gate correction (engineering candidate)
+
+PR68 candidate report merged; 27 reviewed dispositions remain candidate-only. The owner approved correcting the non-circular publication mechanism, not actual staging or activation. See [CEE v2 publication amendment](cee-v2-publication-amendment.md) for proposal-only stage merge, actual post-stage CI capture, separate owner activation and post-activation audit. Registry and accepted data remain unchanged/empty. Exact independent engineering review and merge approval are still required before a real stage.

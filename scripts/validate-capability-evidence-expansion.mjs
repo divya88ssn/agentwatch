@@ -2,6 +2,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {pathToFileURL} from 'node:url';
 import {timestamp,urlKey,registeredPage,validateAssessments,loadAssessmentContext} from './validate-capability-assessments.mjs';
+import {validatePublicationProof,verifyPublicationGit,validateStageProposal} from './cee-publication-provenance.mjs';
 import {composeEvidenceExpansion,expansionKey as key} from '../src/capability-evidence-expansion.mjs';
 const root=new URL('../',import.meta.url), read=p=>readFileSync(new URL(p,root)), json=p=>JSON.parse(read(p));
 const freezePath='docs/engineering/phase3-capability-atlas/evidence-expansion/cee-v1-freeze.json';
@@ -178,11 +179,11 @@ function reviewFor(packet,receipt){
  check(same(receipt.dispositions,packet.dispositions.filter(d=>d.outcome!=='not-attempted').map(d=>({agentId:d.agentId,targetKind:d.targetKind,targetId:d.targetId,outcome:d.outcome,reviewRef:d.reviewRef})))&&packet.dispositions.every(d=>d.outcome==='not-attempted'||d.reviewRef===receipt.reviewRef),'Disposition review not exact');
  check(same(receipt.materialPaths,packet.records.map(r=>({recordId:r.id,capabilityEntailment:true,mechanismEntailment:true})))&&same(receipt.unresolvedKeys,packet.dispositions.filter(d=>d.outcome!=='documented').map(key)),'Material adjudication or unresolved receipt mismatch');
 }
-export function validateAcceptedExpansion(inputs=loadExpansionContext()){
+export function validateAcceptedExpansion(inputs=loadExpansionContext(),{asOf=Date.now()}={}){
  const o=inputs.overlay,m=inputs.manifest,t=inputs.receipts;
  required(o,['schemaVersion','manifestSha256','sourceScopeSha256','waves'],'accepted overlay');
  check(o.schemaVersion===1&&o.manifestSha256===MANIFEST_SHA&&o.sourceScopeSha256===sourceScopeFingerprint(m),'Accepted overlay identity mismatch');
- required(t,['schemaVersion','waves'],'trusted receipt registry');check(t.schemaVersion===1,'Receipt registry version');
+ required(t,['schemaVersion','waves'],'trusted receipt registry');check((t.schemaVersion===1&&t.waves.length===0)||(t.schemaVersion===2&&t.waves.length>0),'Receipt registry version; legacy nonempty receipts rejected');
  arr(o.waves,'waves');arr(t.waves,'trusted waves');check(o.waves.length===t.waves.length&&o.waves.length<=waves.length,'Accepted wave missing trusted receipt');
  let parent=emptyOverlay(m);let projected={assessments:inputs.assessments,coverage:inputs.coverage};
  for(let w=0;w<o.waves.length;w++){
@@ -191,21 +192,32 @@ export function validateAcceptedExpansion(inputs=loadExpansionContext()){
   for(let i=0;i<lanes.length;i++){validatePacket(wave.packets[i],inputs,parent,projected);reviewFor(wave.packets[i],trusted.reviews[i]);}
   const next={...parent,waves:[...parent.waves,wave]}, composed=composeEvidenceExpansion(inputs.assessments,inputs.coverage,next);
   validateAssessments(composed.assessments,inputs.context);
-  const p=trusted.publication;required(p,['approved','owner','ownerDecisionRef','approvedAt','waveId','manifestSha256','parentOverlaySha256','packetSha256s','reviewSha256s','reviewedHead','reviewedTree','composedSha256','acceptedMerge','actualCiRef'],'publication receipt');
-  check(p.approved===true&&p.waveId===wave.waveId&&p.manifestSha256===MANIFEST_SHA&&p.parentOverlaySha256===fingerprint(parent)&&same(p.packetSha256s,wave.packets.map(fingerprint))&&same(p.reviewSha256s,trusted.reviews.map(fingerprint))&&p.composedSha256===fingerprint(composed),'Owner publication binding mismatch');
-  for(const k of ['owner','ownerDecisionRef','actualCiRef'])txt(p[k],k);
-  for(const k of ['reviewedHead','reviewedTree','acceptedMerge'])hex(p[k],k,40);
-  check(trusted.reviews.every(r=>r.reviewedHead===p.reviewedHead&&r.reviewedTree===p.reviewedTree&&date(p.approvedAt,'owner approval')>=date(r.reviewedAt,'review date')),'Owner decision predates/mismatches exact reviewed tree');
+  const priorRegistry={schemaVersion:w===0?1:2,waves:t.waves.slice(0,w)};
+  validatePublicationProof(trusted.publication,{wave,reviews:trusted.reviews,parent,priorRegistry,composed,manifestSha256:MANIFEST_SHA,asOf});
   parent=next;projected=composed;
  }
  const ds=o.waves.flatMap(w=>w.packets.flatMap(p=>p.dispositions));
  const summary={waves:o.waves.length,planned:m.scope.workKeys,attempted:ds.filter(d=>d.outcome!=='not-attempted').length,accessed:ds.filter(d=>d.accessed).length,reviewed:ds.filter(d=>d.outcome!=='not-attempted').length,material:ds.filter(d=>d.assessmentIds.length).length,blocked:ds.filter(d=>d.outcome==='unavailable').length,acceptedDispositions:ds.length,plannedNotAttempted:m.scope.workKeys-ds.filter(d=>d.outcome!=='not-attempted').length,outcomes:Object.fromEntries(outcomes.map(s=>[s,ds.filter(d=>d.outcome===s).length]))};
  return {...projected,summary};
 }
+export function verifyAcceptedExpansion(inputs=loadExpansionContext()){
+ const result=validateAcceptedExpansion(inputs),gitProofs=inputs.receipts.waves.map(w=>verifyPublicationGit(w.publication,{reviews:w.reviews}));
+ return {...result,gitProofs};
+}
+export function validateStageCandidate(proposal,wave,reviews,inputs=loadExpansionContext(),{asOf=Date.now()}={}){
+ const {assessments,coverage}=verifyAcceptedExpansion(inputs);
+ check(wave.waveId===waves[inputs.overlay.waves.length]&&wave.waveId===proposal.waveId,'Wrong stage wave order');
+ check(same(wave.packets.map(p=>p.laneId),lanes)&&reviews.length===lanes.length,'Incomplete stage lanes');
+ for(let i=0;i<lanes.length;i++){validatePacket(wave.packets[i],inputs,inputs.overlay,{assessments,coverage});reviewFor(wave.packets[i],reviews[i]);}
+ const next={...inputs.overlay,waves:[...inputs.overlay.waves,wave]},composed=composeEvidenceExpansion(inputs.assessments,inputs.coverage,next);
+ validateAssessments(composed.assessments,inputs.context);
+ validateStageProposal(proposal,{wave,reviews,parent:inputs.overlay,priorRegistry:inputs.receipts,composed,manifestSha256:MANIFEST_SHA,asOf});
+ return {candidateOnly:true,proposalSha256:fingerprint(proposal),composedSha256:fingerprint(composed)};
+}
 export function validateExpansionCandidate(packet,inputs=loadExpansionContext()){
- const {assessments,coverage}=validateAcceptedExpansion(inputs);
+ const {assessments,coverage}=verifyAcceptedExpansion(inputs);
  validatePacket(packet,inputs,inputs.overlay,{assessments,coverage});return {candidateOnly:true,waveId:packet.waveId,laneId:packet.laneId,keys:packet.dispositions.length,sha256:fingerprint(packet)};
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
- try{console.log('CEE accepted overlay validation passed',validateAcceptedExpansion().summary)}catch(e){console.error(e.message);process.exitCode=1}
+ try{const result=verifyAcceptedExpansion();console.log('CEE accepted overlay validation passed',result.summary,'Git proofs',result.gitProofs)}catch(e){console.error(e.message);process.exitCode=1}
 }
