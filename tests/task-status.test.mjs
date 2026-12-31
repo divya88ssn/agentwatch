@@ -38,7 +38,15 @@ const actualRoot=fileURLToPath(new URL('..',import.meta.url));
 const p3='docs/engineering/phase3-capability-atlas/';
 function fixture(fn){
  const root=mkdtempSync(join(tmpdir(),'phase3-ledger-'));
- try{cpSync(join(actualRoot,'docs'),join(root,'docs'),{recursive:true});fn(root)}
+ try{
+  cpSync(join(actualRoot,'docs'),join(root,'docs'),{recursive:true});
+  // Negative scenarios must not inherit execution progress as the live ledger advances.
+  mutate(root,p3+'task-status.json',v=>{for(const t of v.tasks){
+   t.implementation='not-started';t.verification='not-run';t.remaining=['fixture pending work'];
+   for(const c of t.acceptance){c.status='pending';c.evidence=[]}
+  }});
+  fn(root);
+ }
  finally{rmSync(root,{recursive:true,force:true})}
 }
 function mutate(root,path,fn){const p=join(root,path),v=JSON.parse(readFileSync(p));fn(v);writeFileSync(p,JSON.stringify(v))}
