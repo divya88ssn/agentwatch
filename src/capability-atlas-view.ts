@@ -132,9 +132,9 @@ export function resolveAtlasPathRecords(context:EvidenceDetailContext,assessment
 
 /** Main-panel mode overlay: qualify exact scoped evidence before presenting a compact badge.
  * The selected mode filters badges within their domain; no taxonomy or support inference. */
-export function summarizeDomainCell(records:AssessmentRecord[],coverage:CoverageCell[],agentId:string,target:AtlasTarget,filters:AtlasFilters,context:EvidenceDetailContext){
+export function summarizeDomainCell(records:AssessmentRecord[],coverage:CoverageCell[],agentId:string,target:AtlasTarget,filters:AtlasFilters,context:EvidenceDetailContext,annotate=false){
   const cell=evaluateAtlasCell(records,coverage,agentId,target,{...filters,mode:'all'});
-  const marks=new Map<string,{mode:ImplementationMode;label:string}>();
+  const marks=new Map<string,{mode:ImplementationMode;label:string;uncertainty?:string}>();
   for(const g of cell.groups){
    if(g.placeholder!==null)marks.set(g.mode+':'+modeLabel[g.mode],{mode:g.mode,label:modeLabel[g.mode]});
    for(const item of g.items){
@@ -144,5 +144,21 @@ export function summarizeDomainCell(records:AssessmentRecord[],coverage:Coverage
     const label=mode==='unverified'?modeLabel.unverified:modeLabel[mode]+' · '+statusLabel[status];marks.set(mode+':'+label,{mode,label});
    }
   }
+  if(annotate){
+   const unknown=[...marks.values()].find(m=>m.mode==='unverified');
+   if(unknown)unknown.uncertainty=uncertaintyLabel(cell.assessment,[...marks.values()].some(m=>m.mode!=='unverified'&&m.mode!=='unsupported'));
+  }
   return [...marks.values()].filter(m=>filters.mode==='all'||m.mode===filters.mode);
+}
+
+/** IMO-03 display qualification only; never changes the underlying mode. */
+export function uncertaintyLabel(assessment:Pick<CapabilityAssessment,'coverage'|'paths'>,knownPath:boolean){
+ const c=assessment.coverage, paths=assessment.paths;
+ const reason=paths.some(p=>p.status==='conflicting'||p.modeDetails.some(m=>m.status==='conflicting'))||c?.status==='conflicting'?'Conflicting evidence':
+  paths.some(p=>p.freshness==='stale'||p.modeDetails.some(m=>m.freshness==='stale'))?'Stale evidence':
+  paths.some(p=>p.freshness==='source-failed'||p.modeDetails.some(m=>m.freshness==='source-failed'))||c?.status==='unavailable'?'Source unavailable / incomplete':
+  !c?'Outside research scope':c.status==='not-attempted'?'Not yet researched':
+  c.status==='checked-no-qualifying-evidence'?'Checked, no qualifying evidence':
+  c.status==='partial'?'Partial research':'Unresolved evidence';
+ return knownPath?'Known path + unresolved: '+reason:reason;
 }

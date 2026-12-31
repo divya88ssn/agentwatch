@@ -115,3 +115,31 @@ test('Domain-first compact overlay uses scoped qualifications, keeps exact match
  const invalid={...r,evidenceRefs:r.evidenceRefs.map(e=>({...e,url:'https://evil.invalid'}))};
  assert(summarizeDomainCell([invalid],[],'hermes',leaf,f,context).every(x=>x.mode==='unverified'));
 });
+
+test('IMO02 rationale maps exact 13 domain/facet and six canonical groups; examples are taxonomy only',async()=>{
+ const {domainRationale,canonicalRationale}=await import(compile('group-rationale'));
+ assert.deepEqual(Object.keys(domainRationale),domainTargets(taxonomy).map(x=>x.id));
+ assert.deepEqual(Object.keys(canonicalRationale),canonicalTargets(legacy).map(x=>x.id));
+ assert([...Object.values(domainRationale),...Object.values(canonicalRationale)].every(x=>x.length>50));
+});
+test('IMO03 annotation preserves mode identities and counts across all 1197 actual cells',async()=>{
+ const {summarizeDomainCell}=await import(compile('capability-atlas-view',{'capability-assessment-contract':contract,'capability-assessment':assessment,'capability-evidence-detail':detail}));
+ const context={catalog,legacy,taxonomy,releases:json('releases'),changes:json('changes'),mappings:json('mappings'),market:json('market-coverage')};
+ let investigated=0;const counts={};
+ for(const agent of catalog.agents)for(const group of domainTargets(taxonomy))for(const target of group.targets){
+  const before=summarizeDomainCell(records,coverage,agent.id,target,f,context),after=summarizeDomainCell(records,coverage,agent.id,target,f,context,true);
+  assert.deepEqual(after.map(({uncertainty,...rest})=>rest),before);investigated++;
+  for(const mark of after)if(mark.mode==='unverified'){assert(mark.uncertainty);counts[mark.uncertainty]=(counts[mark.uncertainty]??0)+1;}
+ }
+ assert.equal(investigated,1197);
+ assert.equal(counts['Outside research scope'],693);assert.equal(counts['Checked, no qualifying evidence'],17);
+ assert.equal(counts['Partial research'],371);assert.equal(counts['Known path + unresolved: Partial research'],49);
+});
+test('IMO03 synthetic uncertainty qualifications remain distinct (not market evidence)',async()=>{
+ const {uncertaintyLabel}=await import(compile('capability-atlas-view',{'capability-assessment-contract':contract,'capability-assessment':assessment,'capability-evidence-detail':detail}));
+ const p={status:'documented',freshness:'recorded',modeDetails:[]};
+ for(const [status,label] of [['not-attempted','Not yet researched'],['unavailable','Source unavailable / incomplete'],['conflicting','Conflicting evidence'],['partial','Partial research']])
+  assert.equal(uncertaintyLabel({coverage:{status},paths:[]},false),label);
+ assert.equal(uncertaintyLabel({coverage:{status:'documented'},paths:[{...p,freshness:'stale'}]},false),'Stale evidence');
+ assert.equal(uncertaintyLabel({coverage:{status:'documented'},paths:[{...p,status:'conflicting'}]},true),'Known path + unresolved: Conflicting evidence');
+});
