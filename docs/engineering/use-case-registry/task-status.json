@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "workstream": "use-case-registry",
-  "baselineCommit": "ed9678bdc51206689687b41395381ce27b919db5",
+  "baselineCommit": "9ecfd22f0da4596d50fc9bc019097dd473477c6e",
   "updatedAt": "2026-12-30",
   "tasks": [
     {
@@ -93,8 +93,8 @@
       "id": "U5",
       "title": "Independent exact-head review",
       "specAcceptance": "Review each source for entailment and wording, all filter/deep links and responsive layout; tests/build at exact reviewed commit; owner decides merge.",
-      "implementation": "in-progress",
-      "verification": "partial",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "U5-1",
@@ -119,15 +119,14 @@
         {
           "id": "U5-3",
           "criterion": "Owner decides merge/publication of current feature proposal",
-          "status": "pending",
+          "status": "passed",
           "evidence": [
-            "Prior owner-approved PR #16 main ed9678bdc51206689687b41395381ce27b919db5 is historical only; current PR #17 has no owner main-publication approval."
+            "https://github.com/divya88ssn/agentwatch/pull/20#issuecomment-8234214608",
+            "Owner explicitly approved #20; merged exact reviewed engineering tree to ba6f78ce2e4c2acd0f4781781cf564829285c6d8; post-merge 69/69 tests, validators/build, strict status checks."
           ]
         }
       ],
-      "remaining": [
-        "Owner main merge/publication decision for current cycle proposal pending."
-      ]
+      "remaining": []
     },
     {
       "id": "U6",

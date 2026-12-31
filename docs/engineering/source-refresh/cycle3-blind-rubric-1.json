@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "goldSha256": "d4c28be99521c90bfb7b48b516835aab7698c5380e00cedac5cea3ee00ce9e4c",
+  "packetSha256": "ea49ecec25615479f17295b23735b97576b8eb5b82ba935a60f0b6bac35b9d06",
+  "frozenRuleExtractorSha256": "765273e74b21dd3531587742b2500de4013982c9c7c5f37deb5c8a02cb5518f4",
+  "rubric": {
+    "identity": "exact once per packet record; no missing IDs or extra identities",
+    "date": "exact source publication date for the bounded record",
+    "status": "preserve original metadata; candidate override only with exact source-body support and rationale; never infer product GA from an API release flag or beta title",
+    "kind": "record-level expected kind and fact-level kind; explicitly separate fixes, changes, genuine scoped removals, corrections, and abstentions",
+    "factRecall": "count each precommitted material atomic fact at most once, as full, partial, or missing; partial if essential limiting qualifier or component omitted; semantically equivalent faithful splits/merges may be aligned without double-counting",
+    "claimPrecision": "classify each proposed claim as fully supported, partial/overstated, unsupported, or duplicate; count only supported nonduplicates as full; accurate paraphrase permitted, provenance containment alone insufficient",
+    "mapping": "optional conditional hypotheses only; assess semantic entailment, status/rollout limits, taxonomy identity, and no positive gain from fixes/removals/prereleases or title or workflow execution; absence not an error",
+    "negative": "abstain from material change where scoped body is only process documentation; no invented feature or smoke result",
+    "review": "reviewed label-to-draft adjudication independent of producer; discrepancies explicitly reported, no tune/retry on this sample; factual claims remain candidate-only"
+  },
+  "proposedBoundedGate": {
+    "identityDateStatus": "all exact and supported",
+    "materialFacts": "zero unsupported factual assertions, zero unresolved material omissions or qualifier distortions",
+    "kind": "no material misclassification; non-material wording disagreements recorded",
+    "mappings": "zero unsupported proposed capability hypotheses; no positive capability or workflow assertion accepted from sample",
+    "negative": "all scoped negatives abstain from material feature claim",
+    "limits": "A bounded blind test is not population reliability, future date or operational verification. Any material error blocks autonomous use; independent review and owner publication gate remain mandatory."
+  }
+}

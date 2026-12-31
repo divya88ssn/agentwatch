@@ -1,0 +1,1407 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent post-lock schema adapter of precommitted gold and reviewer judgments, not new precommit, re-labeling or tune. Core fact/date/status/kind labels unchanged. For attempt 1 only, two optional prerelease mapping examples omitted by normalized schema (positive hypotheses on prerelease forbidden); no claim impact. Attempt 2 gold count/list defect retained verbatim; independent exact source adjudication explicitly documents analyst correct tenth picker ID. Manual source review remains authoritative; machine evaluation aggregates reviewed judgments, not automated semantic scoring.",
+  "originalGoldSha256": "d4c28be99521c90bfb7b48b516835aab7698c5380e00cedac5cea3ee00ce9e4c",
+  "frozenProtocolSha256": "b92d997afba403bed20e664206320fa821ddfa3cb354435d1d941922550b6b1e",
+  "normalizedGold": {
+    "schemaVersion": 1,
+    "sessionId": "cycle3-blind",
+    "reviewer": "cycle3-blind-gold-reviewer",
+    "packetFingerprint": "0b8cac080eebad43c17c85b4a3d1c9b28faa584c0e34fe9db76650023bf30370",
+    "rows": [
+      {
+        "sourceId": "openclaw-github",
+        "identity": "openclaw:github-490825603",
+        "bodyFingerprint": "58a4deddadaae5ee0bc55d71346321868dd0d8452d124db718aa8da9b5776bde",
+        "expected": {
+          "date": "2026-12-21",
+          "status": "prerelease",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "B01-1",
+              "paraphrase": "A compatible fallback can use recorded tool results and continue after exhausted model quota without repeating finished work or losing delegated-task context.",
+              "kind": "release-fact",
+              "mappingIds": []
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "hermes-github",
+        "identity": "hermes:github-496597561",
+        "bodyFingerprint": "148f0d0cb5bdc00906f4b8d8e3ed297d35aebdb223aff22b3c9fd2ed7f01573a",
+        "expected": {
+          "date": "2026-12-24",
+          "status": "prerelease",
+          "kind": "abstain",
+          "facts": []
+        }
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-301616197",
+        "bodyFingerprint": "3a3b95185d872b39472cab17f7795549dca6f2197c02c54d26c9ae222dcebf1d",
+        "expected": {
+          "date": "2026-03-26",
+          "status": "released",
+          "kind": "ordinary-fix",
+          "facts": [
+            {
+              "id": "B03-1",
+              "paraphrase": "Fixes web-app usability when users without a chosen chat model disable memories.",
+              "kind": "ordinary-fix",
+              "mappingIds": []
+            },
+            {
+              "id": "B03-2",
+              "paraphrase": "Fixes showing the deprecation banner on Khoj cloud.",
+              "kind": "ordinary-fix",
+              "mappingIds": []
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-301268865",
+        "bodyFingerprint": "97acabb1c7ab4fe71ee775e823384dcc1175f1233d1717bec1f21852248f21ce",
+        "expected": {
+          "date": "2026-03-25",
+          "status": "released",
+          "kind": "mixed",
+          "facts": [
+            {
+              "id": "B04-1",
+              "paraphrase": "Web app upgrade to Next.js 15 improves speed/reliability as stated in release note.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "B04-2",
+              "paraphrase": "Adds notice of upcoming Khoj cloud deprecation.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "B04-3",
+              "paraphrase": "Disables subscribing to Khoj cloud from web-app settings.",
+              "kind": "removal",
+              "mappingIds": []
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-289185360",
+        "bodyFingerprint": "23da20132b27092d50cc49dc97a1c07158fb51619124feaab7bfad05393aa0ed",
+        "expected": {
+          "date": "2026-02-22",
+          "status": "released",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "B05-1",
+              "paraphrase": "Adds long-term memories for Khoj.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "persistent-memory"
+              ]
+            },
+            {
+              "id": "B05-2",
+              "paraphrase": "Improves Obsidian batch sync with progress and storage-used display.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "external-connectors",
+                "observability"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-05-18-a2a-collaboration-is-generally-available",
+        "bodyFingerprint": "29c178991205caa2be07765f1ec55720f8e7cec95a613523f707d4d94164d90f",
+        "expected": {
+          "date": "2026-05-18",
+          "status": "released",
+          "kind": "correction",
+          "facts": [
+            {
+              "id": "B06-1",
+              "paraphrase": "Agent-to-agent task collaboration no longer needs beta feature grants.",
+              "kind": "correction",
+              "mappingIds": []
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-19-more-robust-whatsapp-webhooks",
+        "bodyFingerprint": "e0436d7da679431ef9bc066b5bfa2c9bd353744048f4564a659570ddda0a7078",
+        "expected": {
+          "date": "2026-04-19",
+          "status": "unknown",
+          "kind": "ordinary-fix",
+          "facts": [
+            {
+              "id": "B07-1",
+              "paraphrase": "Missing WhatsApp-contact profile data no longer crashes webhook processing.",
+              "kind": "ordinary-fix",
+              "mappingIds": []
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+        "bodyFingerprint": "db300db25d627f224fc887ba9b7a6eacf06abcce9a23008e598870c988c66d87",
+        "expected": {
+          "date": "2026-04-02",
+          "status": "unknown",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "B08-1",
+              "paraphrase": "Auto-inbox blocks automatic replies to promotional emails and emails from new senders.",
+              "kind": "release-fact",
+              "mappingIds": []
+            },
+            {
+              "id": "B08-2",
+              "paraphrase": "Auto-inbox hides legacy workflows already described as retired.",
+              "kind": "release-fact",
+              "mappingIds": []
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+        "bodyFingerprint": "14c749f77f1faf2eadb2644ef2218f03df288298100549c8b136aa2f6a0d91e8",
+        "expected": {
+          "date": "2026-12-10",
+          "status": "unknown",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "B09-1",
+              "paraphrase": "Urgent issues can trigger a text or email summary and suggested plan, which can be approved with a yes reply.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "notifications",
+                "human-approval"
+              ]
+            },
+            {
+              "id": "B09-2",
+              "paraphrase": "Main thread maintains the top three priorities from connected email, Slack, calendar and meeting notes, with start, snooze and dismiss choices.",
+              "kind": "release-fact",
+              "mappingIds": []
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-12-04-share-with-teammates",
+        "bodyFingerprint": "9c8ff5ef5fffda5b87cd9ac97e49fd7f3f850802ee1d67330e0864d626a87c2f",
+        "expected": {
+          "date": "2026-12-04",
+          "status": "unknown",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "B10-1",
+              "paraphrase": "Users can share skills or files with selected workspace members rather than everyone, and recipients choose whether to add shared skills.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "access-security",
+                "file-access"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-12-04-usage-date-ranges",
+        "bodyFingerprint": "c713fed661e16ede6b34e70169691c359e3572a64feb7cdedd07c6daaf0a85ad",
+        "expected": {
+          "date": "2026-12-04",
+          "status": "unknown",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "B11-1",
+              "paraphrase": "Usage supports one-day, weekly or custom date intervals up to 400 days, updating chart, member filter and thread drilldowns.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "observability"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-11-20-lindy-mcp",
+        "bodyFingerprint": "984871b501c9863149aed0f79a1feefe236ff084d0459d956e99732987946716",
+        "expected": {
+          "date": "2026-11-20",
+          "status": "unknown",
+          "kind": "release-fact",
+          "facts": [
+            {
+              "id": "B12-1",
+              "paraphrase": "MCP-compatible external apps can connect to Lindy to start tasks, see progress, search meetings/files and manage personal routines and skills.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "external-connectors",
+                "tool-execution"
+              ]
+            },
+            {
+              "id": "B12-2",
+              "paraphrase": "Connection requires workspace selection and approval of requested access; approvals continue in Lindy.",
+              "kind": "release-fact",
+              "mappingIds": [
+                "human-approval",
+                "access-security"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "goldFingerprint": "de3441decdfdc6e36d9589970a632c2197ad5677544b228b2bcdddc8711f04de"
+  },
+  "review": {
+    "schemaVersion": 2,
+    "sessionId": "cycle3-blind",
+    "reviewer": "cycle3-blind-gold-reviewer",
+    "submissionFingerprint": "aa75f5d7f7478b4626ff696c0bd1a654cd8efdeddeda6ba0da80dd2451d942fe",
+    "goldFingerprint": "de3441decdfdc6e36d9589970a632c2197ad5677544b228b2bcdddc8711f04de",
+    "rows": [
+      {
+        "sourceId": "openclaw-github",
+        "identity": "openclaw:github-490825603",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B01-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B01-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "hermes-github",
+        "identity": "hermes:github-496597561",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [],
+        "goldCoverage": []
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-301616197",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B03-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "B03-2"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B03-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "B03-2",
+            "factIds": [
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-301268865",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B04-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "B04-2"
+            ],
+            "disposition": "supported",
+            "reason": "Notice of forthcoming cloud-service deprecation is supported and carefully limited; labeled documentation although adding an in-product notice is a release fact.",
+            "kindDisposition": "nonmaterial-disagreement",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f3",
+            "goldIds": [
+              "B04-3"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B04-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "B04-2",
+            "factIds": [
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "B04-3",
+            "factIds": [
+              "f3"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-289185360",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B05-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "B05-2"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B05-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "B05-2",
+            "factIds": [
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-05-18-a2a-collaboration-is-generally-available",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B06-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B06-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-19-more-robust-whatsapp-webhooks",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B07-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B07-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+        "kindDisposition": "material-error",
+        "note": "Visibility change for an already retired workflow is not product removal.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B08-1"
+            ],
+            "disposition": "partial",
+            "reason": "Promotional emails is the official message category; promotional senders broadens a condition to sender-level classification not established. New-sender condition preserved.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "partial",
+            "mappings": []
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "B08-2"
+            ],
+            "disposition": "supported",
+            "reason": "Factual description accurately says hiding already-retired workflows, not new withdrawal. Removal kind nonetheless misclassifies a visibility change, which could trigger loss of capability history.",
+            "kindDisposition": "material-error",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B08-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "partial",
+            "reason": "Source condition/channel scope not fully preserved."
+          },
+          {
+            "goldId": "B08-2",
+            "factIds": [
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B09-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": [
+              {
+                "capabilityId": "notifications",
+                "disposition": "supported",
+                "reason": "Explicit outbound text/email notifications about urgent issues; actual delivery is untested."
+              }
+            ]
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "B09-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": [
+              {
+                "capabilityId": "human-approval",
+                "disposition": "supported",
+                "reason": "Affirmative reply is a documented action-plan approval interface, scoped to the urgent notification flow."
+              }
+            ]
+          },
+          {
+            "factId": "f3",
+            "goldIds": [
+              "B09-2"
+            ],
+            "disposition": "partial",
+            "reason": "Top priorities, time context and user controls retained, but email and Slack channels are not explicitly retained; the source-scoped list matters, and generic named communication sources does not preserve it.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "partial",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B09-1",
+            "factIds": [
+              "f1",
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "B09-2",
+            "factIds": [
+              "f3"
+            ],
+            "disposition": "partial",
+            "reason": "Source condition/channel scope not fully preserved."
+          }
+        ]
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-12-04-share-with-teammates",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B10-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": [
+              {
+                "capabilityId": "access-security",
+                "disposition": "supported",
+                "reason": "Selective visibility establishes a documented sharing/authorization control; enforcement not independently tested."
+              }
+            ]
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "B10-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": []
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B10-1",
+            "factIds": [
+              "f1",
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-12-04-usage-date-ranges",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B11-1"
+            ],
+            "disposition": "supported",
+            "reason": "Custom one-to-400-day period encompasses weekly range; the source does not establish a distinct preset, so week wording omission is non-material given same user capability.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": [
+              {
+                "capabilityId": "observability",
+                "disposition": "supported",
+                "reason": "The documented usage chart and thread-level drill-down provide a conditional observation surface; underlying agent trace detail and metric accuracy unknown."
+              }
+            ]
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B11-1",
+            "factIds": [
+              "f1"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-11-20-lindy-mcp",
+        "kindDisposition": "correct",
+        "note": "Exact source/date/status and record kind match.",
+        "judgments": [
+          {
+            "factId": "f1",
+            "goldIds": [
+              "B12-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": [
+              {
+                "capabilityId": "external-connectors",
+                "disposition": "supported",
+                "reason": "The vendor describes connection to compatible external AI applications through MCP; actual connection has not been exercised."
+              }
+            ]
+          },
+          {
+            "factId": "f2",
+            "goldIds": [
+              "B12-1"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": [
+              {
+                "capabilityId": "file-access",
+                "disposition": "supported",
+                "reason": "The stated operation includes file search; no additional file operations inferred."
+              }
+            ]
+          },
+          {
+            "factId": "f3",
+            "goldIds": [
+              "B12-2"
+            ],
+            "disposition": "supported",
+            "reason": "Source fact and material limits preserved in scope; no independent execution/availability assertion.",
+            "kindDisposition": "correct",
+            "qualifierDisposition": "complete",
+            "mappings": [
+              {
+                "capabilityId": "human-approval",
+                "disposition": "supported",
+                "reason": "Connection approval and ongoing approval location are explicitly stated; no independent control test."
+              }
+            ]
+          }
+        ],
+        "goldCoverage": [
+          {
+            "goldId": "B12-1",
+            "factIds": [
+              "f1",
+              "f2"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          },
+          {
+            "goldId": "B12-2",
+            "factIds": [
+              "f3"
+            ],
+            "disposition": "full",
+            "reason": "Exact evidence and reviewed statement(s) jointly cover this gold atom."
+          }
+        ]
+      }
+    ]
+  },
+  "result": {
+    "schemaVersion": 2,
+    "sessionId": "cycle3-blind",
+    "packetFingerprint": "0b8cac080eebad43c17c85b4a3d1c9b28faa584c0e34fe9db76650023bf30370",
+    "submissionFingerprint": "aa75f5d7f7478b4626ff696c0bd1a654cd8efdeddeda6ba0da80dd2451d942fe",
+    "goldFingerprint": "de3441decdfdc6e36d9589970a632c2197ad5677544b228b2bcdddc8711f04de",
+    "reviewFingerprint": "d76816919b45bbfef74b643d760cba05cdf71bb3ccdb909e848a00ad632fc3aa",
+    "producer": "cycle3-analyst",
+    "reviewer": "cycle3-blind-gold-reviewer",
+    "records": 12,
+    "sourceTypes": {
+      "structured-github-release": 5,
+      "official-web-record": 7
+    },
+    "metrics": {
+      "date": {
+        "count": 12,
+        "total": 12,
+        "rate": 1
+      },
+      "status": {
+        "count": 12,
+        "total": 12,
+        "rate": 1
+      },
+      "kind": {
+        "count": 11,
+        "total": 12,
+        "rate": 0.9166666666666666
+      },
+      "abstentionDecision": {
+        "count": 12,
+        "total": 12,
+        "rate": 1
+      },
+      "factPrecision": {
+        "count": 19,
+        "total": 21,
+        "rate": 0.9047619047619048
+      },
+      "factRecall": {
+        "count": 16,
+        "total": 18,
+        "rate": 0.8888888888888888
+      },
+      "factPartialRecall": {
+        "count": 2,
+        "total": 18,
+        "rate": 0.1111111111111111
+      },
+      "mappingPrecision": {
+        "count": 7,
+        "total": 7,
+        "rate": 1
+      },
+      "optionalMappingCoverage": {
+        "count": 6,
+        "total": 12,
+        "rate": 0.5
+      }
+    },
+    "counts": {
+      "submitted": 21,
+      "expected": 18,
+      "supported": 19,
+      "partial": 2,
+      "unsupported": 0,
+      "goldFull": 16,
+      "goldPartial": 2,
+      "goldMissing": 0,
+      "classificationErrors": 2,
+      "nonmaterialClassificationDifferences": 1,
+      "qualifierErrors": 2,
+      "mappings": 7,
+      "mappingSupported": 7,
+      "mappingUnsupported": 0,
+      "optionalMappingExpected": 12,
+      "optionalMappingCovered": 6,
+      "abstained": 1
+    },
+    "discrepancies": [
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-301268865",
+        "field": "fact-classification",
+        "factId": "f2",
+        "disposition": "nonmaterial-disagreement",
+        "reason": "Notice of forthcoming cloud-service deprecation is supported and carefully limited; labeled documentation although adding an in-product notice is a release fact.",
+        "material": false
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+        "field": "kind",
+        "expected": "release-fact",
+        "actual": "mixed",
+        "reason": "Visibility change for an already retired workflow is not product removal.",
+        "material": true
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+        "field": "fact",
+        "factId": "f1",
+        "goldIds": [
+          "B08-1"
+        ],
+        "disposition": "partial",
+        "reason": "Promotional emails is the official message category; promotional senders broadens a condition to sender-level classification not established. New-sender condition preserved.",
+        "material": true
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+        "field": "qualifier",
+        "factId": "f1",
+        "disposition": "partial",
+        "reason": "Promotional emails is the official message category; promotional senders broadens a condition to sender-level classification not established. New-sender condition preserved.",
+        "material": true
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+        "field": "fact-classification",
+        "factId": "f2",
+        "disposition": "material-error",
+        "reason": "Factual description accurately says hiding already-retired workflows, not new withdrawal. Removal kind nonetheless misclassifies a visibility change, which could trigger loss of capability history.",
+        "material": true
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+        "field": "gold-coverage",
+        "goldId": "B08-1",
+        "disposition": "partial",
+        "reason": "Source condition/channel scope not fully preserved.",
+        "material": true
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+        "field": "fact",
+        "factId": "f3",
+        "goldIds": [
+          "B09-2"
+        ],
+        "disposition": "partial",
+        "reason": "Top priorities, time context and user controls retained, but email and Slack channels are not explicitly retained; the source-scoped list matters, and generic named communication sources does not preserve it.",
+        "material": true
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+        "field": "qualifier",
+        "factId": "f3",
+        "disposition": "partial",
+        "reason": "Top priorities, time context and user controls retained, but email and Slack channels are not explicitly retained; the source-scoped list matters, and generic named communication sources does not preserve it.",
+        "material": true
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+        "field": "gold-coverage",
+        "goldId": "B09-2",
+        "disposition": "partial",
+        "reason": "Source condition/channel scope not fully preserved.",
+        "material": true
+      }
+    ],
+    "optionalMappingGaps": [
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-289185360",
+        "goldId": "B05-1",
+        "capabilityId": "persistent-memory"
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-289185360",
+        "goldId": "B05-2",
+        "capabilityId": "external-connectors"
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-289185360",
+        "goldId": "B05-2",
+        "capabilityId": "observability"
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-12-04-share-with-teammates",
+        "goldId": "B10-1",
+        "capabilityId": "file-access"
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-11-20-lindy-mcp",
+        "goldId": "B12-1",
+        "capabilityId": "tool-execution"
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-11-20-lindy-mcp",
+        "goldId": "B12-2",
+        "capabilityId": "access-security"
+      }
+    ],
+    "materialErrors": true,
+    "disposition": "review-blocked",
+    "publication": "blocked"
+  },
+  "frozenComparison": {
+    "packetFingerprint": "0b8cac080eebad43c17c85b4a3d1c9b28faa584c0e34fe9db76650023bf30370",
+    "goldFingerprint": "de3441decdfdc6e36d9589970a632c2197ad5677544b228b2bcdddc8711f04de",
+    "rows": [
+      {
+        "sourceId": "openclaw-github",
+        "identity": "openclaw:github-490825603",
+        "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3",
+        "date": "2026-12-21",
+        "status": "prerelease",
+        "kind": "abstain",
+        "bodyFingerprint": "58a4deddadaae5ee0bc55d71346321868dd0d8452d124db718aa8da9b5776bde",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "hermes-github",
+        "identity": "hermes:github-496597561",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T205128Z-v1.1.1",
+        "date": "2026-12-24",
+        "status": "prerelease",
+        "kind": "abstain",
+        "bodyFingerprint": "148f0d0cb5bdc00906f4b8d8e3ed297d35aebdb223aff22b3c9fd2ed7f01573a",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-301616197",
+        "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28",
+        "date": "2026-03-26",
+        "status": "released",
+        "kind": "abstain",
+        "bodyFingerprint": "3a3b95185d872b39472cab17f7795549dca6f2197c02c54d26c9ae222dcebf1d",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-301268865",
+        "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.26",
+        "date": "2026-03-25",
+        "status": "released",
+        "kind": "abstain",
+        "bodyFingerprint": "97acabb1c7ab4fe71ee775e823384dcc1175f1233d1717bec1f21852248f21ce",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "khoj-github",
+        "identity": "khoj:github-289185360",
+        "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.25",
+        "date": "2026-02-22",
+        "status": "released",
+        "kind": "abstain",
+        "bodyFingerprint": "23da20132b27092d50cc49dc97a1c07158fb51619124feaab7bfad05393aa0ed",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-05-18-a2a-collaboration-is-generally-available",
+        "url": "https://www.town.com/updates#update-2026-05-18-a2a-collaboration-is-generally-available",
+        "date": "2026-05-18",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "29c178991205caa2be07765f1ec55720f8e7cec95a613523f707d4d94164d90f",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-19-more-robust-whatsapp-webhooks",
+        "url": "https://www.town.com/updates#update-2026-04-19-more-robust-whatsapp-webhooks",
+        "date": "2026-04-19",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "e0436d7da679431ef9bc066b5bfa2c9bd353744048f4564a659570ddda0a7078",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+        "url": "https://www.town.com/updates#update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+        "date": "2026-04-02",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "db300db25d627f224fc887ba9b7a6eacf06abcce9a23008e598870c988c66d87",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "town-updates",
+        "identity": "update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+        "url": "https://www.town.com/updates#update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+        "date": "2026-12-10",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "14c749f77f1faf2eadb2644ef2218f03df288298100549c8b136aa2f6a0d91e8",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-12-04-share-with-teammates",
+        "url": "https://www.lindy.ai/changelog#2026-12-04-share-with-teammates",
+        "date": "2026-12-04",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "9c8ff5ef5fffda5b87cd9ac97e49fd7f3f850802ee1d67330e0864d626a87c2f",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-12-04-usage-date-ranges",
+        "url": "https://www.lindy.ai/changelog#2026-12-04-usage-date-ranges",
+        "date": "2026-12-04",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "c713fed661e16ede6b34e70169691c359e3572a64feb7cdedd07c6daaf0a85ad",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      },
+      {
+        "sourceId": "lindy-notes",
+        "identity": "2026-11-20-lindy-mcp",
+        "url": "https://www.lindy.ai/changelog#2026-11-20-lindy-mcp",
+        "date": "2026-11-20",
+        "status": "unknown",
+        "kind": "abstain",
+        "bodyFingerprint": "984871b501c9863149aed0f79a1feefe236ff084d0459d956e99732987946716",
+        "ruleId": null,
+        "claimCount": 0,
+        "claimFingerprints": [],
+        "capabilityIds": [],
+        "review": "pending"
+      }
+    ],
+    "report": {
+      "count": 12,
+      "metrics": {
+        "date": {
+          "correct": 12,
+          "total": 12
+        },
+        "status": {
+          "correct": 11,
+          "total": 12
+        },
+        "kind": {
+          "correct": 1,
+          "total": 12
+        },
+        "claimCount": {
+          "correct": 1,
+          "total": 12
+        }
+      },
+      "missing": 0,
+      "unsupported": 0,
+      "abstained": 12,
+      "discrepancies": [
+        {
+          "sourceId": "openclaw-github",
+          "identity": "openclaw:github-490825603",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "openclaw-github",
+          "identity": "openclaw:github-490825603",
+          "field": "claimCount",
+          "expected": 1,
+          "actual": 0
+        },
+        {
+          "sourceId": "khoj-github",
+          "identity": "khoj:github-301616197",
+          "field": "kind",
+          "expected": "ordinary-fix",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "khoj-github",
+          "identity": "khoj:github-301616197",
+          "field": "claimCount",
+          "expected": 2,
+          "actual": 0
+        },
+        {
+          "sourceId": "khoj-github",
+          "identity": "khoj:github-301268865",
+          "field": "kind",
+          "expected": "mixed",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "khoj-github",
+          "identity": "khoj:github-301268865",
+          "field": "claimCount",
+          "expected": 3,
+          "actual": 0
+        },
+        {
+          "sourceId": "khoj-github",
+          "identity": "khoj:github-289185360",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "khoj-github",
+          "identity": "khoj:github-289185360",
+          "field": "claimCount",
+          "expected": 2,
+          "actual": 0
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-05-18-a2a-collaboration-is-generally-available",
+          "field": "status",
+          "expected": "released",
+          "actual": "unknown"
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-05-18-a2a-collaboration-is-generally-available",
+          "field": "kind",
+          "expected": "correction",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-05-18-a2a-collaboration-is-generally-available",
+          "field": "claimCount",
+          "expected": 1,
+          "actual": 0
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-04-19-more-robust-whatsapp-webhooks",
+          "field": "kind",
+          "expected": "ordinary-fix",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-04-19-more-robust-whatsapp-webhooks",
+          "field": "claimCount",
+          "expected": 1,
+          "actual": 0
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+          "field": "claimCount",
+          "expected": 2,
+          "actual": 0
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "town-updates",
+          "identity": "update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+          "field": "claimCount",
+          "expected": 2,
+          "actual": 0
+        },
+        {
+          "sourceId": "lindy-notes",
+          "identity": "2026-12-04-share-with-teammates",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "lindy-notes",
+          "identity": "2026-12-04-share-with-teammates",
+          "field": "claimCount",
+          "expected": 1,
+          "actual": 0
+        },
+        {
+          "sourceId": "lindy-notes",
+          "identity": "2026-12-04-usage-date-ranges",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "lindy-notes",
+          "identity": "2026-12-04-usage-date-ranges",
+          "field": "claimCount",
+          "expected": 1,
+          "actual": 0
+        },
+        {
+          "sourceId": "lindy-notes",
+          "identity": "2026-11-20-lindy-mcp",
+          "field": "kind",
+          "expected": "release-fact",
+          "actual": "abstain"
+        },
+        {
+          "sourceId": "lindy-notes",
+          "identity": "2026-11-20-lindy-mcp",
+          "field": "claimCount",
+          "expected": 2,
+          "actual": 0
+        }
+      ],
+      "review": "pending-independent-review",
+      "publication": "blocked"
+    },
+    "limitation": "Frozen rule count/metadata comparison only; matching counts alone do not establish semantic entailment."
+  }
+}

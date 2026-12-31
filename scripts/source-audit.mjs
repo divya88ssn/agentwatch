@@ -20,10 +20,29 @@ const dateTime=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\
 const validDate=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
 const dateOrTime=x=>validDate(x)||dateTime(x);
 const text=x=>typeof x==='string'&&x.trim().length>0;
+const easternDate=at=>{
+ const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(at)).map(x=>[x.type,x.value]));
+ return parts.year+'-'+parts.month+'-'+parts.day;
+};
+function weeklyWindow(audit){
+ const mode=audit.runType??'scheduled-window';
+ const day=new Date(audit.date+'T00:00:00Z');
+ if(day.getUTCDay()!==1)throw Error('weekly audit key must be Eastern Monday');
+ const next=new Date(day.getTime()+7*86400000).toISOString().slice(0,10);
+ const start=easternDate(audit.startedAt),finish=easternDate(audit.finishedAt);
+ if(start<audit.date||start>=next||finish<start||finish>=next)throw Error('weekly audit interval outside keyed Eastern week');
+ if(!['scheduled-window','recovery'].includes(mode))throw Error('invalid weekly run type');
+ if(mode==='scheduled-window'&&(start!==audit.date||audit.recoveryReason!==undefined))throw Error('scheduled-window must start on keyed Eastern Monday; use explicit recovery for delayed attempt');
+ if(mode==='recovery'&&!text(audit.recoveryReason))throw Error('recovery requires reason and same Eastern week');
+ if((audit.delayedFinishReason!==undefined&&!text(audit.delayedFinishReason))||(finish!==start&&!text(audit.delayedFinishReason)))throw Error('cross-day finish needs explicit reason');
+ return {runType:mode,recoveryReason:mode==='recovery'?audit.recoveryReason:null,delayedFinishReason:audit.delayedFinishReason??null};
+}
+
 const url=x=>{try{const u=new URL(x);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password}catch{return false}};
 const acceptedStatuses=['checked','partial','failed','not-attempted'];
 const outcomes=['material-change','no-material-change','undetermined'];
-export function buildReport({catalog,releases,changes,market,baseSha,audit,previousReport,baseline=false}){
+export function buildReport({catalog,releases,changes,market,baseSha,audit,previousReport,baseline=false,rehearsal=false}){
+  if(baseline&&rehearsal)throw Error('baseline and rehearsal are mutually exclusive');
   if(!/^[0-9a-f]{40}$/.test(baseSha))throw Error('exact accepted SHA required');
   const inv=inventory(catalog,releases,changes,market);
   const priorRows=new Map((previousReport?.rows??[]).map(r=>[r.sourceId,r]));
@@ -32,7 +51,9 @@ export function buildReport({catalog,releases,changes,market,baseSha,audit,previ
   let date=baseline?market.assessedAt:audit?.date;
   if(!validDate(date))throw Error('invalid report date');
   if(!baseline&&(!dateTime(audit.startedAt)||!dateTime(audit.finishedAt)||Date.parse(audit.startedAt)>Date.parse(audit.finishedAt)))throw Error('run interval required');
+  const window=baseline?null:rehearsal?{runType:'development-rehearsal',recoveryReason:null,delayedFinishReason:null}:weeklyWindow(audit);
   if(previousReport){
+    if(!['historical-baseline','weekly-audit'].includes(previousReport.kind))throw Error('rehearsal or unknown report cannot serve as weekly predecessor');
     const historyBaseline=previousReport.kind==='historical-baseline';
     if(baseline||!validDate(previousReport.date)||previousReport.date>=date||(!historyBaseline&&(!dateTime(previousReport.finishedAt)||Date.parse(previousReport.finishedAt)>Date.parse(audit.startedAt))))throw Error('previous audit must precede this run');
     const priorCutoff=historyBaseline?Date.parse(previousReport.date)+86400000-1:Date.parse(previousReport.finishedAt);
@@ -83,7 +104,8 @@ export function buildReport({catalog,releases,changes,market,baseSha,audit,previ
       analysisCount:analyses.length,partialAnalysisCount:analyses.filter(a=>a.status==='partial').length,latestAnalysisCheck:analyses.map(a=>a.checkedAt).sort().at(-1)??null,
       currentObservationCount:obs.length,latestObservationCheck:obs.map(o=>o.checkedAt).sort().at(-1)??null};
   });
-  return {schemaVersion:1,date,kind:baseline?'historical-baseline':'weekly-audit',baseSha,startedAt:baseline?null:audit.startedAt,finishedAt:baseline?null:audit.finishedAt,
+  return {schemaVersion:1,date,kind:baseline?'historical-baseline':rehearsal?'development-rehearsal':'weekly-audit',baseSha,startedAt:baseline?null:audit.startedAt,finishedAt:baseline?null:audit.finishedAt,
+    ...(window?{runWindow:window}:{}),
     publishedSnapshot:{releaseLastRun:releases.lastRun,marketAssessedAt:market.assessedAt,releaseCount:releases.entries.length,analysisCount:changes.releaseAnalyses.length,changeCount:changes.changes.length},
     candidateStatus:baseline?'not-created':audit.candidateStatus??'not-created',candidate,agentSummary,rows};
 }
@@ -93,6 +115,8 @@ const labelRecord=x=>x?x.date+' ('+x.status+')':'unknown';
 export function renderReport(r){
   const rows=r.rows; const counted=k=>rows.filter(x=>x.status===k).length;
   let lines=['# Official source audit — '+r.date,'','Kind: '+r.kind,'','Accepted input commit: `'+r.baseSha+'`','',
+  ...(r.kind==='development-rehearsal'?['**Development rehearsal only.** This report combines explicitly scoped evidence; it is not a scheduled weekly audit or proof of recurring execution.','']:[]),
+  ...(r.kind==='weekly-audit'?['Run type: '+(r.runWindow?.runType??'unknown')+'; independently verify actual scheduler execution (a valid calendar window alone is not proof).'+(r.runWindow?.recoveryReason?' Recovery: '+esc(r.runWindow.recoveryReason):'')+(r.runWindow?.delayedFinishReason?' Delayed finish: '+esc(r.runWindow.delayedFinishReason):''),'']:[]),
   'Run: '+(r.startedAt??'not run (historical baseline)')+' → '+(r.finishedAt??'not run'),'',
   'Inventory: '+new Set(rows.map(x=>x.agentId)).size+' agents, '+rows.length+' sources ('+rows.filter(x=>x.method==='github').length+' GitHub; '+rows.filter(x=>x.method==='research').length+' research). Checked '+counted('checked')+', partial '+counted('partial')+', failed '+counted('failed')+', not attempted '+counted('not-attempted')+'.',
   '', 'Accepted snapshot: '+r.publishedSnapshot.releaseCount+' dated records, '+r.publishedSnapshot.analysisCount+' analyzed entries (may be partial), '+r.publishedSnapshot.changeCount+' changes. Release snapshot run '+r.publishedSnapshot.releaseLastRun+'; market assessment '+r.publishedSnapshot.marketAssessedAt+'.',

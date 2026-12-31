@@ -32,6 +32,17 @@
         "coverage": "manual-or-unknown",
         "blocker": "Direct retrieval unsuccessful: 0; URLError",
         "nextAction": "Retry bounded transient connectivity in scheduled audit; preserve prior evidence."
+      },
+      "cycle3": {
+        "sourceId": "dots-release",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "attemptedAt": "2026-12-30T23:57:30.367Z",
+        "robotsHttpStatus": 200,
+        "robotsOutcome": "applicable crawl-delay requires separate review",
+        "pageHttpStatus": null,
+        "status": "not-attempted",
+        "nextAction": "Manual source review; honor applicable delay and scope before any automatic pilot.",
+        "coverage": "manual-or-unknown"
       }
     },
     {
@@ -242,6 +253,18 @@
         "coverage": "manual-or-unknown",
         "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
         "nextAction": "Use manual scoped document review; inspect explicit publication/updated metadata or approved discovery surface, not assumed release feed."
+      },
+      "cycle3": {
+        "checkedAt": "2026-12-30T23:56:27.963Z",
+        "auxiliaryFeedUrl": "https://about.fb.com/feed/",
+        "retrievalUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "coverage": "verified-article-metadata-and-paragraph-pilot",
+        "canonicalUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+        "policy": "Observed matching robots rules allow fixed requested paths; not legal permission, no recurring activation.",
+        "repeatMetadataChanges": 0,
+        "repeatPageChanges": 0,
+        "blocker": "Bounded feed/page comparison, product and release/status need analyst review; no claim of entire history.",
+        "nextAction": "Use approved scoped auxiliary discovery/paragraph pilot for candidate preparation only after owner-approved recurring scope; manually inspect source content, dates, status and relevant changes. If unavailable or changed layout preserve earlier evidence."
       }
     },
     {
@@ -515,6 +538,18 @@
         "coverage": "verified-scoped-body-pilot",
         "blocker": "Availability, source-wide scope and automated ongoing eligibility not asserted.",
         "nextAction": "Independent semantic review; integrate in scheduled audit only with owner-reviewed scope."
+      },
+      "cycle3": {
+        "checkedAt": "2026-12-30T23:56:17.100Z",
+        "auxiliaryFeedUrl": "https://grok.com/product/bot/changelog/rss.xml",
+        "retrievalUrl": "https://grok.com/product/bot/changelog",
+        "coverage": "feed-html-equivalence-on-existing-pilot",
+        "canonicalUrl": "https://grok.com/product/bot/changelog",
+        "policy": "Observed matching robots rules allow fixed requested paths; not legal permission, no recurring activation.",
+        "repeatMetadataChanges": 0,
+        "repeatPageChanges": 0,
+        "blocker": "Bounded feed/page comparison, product and release/status need analyst review; no claim of entire history.",
+        "nextAction": "Use approved scoped auxiliary discovery/paragraph pilot for candidate preparation only after owner-approved recurring scope; manually inspect source content, dates, status and relevant changes. If unavailable or changed layout preserve earlier evidence."
       }
     },
     {
@@ -725,6 +760,17 @@
         "coverage": "manual-or-unknown",
         "blocker": "Direct retrieval unsuccessful: 0; URLError",
         "nextAction": "Retry bounded transient connectivity in scheduled audit; preserve prior evidence."
+      },
+      "cycle3": {
+        "sourceId": "siri-newsroom",
+        "url": "https://www.apple.com/newsroom/",
+        "attemptedAt": "2026-12-30T23:57:27.253Z",
+        "robotsHttpStatus": 200,
+        "robotsOutcome": "conservative parser found unsupported user-agent syntax",
+        "pageHttpStatus": null,
+        "status": "not-attempted",
+        "nextAction": "Manual policy review and source reading; no automatic request on uncertain policy.",
+        "coverage": "manual-or-unknown"
       }
     },
     {
@@ -1133,6 +1179,19 @@
         "coverage": "manual-or-unknown",
         "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
         "nextAction": "Inspect stable source listing DOM, pagination and feed metadata; verify dates, product and item scope before any adapter."
+      },
+      "cycle3": {
+        "sourceId": "instinct-blog",
+        "url": "https://instinct.com/blog",
+        "attemptedAt": "2026-12-30T23:57:18.720Z",
+        "robotsHttpStatus": 200,
+        "robotsOutcome": "no applicable disallow observed",
+        "pageHttpStatus": 200,
+        "status": "partial",
+        "bodyBytes": 3762,
+        "observation": "Public HTML contains a module script and root/main shell; no RSS/Atom link, article or time tag in this bounded markup. Dynamic rendering or other source surface not established.",
+        "nextAction": "Manual source review; do not infer absence of blog items or guess a feed.",
+        "coverage": "manual-or-unknown"
       }
     },
     {
@@ -1256,6 +1315,18 @@
         "coverage": "manual-or-unknown",
         "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
         "nextAction": "Verify publisher feed product attribution, canonical deduplication and exact status/date in independent review; no registry addition yet."
+      },
+      "cycle3": {
+        "checkedAt": "2026-12-30T23:56:19.357Z",
+        "auxiliaryFeedUrl": "https://wajo.ai/blog/rss.xml",
+        "retrievalUrl": "https://wajo.ai/blog/unveiling-wajo/",
+        "coverage": "verified-article-metadata-and-paragraph-pilot",
+        "canonicalUrl": "https://wajo.ai/blog/unveiling-wajo/",
+        "policy": "Observed matching robots rules allow fixed requested paths; not legal permission, no recurring activation.",
+        "repeatMetadataChanges": 0,
+        "repeatPageChanges": 0,
+        "blocker": "Bounded feed/page comparison, product and release/status need analyst review; no claim of entire history.",
+        "nextAction": "Use approved scoped auxiliary discovery/paragraph pilot for candidate preparation only after owner-approved recurring scope; manually inspect source content, dates, status and relevant changes. If unavailable or changed layout preserve earlier evidence."
       }
     },
     {
@@ -1289,6 +1360,18 @@
         "coverage": "manual-or-unknown",
         "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
         "nextAction": "Verify publisher feed product attribution, canonical deduplication and exact status/date in independent review; no registry addition yet."
+      },
+      "cycle3": {
+        "checkedAt": "2026-12-30T23:56:19.527Z",
+        "auxiliaryFeedUrl": "https://wajo.ai/blog/rss.xml",
+        "retrievalUrl": "https://wajo.ai/blog/trust-and-task-completion/",
+        "coverage": "verified-article-metadata-and-paragraph-pilot",
+        "canonicalUrl": "https://wajo.ai/blog/trust-and-task-completion/",
+        "policy": "Observed matching robots rules allow fixed requested paths; not legal permission, no recurring activation.",
+        "repeatMetadataChanges": 0,
+        "repeatPageChanges": 0,
+        "blocker": "Bounded feed/page comparison, product and release/status need analyst review; no claim of entire history.",
+        "nextAction": "Use approved scoped auxiliary discovery/paragraph pilot for candidate preparation only after owner-approved recurring scope; manually inspect source content, dates, status and relevant changes. If unavailable or changed layout preserve earlier evidence."
       }
     },
     {
@@ -1412,6 +1495,18 @@
         "coverage": "manual-or-unknown",
         "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
         "nextAction": "Verify publisher feed product attribution, canonical deduplication and exact status/date in independent review; no registry addition yet."
+      },
+      "cycle3": {
+        "checkedAt": "2026-12-30T23:56:24.338Z",
+        "auxiliaryFeedUrl": "https://www.tomo.ai/blog/rss.xml",
+        "retrievalUrl": "https://www.tomo.ai/blog/introducing-tomo",
+        "coverage": "verified-article-metadata-and-paragraph-pilot",
+        "canonicalUrl": "https://tomo.ai/blog/introducing-tomo",
+        "policy": "Observed matching robots rules allow fixed requested paths; not legal permission, no recurring activation.",
+        "repeatMetadataChanges": 0,
+        "repeatPageChanges": 0,
+        "blocker": "Bounded feed/page comparison, product and release/status need analyst review; no claim of entire history.",
+        "nextAction": "Use approved scoped auxiliary discovery/paragraph pilot for candidate preparation only after owner-approved recurring scope; manually inspect source content, dates, status and relevant changes. If unavailable or changed layout preserve earlier evidence."
       }
     },
     {
@@ -1445,6 +1540,18 @@
         "coverage": "manual-or-unknown",
         "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
         "nextAction": "Verify publisher feed product attribution, canonical deduplication and exact status/date in independent review; no registry addition yet."
+      },
+      "cycle3": {
+        "checkedAt": "2026-12-30T23:56:24.581Z",
+        "auxiliaryFeedUrl": "https://www.tomo.ai/blog/rss.xml",
+        "retrievalUrl": "https://www.tomo.ai/blog/tomo-x-link",
+        "coverage": "verified-article-metadata-and-paragraph-pilot",
+        "canonicalUrl": "https://tomo.ai/blog/tomo-x-link",
+        "policy": "Observed matching robots rules allow fixed requested paths; not legal permission, no recurring activation.",
+        "repeatMetadataChanges": 0,
+        "repeatPageChanges": 0,
+        "blocker": "Bounded feed/page comparison, product and release/status need analyst review; no claim of entire history.",
+        "nextAction": "Use approved scoped auxiliary discovery/paragraph pilot for candidate preparation only after owner-approved recurring scope; manually inspect source content, dates, status and relevant changes. If unavailable or changed layout preserve earlier evidence."
       }
     },
     {
@@ -1478,6 +1585,18 @@
         "coverage": "manual-or-unknown",
         "blocker": "Snapshot only; semantic date/status, item boundaries, terms and reliable repeat-run adapter behavior not inferred.",
         "nextAction": "Verify publisher feed product attribution, canonical deduplication and exact status/date in independent review; no registry addition yet."
+      },
+      "cycle3": {
+        "checkedAt": "2026-12-30T23:56:24.875Z",
+        "auxiliaryFeedUrl": "https://www.tomo.ai/blog/rss.xml",
+        "retrievalUrl": "https://www.tomo.ai/blog/dachi-1-0",
+        "coverage": "verified-article-metadata-only-pilot",
+        "canonicalUrl": "https://tomo.ai/blog/dachi-1-0",
+        "policy": "Observed matching robots rules allow fixed requested paths; not legal permission, no recurring activation.",
+        "repeatMetadataChanges": 0,
+        "repeatPageChanges": 0,
+        "blocker": "Bounded feed/page comparison, product and release/status need analyst review; no claim of entire history. Custom Dachi page requires human body interpretation; only exact canonical article metadata verified.",
+        "nextAction": "Use approved scoped auxiliary discovery/paragraph pilot for candidate preparation only after owner-approved recurring scope; manually inspect source content, dates, status and relevant changes. If unavailable or changed layout preserve earlier evidence."
       }
     }
   ],
@@ -1499,5 +1618,22 @@
       "noRequestRobotsUnknown": 10
     },
     "classification": "Candidate body pilots require scoped analyst validation and are not recurring adopted sources."
+  },
+  "cycle3": {
+    "developmentBaseCommit": "9ecfd22f0da4596d50fc9bc019097dd473477c6e",
+    "evidence": "cycle3-auxiliary-evidence.json",
+    "originalCatalogCount": 51,
+    "originalAgentCount": 21,
+    "originalGitHubCount": 6,
+    "originalResearchCount": 45,
+    "candidateCollectorOrScopedPilotSourceCount": 17,
+    "candidateCollectorOrScopedPilotAgentCount": 14,
+    "researchSourceIdsWithScopedDevelopmentPilot": 11,
+    "sourceIdsWithExistingCollectorOrBoundedBodyFingerprint": 16,
+    "researchSourceIdsWithBoundedBodyFingerprint": 10,
+    "remainingManualOrUnknownResearchSourceIds": 34,
+    "auxiliaryFeedCount": 4,
+    "scope": "Development-only coverage: 6 exact additional registered article IDs, 5 have scoped paragraph fingerprints; Grok gains verified feed metadata equivalence but no new canonical source ID. No recurring automated source enrollment or complete release/capability intelligence. All registered research sources remain analyst-interpreted.",
+    "additionalFeasibilityCount": 3
   }
 }

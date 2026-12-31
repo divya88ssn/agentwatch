@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "priorAcceptedCommit": "506411fc8dbb624da5b9e634d5dfae101f594389",
+  "correctedAcceptedCommit": "55c980c344a8886d403b27171f0bd05e8fa9a9dd",
+  "reviewUrl": "https://github.com/divya88ssn/agentwatch/pull/5#issuecomment-8070717037",
+  "sourceEvidence": [
+    "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+  ],
+  "rationale": "Original September 14 official announcement describes beta rollout, not general release. Preserve exact release ID, original date, source and URL; correct availability status and supporting summary, independently reviewed and owner-approved through historical Phase 2 PR #11.",
+  "before": {
+    "id": "siri:siri-release",
+    "agentId": "siri",
+    "sourceId": "siri-news",
+    "date": "2026-09-14",
+    "version": null,
+    "title": "Siri AI released",
+    "summary": "Apple announced its next generation of Apple Intelligence powering the redesigned Siri experience.",
+    "status": "released",
+    "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+    "checkedAt": "2026-12-24"
+  },
+  "after": {
+    "id": "siri:siri-release",
+    "agentId": "siri",
+    "sourceId": "siri-news",
+    "date": "2026-09-14",
+    "version": null,
+    "title": "Siri AI beta rollout",
+    "summary": "Apple announced that the redesigned Siri AI experience began rolling out in beta on September 14; availability is limited to supported devices, languages and markets.",
+    "status": "beta",
+    "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+    "checkedAt": "2026-12-24"
+  }
+}
