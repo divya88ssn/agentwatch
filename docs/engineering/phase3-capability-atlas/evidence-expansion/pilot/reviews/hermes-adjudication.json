@@ -1,0 +1,118 @@
+{
+  "waveId": "pilot",
+  "laneId": "self-hosted",
+  "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+  "packetSha256": "87828e9094213b372536175f885162b751a95fc4480c2d5b0746327d73ab89de",
+  "reviewer": "cee03_review_hermes",
+  "reviewedAt": "2026-12-31T21:10:43Z",
+  "outcome": "pass",
+  "reviewRef": "cee03-pilot-hermes-independent-review",
+  "dispositions": [
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-hermes-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-hermes-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-hermes-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "short-term-memory",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-hermes-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "source-citations",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-hermes-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-hermes-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-hermes-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "terminal-execution",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-hermes-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "documented",
+      "reviewRef": "cee03-pilot-hermes-independent-review"
+    }
+  ],
+  "materialPaths": [
+    {
+      "recordId": "hermes-cee03-approval-gates",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee03-approval-gates-configured-tool-confirmation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee03-schedule-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee03-short-term-memory",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee03-source-citations-bundled-grounded-citations",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee03-task-resumption-automatic-child-resume",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee03-task-resumption-manual-child-continue",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee03-terminal-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    }
+  ],
+  "unresolvedKeys": []
+}

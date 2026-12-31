@@ -1,0 +1,20 @@
+# CEE-03 Dots — independent initial source reference (not packet acceptance)
+2026-12-31 21:07 UTC. Base c24b3b6918eedd4a9ddc096fa98c7dcd6f1d3b31. Reviewed the frozen pilot, exact nine leaf definitions, implementation-mode contract, and validator. All three frozen exact URLs opened directly through web source; checked their relevant original text/sections. No additional identity or document accessed. No runtime testing.
+
+- dots-help: https://help.openai.com/en/articles/20001530-getting-started-with-your-dot — accessed today; publication date not given (relative update only).
+- dots-announce: https://openai.com/index/introducing-dots/ — accessed today; publication 2026-09-29, subsequently updated Nov 3 and Dec 14, 2026.
+- dots-release: https://help.openai.com/en/articles/6825453-chatgpt-release-notes — accessed today; dated headings only, not generalized from other ChatGPT product release content.
+
+| Leaf | Preliminary evidence interpretation and boundary |
+|---|---|
+| agent-delegation | Help, plans/pricing + computer access/Codex cloud tasks: work delegated to separate Work/Codex threads and tasks created by dot; explicit distinct agent identity and receipt of delegated result not established by these passages. Announcement Get started describes starting/managing tasks, not enough on both elements. Partial unless stronger exact passage. |
+| approval-gates | Announcement Access and permissions + Action review and approvals: built-in rules and auto-review check actions before execution (native). Separate Custom Rules path requiring specific rule configuration (configurable), with Help Controls and approvals explicit instructions to wait before sending. Limitation: no assurance of universal operation; safeguards still apply, user reviews important details. |
+| schedule-execution | Help Scheduled tasks: user requests reminder/recurring check, e.g. each morning; scheduled runs happen, Scheduled/Activity manages timing and pause/resume. Native scheduling via ordinary invocation; distinguish external calendar access needed only for example, not reminder itself. |
+| short-term-memory | Help Working with your dot explicitly says reply in conversation to add information/change direction, describes remembered context; Announcement Dots work where you work supports context carrying across channels. Narrow conversational carry-over plausible, not internal memory architecture, persistence duration or checkpoint claim. |
+| source-citations | Announcement scientist updates supporting explanation; none of these statements explicitly attaches specific source references to generated claims. General ChatGPT citation release is not Dots-specific. No qualifying positive. |
+| task-planning | Help Working with your dot describes identifying next steps; Announcement scoping changes and revising a plan/test plan. Distinguish plan as work product vs structured plan for task pursuit; partial unless exact evidence demonstrates latter. |
+| task-resumption | Help Controls and approvals/When can my dot start work/Troubleshooting gives pause/resume, already-scheduled task pause/resume, ongoing work between conversations. None specifies restored interrupted task state/checkpoint rather than restarting, separate scheduled runs or simply unpausing dot. Partial. |
+| terminal-execution | Announcement Dots can work on their own and Help local/own computer confirm cloud computer and coding/testing; no specific command-shell execution in authorized sources. Partial rather than unsupported; new workspace Help identity not accessed. |
+| trace-access | Help Working with your dot and Dec 2 release entry describe Activity timeline and live cloud browser/computer preview. These document progress/viewing but not specific execution traces or scoped diagnostic logs; summary isn't trace. Partial unless stronger original source proves access. |
+
+This note is a preliminary reviewer reference only. Exact author packet, paired receipts, source scope, attempted/last-success, mode/lifecycle and review bindings still require independent adjudication.

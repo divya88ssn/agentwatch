@@ -1,0 +1,1259 @@
+{
+  "classification": "candidate-only, not published",
+  "checks": [
+    {
+      "candidateOnly": true,
+      "waveId": "pilot",
+      "laneId": "managed",
+      "keys": 9,
+      "sha256": "4ce984c741f25fd582586b1616759c280fe4360185280fe7858630035756bb0a"
+    },
+    {
+      "candidateOnly": true,
+      "waveId": "pilot",
+      "laneId": "self-hosted",
+      "keys": 9,
+      "sha256": "87828e9094213b372536175f885162b751a95fc4480c2d5b0746327d73ab89de"
+    },
+    {
+      "candidateOnly": true,
+      "waveId": "pilot",
+      "laneId": "emerging",
+      "keys": 9,
+      "sha256": "5e0ac4cca6cbae50dd44037dd8ea4fce5fa5104fe16f205a081f183cb92ba7b1"
+    }
+  ],
+  "composedSha256": "bbd85303e2f4ef918dc1ab54213bcffcc306257a4def9f9d06cc7c1f398f0e4d",
+  "baselineRecords": 317,
+  "composedRecords": 328,
+  "baselineCells": 1029,
+  "composedCells": 1044,
+  "changed": [
+    {
+      "key": "[\"dots\",\"v2-leaf\",\"agent-delegation\"]",
+      "outcome": "checked-no-qualifying-evidence",
+      "accessed": true,
+      "prior": "checked-no-qualifying-evidence",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "dots",
+        "targetKind": "v2-leaf",
+        "targetId": "agent-delegation",
+        "status": "checked-no-qualifying-evidence",
+        "checkedAt": "2026-12-31T21:07:45Z",
+        "lastSuccessAt": "2026-12-31T21:07:45Z",
+        "sourceChecks": [
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:40:14Z",
+            "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Codex cloud task handoff is documented; distinct agent result and agent target identity are not explicit."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:39:52Z",
+            "note": "Launch announcement and dated updates; Codex cloud task handoff is documented; distinct agent result and agent target identity are not explicit."
+          },
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:39:52Z",
+            "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+          },
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Work/Codex task handoff is documented, but distinct agent identity and return of result to the dot are not established; specialist preview is not delegation."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Work/Codex task handoff is documented, but distinct agent identity and return of result to the dot are not established; specialist preview is not delegation."
+          },
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Work/Codex task handoff is documented, but distinct agent identity and return of result to the dot are not established; specialist preview is not delegation."
+          }
+        ],
+        "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+        "limitations": [
+          "Work/Codex task handoff is documented, but distinct agent identity and return of result to the dot are not established; specialist preview is not delegation."
+        ],
+        "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-dots-independent-review"
+      }
+    },
+    {
+      "key": "[\"dots\",\"v2-leaf\",\"approval-gates\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [
+        "cee-pilot-dots-approval-gates-auto-review",
+        "cee-pilot-dots-approval-gates-custom-instructions"
+      ],
+      "composed": {
+        "agentId": "dots",
+        "targetKind": "v2-leaf",
+        "targetId": "approval-gates",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:07:45Z",
+        "lastSuccessAt": "2026-12-31T21:07:45Z",
+        "sourceChecks": [
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Two scoped paths: built-in action review and user-specified approval instruction. Safeguards always apply; this does not prove blanket control of every action."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Two scoped paths: built-in action review and user-specified approval instruction. Safeguards always apply; this does not prove blanket control of every action."
+          },
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Two scoped paths: built-in action review and user-specified approval instruction. Safeguards always apply; this does not prove blanket control of every action."
+          }
+        ],
+        "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+        "limitations": [
+          "Two scoped paths: built-in action review and user-specified approval instruction. Safeguards always apply; this does not prove blanket control of every action."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "cee-pilot-dots-approval-gates-auto-review",
+          "cee-pilot-dots-approval-gates-custom-instructions"
+        ],
+        "reviewRef": "cee03-pilot-dots-independent-review"
+      }
+    },
+    {
+      "key": "[\"dots\",\"v2-leaf\",\"schedule-execution\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [
+        "cee-pilot-dots-schedule-execution-scheduled-tasks"
+      ],
+      "composed": {
+        "agentId": "dots",
+        "targetKind": "v2-leaf",
+        "targetId": "schedule-execution",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:07:45Z",
+        "lastSuccessAt": "2026-12-31T21:07:45Z",
+        "sourceChecks": [
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Native scheduled reminders and recurring checks with editable timing; no cron syntax, execution guarantee or arbitrary event scheduling claim."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Native scheduled reminders and recurring checks with editable timing; no cron syntax, execution guarantee or arbitrary event scheduling claim."
+          },
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Native scheduled reminders and recurring checks with editable timing; no cron syntax, execution guarantee or arbitrary event scheduling claim."
+          }
+        ],
+        "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+        "limitations": [
+          "Native scheduled reminders and recurring checks with editable timing; no cron syntax, execution guarantee or arbitrary event scheduling claim.",
+          "Calendar-review example requires appropriate calendar access; ordinary reminders remain native."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "cee-pilot-dots-schedule-execution-scheduled-tasks"
+        ],
+        "reviewRef": "cee03-pilot-dots-independent-review"
+      }
+    },
+    {
+      "key": "[\"dots\",\"v2-leaf\",\"short-term-memory\"]",
+      "outcome": "checked-no-qualifying-evidence",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "dots",
+        "targetKind": "v2-leaf",
+        "targetId": "short-term-memory",
+        "status": "checked-no-qualifying-evidence",
+        "checkedAt": "2026-12-31T21:07:45Z",
+        "lastSuccessAt": "2026-12-31T21:07:45Z",
+        "sourceChecks": [
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Cross-channel context and persistent memory are described, but no bounded-session mechanism is specifically established."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Cross-channel context and persistent memory are described, but no bounded-session mechanism is specifically established."
+          },
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Cross-channel context and persistent memory are described, but no bounded-session mechanism is specifically established."
+          }
+        ],
+        "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+        "limitations": [
+          "Cross-channel context and persistent memory are described, but no bounded-session mechanism is specifically established."
+        ],
+        "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-dots-independent-review"
+      }
+    },
+    {
+      "key": "[\"dots\",\"v2-leaf\",\"source-citations\"]",
+      "outcome": "checked-no-qualifying-evidence",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "dots",
+        "targetKind": "v2-leaf",
+        "targetId": "source-citations",
+        "status": "checked-no-qualifying-evidence",
+        "checkedAt": "2026-12-31T21:07:45Z",
+        "lastSuccessAt": "2026-12-31T21:07:45Z",
+        "sourceChecks": [
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Research and evidence updates are not claim-level citations. No dot-specific attribution mechanism identified."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Research and evidence updates are not claim-level citations. No dot-specific attribution mechanism identified."
+          },
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Research and evidence updates are not claim-level citations. No dot-specific attribution mechanism identified."
+          }
+        ],
+        "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+        "limitations": [
+          "Research and evidence updates are not claim-level citations. No dot-specific attribution mechanism identified."
+        ],
+        "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-dots-independent-review"
+      }
+    },
+    {
+      "key": "[\"dots\",\"v2-leaf\",\"task-planning\"]",
+      "outcome": "checked-no-qualifying-evidence",
+      "accessed": true,
+      "prior": "checked-no-qualifying-evidence",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "dots",
+        "targetKind": "v2-leaf",
+        "targetId": "task-planning",
+        "status": "checked-no-qualifying-evidence",
+        "checkedAt": "2026-12-31T21:07:45Z",
+        "lastSuccessAt": "2026-12-31T21:07:45Z",
+        "sourceChecks": [
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:40:14Z",
+            "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; General task pursuit and deciding next steps are not a specifically documented structured planning mechanism."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:39:52Z",
+            "note": "Launch announcement and dated updates; General task pursuit and deciding next steps are not a specifically documented structured planning mechanism."
+          },
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:39:52Z",
+            "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+          },
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Goal pursuit and example launch plan are not a documented structured task planning mechanism."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Goal pursuit and example launch plan are not a documented structured task planning mechanism."
+          },
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Goal pursuit and example launch plan are not a documented structured task planning mechanism."
+          }
+        ],
+        "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+        "limitations": [
+          "Goal pursuit and example launch plan are not a documented structured task planning mechanism."
+        ],
+        "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-dots-independent-review"
+      }
+    },
+    {
+      "key": "[\"dots\",\"v2-leaf\",\"task-resumption\"]",
+      "outcome": "checked-no-qualifying-evidence",
+      "accessed": true,
+      "prior": "checked-no-qualifying-evidence",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "dots",
+        "targetKind": "v2-leaf",
+        "targetId": "task-resumption",
+        "status": "checked-no-qualifying-evidence",
+        "checkedAt": "2026-12-31T21:07:45Z",
+        "lastSuccessAt": "2026-12-31T21:07:45Z",
+        "sourceChecks": [
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:40:14Z",
+            "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Pause and resume controls do not explicitly guarantee recovered task state or checkpoints."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:39:52Z",
+            "note": "Launch announcement and dated updates; Pause and resume controls do not explicitly guarantee recovered task state or checkpoints."
+          },
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:39:52Z",
+            "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+          },
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Pause/resume does not show recovery of prior task state or checkpoint."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Pause/resume does not show recovery of prior task state or checkpoint."
+          },
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Pause/resume does not show recovery of prior task state or checkpoint."
+          }
+        ],
+        "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+        "limitations": [
+          "Pause/resume does not show recovery of prior task state or checkpoint."
+        ],
+        "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-dots-independent-review"
+      }
+    },
+    {
+      "key": "[\"dots\",\"v2-leaf\",\"terminal-execution\"]",
+      "outcome": "checked-no-qualifying-evidence",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "dots",
+        "targetKind": "v2-leaf",
+        "targetId": "terminal-execution",
+        "status": "checked-no-qualifying-evidence",
+        "checkedAt": "2026-12-31T21:07:45Z",
+        "lastSuccessAt": "2026-12-31T21:07:45Z",
+        "sourceChecks": [
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Cloud computer, code writing/testing and local/Codex tasks do not specifically entail shell execution by a dot. Unregistered workspace-management help link not opened or used."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Cloud computer, code writing/testing and local/Codex tasks do not specifically entail shell execution by a dot. Unregistered workspace-management help link not opened or used."
+          },
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Cloud computer, code writing/testing and local/Codex tasks do not specifically entail shell execution by a dot. Unregistered workspace-management help link not opened or used."
+          }
+        ],
+        "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+        "limitations": [
+          "Cloud computer, code writing/testing and local/Codex tasks do not specifically entail shell execution by a dot. Unregistered workspace-management help link not opened or used."
+        ],
+        "nextAction": "Seek independent source-registry approval for Dots-specific workspace-management help and then recheck terminal mechanism.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-dots-independent-review"
+      }
+    },
+    {
+      "key": "[\"dots\",\"v2-leaf\",\"trace-access\"]",
+      "outcome": "checked-no-qualifying-evidence",
+      "accessed": true,
+      "prior": "checked-no-qualifying-evidence",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "dots",
+        "targetKind": "v2-leaf",
+        "targetId": "trace-access",
+        "status": "checked-no-qualifying-evidence",
+        "checkedAt": "2026-12-31T21:07:45Z",
+        "lastSuccessAt": "2026-12-31T21:07:45Z",
+        "sourceChecks": [
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:40:14Z",
+            "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Activity timeline and cloud browser preview show progress, not scoped recorded execution trace or diagnostic log access."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:39:52Z",
+            "note": "Launch announcement and dated updates; Activity timeline and cloud browser preview show progress, not scoped recorded execution trace or diagnostic log access."
+          },
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:39:52Z",
+            "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+          },
+          {
+            "sourceId": "dots-release",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Activity timelines and browser previews are not execution trace or diagnostic log access."
+          },
+          {
+            "sourceId": "dots-announce",
+            "url": "https://openai.com/index/introducing-dots/",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Activity timelines and browser previews are not execution trace or diagnostic log access."
+          },
+          {
+            "sourceId": "dots-help",
+            "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:07:45Z",
+            "note": "Activity timelines and browser previews are not execution trace or diagnostic log access."
+          }
+        ],
+        "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+        "limitations": [
+          "Activity timelines and browser previews are not execution trace or diagnostic log access."
+        ],
+        "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-dots-independent-review"
+      }
+    },
+    {
+      "key": "[\"hermes\",\"v2-leaf\",\"agent-delegation\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "partial",
+      "priorIds": [
+        "hermes-c310-v2-leaf-agent-delegation"
+      ],
+      "newIds": [],
+      "composed": {
+        "agentId": "hermes",
+        "targetKind": "v2-leaf",
+        "targetId": "agent-delegation",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:08:14Z",
+        "lastSuccessAt": "2026-12-31T21:08:14Z",
+        "sourceChecks": [
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:40:04.528Z",
+            "note": "Examined section: Single Task. delegate_task sends goals and context to distinct workers and returns summaries to the parent."
+          },
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "Direct delegate_task example sends goal and context; introductory description says child works with isolated context and returns a final summary."
+          }
+        ],
+        "searchScope": "Single Task",
+        "limitations": [
+          "Child privileges inherit applicable tool access; no broader autonomy assertion."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "hermes-c310-v2-leaf-agent-delegation"
+        ],
+        "reviewRef": "cee03-pilot-hermes-independent-review"
+      }
+    },
+    {
+      "key": "[\"hermes\",\"v2-leaf\",\"approval-gates\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [
+        "hermes-cee03-approval-gates",
+        "hermes-cee03-approval-gates-configured-tool-confirmation"
+      ],
+      "composed": {
+        "agentId": "hermes",
+        "targetKind": "v2-leaf",
+        "targetId": "approval-gates",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:09:36Z",
+        "lastSuccessAt": "2026-12-31T21:09:36Z",
+        "sourceChecks": [
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/security",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "Default smart mode sends serious-risk shell actions to human approval; manual mode prompts on dangerous commands, off bypasses checks."
+          },
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/security",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:09:36Z",
+            "note": "Explicit ask rule for named tool or argument matching changes default allow behavior to approval before execution; unattended matching call blocked."
+          }
+        ],
+        "searchScope": "Approval Modes | Per-Tool Approval Policy (approvals.tools)",
+        "limitations": [
+          "Low-risk commands may run automatically and high-risk commands may be denied; not every command prompts. Policy may be disabled. Unattended sessions have distinct policy.",
+          "Per-tool ask rule requires explicit configuration and does not establish OS sandbox containment."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "hermes-cee03-approval-gates",
+          "hermes-cee03-approval-gates-configured-tool-confirmation"
+        ],
+        "reviewRef": "cee03-pilot-hermes-independent-review"
+      }
+    },
+    {
+      "key": "[\"hermes\",\"v2-leaf\",\"schedule-execution\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [
+        "hermes-cee03-schedule-execution"
+      ],
+      "composed": {
+        "agentId": "hermes",
+        "targetKind": "v2-leaf",
+        "targetId": "schedule-execution",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:08:14Z",
+        "lastSuccessAt": "2026-12-31T21:08:14Z",
+        "sourceChecks": [
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/features/cron",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "One-off and recurring jobs launch an agent session; cronjob_manage exposes management. Agent jobs require running gateway."
+          },
+          {
+            "sourceId": "hermes-github",
+            "url": "https://github.com/NousResearch/hermes-agent/releases",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "Stable patch release lists a trial scheduling offer; excluded from mechanism evidence because limited cohort and not the base cron mechanism."
+          }
+        ],
+        "searchScope": "What cron can do now; CLI tick | Hermes Agent v1.1.2 —  New: an offer to repeat a finished task",
+        "limitations": [
+          "Gateway must run to execute agent jobs; job delivery and external services are separate."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "hermes-cee03-schedule-execution"
+        ],
+        "reviewRef": "cee03-pilot-hermes-independent-review"
+      }
+    },
+    {
+      "key": "[\"hermes\",\"v2-leaf\",\"short-term-memory\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [
+        "hermes-cee03-short-term-memory"
+      ],
+      "composed": {
+        "agentId": "hermes",
+        "targetKind": "v2-leaf",
+        "targetId": "short-term-memory",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:08:14Z",
+        "lastSuccessAt": "2026-12-31T21:08:14Z",
+        "sourceChecks": [
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/sessions",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "A session stores conversation history; on each turn Hermes includes the current conversation window and explicitly injected material; older messages can be compacted."
+          }
+        ],
+        "searchScope": "What Counts Toward Context",
+        "limitations": [
+          "Not all past input is repeatedly injected; compression and context selection limit available history. This is not long-term memory."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "hermes-cee03-short-term-memory"
+        ],
+        "reviewRef": "cee03-pilot-hermes-independent-review"
+      }
+    },
+    {
+      "key": "[\"hermes\",\"v2-leaf\",\"source-citations\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [
+        "hermes-cee03-source-citations-bundled-grounded-citations"
+      ],
+      "composed": {
+        "agentId": "hermes",
+        "targetKind": "v2-leaf",
+        "targetId": "source-citations",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:09:36Z",
+        "lastSuccessAt": "2026-12-31T21:09:36Z",
+        "sourceChecks": [
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/reference/tools-reference",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "web_search returns titles, URLs, descriptions and web_extract retrieves page contents. Neither establishes source-to-claim citation attachment."
+          },
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/features/tools",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "Web search/extract are tools; no source-to-claim citation mechanism in inspected section."
+          },
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/skills/bundled/research/research-grounded-citations",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:09:36Z",
+            "note": "Bundled Grounded Citations skill registers retrieved URLs in a ledger, assigns inline source IDs to supported sentences, renders and verifies a source list; uses standard tools."
+          }
+        ],
+        "searchScope": "web toolset | Available Tools | When to Use; Prerequisites; Procedure",
+        "limitations": [
+          "Applies to tasks for which bundled citation skill is invoked and sources retrieved; not automatic universal citation behavior."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "hermes-cee03-source-citations-bundled-grounded-citations"
+        ],
+        "reviewRef": "cee03-pilot-hermes-independent-review"
+      }
+    },
+    {
+      "key": "[\"hermes\",\"v2-leaf\",\"task-planning\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "partial",
+      "priorIds": [
+        "hermes-c310-v2-leaf-task-planning"
+      ],
+      "newIds": [],
+      "composed": {
+        "agentId": "hermes",
+        "targetKind": "v2-leaf",
+        "targetId": "task-planning",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:08:14Z",
+        "lastSuccessAt": "2026-12-31T21:08:14Z",
+        "sourceChecks": [
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/features/skills",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:40:04.510Z",
+            "note": "Examined section: Using Skills. Built-in plan mode asks Hermes to inspect context and save a Markdown implementation plan rather than execute."
+          },
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/features/skills",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "Built-in /plan inspects relevant context and writes a Markdown implementation plan instead of executing."
+          }
+        ],
+        "searchScope": "Using Skills",
+        "limitations": [
+          "Plan writing is not execution."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "hermes-c310-v2-leaf-task-planning"
+        ],
+        "reviewRef": "cee03-pilot-hermes-independent-review"
+      }
+    },
+    {
+      "key": "[\"hermes\",\"v2-leaf\",\"task-resumption\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "partial",
+      "priorIds": [],
+      "newIds": [
+        "hermes-cee03-task-resumption-automatic-child-resume",
+        "hermes-cee03-task-resumption-manual-child-continue"
+      ],
+      "composed": {
+        "agentId": "hermes",
+        "targetKind": "v2-leaf",
+        "targetId": "task-resumption",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:09:36Z",
+        "lastSuccessAt": "2026-12-31T21:09:36Z",
+        "sourceChecks": [
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/sessions",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:40:04.541Z",
+            "note": "CLI Session Resume loads a saved conversation; its scope does not establish resumption of interrupted task work or external side effects."
+          },
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/sessions",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "CLI can load a saved conversation, but the crash-interrupted turn is not replayed and may have already produced side effects; confirmation discards unknown turn."
+          },
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:09:36Z",
+            "note": "Durable child record persists across gateway restart/crash; explicit continue reconstructs same child with saved transcript and retained worktree; opt-in automatic resume applies to eligible timed-limit/crash cases."
+          }
+        ],
+        "searchScope": "Discard a Turn Lost in a Gateway Crash; CLI Session Resume | Steering a Running Subagent > From the parent agent (model-facing); Automatic resume (delegation.auto_resume, opt-in)",
+        "limitations": [
+          "Applies to recoverable child delegation state; ordinary lost gateway turns are not replayed. External side effects require verification and cannot be presumed safe to retry."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "hermes-cee03-task-resumption-automatic-child-resume",
+          "hermes-cee03-task-resumption-manual-child-continue"
+        ],
+        "reviewRef": "cee03-pilot-hermes-independent-review"
+      }
+    },
+    {
+      "key": "[\"hermes\",\"v2-leaf\",\"terminal-execution\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [
+        "hermes-cee03-terminal-execution"
+      ],
+      "composed": {
+        "agentId": "hermes",
+        "targetKind": "v2-leaf",
+        "targetId": "terminal-execution",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:08:14Z",
+        "lastSuccessAt": "2026-12-31T21:08:14Z",
+        "sourceChecks": [
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/features/tools",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "Built-in terminal executes commands; local backend default runs on the user machine; other environments optional."
+          }
+        ],
+        "searchScope": "Terminal Backends",
+        "limitations": [
+          "Subject to tool access, host permissions and shell approval policy; other backends have separate requirements."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "hermes-cee03-terminal-execution"
+        ],
+        "reviewRef": "cee03-pilot-hermes-independent-review"
+      }
+    },
+    {
+      "key": "[\"hermes\",\"v2-leaf\",\"trace-access\"]",
+      "outcome": "documented",
+      "accessed": true,
+      "prior": "partial",
+      "priorIds": [
+        "hermes-c310-v2-leaf-trace-access"
+      ],
+      "newIds": [],
+      "composed": {
+        "agentId": "hermes",
+        "targetKind": "v2-leaf",
+        "targetId": "trace-access",
+        "status": "documented",
+        "checkedAt": "2026-12-31T21:08:14Z",
+        "lastSuccessAt": "2026-12-31T21:08:14Z",
+        "sourceChecks": [
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/sessions",
+            "status": "checked",
+            "checkedAt": "2026-12-31T14:40:04.541Z",
+            "note": "Examined section: Traces (HF Agent Trace Viewer). A session trace can be exported to JSONL on local disk for inspection."
+          },
+          {
+            "sourceId": "hermes-docs",
+            "url": "https://hermesagent.com/docs/user-guide/sessions",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:14Z",
+            "note": "CLI exports a session trace locally as Claude Code JSONL; trace defaults to secret redaction; optional upload is separate."
+          }
+        ],
+        "searchScope": "Traces (HF Agent Trace Viewer)",
+        "limitations": [
+          "Transcript export is not full runtime observability; no external upload required."
+        ],
+        "nextAction": null,
+        "assessmentIds": [
+          "hermes-c310-v2-leaf-trace-access"
+        ],
+        "reviewRef": "cee03-pilot-hermes-independent-review"
+      }
+    },
+    {
+      "key": "[\"poke\",\"v2-leaf\",\"agent-delegation\"]",
+      "outcome": "partial",
+      "accessed": true,
+      "prior": "partial",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "poke",
+        "targetKind": "v2-leaf",
+        "targetId": "agent-delegation",
+        "status": "partial",
+        "checkedAt": "2026-12-31T21:08:05Z",
+        "lastSuccessAt": null,
+        "sourceChecks": [
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T15:03:35.069Z",
+            "note": "Public official page received; compared its product-specific content against target. No qualifying scoped record from this bounded pass."
+          },
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:05Z",
+            "note": "The multi-agent coordination language names Devin Bots, a distinct product; Poke Human delegates to humans, not a distinct AI agent. Neither establishes Poke agent-to-agent assignment and result return."
+          }
+        ],
+        "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+        "limitations": [
+          "The multi-agent coordination language names Devin Bots, a distinct product; Poke Human delegates to humans, not a distinct AI agent. Neither establishes Poke agent-to-agent assignment and result return.",
+          "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+        ],
+        "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-poke-independent-review"
+      }
+    },
+    {
+      "key": "[\"poke\",\"v2-leaf\",\"approval-gates\"]",
+      "outcome": "partial",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "poke",
+        "targetKind": "v2-leaf",
+        "targetId": "approval-gates",
+        "status": "partial",
+        "checkedAt": "2026-12-31T21:08:05Z",
+        "lastSuccessAt": null,
+        "sourceChecks": [
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:05Z",
+            "note": "A resolved email-draft approval-loop issue mentions approval but does not establish a documented requirement or gate boundary; fixes alone do not establish material support."
+          }
+        ],
+        "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+        "limitations": [
+          "A resolved email-draft approval-loop issue mentions approval but does not establish a documented requirement or gate boundary; fixes alone do not establish material support.",
+          "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+        ],
+        "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-poke-independent-review"
+      }
+    },
+    {
+      "key": "[\"poke\",\"v2-leaf\",\"schedule-execution\"]",
+      "outcome": "partial",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "poke",
+        "targetKind": "v2-leaf",
+        "targetId": "schedule-execution",
+        "status": "partial",
+        "checkedAt": "2026-12-31T21:08:05Z",
+        "lastSuccessAt": null,
+        "sourceChecks": [
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:05Z",
+            "note": "Recipes provide automation configuration; older notes refer to scheduled-automation and reminder fixes and recurring calendar events. No positive release entry establishes the mechanism by which a Poke task starts at a specified time. Calendar events are not agent task starts."
+          }
+        ],
+        "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+        "limitations": [
+          "Recipes provide automation configuration; older notes refer to scheduled-automation and reminder fixes and recurring calendar events. No positive release entry establishes the mechanism by which a Poke task starts at a specified time. Calendar events are not agent task starts.",
+          "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+        ],
+        "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-poke-independent-review"
+      }
+    },
+    {
+      "key": "[\"poke\",\"v2-leaf\",\"short-term-memory\"]",
+      "outcome": "partial",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "poke",
+        "targetKind": "v2-leaf",
+        "targetId": "short-term-memory",
+        "status": "partial",
+        "checkedAt": "2026-12-31T21:08:05Z",
+        "lastSuccessAt": null,
+        "sourceChecks": [
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:05Z",
+            "note": "Inline replies let Poke identify a message explicitly addressed by the user. Explicitly selecting a prior message does not establish retaining relevant information across turns within a bounded session."
+          }
+        ],
+        "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+        "limitations": [
+          "Inline replies let Poke identify a message explicitly addressed by the user. Explicitly selecting a prior message does not establish retaining relevant information across turns within a bounded session.",
+          "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+        ],
+        "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-poke-independent-review"
+      }
+    },
+    {
+      "key": "[\"poke\",\"v2-leaf\",\"source-citations\"]",
+      "outcome": "partial",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "poke",
+        "targetKind": "v2-leaf",
+        "targetId": "source-citations",
+        "status": "partial",
+        "checkedAt": "2026-12-31T21:08:05Z",
+        "lastSuccessAt": null,
+        "sourceChecks": [
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:05Z",
+            "note": "Poke checks web-search sources when possible; source verification is different from attaching specific references to generated claims or content."
+          }
+        ],
+        "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+        "limitations": [
+          "Poke checks web-search sources when possible; source verification is different from attaching specific references to generated claims or content.",
+          "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+        ],
+        "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-poke-independent-review"
+      }
+    },
+    {
+      "key": "[\"poke\",\"v2-leaf\",\"task-planning\"]",
+      "outcome": "partial",
+      "accessed": true,
+      "prior": "partial",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "poke",
+        "targetKind": "v2-leaf",
+        "targetId": "task-planning",
+        "status": "partial",
+        "checkedAt": "2026-12-31T21:08:05Z",
+        "lastSuccessAt": null,
+        "sourceChecks": [
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T15:03:35.069Z",
+            "note": "Public official page received; compared its product-specific content against target. No qualifying scoped record from this bounded pass."
+          },
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:05Z",
+            "note": "The work-breakdown description explicitly concerns Devin Bots; Poke Human handles hard tasks but no structured plan is described."
+          }
+        ],
+        "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+        "limitations": [
+          "The work-breakdown description explicitly concerns Devin Bots; Poke Human handles hard tasks but no structured plan is described.",
+          "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+        ],
+        "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-poke-independent-review"
+      }
+    },
+    {
+      "key": "[\"poke\",\"v2-leaf\",\"task-resumption\"]",
+      "outcome": "partial",
+      "accessed": true,
+      "prior": "partial",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "poke",
+        "targetKind": "v2-leaf",
+        "targetId": "task-resumption",
+        "status": "partial",
+        "checkedAt": "2026-12-31T21:08:05Z",
+        "lastSuccessAt": null,
+        "sourceChecks": [
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T15:03:35.069Z",
+            "note": "Public official page received; compared its product-specific content against target. No qualifying scoped record from this bounded pass."
+          },
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:05Z",
+            "note": "Revisiting a past conversation by selecting an inline reply does not demonstrate interrupted task state recovery or resumption from a checkpoint."
+          }
+        ],
+        "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+        "limitations": [
+          "Revisiting a past conversation by selecting an inline reply does not demonstrate interrupted task state recovery or resumption from a checkpoint.",
+          "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+        ],
+        "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-poke-independent-review"
+      }
+    },
+    {
+      "key": "[\"poke\",\"v2-leaf\",\"terminal-execution\"]",
+      "outcome": "partial",
+      "accessed": true,
+      "prior": "outside",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "poke",
+        "targetKind": "v2-leaf",
+        "targetId": "terminal-execution",
+        "status": "partial",
+        "checkedAt": "2026-12-31T21:08:05Z",
+        "lastSuccessAt": null,
+        "sourceChecks": [
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:05Z",
+            "note": "Poke website creation and deployment does not establish command-shell access; the separate Devin Bot cloud-machine description likewise cannot establish Poke shell execution."
+          }
+        ],
+        "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+        "limitations": [
+          "Poke website creation and deployment does not establish command-shell access; the separate Devin Bot cloud-machine description likewise cannot establish Poke shell execution.",
+          "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+        ],
+        "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-poke-independent-review"
+      }
+    },
+    {
+      "key": "[\"poke\",\"v2-leaf\",\"trace-access\"]",
+      "outcome": "partial",
+      "accessed": true,
+      "prior": "partial",
+      "priorIds": [],
+      "newIds": [],
+      "composed": {
+        "agentId": "poke",
+        "targetKind": "v2-leaf",
+        "targetId": "trace-access",
+        "status": "partial",
+        "checkedAt": "2026-12-31T21:08:05Z",
+        "lastSuccessAt": null,
+        "sourceChecks": [
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T15:03:35.069Z",
+            "note": "Public official page received; compared its product-specific content against target. No qualifying scoped record from this bounded pass."
+          },
+          {
+            "sourceId": "poke-notes",
+            "url": "https://poke.com/docs/release-notes",
+            "status": "checked",
+            "checkedAt": "2026-12-31T21:08:05Z",
+            "note": "No documented Poke execution-trace or scoped diagnostic-log access found; automation setup and a separate product’s parallel workers do not establish trace access."
+          }
+        ],
+        "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+        "limitations": [
+          "No documented Poke execution-trace or scoped diagnostic-log access found; automation setup and a separate product’s parallel workers do not establish trace access.",
+          "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+        ],
+        "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+        "assessmentIds": [],
+        "reviewRef": "cee03-pilot-poke-independent-review"
+      }
+    }
+  ]
+}
