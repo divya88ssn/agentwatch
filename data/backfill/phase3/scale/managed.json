@@ -303,50 +303,6 @@
       "reviewRef": "pending-c315-independent-review:managed-duet"
     },
     {
-      "id": "duet-c315-legacy-coding-delegation",
-      "agentId": "duet",
-      "targetKind": "legacy",
-      "targetId": "coding-delegation",
-      "pathKey": "duet-coding-delegation",
-      "pathTitle": "Claude Code session handoff",
-      "pathSummary": "Duet can start a Claude Code session and work with sessions/tasks.",
-      "scope": {
-        "product": "Claude Duet",
-        "version": null,
-        "plan": "Claude Pro, Max, Ultra in supported countries",
-        "platform": null,
-        "geography": "Supported countries excluding EEA, UK, Switzerland",
-        "deployment": "Cloud standalone Duet",
-        "prerequisites": [
-          "Eligible paid Claude account",
-          "Accessible Claude Code session"
-        ],
-        "permissions": [
-          "Explicit session authorization"
-        ]
-      },
-      "mode": "integration-dependent",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "Duet can start a Claude Code session and work with sessions/tasks.",
-      "limitations": [
-        "Messaging sessions needs approval unless always allowed; no general multi-agent claim."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "duet-help",
-          "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-          "kind": "official-doc",
-          "locator": "Work with projects, Claude Code, and Cowork"
-        }
-      ],
-      "checkedAt": "2026-12-31T15:07:10Z",
-      "sourcePublishedAt": null,
-      "observedEventDate": null,
-      "reviewRef": "pending-c315-independent-review:managed-duet"
-    },
-    {
       "id": "duet-c315-legacy-human-approval",
       "agentId": "duet",
       "targetKind": "legacy",
@@ -386,6 +342,47 @@
         }
       ],
       "checkedAt": "2026-12-31T15:07:10Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c315-independent-review:managed-duet"
+    },
+    {
+      "id": "duet-c315-legacy-access-security",
+      "agentId": "duet",
+      "targetKind": "legacy",
+      "targetId": "access-security",
+      "pathKey": "duet-access-security",
+      "pathTitle": "Separate credential entry path",
+      "pathSummary": "Duet uses a separate device-side password form designed to send password directly to browser instead of chat.",
+      "scope": {
+        "product": "Claude Duet",
+        "version": null,
+        "plan": "Claude Pro, Max, Ultra in supported countries",
+        "platform": null,
+        "geography": "Supported countries excluding EEA, UK, Switzerland",
+        "deployment": "Cloud standalone Duet",
+        "prerequisites": [
+          "Eligible paid Claude account"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Duet uses a separate device-side password form designed to send password directly to browser instead of chat.",
+      "limitations": [
+        "Design intent only: handing control back may expose unsubmitted content and hidden-field recognition is not perfect; does not prove universal credential isolation or prompt-injection protection."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "duet-help",
+          "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "kind": "official-doc",
+          "locator": "Privacy, safety, and control; What Claude can see when you take control of the cloud browser"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:12:07Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
       "reviewRef": "pending-c315-independent-review:managed-duet"
@@ -1267,6 +1264,47 @@
       "reviewRef": "pending-c315-independent-review:managed-muse"
     },
     {
+      "id": "muse-c315-v2-leaf-background-execution",
+      "agentId": "muse",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "pathKey": "muse-background-execution",
+      "pathTitle": "Background work after app closes",
+      "pathSummary": "Muse continues work on longer tasks after the app closes, and returns when something changes or approval is needed.",
+      "scope": {
+        "product": "Muse",
+        "version": null,
+        "plan": "Eligible Muse users aged 18+",
+        "platform": null,
+        "geography": "EU where available",
+        "deployment": "Managed Muse app",
+        "prerequisites": [
+          "Eligible Muse account"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Muse continues work on longer tasks after the app closes, and returns when something changes or approval is needed.",
+      "limitations": [
+        "Documented active-task continuation only; no guarantee of unattended recurring schedule, checkpoint recovery, or completed results."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "muse-eu",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "kind": "official-doc",
+          "locator": "Let Muse Take Care of Your Tasks / longer tasks after closing app"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "sourcePublishedAt": "2026-12-07",
+      "observedEventDate": null,
+      "reviewRef": "pending-c315-independent-review:managed-muse"
+    },
+    {
       "id": "muse-c315-v2-leaf-chat-interface",
       "agentId": "muse",
       "targetKind": "v2-leaf",
@@ -1351,6 +1389,49 @@
       "reviewRef": "pending-c315-independent-review:managed-muse",
       "controlProbeId": "approval-gates-approve",
       "controlAction": "approve"
+    },
+    {
+      "id": "spark-c315-legacy-persistent-memory",
+      "agentId": "spark",
+      "targetKind": "legacy",
+      "targetId": "persistent-memory",
+      "pathKey": "spark-persistent-memory",
+      "pathTitle": "Task memory across future responses",
+      "pathSummary": "When memory is enabled, Gemini can save relevant task information to personalize future responses; Personal Intelligence uses past Gemini chats for tasks.",
+      "scope": {
+        "product": "Gemini Spark",
+        "version": null,
+        "plan": "Eligible adult personal Google account",
+        "platform": null,
+        "geography": "Supported Task regions excluding EEA, Nigeria, Switzerland, UK",
+        "deployment": "Gemini Tasks (formerly Spark)",
+        "prerequisites": [
+          "Personal Google account, age 18+",
+          "History enabled",
+          "Memory enabled"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "When memory is enabled, Gemini can save relevant task information to personalize future responses; Personal Intelligence uses past Gemini chats for tasks.",
+      "limitations": [
+        "Only enabled memory/task information; no lifetime retention, every fact, direct stored memory inspection or export claim."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "spark-task-help",
+          "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "kind": "official-doc",
+          "locator": "Memory in Gemini tasks; Personal Intelligence"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c315-independent-review:managed-spark"
     },
     {
       "id": "spark-c315-legacy-scheduled-tasks",
@@ -1442,8 +1523,8 @@
       "targetKind": "legacy",
       "targetId": "notifications",
       "pathKey": "spark-notifications",
-      "pathTitle": "Watched-topic updates",
-      "pathSummary": "Spark can monitor selected topics and send an update after the watched event.",
+      "pathTitle": "Configured event notification",
+      "pathSummary": "Task supports scheduling a delayed-flight event condition to notify the user and propose an itinerary update.",
       "scope": {
         "product": "Gemini Spark",
         "version": null,
@@ -1461,20 +1542,62 @@
       "evidenceState": "documented-conditional",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "Spark can monitor selected topics and send an update after the watched event.",
+      "evidenceNote": "Task supports scheduling a delayed-flight event condition to notify the user and propose an itinerary update.",
       "limitations": [
-        "Supported content classes and trigger scope; no reliable timing guarantee."
+        "Specific configured trigger/notification, no real-time delivery guarantee; task mode and device must be on for schedules."
       ],
       "evidenceRefs": [
         {
-          "sourceId": "spark-june",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+          "sourceId": "spark-task-help",
+          "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
           "kind": "official-doc",
-          "locator": "Stay up to date on topics in real time"
+          "locator": "Common questions / What is the difference between a task, schedule, and skill? / delayed-flight notification"
         }
       ],
-      "checkedAt": "2026-12-31T15:07:10Z",
-      "sourcePublishedAt": "2026-06-30",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c315-independent-review:managed-spark"
+    },
+    {
+      "id": "spark-c315-legacy-web-research",
+      "agentId": "spark",
+      "targetKind": "legacy",
+      "targetId": "web-research",
+      "pathKey": "spark-web-research",
+      "pathTitle": "Task research with sources",
+      "pathSummary": "Task can pull research with cited sources and package findings into files.",
+      "scope": {
+        "product": "Gemini Spark",
+        "version": null,
+        "plan": "Eligible adult personal Google account",
+        "platform": null,
+        "geography": "Supported Task regions excluding EEA, Nigeria, Switzerland, UK",
+        "deployment": "Gemini Tasks (formerly Spark)",
+        "prerequisites": [
+          "Personal Google account, age 18+",
+          "History enabled"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Task can pull research with cited sources and package findings into files.",
+      "limitations": [
+        "Public web research is supported by Task’s website interaction and researched-source workflow; no independent accuracy or verification guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "spark-task-help",
+          "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "kind": "official-doc",
+          "locator": "Manage your tasks & workflows in Gemini Apps / Deep dive on topics & create files; Create a task"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "sourcePublishedAt": null,
       "observedEventDate": null,
       "reviewRef": "pending-c315-independent-review:managed-spark"
     },
@@ -1826,6 +1949,49 @@
       "reviewRef": "pending-c315-independent-review:managed-spark"
     },
     {
+      "id": "spark-c315-v2-leaf-long-term-memory",
+      "agentId": "spark",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "pathKey": "spark-long-term-memory",
+      "pathTitle": "Retained task context and earlier chats",
+      "pathSummary": "Task memory saves relevant information to inform later responses, and can use memory of past Gemini chats as input to subsequent tasks.",
+      "scope": {
+        "product": "Gemini Spark",
+        "version": null,
+        "plan": "Eligible adult personal Google account",
+        "platform": null,
+        "geography": "Supported Task regions excluding EEA, Nigeria, Switzerland, UK",
+        "deployment": "Gemini Tasks (formerly Spark)",
+        "prerequisites": [
+          "Personal Google account, age 18+",
+          "History enabled",
+          "Memory enabled"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Task memory saves relevant information to inform later responses, and can use memory of past Gemini chats as input to subsequent tasks.",
+      "limitations": [
+        "Memory setting must be enabled; not claim of durable internal memory architecture, inspection, or retention duration."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "spark-task-help",
+          "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+          "kind": "official-doc",
+          "locator": "Memory in Gemini tasks; Personal Intelligence"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c315-independent-review:managed-spark"
+    },
+    {
       "id": "spark-c315-v2-leaf-browser-execution",
       "agentId": "spark",
       "targetKind": "v2-leaf",
@@ -2047,8 +2213,8 @@
       "targetKind": "v2-leaf",
       "targetId": "background-execution",
       "pathKey": "spark-background-execution",
-      "pathTitle": "Remote background tasks",
-      "pathSummary": "Remote browser tasks can keep running after device is closed; schedules run in background.",
+      "pathTitle": "Active remote browser task",
+      "pathSummary": "An already-running remote browser task can continue if the user closes their device, subject to required takeover steps.",
       "scope": {
         "product": "Gemini Spark",
         "version": null,
@@ -2066,19 +2232,19 @@
       "evidenceState": "documented-conditional",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "Remote browser tasks can keep running after device is closed; schedules run in background.",
+      "evidenceNote": "An already-running remote browser task can continue if the user closes their device, subject to required takeover steps.",
       "limitations": [
-        "Local Chrome requires awake device; some actions pause for human input."
+        "This is active remote task execution, not schedule eligibility: the Help page separately says schedules do not run with Task mode off or device off. Local Chrome needs awake/running device; sign-in or other inputs may pause a task."
       ],
       "evidenceRefs": [
         {
           "sourceId": "spark-task-help",
           "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
           "kind": "official-doc",
-          "locator": "How tasks in Gemini work with a browser; How tasks, schedules and skills work together"
+          "locator": "How tasks in Gemini work with a browser / remote browser; Turn off task mode"
         }
       ],
-      "checkedAt": "2026-12-31T15:07:10Z",
+      "checkedAt": "2026-12-31T15:12:07Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
       "reviewRef": "pending-c315-independent-review:managed-spark"
@@ -2216,6 +2382,50 @@
       "controlAction": "approve"
     },
     {
+      "id": "grok-bot-c315-legacy-session-context",
+      "agentId": "grok-bot",
+      "targetKind": "legacy",
+      "targetId": "session-context",
+      "pathKey": "grok-bot-session-context",
+      "pathTitle": "Connected-app conversation context",
+      "pathSummary": "A personal Bot main chat can use recent messages from chats in connected apps, including Notion, when answering.",
+      "scope": {
+        "product": "Grok Bot",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Managed Grok Bot app",
+        "prerequisites": [
+          "Eligible Grok Bot account",
+          "Connected app with recent Bot chats"
+        ],
+        "permissions": [
+          "Authorize connected app"
+        ]
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "A personal Bot main chat can use recent messages from chats in connected apps, including Notion, when answering.",
+      "limitations": [
+        "Recent connected-app message context, not archived complete long-term memory, task checkpoint recovery, or universal channel access."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "grok-bot-changelog",
+          "url": "https://grok.com/product/bot/changelog",
+          "kind": "official-doc",
+          "locator": "Dec 14 / Apps, Outlook mail routines, and OneNote / main chat and connected-app recent messages"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "sourcePublishedAt": "2026-12-14",
+      "observedEventDate": null,
+      "reviewRef": "pending-c315-independent-review:managed-grok-bot"
+    },
+    {
       "id": "grok-bot-c315-legacy-event-triggers",
       "agentId": "grok-bot",
       "targetKind": "legacy",
@@ -2341,6 +2551,48 @@
       ],
       "checkedAt": "2026-12-31T15:04:14Z",
       "sourcePublishedAt": "2026-12-18",
+      "observedEventDate": null,
+      "reviewRef": "pending-c315-independent-review:managed-grok-bot"
+    },
+    {
+      "id": "grok-bot-c315-legacy-tool-execution",
+      "agentId": "grok-bot",
+      "targetKind": "legacy",
+      "targetId": "tool-execution",
+      "pathKey": "grok-bot-tool-execution",
+      "pathTitle": "Routine calls configured tools from code",
+      "pathSummary": "Product-filtered Bot notes state that routines now call tools from code in Code Mode.",
+      "scope": {
+        "product": "Grok Bot",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Managed Grok Bot app",
+        "prerequisites": [
+          "Eligible Grok Bot account",
+          "Configured Bot routine"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Product-filtered Bot notes state that routines now call tools from code in Code Mode.",
+      "limitations": [
+        "Specific Bot routine tool invocation only, no arbitrary code runtime or universal permission claim."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "grok-bot-changelog",
+          "url": "https://grok.com/product/bot/changelog",
+          "kind": "official-doc",
+          "locator": "Dec 15 / Apple Watch app and Similar products / routines run in Code Mode"
+        }
+      ],
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "sourcePublishedAt": "2026-12-15",
       "observedEventDate": null,
       "reviewRef": "pending-c315-independent-review:managed-grok-bot"
     },
@@ -2476,8 +2728,8 @@
       "targetKind": "v2-leaf",
       "targetId": "file-operations",
       "pathKey": "grok-bot-file-operations",
-      "pathTitle": "OneNote read/write",
-      "pathSummary": "Bot can read and write connected OneNote notebooks, sections and pages.",
+      "pathTitle": "Bot downloads connected drive file",
+      "pathSummary": "Bot itself can download a file from its connected personal drive.",
       "scope": {
         "product": "Grok Bot",
         "version": null,
@@ -2486,30 +2738,31 @@
         "geography": null,
         "deployment": "Managed Grok Bot app",
         "prerequisites": [
-          "Eligible Grok Bot account"
+          "Eligible Grok Bot account",
+          "Authorized connected personal drive"
         ],
         "permissions": [
-          "Authorize OneNote"
+          "Allow personal drive access"
         ]
       },
       "mode": "integration-dependent",
       "evidenceState": "documented-conditional",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "Bot can read and write connected OneNote notebooks, sections and pages.",
+      "evidenceNote": "Bot itself can download a file from its connected personal drive.",
       "limitations": [
-        "Scope limited to connected OneNote."
+        "Specific authorized personal drive download; not user-side export, general local filesystem rights, or all file manipulations."
       ],
       "evidenceRefs": [
         {
           "sourceId": "grok-bot-changelog",
           "url": "https://grok.com/product/bot/changelog",
           "kind": "official-doc",
-          "locator": "Dec 14 / Apps, Outlook mail routines, and OneNote"
+          "locator": "Dec 18 / Read aloud, skill files, and Teams channels / connected personal drive download"
         }
       ],
-      "checkedAt": "2026-12-31T15:04:14Z",
-      "sourcePublishedAt": "2026-12-14",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "sourcePublishedAt": "2026-12-18",
       "observedEventDate": null,
       "reviewRef": "pending-c315-independent-review:managed-grok-bot"
     },
@@ -2596,48 +2849,6 @@
       ],
       "checkedAt": "2026-12-31T15:04:14Z",
       "sourcePublishedAt": "2026-12-14",
-      "observedEventDate": null,
-      "reviewRef": "pending-c315-independent-review:managed-grok-bot"
-    },
-    {
-      "id": "grok-bot-c315-v2-leaf-agent-delegation",
-      "agentId": "grok-bot",
-      "targetKind": "v2-leaf",
-      "targetId": "agent-delegation",
-      "pathKey": "grok-bot-agent-delegation",
-      "pathTitle": "Slack handoff to another Bot",
-      "pathSummary": "@Bot can choose another Bot to hand a task to after reading context from its work.",
-      "scope": {
-        "product": "Grok Bot",
-        "version": null,
-        "plan": null,
-        "platform": "Desktop 1.14.0+",
-        "geography": null,
-        "deployment": "Managed Grok Bot app",
-        "prerequisites": [
-          "Eligible Grok Bot account",
-          "Slack and other authorized Bot identities"
-        ],
-        "permissions": []
-      },
-      "mode": "integration-dependent",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "@Bot can choose another Bot to hand a task to after reading context from its work.",
-      "limitations": [
-        "Not proof arbitrary third-party agents or concurrent execution."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "grok-bot-changelog",
-          "url": "https://grok.com/product/bot/changelog",
-          "kind": "official-doc",
-          "locator": "Dec 20 / Point and Chat, app connecting, and bot computer"
-        }
-      ],
-      "checkedAt": "2026-12-31T15:04:14Z",
-      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-c315-independent-review:managed-grok-bot"
     },
@@ -2815,8 +3026,8 @@
       "targetKind": "v2-leaf",
       "targetId": "approval-gates",
       "pathKey": "grok-bot-approval-gates-approve",
-      "pathTitle": "Open approval card confirmation",
-      "pathSummary": "Probe approval-gates-approve/approve: For a single open approval card the user can confirm by saying yes or tapping Yes or Pay.",
+      "pathTitle": "Single open Pay card approval",
+      "pathSummary": "Probe approval-gates-approve/approve: When a single payment approval card is open, user can confirm via affirmative chat response or Pay; subsequent payment passkey or receipt appears after approval.",
       "scope": {
         "product": "Grok Bot",
         "version": null,
@@ -2825,28 +3036,31 @@
         "geography": null,
         "deployment": "Managed Grok Bot app",
         "prerequisites": [
-          "Eligible Grok Bot account"
+          "Eligible Grok Bot account",
+          "One open Pay approval card"
         ],
-        "permissions": []
+        "permissions": [
+          "Owner approval of that payment"
+        ]
       },
       "mode": "native",
       "evidenceState": "documented-conditional",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "Probe approval-gates-approve/approve: For a single open approval card the user can confirm by saying yes or tapping Yes or Pay.",
+      "evidenceNote": "Probe approval-gates-approve/approve: When a single payment approval card is open, user can confirm via affirmative chat response or Pay; subsequent payment passkey or receipt appears after approval.",
       "limitations": [
-        "Only existing open card, action enforcement outside that scope not established."
+        "Only a specific existing open Pay card. No standing or automatic purchase authority or universal gating asserted; additional passkey confirmation may be required."
       ],
       "evidenceRefs": [
         {
           "sourceId": "grok-bot-changelog",
           "url": "https://grok.com/product/bot/changelog",
           "kind": "official-doc",
-          "locator": "Dec 14 / Apps, Outlook mail routines, and OneNote"
+          "locator": "Dec 14 / Apps, Outlook mail routines, and OneNote / single open Pay card; Dec 18 / Read aloud, skill files, and Teams channels / payment approval followed by passkey or receipt"
         }
       ],
-      "checkedAt": "2026-12-31T15:04:14Z",
-      "sourcePublishedAt": "2026-12-14",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "sourcePublishedAt": "2026-12-18",
       "observedEventDate": null,
       "reviewRef": "pending-c315-independent-review:managed-grok-bot",
       "controlProbeId": "approval-gates-approve",
@@ -3352,47 +3566,6 @@
       "reviewRef": "pending-c315-independent-review:managed-manus-cue"
     },
     {
-      "id": "manus-cue-c315-v2-leaf-agent-delegation",
-      "agentId": "manus-cue",
-      "targetKind": "v2-leaf",
-      "targetId": "agent-delegation",
-      "pathKey": "manus-cue-agent-delegation",
-      "pathTitle": "Group agent handoff",
-      "pathSummary": "Cue agents in a group chat hand work to each other toward the shared user goal.",
-      "scope": {
-        "product": "Manus Cue",
-        "version": null,
-        "plan": "Invitation-only early access",
-        "platform": null,
-        "geography": null,
-        "deployment": "Cue standalone",
-        "prerequisites": [
-          "Cue invitation code and eligible account"
-        ],
-        "permissions": []
-      },
-      "mode": "configurable",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "beta-preview",
-      "assertion": "positive",
-      "evidenceNote": "Cue agents in a group chat hand work to each other toward the shared user goal.",
-      "limitations": [
-        "Invite early access, not arbitrary parallel or programmatic agent execution."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "manus-cue-announce",
-          "url": "https://manus.im/en/blog/introducing-manus-2-0",
-          "kind": "official-doc",
-          "locator": "Cue: A new app from Manus / Build a team"
-        }
-      ],
-      "checkedAt": "2026-12-31T15:03:48Z",
-      "sourcePublishedAt": "2026-09-28",
-      "observedEventDate": null,
-      "reviewRef": "pending-c315-independent-review:managed-manus-cue"
-    },
-    {
       "id": "manus-cue-c315-v2-leaf-chat-interface",
       "agentId": "manus-cue",
       "targetKind": "v2-leaf",
@@ -3554,50 +3727,6 @@
           "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
           "kind": "official-doc",
           "locator": "An Entirely New Siri / broad world knowledge"
-        }
-      ],
-      "checkedAt": "2026-12-31T15:04:14Z",
-      "sourcePublishedAt": "2026-09-14",
-      "observedEventDate": null,
-      "reviewRef": "pending-c315-independent-review:managed-siri"
-    },
-    {
-      "id": "siri-c315-legacy-external-connectors",
-      "agentId": "siri",
-      "targetKind": "legacy",
-      "targetId": "external-connectors",
-      "pathKey": "siri-external-connectors",
-      "pathTitle": "Third-party app actions",
-      "pathSummary": "Siri AI works with existing app actions such as texting in WhatsApp and playing Audible.",
-      "scope": {
-        "product": "Siri AI",
-        "version": "OS 27",
-        "plan": null,
-        "platform": null,
-        "geography": "Supported non-EU regions excluding China",
-        "deployment": "Siri AI on Apple Intelligence-enabled devices",
-        "prerequisites": [
-          "Eligible Apple Intelligence-enabled device",
-          "Supported language",
-          "Eligible Siri AI beta",
-          "Supported installed app"
-        ],
-        "permissions": []
-      },
-      "mode": "integration-dependent",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "beta-preview",
-      "assertion": "positive",
-      "evidenceNote": "Siri AI works with existing app actions such as texting in WhatsApp and playing Audible.",
-      "limitations": [
-        "Other listed app actions were explicitly upcoming; no generic connector or MCP claim."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "siri-news",
-          "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
-          "kind": "official-doc",
-          "locator": "An Entirely New Siri / systemwide app actions"
         }
       ],
       "checkedAt": "2026-12-31T15:04:14Z",
@@ -4085,9 +4214,9 @@
       "agentId": "duet",
       "targetKind": "legacy",
       "targetId": "coding-delegation",
-      "status": "documented",
+      "status": "partial",
       "checkedAt": "2026-12-31T15:07:10Z",
-      "lastSuccessAt": "2026-12-31T15:07:10Z",
+      "lastSuccessAt": null,
       "sourceChecks": [
         {
           "sourceId": "duet-help",
@@ -4097,14 +4226,13 @@
           "note": "Work with projects, Claude Code, and Cowork; actual retrieved product-specific wording paraphrased: Duet can start a Claude Code session and work with sessions/tasks."
         }
       ],
-      "searchScope": "Work with projects, Claude Code, and Cowork",
+      "searchScope": "Work with projects, Claude Code, and Cowork — bounded rereview gap: Duet Help supports starting and permissioned messaging of Claude Code sessions, but does not document assignment of a software implementation task and obtaining its result.",
       "limitations": [
-        "Messaging sessions needs approval unless always allowed; no general multi-agent claim."
+        "Duet Help supports starting and permissioned messaging of Claude Code sessions, but does not document assignment of a software implementation task and obtaining its result.",
+        "Incomplete scoped evidence; not unsupported."
       ],
-      "nextAction": "Independent exact source/claim scope review required.",
-      "assessmentIds": [
-        "duet-c315-legacy-coding-delegation"
-      ],
+      "nextAction": "Independently review downgrade; later seek exact scoped source, no capability inference.",
+      "assessmentIds": [],
       "reviewRef": "pending-c315-independent-review:managed-duet"
     },
     {
@@ -4215,39 +4343,26 @@
       "agentId": "duet",
       "targetKind": "legacy",
       "targetId": "access-security",
-      "status": "partial",
-      "checkedAt": "2026-12-31T15:07:10Z",
-      "lastSuccessAt": null,
+      "status": "documented",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
         {
           "sourceId": "duet-help",
           "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Product-specific operational help: access, connected apps, tasks, browser, past chats, Code and Cowork, limitations; relative update date only."
-        },
-        {
-          "sourceId": "duet-announce",
-          "url": "https://claude.com/resources/articles/claude-duet",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:03:02Z",
-          "note": "Oct 21 launch, Dec 10 research-preview exit; product scope and safeguards."
-        },
-        {
-          "sourceId": "duet-changelog",
-          "url": "https://claude.com/changelog?product=claude-duet",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:03:02Z",
-          "note": "Explicit Duet filter, Dec 21 user model/effort selection, Dec 10 preview exit; no generic Claude transfers."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Privacy, safety, and control; What Claude can see when you take control of the cloud browser; actual product-specific receipt: Duet uses a separate device-side password form designed to send password directly to browser instead of chat."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target access-security.",
+      "searchScope": "Privacy, safety, and control; What Claude can see when you take control of the cloud browser",
       "limitations": [
-        "No specific attributable authorization or credential security mechanism established.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Design intent only: handing control back may expose unsubmitted content and hidden-field recognition is not perfect; does not prove universal credential isolation or prompt-injection protection."
       ],
-      "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
-      "assessmentIds": [],
+      "nextAction": "Fresh independent exact-head review of newly scoped claim.",
+      "assessmentIds": [
+        "duet-c315-legacy-access-security"
+      ],
       "reviewRef": "pending-c315-independent-review:managed-duet"
     },
     {
@@ -6304,7 +6419,7 @@
       "targetKind": "v2-leaf",
       "targetId": "task-planning",
       "status": "partial",
-      "checkedAt": "2026-12-31T15:04:14Z",
+      "checkedAt": "2026-12-31T15:12:07Z",
       "lastSuccessAt": null,
       "sourceChecks": [
         {
@@ -6332,14 +6447,14 @@
           "sourceId": "muse-eu",
           "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:03:10Z",
-          "note": "Dec 7 EU availability; product personalization, memory, connectors and control."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Target-specific corrective read; actual product-specific receipt: EU announcement states Muse can build a personalized plan and coordinate resources, but provides no exact structured plan representation or control mechanism."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target task-planning.",
+      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target task-planning. — targeted reread: EU announcement states Muse can build a personalized plan and coordinate resources, but provides no exact structured plan representation or control mechanism.",
       "limitations": [
-        "No documented structured task-plan creation mechanism established.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "EU announcement states Muse can build a personalized plan and coordinate resources, but provides no exact structured plan representation or control mechanism.",
+        "Incomplete bounded research; not unsupported."
       ],
       "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
       "assessmentIds": [],
@@ -6815,46 +6930,26 @@
       "agentId": "muse",
       "targetKind": "v2-leaf",
       "targetId": "background-execution",
-      "status": "partial",
-      "checkedAt": "2026-12-31T15:04:14Z",
-      "lastSuccessAt": null,
+      "status": "documented",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
-        {
-          "sourceId": "muse-launch",
-          "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:03:10Z",
-          "note": "Sep 8 launch, dedicated VM, permissions and memory."
-        },
-        {
-          "sourceId": "muse-network",
-          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:03:10Z",
-          "note": "Dec 21 network and shared space announcement; future availability wording, no released assertion here."
-        },
-        {
-          "sourceId": "muse-control",
-          "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:04:14Z",
-          "note": "Nov 23 safety post updated Dec 7; control and review/approval descriptions."
-        },
         {
           "sourceId": "muse-eu",
           "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:03:10Z",
-          "note": "Dec 7 EU availability; product personalization, memory, connectors and control."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Let Muse Take Care of Your Tasks / longer tasks after closing app; actual product-specific receipt: Muse continues work on longer tasks after the app closes, and returns when something changes or approval is needed."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target background-execution.",
+      "searchScope": "Let Muse Take Care of Your Tasks / longer tasks after closing app",
       "limitations": [
-        "No documented independent execution after foreground closes.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Documented active-task continuation only; no guarantee of unattended recurring schedule, checkpoint recovery, or completed results."
       ],
-      "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
-      "assessmentIds": [],
+      "nextAction": "Fresh independent exact-head review of newly scoped claim.",
+      "assessmentIds": [
+        "muse-c315-v2-leaf-background-execution"
+      ],
       "reviewRef": "pending-c315-independent-review:managed-muse"
     },
     {
@@ -7246,10 +7341,10 @@
           "note": "Dec 7 EU availability; product personalization, memory, connectors and control."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target long-term-memory-inspect.",
+      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target long-term-memory-inspect. — targeted reread: Control announcement encourages review/edit of memory, but no exact stored-memory inspection interface or mechanism is located.",
       "limitations": [
-        "Memory use or editing is not documented inspection of the stored persistent memory contents.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Control announcement encourages review/edit of memory, but no exact stored-memory inspection interface or mechanism is located.",
+        "Incomplete bounded research; not unsupported."
       ],
       "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
       "assessmentIds": [],
@@ -7479,46 +7574,26 @@
       "agentId": "spark",
       "targetKind": "legacy",
       "targetId": "persistent-memory",
-      "status": "partial",
-      "checkedAt": "2026-12-31T15:07:10Z",
-      "lastSuccessAt": null,
+      "status": "documented",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
-        {
-          "sourceId": "spark-announce",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:03:18Z",
-          "note": "May launch; exact Spark section only, Daily Brief and Omni excluded."
-        },
-        {
-          "sourceId": "spark-june",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Jun desktop beta, connected apps, MCP and event monitoring."
-        },
-        {
-          "sourceId": "spark-july",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Jul Chrome auto-browse and expanded access announcement."
-        },
         {
           "sourceId": "spark-task-help",
           "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Current Tasks help explicitly states Spark renamed Task; browser, permissions, schedules, task file operations, skills reuse and model picker."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Memory in Gemini tasks; Personal Intelligence; actual product-specific receipt: When memory is enabled, Gemini can save relevant task information to personalize future responses; Personal Intelligence uses past Gemini chats for tasks."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target persistent-memory.",
+      "searchScope": "Memory in Gemini tasks; Personal Intelligence",
       "limitations": [
-        "No exact persistence across sessions documented for this agent in inspected sections.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Only enabled memory/task information; no lifetime retention, every fact, direct stored memory inspection or export claim."
       ],
-      "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
-      "assessmentIds": [],
+      "nextAction": "Fresh independent exact-head review of newly scoped claim.",
+      "assessmentIds": [
+        "spark-c315-legacy-persistent-memory"
+      ],
       "reviewRef": "pending-c315-independent-review:managed-spark"
     },
     {
@@ -7670,22 +7745,22 @@
       "targetKind": "legacy",
       "targetId": "notifications",
       "status": "documented",
-      "checkedAt": "2026-12-31T15:07:10Z",
-      "lastSuccessAt": "2026-12-31T15:07:10Z",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
         {
-          "sourceId": "spark-june",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+          "sourceId": "spark-task-help",
+          "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Stay up to date on topics in real time; actual retrieved product-specific wording paraphrased: Spark can monitor selected topics and send an update after the watched event."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Common questions / What is the difference between a task, schedule, and skill? / delayed-flight notification; actual product-specific receipt: Task supports scheduling a delayed-flight event condition to notify the user and propose an itinerary update."
         }
       ],
-      "searchScope": "Stay up to date on topics in real time",
+      "searchScope": "Common questions / What is the difference between a task, schedule, and skill? / delayed-flight notification",
       "limitations": [
-        "Supported content classes and trigger scope; no reliable timing guarantee."
+        "Specific configured trigger/notification, no real-time delivery guarantee; task mode and device must be on for schedules."
       ],
-      "nextAction": "Independent exact source/claim scope review required.",
+      "nextAction": "Fresh independent review of exact revised source and scope.",
       "assessmentIds": [
         "spark-c315-legacy-notifications"
       ],
@@ -7695,46 +7770,26 @@
       "agentId": "spark",
       "targetKind": "legacy",
       "targetId": "web-research",
-      "status": "partial",
-      "checkedAt": "2026-12-31T15:07:10Z",
-      "lastSuccessAt": null,
+      "status": "documented",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
-        {
-          "sourceId": "spark-announce",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:03:18Z",
-          "note": "May launch; exact Spark section only, Daily Brief and Omni excluded."
-        },
-        {
-          "sourceId": "spark-june",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Jun desktop beta, connected apps, MCP and event monitoring."
-        },
-        {
-          "sourceId": "spark-july",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Jul Chrome auto-browse and expanded access announcement."
-        },
         {
           "sourceId": "spark-task-help",
           "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Current Tasks help explicitly states Spark renamed Task; browser, permissions, schedules, task file operations, skills reuse and model picker."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Manage your tasks & workflows in Gemini Apps / Deep dive on topics & create files; Create a task; actual product-specific receipt: Task can pull research with cited sources and package findings into files."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target web-research.",
+      "searchScope": "Manage your tasks & workflows in Gemini Apps / Deep dive on topics & create files; Create a task",
       "limitations": [
-        "No attributable public web research path established; app action alone is insufficient.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Public web research is supported by Task’s website interaction and researched-source workflow; no independent accuracy or verification guarantee."
       ],
-      "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
-      "assessmentIds": [],
+      "nextAction": "Fresh independent exact-head review of newly scoped claim.",
+      "assessmentIds": [
+        "spark-c315-legacy-web-research"
+      ],
       "reviewRef": "pending-c315-independent-review:managed-spark"
     },
     {
@@ -8179,46 +8234,26 @@
       "agentId": "spark",
       "targetKind": "v2-leaf",
       "targetId": "long-term-memory",
-      "status": "partial",
-      "checkedAt": "2026-12-31T15:07:10Z",
-      "lastSuccessAt": null,
+      "status": "documented",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
-        {
-          "sourceId": "spark-announce",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:03:18Z",
-          "note": "May launch; exact Spark section only, Daily Brief and Omni excluded."
-        },
-        {
-          "sourceId": "spark-june",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Jun desktop beta, connected apps, MCP and event monitoring."
-        },
-        {
-          "sourceId": "spark-july",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Jul Chrome auto-browse and expanded access announcement."
-        },
         {
           "sourceId": "spark-task-help",
           "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Current Tasks help explicitly states Spark renamed Task; browser, permissions, schedules, task file operations, skills reuse and model picker."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Memory in Gemini tasks; Personal Intelligence; actual product-specific receipt: Task memory saves relevant information to inform later responses, and can use memory of past Gemini chats as input to subsequent tasks."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target long-term-memory.",
+      "searchScope": "Memory in Gemini tasks; Personal Intelligence",
       "limitations": [
-        "No exact persisted cross-session memory mechanism established.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Memory setting must be enabled; not claim of durable internal memory architecture, inspection, or retention duration."
       ],
-      "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
-      "assessmentIds": [],
+      "nextAction": "Fresh independent exact-head review of newly scoped claim.",
+      "assessmentIds": [
+        "spark-c315-v2-leaf-long-term-memory"
+      ],
       "reviewRef": "pending-c315-independent-review:managed-spark"
     },
     {
@@ -8724,22 +8759,22 @@
       "targetKind": "v2-leaf",
       "targetId": "background-execution",
       "status": "documented",
-      "checkedAt": "2026-12-31T15:07:10Z",
-      "lastSuccessAt": "2026-12-31T15:07:10Z",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
         {
           "sourceId": "spark-task-help",
           "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "How tasks in Gemini work with a browser; How tasks, schedules and skills work together; actual retrieved product-specific wording paraphrased: Remote browser tasks can keep running after device is closed; schedules run in background."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "How tasks in Gemini work with a browser / remote browser; Turn off task mode; actual product-specific receipt: An already-running remote browser task can continue if the user closes their device, subject to required takeover steps."
         }
       ],
-      "searchScope": "How tasks in Gemini work with a browser; How tasks, schedules and skills work together",
+      "searchScope": "How tasks in Gemini work with a browser / remote browser; Turn off task mode",
       "limitations": [
-        "Local Chrome requires awake device; some actions pause for human input."
+        "This is active remote task execution, not schedule eligibility: the Help page separately says schedules do not run with Task mode off or device off. Local Chrome needs awake/running device; sign-in or other inputs may pause a task."
       ],
-      "nextAction": "Independent exact source/claim scope review required.",
+      "nextAction": "Fresh independent review of exact revised source and scope.",
       "assessmentIds": [
         "spark-c315-v2-leaf-background-execution"
       ],
@@ -8888,7 +8923,7 @@
       "targetKind": "v2-leaf",
       "targetId": "trace-access",
       "status": "partial",
-      "checkedAt": "2026-12-31T15:07:10Z",
+      "checkedAt": "2026-12-31T15:12:07Z",
       "lastSuccessAt": null,
       "sourceChecks": [
         {
@@ -8916,14 +8951,14 @@
           "sourceId": "spark-task-help",
           "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Current Tasks help explicitly states Spark renamed Task; browser, permissions, schedules, task file operations, skills reuse and model picker."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Target-specific corrective read; actual product-specific receipt: Task work panel displays completed/current/planned steps and files read/updated; no recorded scoped diagnostic/tool-call trace or retention/access guarantee established."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target trace-access.",
+      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target trace-access. — targeted reread: Task work panel displays completed/current/planned steps and files read/updated; no recorded scoped diagnostic/tool-call trace or retention/access guarantee established.",
       "limitations": [
-        "Task timelines and progress are not recorded diagnostic/tool-call trace access.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Task work panel displays completed/current/planned steps and files read/updated; no recorded scoped diagnostic/tool-call trace or retention/access guarantee established.",
+        "Incomplete bounded research; not unsupported."
       ],
       "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
       "assessmentIds": [],
@@ -9226,7 +9261,7 @@
       "controlProbeId": "trace-access-inspect",
       "controlAction": "inspect",
       "status": "partial",
-      "checkedAt": "2026-12-31T15:07:10Z",
+      "checkedAt": "2026-12-31T15:12:07Z",
       "lastSuccessAt": null,
       "sourceChecks": [
         {
@@ -9254,14 +9289,14 @@
           "sourceId": "spark-task-help",
           "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:07:10Z",
-          "note": "Current Tasks help explicitly states Spark renamed Task; browser, permissions, schedules, task file operations, skills reuse and model picker."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Target-specific corrective read; actual product-specific receipt: Task progress steps and files panel are not a documented recorded execution trace or tool-call log inspection interface."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target trace-access-inspect.",
+      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target trace-access-inspect. — targeted reread: Task progress steps and files panel are not a documented recorded execution trace or tool-call log inspection interface.",
       "limitations": [
-        "Action status or live browser view is not recorded step/tool-call trace inspection.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Task progress steps and files panel are not a documented recorded execution trace or tool-call log inspection interface.",
+        "Incomplete bounded research; not unsupported."
       ],
       "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
       "assessmentIds": [],
@@ -9372,25 +9407,26 @@
       "agentId": "grok-bot",
       "targetKind": "legacy",
       "targetId": "session-context",
-      "status": "partial",
-      "checkedAt": "2026-12-31T15:04:14Z",
-      "lastSuccessAt": null,
+      "status": "documented",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
         {
           "sourceId": "grok-bot-changelog",
           "url": "https://grok.com/product/bot/changelog",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:04:14Z",
-          "note": "Specific Grok Bot tab, checked Dec 20/18/14 sections; no Grok or Build transfer, ordinary fixes excluded."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Dec 14 / Apps, Outlook mail routines, and OneNote / main chat and connected-app recent messages; actual product-specific receipt: A personal Bot main chat can use recent messages from chats in connected apps, including Notion, when answering."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target session-context.",
+      "searchScope": "Dec 14 / Apps, Outlook mail routines, and OneNote / main chat and connected-app recent messages",
       "limitations": [
-        "No exact task/session continuity context mechanism established.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Recent connected-app message context, not archived complete long-term memory, task checkpoint recovery, or universal channel access."
       ],
-      "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
-      "assessmentIds": [],
+      "nextAction": "Fresh independent exact-head review of newly scoped claim.",
+      "assessmentIds": [
+        "grok-bot-c315-legacy-session-context"
+      ],
       "reviewRef": "pending-c315-independent-review:managed-grok-bot"
     },
     {
@@ -9575,25 +9611,26 @@
       "agentId": "grok-bot",
       "targetKind": "legacy",
       "targetId": "tool-execution",
-      "status": "partial",
-      "checkedAt": "2026-12-31T15:04:14Z",
-      "lastSuccessAt": null,
+      "status": "documented",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
         {
           "sourceId": "grok-bot-changelog",
           "url": "https://grok.com/product/bot/changelog",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:04:14Z",
-          "note": "Specific Grok Bot tab, checked Dec 20/18/14 sections; no Grok or Build transfer, ordinary fixes excluded."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Dec 15 / Apple Watch app and Similar products / routines run in Code Mode; actual product-specific receipt: Product-filtered Bot notes state that routines now call tools from code in Code Mode."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target tool-execution.",
+      "searchScope": "Dec 15 / Apple Watch app and Similar products / routines run in Code Mode",
       "limitations": [
-        "No operation-specific tool invocation path established.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Specific Bot routine tool invocation only, no arbitrary code runtime or universal permission claim."
       ],
-      "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
-      "assessmentIds": [],
+      "nextAction": "Fresh independent exact-head review of newly scoped claim.",
+      "assessmentIds": [
+        "grok-bot-c315-legacy-tool-execution"
+      ],
       "reviewRef": "pending-c315-independent-review:managed-grok-bot"
     },
     {
@@ -9979,22 +10016,22 @@
       "targetKind": "v2-leaf",
       "targetId": "file-operations",
       "status": "documented",
-      "checkedAt": "2026-12-31T15:04:14Z",
-      "lastSuccessAt": "2026-12-31T15:04:14Z",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
         {
           "sourceId": "grok-bot-changelog",
           "url": "https://grok.com/product/bot/changelog",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:04:14Z",
-          "note": "Dec 14 / Apps, Outlook mail routines, and OneNote; actual retrieved product-specific wording paraphrased: Bot can read and write connected OneNote notebooks, sections and pages."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Dec 18 / Read aloud, skill files, and Teams channels / connected personal drive download; actual product-specific receipt: Bot itself can download a file from its connected personal drive."
         }
       ],
-      "searchScope": "Dec 14 / Apps, Outlook mail routines, and OneNote",
+      "searchScope": "Dec 18 / Read aloud, skill files, and Teams channels / connected personal drive download",
       "limitations": [
-        "Scope limited to connected OneNote."
+        "Specific authorized personal drive download; not user-side export, general local filesystem rights, or all file manipulations."
       ],
-      "nextAction": "Independent exact source/claim scope review required.",
+      "nextAction": "Fresh independent review of exact revised source and scope.",
       "assessmentIds": [
         "grok-bot-c315-v2-leaf-file-operations"
       ],
@@ -10106,9 +10143,9 @@
       "agentId": "grok-bot",
       "targetKind": "v2-leaf",
       "targetId": "agent-delegation",
-      "status": "documented",
+      "status": "partial",
       "checkedAt": "2026-12-31T15:04:14Z",
-      "lastSuccessAt": "2026-12-31T15:04:14Z",
+      "lastSuccessAt": null,
       "sourceChecks": [
         {
           "sourceId": "grok-bot-changelog",
@@ -10118,14 +10155,13 @@
           "note": "Dec 20 / Point and Chat, app connecting, and bot computer; actual retrieved product-specific wording paraphrased: @Bot can choose another Bot to hand a task to after reading context from its work."
         }
       ],
-      "searchScope": "Dec 20 / Point and Chat, app connecting, and bot computer",
+      "searchScope": "Dec 20 / Point and Chat, app connecting, and bot computer — bounded rereview gap: Dec 20 Bot notes support Slack task handoff and reading existing work of other Bots, but not a returned result from delegated task. Legacy multi-agent coordination retained.",
       "limitations": [
-        "Not proof arbitrary third-party agents or concurrent execution."
+        "Dec 20 Bot notes support Slack task handoff and reading existing work of other Bots, but not a returned result from delegated task. Legacy multi-agent coordination retained.",
+        "Incomplete scoped evidence; not unsupported."
       ],
-      "nextAction": "Independent exact source/claim scope review required.",
-      "assessmentIds": [
-        "grok-bot-c315-v2-leaf-agent-delegation"
-      ],
+      "nextAction": "Independently review downgrade; later seek exact scoped source, no capability inference.",
+      "assessmentIds": [],
       "reviewRef": "pending-c315-independent-review:managed-grok-bot"
     },
     {
@@ -10549,22 +10585,22 @@
       "controlProbeId": "approval-gates-approve",
       "controlAction": "approve",
       "status": "documented",
-      "checkedAt": "2026-12-31T15:04:14Z",
-      "lastSuccessAt": "2026-12-31T15:04:14Z",
+      "checkedAt": "2026-12-31T15:12:07Z",
+      "lastSuccessAt": "2026-12-31T15:12:07Z",
       "sourceChecks": [
         {
           "sourceId": "grok-bot-changelog",
           "url": "https://grok.com/product/bot/changelog",
           "status": "checked",
-          "checkedAt": "2026-12-31T15:04:14Z",
-          "note": "Dec 14 / Apps, Outlook mail routines, and OneNote; actual retrieved product-specific wording paraphrased: Probe approval-gates-approve/approve: For a single open approval card the user can confirm by saying yes or tapping Yes or Pay."
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Dec 14 / Apps, Outlook mail routines, and OneNote / single open Pay card; Dec 18 / Read aloud, skill files, and Teams channels / payment approval followed by passkey or receipt; actual product-specific receipt: Probe approval-gates-approve/approve: When a single payment approval card is open, user can confirm via affirmative chat response or Pay; subsequent payment passkey or receipt appears after approval."
         }
       ],
-      "searchScope": "Dec 14 / Apps, Outlook mail routines, and OneNote",
+      "searchScope": "Dec 14 / Apps, Outlook mail routines, and OneNote / single open Pay card; Dec 18 / Read aloud, skill files, and Teams channels / payment approval followed by passkey or receipt",
       "limitations": [
-        "Only existing open card, action enforcement outside that scope not established."
+        "Only a specific existing open Pay card. No standing or automatic purchase authority or universal gating asserted; additional passkey confirmation may be required."
       ],
-      "nextAction": "Independent exact source/claim scope review required.",
+      "nextAction": "Fresh independent review of exact revised source and scope.",
       "assessmentIds": [
         "grok-bot-c315-v2-leaf-approval-gates-approve"
       ],
@@ -13771,16 +13807,9 @@
       "targetKind": "v2-leaf",
       "targetId": "recurring-execution",
       "status": "partial",
-      "checkedAt": "2026-12-31T15:03:48Z",
+      "checkedAt": "2026-12-31T15:12:07Z",
       "lastSuccessAt": null,
       "sourceChecks": [
-        {
-          "sourceId": "cue-help",
-          "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:03:48Z",
-          "note": "Nov 16 product-specific Cue help: roles, conversation, email, scheduled tasks, app/tool access and approvals."
-        },
         {
           "sourceId": "manus-cue-help",
           "url": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
@@ -13794,12 +13823,19 @@
           "status": "checked",
           "checkedAt": "2026-12-31T15:03:48Z",
           "note": "Sep 28 Cue section only; group-chat handoffs and invite early access."
+        },
+        {
+          "sourceId": "cue-help",
+          "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+          "status": "checked",
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Target-specific corrective read; actual product-specific receipt: Cue Help states scheduled automations and recurring-task agent roles; no explicit configured recurring-run policy or execution mechanism established."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target recurring-execution.",
+      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target recurring-execution. — targeted reread: Cue Help states scheduled automations and recurring-task agent roles; no explicit configured recurring-run policy or execution mechanism established.",
       "limitations": [
-        "A scheduled or proactive action alone is not evidence of a recurring schedule policy.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Cue Help states scheduled automations and recurring-task agent roles; no explicit configured recurring-run policy or execution mechanism established.",
+        "Incomplete bounded research; not unsupported."
       ],
       "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
       "assessmentIds": [],
@@ -13848,9 +13884,9 @@
       "agentId": "manus-cue",
       "targetKind": "v2-leaf",
       "targetId": "agent-delegation",
-      "status": "documented",
+      "status": "partial",
       "checkedAt": "2026-12-31T15:03:48Z",
-      "lastSuccessAt": "2026-12-31T15:03:48Z",
+      "lastSuccessAt": null,
       "sourceChecks": [
         {
           "sourceId": "manus-cue-announce",
@@ -13860,14 +13896,13 @@
           "note": "Cue: A new app from Manus / Build a team; actual retrieved product-specific wording paraphrased: Cue agents in a group chat hand work to each other toward the shared user goal."
         }
       ],
-      "searchScope": "Cue: A new app from Manus / Build a team",
+      "searchScope": "Cue: A new app from Manus / Build a team — bounded rereview gap: Cue group chat shows handoffs among multiple agents but no precise result returned to the delegating agent; legacy coordination remains scoped to invite-only preview.",
       "limitations": [
-        "Invite early access, not arbitrary parallel or programmatic agent execution."
+        "Cue group chat shows handoffs among multiple agents but no precise result returned to the delegating agent; legacy coordination remains scoped to invite-only preview.",
+        "Incomplete scoped evidence; not unsupported."
       ],
-      "nextAction": "Independent exact source/claim scope review required.",
-      "assessmentIds": [
-        "manus-cue-c315-v2-leaf-agent-delegation"
-      ],
+      "nextAction": "Independently review downgrade; later seek exact scoped source, no capability inference.",
+      "assessmentIds": [],
       "reviewRef": "pending-c315-independent-review:managed-manus-cue"
     },
     {
@@ -14280,16 +14315,9 @@
       "controlProbeId": "profile-instruction-edit",
       "controlAction": "edit",
       "status": "partial",
-      "checkedAt": "2026-12-31T15:03:48Z",
+      "checkedAt": "2026-12-31T15:12:07Z",
       "lastSuccessAt": null,
       "sourceChecks": [
-        {
-          "sourceId": "cue-help",
-          "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
-          "status": "checked",
-          "checkedAt": "2026-12-31T15:03:48Z",
-          "note": "Nov 16 product-specific Cue help: roles, conversation, email, scheduled tasks, app/tool access and approvals."
-        },
         {
           "sourceId": "manus-cue-help",
           "url": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
@@ -14303,12 +14331,19 @@
           "status": "checked",
           "checkedAt": "2026-12-31T15:03:48Z",
           "note": "Sep 28 Cue section only; group-chat handoffs and invite early access."
+        },
+        {
+          "sourceId": "cue-help",
+          "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+          "status": "checked",
+          "checkedAt": "2026-12-31T15:12:07Z",
+          "note": "Target-specific corrective read; actual product-specific receipt: Cue Help says to put ongoing directions in that Agent’s Instructions, but exact edit mechanism/UI and permitted scope for existing profile not established."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target profile-instruction-edit.",
+      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target profile-instruction-edit. — targeted reread: Cue Help says to put ongoing directions in that Agent’s Instructions, but exact edit mechanism/UI and permitted scope for existing profile not established.",
       "limitations": [
-        "No exact editable profile instruction configuration mechanism sufficiently located.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "Cue Help says to put ongoing directions in that Agent’s Instructions, but exact edit mechanism/UI and permitted scope for existing profile not established.",
+        "Incomplete bounded research; not unsupported."
       ],
       "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
       "assessmentIds": [],
@@ -14776,9 +14811,9 @@
       "agentId": "siri",
       "targetKind": "legacy",
       "targetId": "external-connectors",
-      "status": "documented",
+      "status": "partial",
       "checkedAt": "2026-12-31T15:04:14Z",
-      "lastSuccessAt": "2026-12-31T15:04:14Z",
+      "lastSuccessAt": null,
       "sourceChecks": [
         {
           "sourceId": "siri-news",
@@ -14788,14 +14823,13 @@
           "note": "An Entirely New Siri / systemwide app actions; actual retrieved product-specific wording paraphrased: Siri AI works with existing app actions such as texting in WhatsApp and playing Audible."
         }
       ],
-      "searchScope": "An Entirely New Siri / systemwide app actions",
+      "searchScope": "An Entirely New Siri / systemwide app actions — bounded rereview gap: Siri supports named App Toolbox/systemwide app actions, but no authorized external connector configuration or permission path established. Beta app actions retained independently.",
       "limitations": [
-        "Other listed app actions were explicitly upcoming; no generic connector or MCP claim."
+        "Siri supports named App Toolbox/systemwide app actions, but no authorized external connector configuration or permission path established. Beta app actions retained independently.",
+        "Incomplete scoped evidence; not unsupported."
       ],
-      "nextAction": "Independent exact source/claim scope review required.",
-      "assessmentIds": [
-        "siri-c315-legacy-external-connectors"
-      ],
+      "nextAction": "Independently review downgrade; later seek exact scoped source, no capability inference.",
+      "assessmentIds": [],
       "reviewRef": "pending-c315-independent-review:managed-siri"
     },
     {
@@ -15007,10 +15041,10 @@
           "note": "Dec 14 27.3 exact lineage and current beta, app actions, Safari and device/region constraints."
         }
       ],
-      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target access-security.",
+      "searchScope": "Bounded official-source excerpts and registered exact product/release sections listed in source log; target access-security. — targeted reread: December 27.3 documentation specifically describes privacy processing for Health app recognized queries, not a general configurable Siri AI access/security boundary.",
       "limitations": [
-        "No specific attributable authorization or credential security mechanism established.",
-        "Target search incomplete within bounded source scope; not an unsupported claim."
+        "December 27.3 documentation specifically describes privacy processing for Health app recognized queries, not a general configurable Siri AI access/security boundary.",
+        "Incomplete bounded research; not unsupported."
       ],
       "nextAction": "Reopen official target-specific documentation in next independently reviewed pass; do not infer unsupported.",
       "assessmentIds": [],

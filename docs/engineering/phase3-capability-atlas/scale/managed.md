@@ -1,6 +1,6 @@
 # C315 managed lane — bounded author candidate
 
-Verified base `93bf75e4bde40e29f1f276a87fd85019e2fb9217`, tree `54e59b77de305abf7571837b105d3af327d506d9`. Independent managed semantic review pending. All statuses/reviewRef fields author-provisional. Dots pilot reused once via immutable packet reference, no copy. No runtime, private account, schedule, source expansion or accepted corpus edits.
+Verified base `93bf75e4bde40e29f1f276a87fd85019e2fb9217`, tree `54e59b77de305abf7571837b105d3af327d506d9`. Initial independent semantic review requested corrections ([review](https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257716773)); fresh exact-head re-review pending. All statuses/reviewRef fields author-provisional. Dots pilot reused once via immutable packet reference, no copy. No runtime, private account, schedule, source expansion or accepted corpus edits.
 
 ## Actual official-source check log
 
@@ -30,17 +30,27 @@ Official public web retrieval returned the following pages/sections (same-page s
 | siri | [siri-news](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/) | 2026-12-31T15:04:14Z | Accessible; Sep 14 launch: Siri AI beta, explicit Siri features only, not general Apple Intelligence apps. |
 | siri | [siri-newsroom](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) | 2026-12-31T15:04:14Z | Accessible; Dec 14 27.3 exact lineage and current beta, app actions, Safari and device/region constraints. |
 
+## Corrective reread and reviewer dispositions
+
+Reopened exact frozen Muse EU, Gemini Task help, Grok Bot changelog, Duet Help, Cue Help/launch, Siri launch sections at 2026-12-31T15:12:07Z (public HTML returned, no new page or source IDs). Initial checks above retained. Revised/new scoped material records use matching actual corrective receipts; four downgrades retain previous actual source receipts and null last-success; additional partial target gaps retain null last-success. No other record changes.
+
+- Downgraded four claims exactly as reviewer requested: Duet coding delegation (session start not returned implementation result), Grok and Cue granular agent delegation (handoff not returned result), Siri external connectors (App Toolbox actions do not establish permissioned connector).
+- Corrected four claims: Task delayed-flight notifications and active remote browser continuation versus device-off schedule constraint; Grok Bot connected-drive file download, specific pre-action single open Pay card.
+- Added seven scoped records only where corrective read establishes exact target: Muse active-task background continuation; Spark Task research, task memory and cross-session memory; Grok Bot Code Mode tool invocation and connected-app recent chat context; Duet separate browser credential entry.
+- Retained partial with explicit narrower gaps: Muse structured plan and memory inspection; Spark work-panel progress does not establish recorded trace/inspection; Cue per-Agent Instructions lack exact editing mechanism and recurring policy; Siri Health processing is not a broad security boundary. No further approved sources added, no tested or negative inference.
+
+
 ## Per-agent status
 
 | Agent | Canonical / granular / controls with material evidence | Documented | Partial | Checked-no-qualifying | Unavailable | Not attempted |
 |---|---|---:|---:|---:|---:|---:|
 | duet | 12 / 6 / 2 | 20 | 29 | 0 | 0 | 0 |
-| muse | 7 / 4 / 1 | 12 | 37 | 0 | 0 | 0 |
-| spark | 11 / 7 / 2 | 20 | 29 | 0 | 0 | 0 |
-| grok-bot | 6 / 7 / 2 | 15 | 34 | 0 | 0 | 0 |
+| muse | 7 / 5 / 1 | 13 | 36 | 0 | 0 | 0 |
+| spark | 13 / 8 / 2 | 23 | 26 | 0 | 0 | 0 |
+| grok-bot | 8 / 6 / 2 | 16 | 33 | 0 | 0 | 0 |
 | perplexity | 3 / 2 / 0 | 5 | 44 | 0 | 0 | 0 |
-| manus-cue | 6 / 4 / 0 | 10 | 39 | 0 | 0 | 0 |
-| siri | 5 / 2 / 0 | 7 | 42 | 0 | 0 | 0 |
+| manus-cue | 6 / 3 / 0 | 9 | 40 | 0 | 0 | 0 |
+| siri | 4 / 2 / 0 | 6 | 43 | 0 | 0 | 0 |
 
 ## Findings and guardrails
 
@@ -53,9 +63,10 @@ Official public web retrieval returned the following pages/sections (same-page s
 - Siri AI remains beta as confirmed in Dec 14 release footnotes; no Apple Intelligence/Safari/Shortcuts-only capability transfer.
 - Unchecked scope/source proposals: generic Meta newsroom, Google Gemini newsroom or Apple newsroom indexes were not retrieved as not product-specific; later review may propose exact specialized Help Center pages, but none is added or scheduled here. These are discovery scope gaps, not source registry proposals for acceptance.
 
+
 ## Typed target disposition table
 
-Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence locator, limitations and check receipt are preserved in the JSON candidate. Each no-material gap is a partial bounded assessment, not unsupported; no last-success on partial.
+Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence locator, limitations and check receipt are preserved in JSON. No material partial gap claims last success.
 
 | Agent / target | Disposition | Exact source or limitation |
 |---|---|---|
@@ -69,11 +80,11 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | duet legacy / external-connectors | documented | [duet-help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) Connect your apps: Duet uses authorized Claude-connected Gmail, Calendar, Drive, Slack or other named apps. Limit: Slack has limited features; access varies by account. |
 | duet legacy / file-access | documented | [duet-help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) Limitations: Duet can access attached or opened files and Mac app allowed folders. Limit: Cannot access arbitrary computer files; organization owners must enable local Mac access for Team/Enterprise. |
 | duet legacy / tool-execution | documented | [duet-help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) How Claude Duet works / Use websites without a connector: Duet uses its cloud browser for sites without a connector and allows handover to the user. Limit: Site permissions and login requirements still apply. |
-| duet legacy / coding-delegation | documented | [duet-help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) Work with projects, Claude Code, and Cowork: Duet can start a Claude Code session and work with sessions/tasks. Limit: Messaging sessions needs approval unless always allowed; no general multi-agent claim. |
+| duet legacy / coding-delegation | partial | Duet Help supports starting and permissioned messaging of Claude Code sessions, but does not document assignment of a software implementation task and obtaining its result. |
 | duet legacy / multi-agent-coordination | partial | No separate-agent task handoff or coordination established. |
 | duet legacy / evaluation-review | partial | Human review, safety checks or ordinary testing are not a defined agent behavior evaluation. |
 | duet legacy / human-approval | documented | [duet-help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) Partner integrations: Each supported wallet purchase requires user approval before using a one-time payment credential limited to approved amount. Limit: Only Link/Shop Pay geographies/eligible plans; no universal action authorization. |
-| duet legacy / access-security | partial | No specific attributable authorization or credential security mechanism established. |
+| duet legacy / access-security | documented | [duet-help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) Privacy, safety, and control; What Claude can see when you take control of the cloud browser: Duet uses a separate device-side password form designed to send password directly to browser instead of chat. Limit: Design intent only: handing control back may expose unsubmitted content and hidden-field recognition is not perfect; does not prove universal credential isolation or prompt-injection protection. |
 | duet legacy / observability | documented | [duet-help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) Keep track of tasks: Tasks tab shows active, saved and historical tasks; tasks needing input are highlighted. Limit: Task-level status, not recorded execution traces. |
 | duet legacy / model-provider | documented | [duet-help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) Limitations / model and effort: Paid personal plans allow model and effort selection in Settings, applied to user-started chats/tasks. Limit: Schedule, brief and check-ins use defaults; available models depend on plan. |
 | duet legacy / interface-access | documented | [duet-help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) Get the app: Access Duet on iPhone, Android, Mac or web by signing in. Limit: Eligible paid users only; enterprise private beta not claimed. |
@@ -130,7 +141,7 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | muse v2-leaf / semantic-retrieval | partial | Recall or search alone does not establish semantic-similarity retrieval. |
 | muse v2-leaf / long-term-memory | documented | [muse-eu](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) Make Muse Your Own: Personalized preference memory follows Muse across app and WhatsApp. Limit: No storage mechanism or retention period established. |
 | muse v2-leaf / procedural-memory | partial | Skills or feedback do not establish learned procedure retention/retrieval. |
-| muse v2-leaf / task-planning | partial | No documented structured task-plan creation mechanism established. |
+| muse v2-leaf / task-planning | partial | EU announcement states Muse can build a personalized plan and coordinate resources, but provides no exact structured plan representation or control mechanism. |
 | muse v2-leaf / task-decomposition | partial | Multi-step tasks alone do not show explicitly bounded decomposition. |
 | muse v2-leaf / browser-execution | documented | [muse-control](https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/) You Can See Everything It’s Doing: Users can watch web work and assume control during it. Limit: Browser session/site restrictions apply. |
 | muse v2-leaf / file-operations | partial | File access alone does not establish exact manipulation/read/write/search operations. |
@@ -142,7 +153,7 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | muse v2-leaf / parallel-agents | partial | Multiple projects/models or shared chat do not establish parallel distinct-agent execution. |
 | muse v2-leaf / skill-authoring | partial | No scoped creation of reusable procedural skill artifact established. |
 | muse v2-leaf / feedback-refinement | partial | No feedback-based refinement of a reusable behavior or skill artifact established. |
-| muse v2-leaf / background-execution | partial | No documented independent execution after foreground closes. |
+| muse v2-leaf / background-execution | documented | [muse-eu](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) Let Muse Take Care of Your Tasks / longer tasks after closing app: Muse continues work on longer tasks after the app closes, and returns when something changes or approval is needed. Limit: Documented active-task continuation only; no guarantee of unattended recurring schedule, checkpoint recovery, or completed results. |
 | muse v2-leaf / task-resumption | partial | Continuing chat/task after pause does not establish recovery of checkpointed task state. |
 | muse v2-leaf / app-creation | partial | Prototype examples, adjacent product capability, or generic creation do not establish working app creation. |
 | muse v2-leaf / workflow-creation | partial | Scheduled tasks do not by themselves establish runnable workflow artifact creation. |
@@ -151,19 +162,19 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | muse v2-leaf / chat-interface | documented | [muse-eu](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) Make Muse Your Own: Muse chat is available in app or WhatsApp. Limit: No email interface implied. |
 | muse v2-leaf / email-interface | partial | Connected inbox is not agent-owned email interface with send/receive direction. |
 | muse v2-leaf / profile-instruction-edit | partial | No exact editable profile instruction configuration mechanism sufficiently located. |
-| muse v2-leaf / long-term-memory-inspect | partial | Memory use or editing is not documented inspection of the stored persistent memory contents. |
+| muse v2-leaf / long-term-memory-inspect | partial | Control announcement encourages review/edit of memory, but no exact stored-memory inspection interface or mechanism is located. |
 | muse v2-leaf / skill-authoring-edit | partial | Skill creation/use alone is not exact mechanism to modify existing skill artifact. |
 | muse facet / model-provider-edit | partial | Model branding/internal routing is not a user model-provider edit mechanism. |
 | muse v2-leaf / trace-access-inspect | partial | Action status or live browser view is not recorded step/tool-call trace inspection. |
 | muse v2-leaf / approval-gates-approve | documented | [muse-eu](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) You’re in Control: Probe approval-gates-approve/approve: Muse requests user go-ahead before sending email or purchase. Limit: Pre-action gate scoped to sensitive action examples; no global enforcement claim. |
 | muse v2-leaf / skill-export | partial | No exact export of reusable agent skill artifact established. |
-| spark legacy / persistent-memory | partial | No exact persistence across sessions documented for this agent in inspected sections. |
+| spark legacy / persistent-memory | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) Memory in Gemini tasks; Personal Intelligence: When memory is enabled, Gemini can save relevant task information to personalize future responses; Personal Intelligence uses past Gemini chats for tasks. Limit: Only enabled memory/task information; no lifetime retention, every fact, direct stored memory inspection or export claim. |
 | spark legacy / session-context | partial | No exact task/session continuity context mechanism established. |
 | spark legacy / state-recovery | partial | No documented recovery from interruption using saved state or checkpoints; retry/continuation is not equivalent. |
 | spark legacy / scheduled-tasks | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) Where did Spark go?; How tasks, schedules and skills work together: Spark renamed Task; user can set repeated tasks with selected start time or condition. Limit: Personal account and supported regions required; no SLA. |
 | spark legacy / event-triggers | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) How tasks, schedules and skills work together / schedule: Tasks can be scheduled in response to an event, such as a delayed flight triggering itinerary notification. Limit: No arbitrary event bus or webhook claim. |
-| spark legacy / notifications | documented | [spark-june](https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/) Stay up to date on topics in real time: Spark can monitor selected topics and send an update after the watched event. Limit: Supported content classes and trigger scope; no reliable timing guarantee. |
-| spark legacy / web-research | partial | No attributable public web research path established; app action alone is insufficient. |
+| spark legacy / notifications | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) Common questions / What is the difference between a task, schedule, and skill? / delayed-flight notification: Task supports scheduling a delayed-flight event condition to notify the user and propose an itinerary update. Limit: Specific configured trigger/notification, no real-time delivery guarantee; task mode and device must be on for schedules. |
+| spark legacy / web-research | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) Manage your tasks & workflows in Gemini Apps / Deep dive on topics & create files; Create a task: Task can pull research with cited sources and package findings into files. Limit: Public web research is supported by Task’s website interaction and researched-source workflow; no independent accuracy or verification guarantee. |
 | spark legacy / external-connectors | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) What Workspace actions can Gemini perform for tasks?: Task can connect authorized Workspace and act on Calendar, Gmail, Docs and Drive. Limit: Connected apps required and shared edits may require review. |
 | spark legacy / file-access | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) What Workspace actions can Gemini perform for tasks? / Docs, Sheets, Slides & Drive: Tasks can search, read, rename or delete authorized Drive files and edit Docs. Limit: Shared document edits require confirmation; no local rights claim. |
 | spark legacy / tool-execution | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) How tasks in Gemini work with a browser: Gemini Task uses remote or permitted local Chrome browser for website actions. Limit: Local Chrome must be awake; each browsing task requires confirmation. |
@@ -177,7 +188,7 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | spark legacy / interface-access | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) What you need; Create a task; Where did Spark go?: Spark is now Task in the chat/task toggle in supported Gemini Apps. Limit: Personal account and plan/region eligibility. |
 | spark v2-leaf / content-ingestion | partial | File attachment or reading is not ingestion into a defined knowledge collection. |
 | spark v2-leaf / semantic-retrieval | partial | Recall or search alone does not establish semantic-similarity retrieval. |
-| spark v2-leaf / long-term-memory | partial | No exact persisted cross-session memory mechanism established. |
+| spark v2-leaf / long-term-memory | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) Memory in Gemini tasks; Personal Intelligence: Task memory saves relevant information to inform later responses, and can use memory of past Gemini chats as input to subsequent tasks. Limit: Memory setting must be enabled; not claim of durable internal memory architecture, inspection, or retention duration. |
 | spark v2-leaf / procedural-memory | partial | Skills or feedback do not establish learned procedure retention/retrieval. |
 | spark v2-leaf / task-planning | partial | No documented structured task-plan creation mechanism established. |
 | spark v2-leaf / task-decomposition | partial | Multi-step tasks alone do not show explicitly bounded decomposition. |
@@ -191,11 +202,11 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | spark v2-leaf / parallel-agents | partial | Multiple projects/models or shared chat do not establish parallel distinct-agent execution. |
 | spark v2-leaf / skill-authoring | partial | No scoped creation of reusable procedural skill artifact established. |
 | spark v2-leaf / feedback-refinement | partial | No feedback-based refinement of a reusable behavior or skill artifact established. |
-| spark v2-leaf / background-execution | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) How tasks in Gemini work with a browser; How tasks, schedules and skills work together: Remote browser tasks can keep running after device is closed; schedules run in background. Limit: Local Chrome requires awake device; some actions pause for human input. |
+| spark v2-leaf / background-execution | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) How tasks in Gemini work with a browser / remote browser; Turn off task mode: An already-running remote browser task can continue if the user closes their device, subject to required takeover steps. Limit: This is active remote task execution, not schedule eligibility: the Help page separately says schedules do not run with Task mode off or device off. Local Chrome needs awake/running device; sign-in or other inputs may pause a task. |
 | spark v2-leaf / task-resumption | partial | Continuing chat/task after pause does not establish recovery of checkpointed task state. |
 | spark v2-leaf / app-creation | partial | Prototype examples, adjacent product capability, or generic creation do not establish working app creation. |
 | spark v2-leaf / workflow-creation | partial | Scheduled tasks do not by themselves establish runnable workflow artifact creation. |
-| spark v2-leaf / trace-access | partial | Task timelines and progress are not recorded diagnostic/tool-call trace access. |
+| spark v2-leaf / trace-access | partial | Task work panel displays completed/current/planned steps and files read/updated; no recorded scoped diagnostic/tool-call trace or retention/access guarantee established. |
 | spark v2-leaf / behavior-evaluation | partial | Generic testing or output review is not evaluation against explicit agent behavior criteria. |
 | spark v2-leaf / chat-interface | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) Create a task; Where did Spark go?: User enters task goals and follow-up instructions in a Gemini task conversation. Limit: Personal account only. |
 | spark v2-leaf / email-interface | partial | Connected inbox is not agent-owned email interface with send/receive direction. |
@@ -203,11 +214,11 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | spark v2-leaf / long-term-memory-inspect | partial | Memory use or editing is not documented inspection of the stored persistent memory contents. |
 | spark v2-leaf / skill-authoring-edit | partial | Skill creation/use alone is not exact mechanism to modify existing skill artifact. |
 | spark facet / model-provider-edit | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) Create a task / model and thinking level: Probe model-provider-edit/edit: Task creation explicitly offers changing the Gemini model or thinking level through model menu. Limit: Scope is only supported Gemini models, not external provider integration. |
-| spark v2-leaf / trace-access-inspect | partial | Action status or live browser view is not recorded step/tool-call trace inspection. |
+| spark v2-leaf / trace-access-inspect | partial | Task progress steps and files panel are not a documented recorded execution trace or tool-call log inspection interface. |
 | spark v2-leaf / approval-gates-approve | documented | [spark-task-help](https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en) What Workspace actions can Gemini perform for tasks? / Docs, Sheets, Slides & Drive: Probe approval-gates-approve/approve: To edit shared Docs/Sheets/Slides, user reviews and confirms Gemini’s planned edits. Limit: Scoped to shared Workspace documents; no universal safety guarantee. |
 | spark v2-leaf / skill-export | partial | No exact export of reusable agent skill artifact established. |
 | grok-bot legacy / persistent-memory | partial | No exact persistence across sessions documented for this agent in inspected sections. |
-| grok-bot legacy / session-context | partial | No exact task/session continuity context mechanism established. |
+| grok-bot legacy / session-context | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 14 / Apps, Outlook mail routines, and OneNote / main chat and connected-app recent messages: A personal Bot main chat can use recent messages from chats in connected apps, including Notion, when answering. Limit: Recent connected-app message context, not archived complete long-term memory, task checkpoint recovery, or universal channel access. |
 | grok-bot legacy / state-recovery | partial | No documented recovery from interruption using saved state or checkpoints; retry/continuation is not equivalent. |
 | grok-bot legacy / scheduled-tasks | partial | No specific time-based task start mechanism established. |
 | grok-bot legacy / event-triggers | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 14 / Apps, Outlook mail routines, and OneNote: Routines can start as new mail arrives in a connected Outlook account. Limit: Requires authorized Outlook connection. |
@@ -215,7 +226,7 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | grok-bot legacy / web-research | partial | No attributable public web research path established; app action alone is insufficient. |
 | grok-bot legacy / external-connectors | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 14 / Apps, Outlook mail routines, and OneNote: Bot can connect OneNote to read/write notebooks, sections and pages. Limit: Connected account permission only. |
 | grok-bot legacy / file-access | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 18 / Read aloud, skill files, and Teams channels: Bot can download a file from its connected personal drive. Limit: Only connected authorized drive files. |
-| grok-bot legacy / tool-execution | partial | No operation-specific tool invocation path established. |
+| grok-bot legacy / tool-execution | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 15 / Apple Watch app and Similar products / routines run in Code Mode: Product-filtered Bot notes state that routines now call tools from code in Code Mode. Limit: Specific Bot routine tool invocation only, no arbitrary code runtime or universal permission claim. |
 | grok-bot legacy / coding-delegation | partial | No assignment to a coding session or coding agent with results established. |
 | grok-bot legacy / multi-agent-coordination | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 20 / Point and Chat, app connecting, and bot computer: @Bot in Slack can read another Bot’s work for context and hand off task to the fitting Bot. Limit: Requires enabled Slack and available authorized Bots; not proof of parallel execution. |
 | grok-bot legacy / evaluation-review | partial | Human review, safety checks or ordinary testing are not a defined agent behavior evaluation. |
@@ -231,12 +242,12 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | grok-bot v2-leaf / task-planning | partial | No documented structured task-plan creation mechanism established. |
 | grok-bot v2-leaf / task-decomposition | partial | Multi-step tasks alone do not show explicitly bounded decomposition. |
 | grok-bot v2-leaf / browser-execution | partial | Web information retrieval alone does not establish browser interaction. |
-| grok-bot v2-leaf / file-operations | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 14 / Apps, Outlook mail routines, and OneNote: Bot can read and write connected OneNote notebooks, sections and pages. Limit: Scope limited to connected OneNote. |
+| grok-bot v2-leaf / file-operations | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 18 / Read aloud, skill files, and Teams channels / connected personal drive download: Bot itself can download a file from its connected personal drive. Limit: Specific authorized personal drive download; not user-side export, general local filesystem rights, or all file manipulations. |
 | grok-bot v2-leaf / mcp-client | partial | Connector use alone does not establish actual MCP client/server protocol. |
 | grok-bot v2-leaf / app-connectors | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 14 / Apps, Outlook mail routines, and OneNote: Bot provides OneNote connection allowing notebook/section/page read and write. Limit: Connect authorized account. |
 | grok-bot v2-leaf / recurring-execution | partial | A scheduled or proactive action alone is not evidence of a recurring schedule policy. |
 | grok-bot v2-leaf / event-execution | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 14 / Apps, Outlook mail routines, and OneNote: Outlook arrival can trigger a routine when connected. Limit: Only specified Outlook event; no generic webhook claim. |
-| grok-bot v2-leaf / agent-delegation | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 20 / Point and Chat, app connecting, and bot computer: @Bot can choose another Bot to hand a task to after reading context from its work. Limit: Not proof arbitrary third-party agents or concurrent execution. |
+| grok-bot v2-leaf / agent-delegation | partial | Dec 20 Bot notes support Slack task handoff and reading existing work of other Bots, but not a returned result from delegated task. Legacy multi-agent coordination retained. |
 | grok-bot v2-leaf / parallel-agents | partial | Multiple projects/models or shared chat do not establish parallel distinct-agent execution. |
 | grok-bot v2-leaf / skill-authoring | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 18 / Read aloud, skill files, and Teams channels: Bot saves skills and notes from user chat and lists saved skills in Library. Limit: No portable export or general skill schema established. |
 | grok-bot v2-leaf / feedback-refinement | partial | No feedback-based refinement of a reusable behavior or skill artifact established. |
@@ -253,7 +264,7 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | grok-bot v2-leaf / skill-authoring-edit | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 18 / Read aloud, skill files, and Teams channels: Probe skill-authoring-edit/edit: A saved skill can include files which users open and edit; a Bot may read them without starting its computer. Limit: Skill files only, rollback offered but not evaluated; no export. |
 | grok-bot facet / model-provider-edit | partial | Model branding/internal routing is not a user model-provider edit mechanism. |
 | grok-bot v2-leaf / trace-access-inspect | partial | Action status or live browser view is not recorded step/tool-call trace inspection. |
-| grok-bot v2-leaf / approval-gates-approve | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 14 / Apps, Outlook mail routines, and OneNote: Probe approval-gates-approve/approve: For a single open approval card the user can confirm by saying yes or tapping Yes or Pay. Limit: Only existing open card, action enforcement outside that scope not established. |
+| grok-bot v2-leaf / approval-gates-approve | documented | [grok-bot-changelog](https://grok.com/product/bot/changelog) Dec 14 / Apps, Outlook mail routines, and OneNote / single open Pay card; Dec 18 / Read aloud, skill files, and Teams channels / payment approval followed by passkey or receipt: Probe approval-gates-approve/approve: When a single payment approval card is open, user can confirm via affirmative chat response or Pay; subsequent payment passkey or receipt appears after approval. Limit: Only a specific existing open Pay card. No standing or automatic purchase authority or universal gating asserted; additional passkey confirmation may be required. |
 | grok-bot v2-leaf / skill-export | partial | No exact export of reusable agent skill artifact established. |
 | perplexity legacy / persistent-memory | partial | No exact persistence across sessions documented for this agent in inspected sections. |
 | perplexity legacy / session-context | partial | No exact task/session continuity context mechanism established. |
@@ -332,9 +343,9 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | manus-cue v2-leaf / file-operations | partial | File access alone does not establish exact manipulation/read/write/search operations. |
 | manus-cue v2-leaf / mcp-client | partial | Connector use alone does not establish actual MCP client/server protocol. |
 | manus-cue v2-leaf / app-connectors | documented | [cue-help](https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started) Start with your first Agent; Give your Agent a useful first task: Cue supports optional Gmail connection during desktop setup. Limit: Account permission and tool availability apply. |
-| manus-cue v2-leaf / recurring-execution | partial | A scheduled or proactive action alone is not evidence of a recurring schedule policy. |
+| manus-cue v2-leaf / recurring-execution | partial | Cue Help states scheduled automations and recurring-task agent roles; no explicit configured recurring-run policy or execution mechanism established. |
 | manus-cue v2-leaf / event-execution | partial | No configured non-clock event trigger established. |
-| manus-cue v2-leaf / agent-delegation | documented | [manus-cue-announce](https://manus.im/en/blog/introducing-manus-2-0) Cue: A new app from Manus / Build a team: Cue agents in a group chat hand work to each other toward the shared user goal. Limit: Invite early access, not arbitrary parallel or programmatic agent execution. |
+| manus-cue v2-leaf / agent-delegation | partial | Cue group chat shows handoffs among multiple agents but no precise result returned to the delegating agent; legacy coordination remains scoped to invite-only preview. |
 | manus-cue v2-leaf / parallel-agents | partial | Multiple projects/models or shared chat do not establish parallel distinct-agent execution. |
 | manus-cue v2-leaf / skill-authoring | partial | No scoped creation of reusable procedural skill artifact established. |
 | manus-cue v2-leaf / feedback-refinement | partial | No feedback-based refinement of a reusable behavior or skill artifact established. |
@@ -346,7 +357,7 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | manus-cue v2-leaf / behavior-evaluation | partial | Generic testing or output review is not evaluation against explicit agent behavior criteria. |
 | manus-cue v2-leaf / chat-interface | documented | [cue-help](https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started) What can an Agent do?: Cue supports conversation with an agent including supplied files, links and images. Limit: No semantic retrieval or file-manipulation capability implied. |
 | manus-cue v2-leaf / email-interface | documented | [cue-help](https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started) What can an Agent do?: Cue agent can send and receive email using its own address. Limit: Tool permission, service availability and usage requirements apply. |
-| manus-cue v2-leaf / profile-instruction-edit | partial | No exact editable profile instruction configuration mechanism sufficiently located. |
+| manus-cue v2-leaf / profile-instruction-edit | partial | Cue Help says to put ongoing directions in that Agent’s Instructions, but exact edit mechanism/UI and permitted scope for existing profile not established. |
 | manus-cue v2-leaf / long-term-memory-inspect | partial | Memory use or editing is not documented inspection of the stored persistent memory contents. |
 | manus-cue v2-leaf / skill-authoring-edit | partial | Skill creation/use alone is not exact mechanism to modify existing skill artifact. |
 | manus-cue facet / model-provider-edit | partial | Model branding/internal routing is not a user model-provider edit mechanism. |
@@ -360,14 +371,14 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | siri legacy / event-triggers | partial | No specific non-clock trigger mechanism established. |
 | siri legacy / notifications | partial | No specific proactive status delivery mechanism established. |
 | siri legacy / web-research | documented | [siri-news](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/) An Entirely New Siri / broad world knowledge: Siri AI uses information across the web to answer questions about current topics. Limit: Not research citations or automated monitoring. |
-| siri legacy / external-connectors | documented | [siri-news](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/) An Entirely New Siri / systemwide app actions: Siri AI works with existing app actions such as texting in WhatsApp and playing Audible. Limit: Other listed app actions were explicitly upcoming; no generic connector or MCP claim. |
+| siri legacy / external-connectors | partial | Siri supports named App Toolbox/systemwide app actions, but no authorized external connector configuration or permission path established. Beta app actions retained independently. |
 | siri legacy / file-access | partial | No authorized file access path established. |
 | siri legacy / tool-execution | documented | [siri-newsroom](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) Siri AI Adds New Capabilities and Expands Device and Language Support: Siri AI 27.3 can organize photos and move email into a folder via user request. Limit: Apple app scope, no arbitrary tools/terminal execution. |
 | siri legacy / coding-delegation | partial | No assignment to a coding session or coding agent with results established. |
 | siri legacy / multi-agent-coordination | partial | No separate-agent task handoff or coordination established. |
 | siri legacy / evaluation-review | partial | Human review, safety checks or ordinary testing are not a defined agent behavior evaluation. |
 | siri legacy / human-approval | partial | No scoped confirmation action boundary established. |
-| siri legacy / access-security | partial | No specific attributable authorization or credential security mechanism established. |
+| siri legacy / access-security | partial | December 27.3 documentation specifically describes privacy processing for Health app recognized queries, not a general configurable Siri AI access/security boundary. |
 | siri legacy / observability | partial | No task progress/activity artifact established. |
 | siri legacy / model-provider | partial | No user-selectable model/provider mechanism established. |
 | siri legacy / interface-access | documented | [siri-news](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/) An Entirely New Siri / systemwide interaction: Siri AI can be invoked with voice, side button or app, and continued through iCloud across eligible devices. Limit: Device/language beta restrictions; not autonomous scheduling. |
@@ -404,4 +415,4 @@ Detailed record path scope/mode/lifecycle, permissions, prerequisites, evidence 
 | siri v2-leaf / skill-export | partial | No exact export of reusable agent skill artifact established. |
 
 ## Validation
-C314 managed lane structural validation includes unchanged Dots pilot once. Full CI, strict task and phase status, exact-head independent source review and cross-check required. No ledger or product-gate credit in this author lane.
+C314 managed lane structural validation includes unchanged Dots pilot once. Full CI, strict task and phase status, fresh exact-head independent source review and cross-check required. No ledger or product-gate credit in this author lane.
