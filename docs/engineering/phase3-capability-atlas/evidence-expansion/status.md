@@ -1,21 +1,20 @@
-# CEE status — depth accepted; high-breadth candidate under integration
+# CEE status — high breadth accepted; final remaining-breadth candidate under integration
 
-**Updated December 31, 2026, Eastern.** This dated checkpoint supersedes historical candidate-only statements below. Evidence dates and access are not runtime validation or market adoption.
+**Updated December 31, 2026, Eastern.** Documentary research dispositions, not runtime support.
 
-- [Pilot actual acceptance](https://github.com/divya88ssn/agentwatch/pull/72#issuecomment-8266546380): 27/27 reviewed, eight newly material.
-- [Depth actual acceptance](https://github.com/divya88ssn/agentwatch/pull/76#issuecomment-8267316935): actual main `fcee3cb56536dcae52c63f0d700d49845dc1c1f2`, tree `9c52af686bdaed03dc52cc011c23805fab7b3487`, 425 exact dispositions/65 new material cells/66 paths, all actual CI/legacy/UI checks passed. Prior pilot retained. 452/1,109 expansion work keys accepted, 73 new material; 519/1,176 granular cells reviewed, of which 189 materially documented. 394 records/1,044 coverage cells. 657 breadth keys remain unaccepted.
-- [Execution-efficiency instructions merged](../../execution-efficiency.md), with rolling parallel review, exact-equivalent test evidence and no unnecessary pause or routine owner prompts. Explicit publication gates and actual CI remain.
-- Owner authorized tasks 7–9; high-breadth research and overlapping independent review completed for all 366 cells, 126 new material cells/128 paths (three planned metadata, not GA), 86 documented,231 partial,49 checked no qualifying; [candidate report](high-breadth/README.md). Candidate remains separate from accepted overlay until stage and actual-proof activation. No new source identity or schedule. Existing Monday audit unchanged.
+- Pilot and depth accepted ([PR72](https://github.com/divya88ssn/agentwatch/pull/72#issuecomment-8266546380), [PR76](https://github.com/divya88ssn/agentwatch/pull/76#issuecomment-8267316935)); high breadth actually active at `de1e0775117c3f770019b5bd574c7589708bb2e9` ([PR79 actual CI/UI audit](https://github.com/divya88ssn/agentwatch/pull/79#issuecomment-8267715024)). Actual accepted 818/1,109 expansion keys,199 newly material including 3 planned. 885/1,176 leaf cells reviewed,315 materially recorded including planned. 522 records/1,410 coverage cells.
+- Final 291-cell wave ran immediately after high breadth acceptance with concurrent original-source authors and independent reviewers. All 291 attempted/accessed/reviewed, 107 new material cells/108 paths,78 documented,176 partial,37 checked no qualifying,0 blocked. [Final candidate and complete per-agent/domain coverage projection](remaining-breadth/README.md). Candidate-only until owner stage and actual-proof activation. Task 09 actual all-cell audit must be recorded on actual final accepted main.
+- User-approved execution instructions active; no new source identities or scheduled maintenance activation.
 
-| Wave | Planned keys | Accepted attempted/accessed/reviewed | New accepted material cells | Accepted blocked | Accepted not attempted |
-|---|---:|---:|---:|---:|---:|
-| Pilot | 27 | 27/27/27 | 8 | 0 | 0 |
-| Depth | 425 | 425/425/425 | 65 | 0 | 0 |
-| High breadth | 366 | 0/0/0 | 0 | 0 | 366 |
-| Remaining breadth | 291 | 0/0/0 | 0 | 0 | 291 |
-| **Total** | **1,109** | **452/452/452** | **73** | **0** | **657** |
+| Wave | Planned | Accepted attempted/accessed/reviewed | New accepted material | Accepted not attempted |
+|---|---:|---:|---:|---:|
+| Pilot | 27 | 27/27/27 | 8 | 0 |
+| Depth | 425 | 425/425/425 | 65 | 0 |
+| High breadth | 366 | 366/366/366 | 126 | 0 |
+| Remaining breadth | 291 | 0/0/0 | 0 | 291 |
+| Total | 1109 | 818/818/818 | 199 | 291 |
 
-**IMO implementation task status: 7/12 accepted.** Tasks 01–07 verified at their defined scope; 08 high-priority breadth first, then remaining breadth; 09 final all-cell UI evidence audit awaits acceptance of both. Tasks 10–12 separately scoped weekly maintenance engineering and operational verification remain pending. Original historical Phase 3 task/criterion ledger stays unchanged.
+**IMO tasks 7/12 accepted; IMO08 final candidate integration and owner gates pending; IMO09 final actual UI verification pending.** Tasks 10–12 separate maintenance engineering/operational gates, not completed by scheduling alone. Original Phase3 ledger unchanged.
 
 ## Historical checkpoint record (as recorded at candidate stage)
 

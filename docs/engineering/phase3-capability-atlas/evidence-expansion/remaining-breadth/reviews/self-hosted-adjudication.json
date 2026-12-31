@@ -1,0 +1,848 @@
+{
+  "waveId": "remaining-breadth",
+  "laneId": "self-hosted",
+  "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+  "packetSha256": "a2491de07bf8522dbeb67eb60d8c7b14782b52772862e79ef1707d793e40c563",
+  "reviewer": "cee04_gate_review",
+  "reviewedAt": "2026-12-31T23:16:37Z",
+  "outcome": "pass",
+  "reviewRef": "cee09-remaining-breadth-oss-independent-review",
+  "dispositions": [
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "khoj",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nanoclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "nod",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "open-interpreter",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-oss-independent-review"
+    }
+  ],
+  "materialPaths": [
+    {
+      "recordId": "hermes-cee09-api-integration",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee09-conditional-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee09-dashboard-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee09-durable-checkpoints",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee09-experience-accumulation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee09-mcp-server",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee09-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee09-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee09-skill-reuse",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee09-voice-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "hermes-cee09-webhook-integration",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "khoj-cee09-dashboard-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee09-api-integration",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee09-conditional-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee09-dashboard-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee09-durable-checkpoints",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee09-experience-accumulation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee09-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee09-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee09-schedule-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nanoclaw-cee09-webhook-integration",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nod-cee09-dashboard-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nod-cee09-experience-accumulation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nod-cee09-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nod-cee09-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nod-cee09-schedule-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "nod-cee09-skill-reuse",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "open-interpreter-cee09-api-integration",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "open-interpreter-cee09-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "open-interpreter-cee09-skill-reuse",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-api-integration",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-conditional-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-dashboard-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-durable-checkpoints",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-experience-accumulation",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-mcp-server",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-messaging-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-result-delivery",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-schedule-execution",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-skill-reuse",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-voice-interface",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "openclaw-cee09-webhook-integration",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    }
+  ],
+  "unresolvedKeys": [
+    "[\"hermes\",\"v2-leaf\",\"api-creation\"]",
+    "[\"hermes\",\"v2-leaf\",\"database-creation\"]",
+    "[\"khoj\",\"v2-leaf\",\"api-creation\"]",
+    "[\"khoj\",\"v2-leaf\",\"api-integration\"]",
+    "[\"khoj\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"khoj\",\"v2-leaf\",\"database-creation\"]",
+    "[\"khoj\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"khoj\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"khoj\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"khoj\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"khoj\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"khoj\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"khoj\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"khoj\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"khoj\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"api-creation\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"database-creation\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"nanoclaw\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"nod\",\"v2-leaf\",\"api-creation\"]",
+    "[\"nod\",\"v2-leaf\",\"api-integration\"]",
+    "[\"nod\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"nod\",\"v2-leaf\",\"database-creation\"]",
+    "[\"nod\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"nod\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"nod\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"nod\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"api-creation\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"database-creation\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"open-interpreter\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"openclaw\",\"v2-leaf\",\"api-creation\"]",
+    "[\"openclaw\",\"v2-leaf\",\"database-creation\"]"
+  ]
+}

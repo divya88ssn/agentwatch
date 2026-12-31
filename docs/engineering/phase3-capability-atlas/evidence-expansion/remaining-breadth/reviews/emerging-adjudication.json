@@ -1,0 +1,888 @@
+{
+  "waveId": "remaining-breadth",
+  "laneId": "emerging",
+  "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+  "packetSha256": "d658899b74bdc2ad96f69b6be13933c788648b69e1f26728676f589d77227f7a",
+  "reviewer": "cee03-review-dots",
+  "reviewedAt": "2026-12-31T23:14:45.469Z",
+  "outcome": "pass",
+  "reviewRef": "cee09-remaining-breadth-emerging-independent-review",
+  "dispositions": [
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "api-creation",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "api-integration",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "conditional-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "dashboard-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "database-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "durable-checkpoints",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "experience-accumulation",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-server",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "messaging-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "result-delivery",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "schedule-execution",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "voice-interface",
+      "outcome": "documented",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "webhook-integration",
+      "outcome": "partial",
+      "reviewRef": "cee09-remaining-breadth-emerging-independent-review"
+    }
+  ],
+  "materialPaths": [
+    {
+      "recordId": "cee-remaining-breadth-alien-api-integration-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-alien-schedule-execution-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-lindy-api-integration-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-lindy-dashboard-interface-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-lindy-experience-accumulation-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-lindy-mcp-server-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-lindy-messaging-interface-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-lindy-result-delivery-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-lindy-schedule-execution-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-lindy-skill-reuse-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-lindy-voice-interface-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-lindy-webhook-integration-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-poke-messaging-interface-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-tomo-messaging-interface-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-tomo-result-delivery-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-town-api-integration-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-town-conditional-execution-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-town-dashboard-interface-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-town-experience-accumulation-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-town-mcp-server-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-town-messaging-interface-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-town-result-delivery-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-town-schedule-execution-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-remaining-breadth-town-voice-interface-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    }
+  ],
+  "unresolvedKeys": [
+    "[\"alien\",\"v2-leaf\",\"api-creation\"]",
+    "[\"alien\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"alien\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"alien\",\"v2-leaf\",\"database-creation\"]",
+    "[\"alien\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"alien\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"alien\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"alien\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"alien\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"alien\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"alien\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"alien\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"fo\",\"v2-leaf\",\"api-creation\"]",
+    "[\"fo\",\"v2-leaf\",\"api-integration\"]",
+    "[\"fo\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"fo\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"fo\",\"v2-leaf\",\"database-creation\"]",
+    "[\"fo\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"fo\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"fo\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"fo\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"fo\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"fo\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"fo\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"fo\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"fo\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"instinct\",\"v2-leaf\",\"api-creation\"]",
+    "[\"instinct\",\"v2-leaf\",\"api-integration\"]",
+    "[\"instinct\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"instinct\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"instinct\",\"v2-leaf\",\"database-creation\"]",
+    "[\"instinct\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"instinct\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"instinct\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"instinct\",\"v2-leaf\",\"messaging-interface\"]",
+    "[\"instinct\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"instinct\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"instinct\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"instinct\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"instinct\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"lindy\",\"v2-leaf\",\"api-creation\"]",
+    "[\"lindy\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"lindy\",\"v2-leaf\",\"database-creation\"]",
+    "[\"lindy\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"poke\",\"v2-leaf\",\"api-creation\"]",
+    "[\"poke\",\"v2-leaf\",\"api-integration\"]",
+    "[\"poke\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"poke\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"poke\",\"v2-leaf\",\"database-creation\"]",
+    "[\"poke\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"poke\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"poke\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"poke\",\"v2-leaf\",\"result-delivery\"]",
+    "[\"poke\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"poke\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"poke\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"tomo\",\"v2-leaf\",\"api-creation\"]",
+    "[\"tomo\",\"v2-leaf\",\"api-integration\"]",
+    "[\"tomo\",\"v2-leaf\",\"conditional-execution\"]",
+    "[\"tomo\",\"v2-leaf\",\"dashboard-interface\"]",
+    "[\"tomo\",\"v2-leaf\",\"database-creation\"]",
+    "[\"tomo\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"tomo\",\"v2-leaf\",\"experience-accumulation\"]",
+    "[\"tomo\",\"v2-leaf\",\"mcp-server\"]",
+    "[\"tomo\",\"v2-leaf\",\"schedule-execution\"]",
+    "[\"tomo\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"tomo\",\"v2-leaf\",\"voice-interface\"]",
+    "[\"tomo\",\"v2-leaf\",\"webhook-integration\"]",
+    "[\"town\",\"v2-leaf\",\"api-creation\"]",
+    "[\"town\",\"v2-leaf\",\"database-creation\"]",
+    "[\"town\",\"v2-leaf\",\"durable-checkpoints\"]",
+    "[\"town\",\"v2-leaf\",\"skill-reuse\"]",
+    "[\"town\",\"v2-leaf\",\"webhook-integration\"]"
+  ]
+}
