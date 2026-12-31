@@ -32,6 +32,10 @@ The original six Phase 3 feature contracts and canonical acceptance gates below 
 | P3-05 | Compare a bounded researched baseline across all 21 agents | [F3-05 Market evidence](market-evidence.md) | Three-agent pilot independently reviewed; three separate matrices across 8 managed, 6 OSS, 7 emerging: 378 canonical profile cells, 504 granular leaf cells and at least 147 control cells; per-cell/source outcome, review provenance and explicit unknown/unreviewed; no manufactured quotas. |
 | P3-06 | Trust that updates and engineering completion are reviewed, not silent | [F3-06 Refresh and publication](refresh-governance.md) | Deterministic candidate-only review pipeline, real dry run and repeat/failure safeguards; independent exact-head CI, semantic and browser QA, owner-approved publication and separate ledger status. |
 
+## Post-acceptance capability visibility review
+
+Use the [bounded owner-review task backlog](../../engineering/phase3-capability-atlas/capability-visibility-review-tasks.md) to freeze the accepted underlying data inventory and review its domain/mode visibility in the actual updated UI. The review has explicit checkpoints before audit, implementation and publication; distinguish display defects from evidence gaps, and do not authorize new research or functionality by this backlog. The existing canonical Phase 3 acceptance gates and ledgers remain unchanged.
+
 ## Delivery order
 
 F3-01 and F3-02 contracts plus F3-04 control rubric before research and UI. Pilot F3-05 (Hermes/OpenClaw/Dots). Once reviewed, three research lanes and UI lanes may proceed in parallel from the accepted shared contract. F3-06 tracking registration first; candidate workflow after schema + pilot; final exact integrated checks and independently reviewed publication. See [22-task prioritized backlog](../../engineering/phase3-capability-atlas/tasks.md) and [CI requirements and lanes](../../engineering/phase3-capability-atlas/ci.md).
