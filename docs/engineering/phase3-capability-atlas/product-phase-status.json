@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-30",
+  "evidenceCommit": "ef6bc9a263aea62852b2521ceaf79310f93970a1",
+  "phases": [
+    {
+      "id": "phase3",
+      "spec": "docs/product/phase3/README.md",
+      "requirements": [
+        {
+          "id": "P3-01",
+          "specAcceptance": "All 12 domains, explicit model/provider facet, stable 18 legacy IDs and reviewed crosswalk; no inherited positive child evidence; old mappings/routes/workflows unchanged.",
+          "status": "pending",
+          "evidence": [],
+          "remaining": "Implement and independently verify the mapped feature and exact acceptance gate; no owner-approved implementation yet."
+        },
+        {
+          "id": "P3-02",
+          "specAcceptance": "Validated orthogonal implementation mode, scope, evidence and lifecycle; deterministic conflict/negative/stale/unknown handling; source-level links; no unsupported claims from absence or patch-only records.",
+          "status": "pending",
+          "evidence": [],
+          "remaining": "Implement and independently verify the mapped feature and exact acceptance gate; no owner-approved implementation yet."
+        },
+        {
+          "id": "P3-03",
+          "specAcceptance": "Filter/deep-link drilldown, explicit coverage and unknown states, original sources and legacy routes; responsive accessible interaction and truthful comparison.",
+          "status": "pending",
+          "evidence": [],
+          "remaining": "Implement and independently verify the mapped feature and exact acceptance gate; no owner-approved implementation yet."
+        },
+        {
+          "id": "P3-04",
+          "specAcceptance": "Source-linked lens over the same canonical dimensions, with narrowly scoped control paths, limitations, permissions and no invented portability, quality, or readiness score.",
+          "status": "pending",
+          "evidence": [],
+          "remaining": "Implement and independently verify the mapped feature and exact acceptance gate; no owner-approved implementation yet."
+        },
+        {
+          "id": "P3-05",
+          "specAcceptance": "Three-agent pilot independently reviewed; frozen baseline matrix across 8 managed, 6 OSS, 7 emerging; per-cell/source outcome, review provenance and explicit unknown/unreviewed; no manufactured quotas.",
+          "status": "pending",
+          "evidence": [],
+          "remaining": "Implement and independently verify the mapped feature and exact acceptance gate; no owner-approved implementation yet."
+        },
+        {
+          "id": "P3-06",
+          "specAcceptance": "Deterministic candidate-only review pipeline, real dry run and repeat/failure safeguards; independent exact-head CI, semantic and browser QA, owner-approved publication and separate ledger status.",
+          "status": "pending",
+          "evidence": [],
+          "remaining": "Implement and independently verify the mapped feature and exact acceptance gate; no owner-approved implementation yet."
+        }
+      ]
+    }
+  ]
+}

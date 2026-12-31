@@ -32,3 +32,7 @@ Run `node scripts/phase-status.mjs` (or add `--json`) for phase requirement gate
 Read [AGENTS.md](AGENTS.md), [Phase 1 requirements](docs/product/phase1.md), [interaction spec](docs/design/interaction-spec.md), [architecture](docs/architecture/architecture.md), [orchestration](docs/engineering/orchestration.md), and [merge policy](docs/engineering/merge-policy.md). Read the [Phase 2 requirements](docs/product/phase2.md), [interaction](docs/design/phase2-interaction.md), [architecture](docs/architecture/phase2-intelligence.md), and [task plan](docs/engineering/phase2-task-plan.md). Eight project agent TOML configurations live under `.codex/agents/`. They define roles but do not imply separate Codex sessions or eligible GitHub reviewers. Owner review precedes integration to main.
 
 No vendor roadmap means unknown, not an inferred release date; release evidence and planned items are shown separately.
+
+## Proposed product evolution (Phase 3 and beyond)
+
+See the [product vision](docs/product/vision.md), [Phase 3–7 roadmap](docs/product/roadmap.md), [Phase 3 feature specifications and acceptance gates](docs/product/phase3/README.md), and [Phase 3 engineering backlog and draft status ledger](docs/engineering/phase3-capability-atlas/README.md). These are proposed work, not implemented capabilities; existing task/phase progress remains distinct. No new scheduler or runtime/deployment is introduced by the specifications.
