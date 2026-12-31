@@ -29,5 +29,12 @@ Additive taxonomy with 12 domains, 56 specified leaves, one explicit model-provi
 
 - C302-F01: independent exact-head semantic definition, crosswalk, typed identity/collision and freeze-hash review PASS for `e91a61371d9d54d16b10da262479ecb0cd0d6355` ([disposition](https://github.com/divya88ssn/agentwatch/pull/30#issuecomment-8255709120)); frozen bytes unchanged. C302 verification reconciled; C301 unchanged, no P3 product gate or coverage credit. Next: integrate independently verified C302 and start C303/C304 from the accepted integration head.
 
+## C303 author candidate
+Frozen taxonomy validator enforces reviewed hashes and structural negative cases; canonical skeleton exposes all 378 rows without asserting support. Typed discovery relations never project evidence. C303 partial until independent exact-head review; C304 remains isolated. See [C303 verification](c303-verification.md).
+
+- C303-F01: independent exact-head review PASS of `edacb4b44f72ae1654b130bd03f1296460881bad` ([disposition](https://github.com/divya88ssn/agentwatch/pull/31#issuecomment-8255815319)); C303 alone reconciled to 3/3 acceptance criteria passed. The exact frozen taxonomy and canonical profile skeleton remain unchanged; no new support evidence or P3 product gate. Next: check reconciliation CI, integrate with the independent C304 lane and execute downstream evidence projection.
+
 ### C304 author candidate — December 31, 2026
 - C304-F01: additive v1 scoped assessment and coverage data envelopes are empty. A planned 378/504/at-least-147 target scope with null manifest and zero cells is not evidence of any completed check. Freeze exact shape/type/synthetic fixture hashes; independent review before C305 or research. See [C304 verification](c304-verification.md) for identity, provenance, supersession and source-failure rules. All existing data retained; C303/C305/C309 validation and live analysis remain separate.
+
+- C304-F02: independent review of first draft found F3-05 manifest exclusion rationale missing. Revised v1 shape and type require nullable `exclusionReason` and verify a synthetic scoped subset, null no-exclusion and omitted-property rejection. C309 owns actual exclusion validation and manifest freeze. Reconciled C303 accepted integration `442995d5c86a04b46f89eb2dd421263782e18a12`; author-partial until fresh independent review. No accepted assessment or coverage records.

@@ -26,6 +26,8 @@ test('C304 type and machine-readable shape enum contracts stay aligned',()=>{
  assert.deepEqual(defs.assessmentRecord.dependentRequired,{controlProbeId:['controlAction'],controlAction:['controlProbeId']});
  assert.deepEqual(defs.coverageCell.dependentRequired,defs.assessmentRecord.dependentRequired);
  for(const key of ['version','plan','platform','geography','deployment']) assert.ok(defs.scope.properties[key].anyOf.some(x=>x.type==='null'));
+ assert.ok(defs.coverageManifest.required.includes('exclusionReason'));
+ assert.deepEqual(defs.coverageManifest.properties.exclusionReason.anyOf,[{type:'string',minLength:1},{type:'null'}]);
  for(const key of ['sourcePublishedAt','observedEventDate']) assert.ok(a[key].anyOf.some(x=>x.type==='null'));
 });
 test('C304 initial documentary datasets distinguish research plan and no reviewed cells, not support',()=>{

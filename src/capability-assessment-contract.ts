@@ -44,7 +44,7 @@ export type CoverageManifest = {
   taxonomyVersion:number; taxonomyHash:string; controlsVersion:number; controlsHash:string;
   agentIds:string[]; canonicalTargets:{targetKind:'legacy';targetId:string}[]; granularTargets:{targetKind:'v2-leaf';targetId:string}[];
   controlTargets:(TargetRef & {controlProbeId:string; controlAction:ControlAction})[];
-  sourceScope:string; reviewStatus:'pending'|'reviewed'; reviewRef:string|null;
+  sourceScope:string; exclusionReason:string|null; reviewStatus:'pending'|'reviewed'; reviewRef:string|null;
 };
 export type SourceCheck = {
   sourceId:string; url:string; status:typeof SOURCE_CHECK_STATES[number];

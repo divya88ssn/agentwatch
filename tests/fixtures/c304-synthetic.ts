@@ -1,5 +1,5 @@
 // Deliberately synthetic identifiers; never merge these records into real capability data.
-import type {AssessmentDataset, AssessmentRecord, CoverageDataset, CoverageCell, ControlContext} from '../../src/capability-assessment-contract';
+import type {AssessmentDataset, AssessmentRecord, CoverageDataset, CoverageCell, CoverageManifest, ControlContext} from '../../src/capability-assessment-contract';
 const base = {
  id:'synthetic-a',agentId:'synthetic-agent',targetKind:'legacy',targetId:'scheduled-tasks',
  pathKey:'local-output',pathTitle:'Synthetic local schedule',pathSummary:'Synthetic path; not vendor data.',
@@ -32,3 +32,15 @@ const noPublishedDate:AssessmentRecord={...base,sourcePublishedAt:undefined};
 const wrongTarget:AssessmentRecord={...base,targetKind:'control'};
 // @ts-expect-error scope version may be null, not omitted
 const noScopeVersion:AssessmentRecord={...base,scope:{...base.scope,version:undefined}};
+
+// Manifest exclusion is explicit: a scoped subset has a rationale; no exclusions use null.
+const manifest:CoverageManifest={
+ manifestId:'synthetic-subset',baselineCommit:'1'.repeat(40),frozenAt:'2026-12-31',
+ taxonomyVersion:1,taxonomyHash:'2'.repeat(64),controlsVersion:1,controlsHash:'3'.repeat(64),
+ agentIds:['synthetic-agent'],canonicalTargets:[{targetKind:'legacy',targetId:'scheduled-tasks'}],
+ granularTargets:[],controlTargets:[],sourceScope:'Synthetic scoped source review',
+ exclusionReason:'Synthetic excluded sibling roster for bounded fixture',reviewStatus:'pending',reviewRef:null
+};
+const noExclusions:CoverageManifest={...manifest,exclusionReason:null};
+// @ts-expect-error exclusion rationale must be explicitly recorded, null if none
+const missingExclusion:CoverageManifest={...manifest,exclusionReason:undefined};

@@ -547,6 +547,17 @@
               "type": "null"
             }
           ]
+        },
+        "exclusionReason": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -563,7 +574,8 @@
         "controlTargets",
         "sourceScope",
         "reviewStatus",
-        "reviewRef"
+        "reviewRef",
+        "exclusionReason"
       ],
       "additionalProperties": false
     },

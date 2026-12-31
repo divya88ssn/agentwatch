@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "sha256": {
-    "src/capability-assessment-contract.ts": "ea1845892e63b2c29e13ee8ec7713415deb342057dd7a38fb66a6dd5c5d6378f",
-    "docs/engineering/phase3-capability-atlas/contracts/c304-v1.schema.json": "3fdba0282d49b1607701e4d98b27ea33967d6bf44e2ce06fc0f1dd40119c2623",
-    "tests/fixtures/c304-synthetic.ts": "f2f39b9b9acaaf4936e4ce581a096c412fc854fd6b5a5b2b746d4ab5f8fe39f2"
+    "src/capability-assessment-contract.ts": "5c76a7f6b07ddb8c874120e1f8c7d28022bee3b0f7676f87ada93f2f6a22cbfd",
+    "docs/engineering/phase3-capability-atlas/contracts/c304-v1.schema.json": "de35ae82a455d324314cdf8f60dafa4d6dbc24485c72002abd1b85990ded55f8",
+    "tests/fixtures/c304-synthetic.ts": "ddbec17b74abfcef989bb66245034b197dced6ed920eb8b9a56685c2bf368be8"
   }
 }
