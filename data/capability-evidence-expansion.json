@@ -2,5 +2,2223 @@
   "schemaVersion": 1,
   "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
   "sourceScopeSha256": "89b4df6742ce2f9cc48cdc219a98f99b2e09905812f10978b9f038b2a37df7ba",
-  "waves": []
+  "waves": [
+    {
+      "waveId": "pilot",
+      "packets": [
+        {
+          "schemaVersion": 1,
+          "manifestId": "cee-v1",
+          "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+          "immutableBaseCommit": "8b1f3742e94a5cb37ccf9fa7283cf3c3b5a29cca",
+          "immutableBaseTree": "e9117a9b20dece15496aab34038eedf97f1d72a8",
+          "baselineSha256": {
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-actual.json": "27df90d40c0a148905932e515fa3b1ec0644d0ea113fcda3853f417eb524f9a3",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-failure-fixture.json": "8568ce6823c94bc448d012a5435ebde9bfffc99d4c0a44f4c4d432609c67b069",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-partial-fixture.json": "1a6e7fc89bf9aa1a41a8fbae6ea72381162353b3b06e866488c5de4515d8b2c1",
+            "data/backfill/phase3/pilot/dots.json": "eb5745ced29f21dd581a129f8f7008c57d46684d43bbc92626c10c692a7a04b5",
+            "data/backfill/phase3/pilot/hermes.json": "37ff564619d356c0009eea7120705558c7c564780a5fa457b0d01c61a83ef853",
+            "data/backfill/phase3/pilot/openclaw.json": "64d86bce2cfdc1cbcd74b979c457e6de10e73ab9879522cb2748106120bc99b1",
+            "data/backfill/phase3/scale/emerging.json": "b9cde0a966e91bb478a07bd3e9abc5ede9ba53a559b0c53c138917a550d53e12",
+            "data/backfill/phase3/scale/managed.json": "d2689907395a9612c0712631cb2e904643089d46bafd9993c6f927ee3371581b",
+            "data/backfill/phase3/scale/self-hosted.json": "278ed1fa88cd569919a8e612915be2b23ec8a85cbc3f1e8004cb5ea1dd429404",
+            "data/capabilities.json": "35fc4b0c07f2962c148ed3171ef8a45e66a9e55ff83885baf5e71c8557e88edb",
+            "data/capability-assessment-coverage.json": "e8de1aed9c57a894e955dcc0abfe85de01012942f73cadfb416dfe63719c708a",
+            "data/capability-assessments.json": "98ab174b8508e8e47a3c36e6131d44c897df6f0d71c76dcc25ae76f6e4728f20",
+            "data/capability-taxonomy-v2.json": "e29fa28a60cdc93f45f2dd095f3110e2ee717357556ad0c056e949c25436cd56",
+            "data/catalog.json": "8b6c779f6a4a0ab38ae149cbf74ab76fe44303b1eb78816eef3c48bc4f79941b",
+            "data/changes.json": "a96c374c735976032b9e243f49ce2f9f59ec9bdbdea5b4bf19aa893a8fbbb391",
+            "data/controllability-lens.json": "dbedc5ff3cf3c1d075cf9463de0ee1e584f96812dcc39647a3c817a21cf9e726",
+            "data/mappings.json": "39e8ca4912013589ceb33794343a62d36d35fe5e432d49e7eea9cf32c657ff6a",
+            "data/market-coverage.json": "f76f5929692b791c530c92a5f07547584f7566825f56ecc945d20376cad7a32e",
+            "data/releases.json": "b7578d84571f8589b0305f1c67b7562fb2a0fa8c4bdb5c5df6dafce2d666f029",
+            "data/use-case-candidates.json": "ef18dfec899ed1743fe823f6278063414ad73b7135d7204efa45bb58d9653d35",
+            "data/use-case-collection-runs.json": "695f099276b77fd18130de5e435c5363f5592090dabe33bc94b1ffad8fd34de5",
+            "data/use-case-curation-audit.json": "8a04ce330141bb289087b759a7a1d82cd83017fca0d1ecc6cae25339999286a1",
+            "data/use-case-curation-reviews.json": "dcd20dfc1e3ec53ec09dd0a6b1659ec834a644da71fa0fc7e36198b44a04127d",
+            "data/use-case-sources.json": "68c018f952e349ae3e13c61062f662f661eaa15b721fd93bc5d6585d282af9c0",
+            "data/use-cases.json": "1a6571a4d382d0f09b7f9dc184793dd3a1aa25ac9942232c0d68c9ed1bd24dc3",
+            "data/workflow-steps.json": "6c4d4ce0e08cfd0af2b65f51d56e927da35e69f441f29cf1177a8ae5e927422a",
+            "data/workflows.json": "5fca58692fefcaaec6db376ff5a887866ec7ea990d59926af9f91317da1b1d4c",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-freeze.json": "5c2c0bc4862980799761ce8f441841ffa562ca68508799ed301f11c5987640f6",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-v1.schema.json": "de35ae82a455d324314cdf8f60dafa4d6dbc24485c72002abd1b85990ded55f8",
+            "docs/engineering/phase3-capability-atlas/contracts/c309-coverage-freeze-v1.json": "98e585ba01c0ce6fc702d17e288dd518b29ee49cc0da4f83c5d0ebe501b560e1",
+            "docs/engineering/phase3-capability-atlas/contracts/c314-partition-v1.json": "2fdcf15c7a295461109bf62f6dd5113eba1616800ee4a3f0fa119c035cf6593d",
+            "docs/engineering/phase3-capability-atlas/contracts/c318-integration-v1.json": "8f7b77fd4b9cce840db4f6e02ea446612da7786fd8ea5923c1667d8ab6c12829"
+          },
+          "acceptedParentOverlaySha256": "9ed9c36f07d129b5a5c18fe77642eaeb849dc5fbf9ff4b780d95eef099d20003",
+          "sourceScopeRevision": 1,
+          "sourceScopeSha256": "89b4df6742ce2f9cc48cdc219a98f99b2e09905812f10978b9f038b2a37df7ba",
+          "waveId": "pilot",
+          "laneId": "managed",
+          "author": "cee03-dots-research",
+          "createdAt": "2026-12-31T21:08:27.063Z",
+          "assignedKeys": [
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-delegation"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "task-planning"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "trace-access"
+            }
+          ],
+          "dispositions": [
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-delegation",
+              "attemptedAt": "2026-12-31T21:07:45Z",
+              "accessed": true,
+              "outcome": "checked-no-qualifying-evidence",
+              "sourceChecks": [
+                {
+                  "sourceId": "dots-release",
+                  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Release notes: Dec 2, 2026; Sept 29, 2026 Meet your dot",
+                  "note": "Work/Codex task handoff is documented, but distinct agent identity and return of result to the dot are not established; specialist preview is not delegation.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-announce",
+                  "url": "https://openai.com/index/introducing-dots/",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Dots can work on their own; Specialist dots preview",
+                  "note": "Work/Codex task handoff is documented, but distinct agent identity and return of result to the dot are not established; specialist preview is not delegation.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Which plans include dots? / Can my dot use Codex cloud environments?",
+                  "note": "Work/Codex task handoff is documented, but distinct agent identity and return of result to the dot are not established; specialist preview is not delegation.",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+              "limitations": [
+                "Work/Codex task handoff is documented, but distinct agent identity and return of result to the dot are not established; specialist preview is not delegation."
+              ],
+              "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+              "lastSuccessAt": "2026-12-31T21:07:45Z",
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "attemptedAt": "2026-12-31T21:07:45Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "dots-release",
+                  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "December 2, 2026 — Dots are now available on Plus; December 15, 2026 — Email your dot on ChatGPT Plus",
+                  "note": "Two scoped paths: built-in action review and user-specified approval instruction. Safeguards always apply; this does not prove blanket control of every action.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-announce",
+                  "url": "https://openai.com/index/introducing-dots/",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "You’re always in control > Action review and approvals",
+                  "note": "Two scoped paths: built-in action review and user-specified approval instruction. Safeguards always apply; this does not prove blanket control of every action.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Controls and approvals > How do I tell my dot when to ask for approval?",
+                  "note": "Two scoped paths: built-in action review and user-specified approval instruction. Safeguards always apply; this does not prove blanket control of every action.",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+              "limitations": [
+                "Two scoped paths: built-in action review and user-specified approval instruction. Safeguards always apply; this does not prove blanket control of every action."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:07:45Z",
+              "assessmentIds": [
+                "cee-pilot-dots-approval-gates-auto-review",
+                "cee-pilot-dots-approval-gates-custom-instructions"
+              ],
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution",
+              "attemptedAt": "2026-12-31T21:07:45Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "dots-release",
+                  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "December 2, 2026 — Dots are now available on Plus",
+                  "note": "Native scheduled reminders and recurring checks with editable timing; no cron syntax, execution guarantee or arbitrary event scheduling claim.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-announce",
+                  "url": "https://openai.com/index/introducing-dots/",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Dots can work on their own",
+                  "note": "Native scheduled reminders and recurring checks with editable timing; no cron syntax, execution guarantee or arbitrary event scheduling claim.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Scheduled tasks > How do I schedule tasks and receive updates? / When can my dot start work without a new message from me?",
+                  "note": "Native scheduled reminders and recurring checks with editable timing; no cron syntax, execution guarantee or arbitrary event scheduling claim.",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+              "limitations": [
+                "Native scheduled reminders and recurring checks with editable timing; no cron syntax, execution guarantee or arbitrary event scheduling claim.",
+                "Calendar-review example requires appropriate calendar access; ordinary reminders remain native."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:07:45Z",
+              "assessmentIds": [
+                "cee-pilot-dots-schedule-execution-scheduled-tasks"
+              ],
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "attemptedAt": "2026-12-31T21:07:45Z",
+              "accessed": true,
+              "outcome": "checked-no-qualifying-evidence",
+              "sourceChecks": [
+                {
+                  "sourceId": "dots-release",
+                  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "October 28, 2026 — Texting your dot",
+                  "note": "Cross-channel context and persistent memory are described, but no bounded-session mechanism is specifically established.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-announce",
+                  "url": "https://openai.com/index/introducing-dots/",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Dots work where you work",
+                  "note": "Cross-channel context and persistent memory are described, but no bounded-session mechanism is specifically established.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Memory > How does my dot use memory?",
+                  "note": "Cross-channel context and persistent memory are described, but no bounded-session mechanism is specifically established.",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+              "limitations": [
+                "Cross-channel context and persistent memory are described, but no bounded-session mechanism is specifically established."
+              ],
+              "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+              "lastSuccessAt": "2026-12-31T21:07:45Z",
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "attemptedAt": "2026-12-31T21:07:45Z",
+              "accessed": true,
+              "outcome": "checked-no-qualifying-evidence",
+              "sourceChecks": [
+                {
+                  "sourceId": "dots-release",
+                  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "September 29, 2026 — Meet your dot",
+                  "note": "Research and evidence updates are not claim-level citations. No dot-specific attribution mechanism identified.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-announce",
+                  "url": "https://openai.com/index/introducing-dots/",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Dots are an extension of you > Update analysis with new evidence",
+                  "note": "Research and evidence updates are not claim-level citations. No dot-specific attribution mechanism identified.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Working with your dot > How is my dot different from a regular ChatGPT conversation?; search citation (no match)",
+                  "note": "Research and evidence updates are not claim-level citations. No dot-specific attribution mechanism identified.",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+              "limitations": [
+                "Research and evidence updates are not claim-level citations. No dot-specific attribution mechanism identified."
+              ],
+              "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+              "lastSuccessAt": "2026-12-31T21:07:45Z",
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "task-planning",
+              "attemptedAt": "2026-12-31T21:07:45Z",
+              "accessed": true,
+              "outcome": "checked-no-qualifying-evidence",
+              "sourceChecks": [
+                {
+                  "sourceId": "dots-release",
+                  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "September 29, 2026 — Meet your dot",
+                  "note": "Goal pursuit and example launch plan are not a documented structured task planning mechanism.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-announce",
+                  "url": "https://openai.com/index/introducing-dots/",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Dots are an extension of you > Revise a launch as scope changes",
+                  "note": "Goal pursuit and example launch plan are not a documented structured task planning mechanism.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Working with your dot > How is my dot different from a regular ChatGPT conversation?",
+                  "note": "Goal pursuit and example launch plan are not a documented structured task planning mechanism.",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+              "limitations": [
+                "Goal pursuit and example launch plan are not a documented structured task planning mechanism."
+              ],
+              "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+              "lastSuccessAt": "2026-12-31T21:07:45Z",
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption",
+              "attemptedAt": "2026-12-31T21:07:45Z",
+              "accessed": true,
+              "outcome": "checked-no-qualifying-evidence",
+              "sourceChecks": [
+                {
+                  "sourceId": "dots-release",
+                  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "December 2, 2026 — Dots are now available on Plus",
+                  "note": "Pause/resume does not show recovery of prior task state or checkpoint.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-announce",
+                  "url": "https://openai.com/index/introducing-dots/",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "You’re always in control > Built-in safeguards",
+                  "note": "Pause/resume does not show recovery of prior task state or checkpoint.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Troubleshooting your dot > My dot stopped working or missed an instruction; Scheduled tasks",
+                  "note": "Pause/resume does not show recovery of prior task state or checkpoint.",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+              "limitations": [
+                "Pause/resume does not show recovery of prior task state or checkpoint."
+              ],
+              "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+              "lastSuccessAt": "2026-12-31T21:07:45Z",
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "attemptedAt": "2026-12-31T21:07:45Z",
+              "accessed": true,
+              "outcome": "checked-no-qualifying-evidence",
+              "sourceChecks": [
+                {
+                  "sourceId": "dots-release",
+                  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "December 2, 2026 — Dots are now available on Plus; terminal search found Codex-only examples",
+                  "note": "Cloud computer, code writing/testing and local/Codex tasks do not specifically entail shell execution by a dot. Unregistered workspace-management help link not opened or used.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-announce",
+                  "url": "https://openai.com/index/introducing-dots/",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Dots can work on their own",
+                  "note": "Cloud computer, code writing/testing and local/Codex tasks do not specifically entail shell execution by a dot. Unregistered workspace-management help link not opened or used.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Working with your dot > Can my dot use my own computer?; Overview > Improve an app",
+                  "note": "Cloud computer, code writing/testing and local/Codex tasks do not specifically entail shell execution by a dot. Unregistered workspace-management help link not opened or used.",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+              "limitations": [
+                "Cloud computer, code writing/testing and local/Codex tasks do not specifically entail shell execution by a dot. Unregistered workspace-management help link not opened or used."
+              ],
+              "nextAction": "Seek independent source-registry approval for Dots-specific workspace-management help and then recheck terminal mechanism.",
+              "lastSuccessAt": "2026-12-31T21:07:45Z",
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "trace-access",
+              "attemptedAt": "2026-12-31T21:07:45Z",
+              "accessed": true,
+              "outcome": "checked-no-qualifying-evidence",
+              "sourceChecks": [
+                {
+                  "sourceId": "dots-release",
+                  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "December 2, 2026 — Dots are now available on Plus",
+                  "note": "Activity timelines and browser previews are not execution trace or diagnostic log access.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-announce",
+                  "url": "https://openai.com/index/introducing-dots/",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "You’re always in control > Access and permissions",
+                  "note": "Activity timelines and browser previews are not execution trace or diagnostic log access.",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:07:45Z",
+                  "locator": "Working with your dot > How do I give my dot a task and follow its progress?",
+                  "note": "Activity timelines and browser previews are not execution trace or diagnostic log access.",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Exact frozen Dots announcement and getting-started help; bounded target-relevant Dots release-note entries and keyword checks, not exhaustive historical provider corpus.",
+              "limitations": [
+                "Activity timelines and browser previews are not execution trace or diagnostic log access."
+              ],
+              "nextAction": "Independent reviewer re-read exact sources; unresolved gaps remain unknown and may warrant separately approved official reference research.",
+              "lastSuccessAt": "2026-12-31T21:07:45Z",
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            }
+          ],
+          "records": [
+            {
+              "id": "cee-pilot-dots-approval-gates-auto-review",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "pathKey": "dots-auto-review",
+              "pathTitle": "Built-in approval review",
+              "pathSummary": "Dots can require approval before account-affecting or information-sharing actions proceed.",
+              "scope": {
+                "product": "dots",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "managed",
+                "prerequisites": [
+                  "Eligible dot access"
+                ],
+                "permissions": []
+              },
+              "mode": "native",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "Built-in auto-review compares intended actions with instructions, custom rules and safety requirements to decide whether approval is needed.",
+              "limitations": [
+                "Not all actions require approval; some sensitive tasks are user-only; no runtime validation."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "dots-announce",
+                  "url": "https://openai.com/index/introducing-dots/",
+                  "kind": "official-doc",
+                  "locator": "You’re always in control > Action review and approvals"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:07:45Z",
+              "sourcePublishedAt": "2026-09-29",
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            },
+            {
+              "id": "cee-pilot-dots-approval-gates-custom-instructions",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "pathKey": "dots-custom-instructions",
+              "pathTitle": "Custom instruction approval boundary",
+              "pathSummary": "Users can require a pre-send approval boundary for drafted replies.",
+              "scope": {
+                "product": "dots",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "managed",
+                "prerequisites": [
+                  "Eligible dot access"
+                ],
+                "permissions": []
+              },
+              "mode": "configurable",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "Users define an approval instruction in conversation or via Customize > Behavior.",
+              "limitations": [
+                "Instructions cannot override built-in safeguards; no guarantee of universal enforcement."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "kind": "official-doc",
+                  "locator": "Controls and approvals > How do I tell my dot when to ask for approval?"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:07:45Z",
+              "sourcePublishedAt": null,
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            },
+            {
+              "id": "cee-pilot-dots-schedule-execution-scheduled-tasks",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution",
+              "pathKey": "dots-scheduled-tasks",
+              "pathTitle": "Scheduled reminders and recurring checks",
+              "pathSummary": "Dots run user-scheduled reminders and recurring tasks, including a morning calendar review.",
+              "scope": {
+                "product": "dots",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "managed",
+                "prerequisites": [
+                  "Eligible dot access"
+                ],
+                "permissions": []
+              },
+              "mode": "native",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "A user asks the dot for a recurring check or reminder; Scheduled controls allow changes to timing and completion notifications.",
+              "limitations": [
+                "Specific time-zone handling, reliability, cron syntax and run limits not established.",
+                "Calendar-review example requires appropriate calendar app access; ordinary reminders do not require that integration."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "dots-help",
+                  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                  "kind": "official-doc",
+                  "locator": "Scheduled tasks > How do I schedule tasks and receive updates? / When can my dot start work without a new message from me?"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:07:45Z",
+              "sourcePublishedAt": null,
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-dots-independent-review"
+            }
+          ],
+          "evidenceReceipts": [
+            {
+              "recordId": "cee-pilot-dots-approval-gates-auto-review",
+              "capabilityEvidence": {
+                "sourceId": "dots-announce",
+                "url": "https://openai.com/index/introducing-dots/",
+                "locator": "You’re always in control > Action review and approvals",
+                "sourcePublishedAt": "2026-09-29",
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:07:45Z",
+                "paraphrase": "Dots can require approval before account-affecting or information-sharing actions proceed."
+              },
+              "mechanismEvidence": {
+                "sourceId": "dots-announce",
+                "url": "https://openai.com/index/introducing-dots/",
+                "locator": "You’re always in control > Action review and approvals",
+                "sourcePublishedAt": "2026-09-29",
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:07:45Z",
+                "paraphrase": "Built-in auto-review compares intended actions with instructions, custom rules and safety requirements to decide whether approval is needed."
+              },
+              "dependency": "built-in",
+              "required": false,
+              "rationale": "Gate is provided by the product, rather than an external system or mandatory custom setting."
+            },
+            {
+              "recordId": "cee-pilot-dots-approval-gates-custom-instructions",
+              "capabilityEvidence": {
+                "sourceId": "dots-help",
+                "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                "locator": "Controls and approvals > How do I tell my dot when to ask for approval?",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:07:45Z",
+                "paraphrase": "Users can require a pre-send approval boundary for drafted replies."
+              },
+              "mechanismEvidence": {
+                "sourceId": "dots-help",
+                "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                "locator": "Controls and approvals > How do I tell my dot when to ask for approval?",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:07:45Z",
+                "paraphrase": "Users define an approval instruction in conversation or via Customize > Behavior."
+              },
+              "dependency": "built-in-configuration",
+              "required": true,
+              "rationale": "For this user-selected gate, the custom instruction is necessary; base auto-review remains separate."
+            },
+            {
+              "recordId": "cee-pilot-dots-schedule-execution-scheduled-tasks",
+              "capabilityEvidence": {
+                "sourceId": "dots-help",
+                "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                "locator": "Scheduled tasks > How do I schedule tasks and receive updates? / When can my dot start work without a new message from me?",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:07:45Z",
+                "paraphrase": "Dots run user-scheduled reminders and recurring tasks, including a morning calendar review."
+              },
+              "mechanismEvidence": {
+                "sourceId": "dots-help",
+                "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+                "locator": "Scheduled tasks > How do I schedule tasks and receive updates? / When can my dot start work without a new message from me?",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:07:45Z",
+                "paraphrase": "A user asks the dot for a recurring check or reminder; Scheduled controls allow changes to timing and completion notifications."
+              },
+              "dependency": "built-in",
+              "required": false,
+              "rationale": "Specifying a time is normal invocation of the built-in scheduler, not customization of a scheduling mechanism."
+            }
+          ],
+          "operations": [
+            {
+              "kind": "disposition",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-delegation"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "task-planning"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "trace-access"
+            },
+            {
+              "kind": "add",
+              "recordId": "cee-pilot-dots-approval-gates-auto-review",
+              "previousIds": []
+            },
+            {
+              "kind": "add",
+              "recordId": "cee-pilot-dots-approval-gates-custom-instructions",
+              "previousIds": []
+            },
+            {
+              "kind": "add",
+              "recordId": "cee-pilot-dots-schedule-execution-scheduled-tasks",
+              "previousIds": []
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "manifestId": "cee-v1",
+          "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+          "immutableBaseCommit": "8b1f3742e94a5cb37ccf9fa7283cf3c3b5a29cca",
+          "immutableBaseTree": "e9117a9b20dece15496aab34038eedf97f1d72a8",
+          "baselineSha256": {
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-actual.json": "27df90d40c0a148905932e515fa3b1ec0644d0ea113fcda3853f417eb524f9a3",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-failure-fixture.json": "8568ce6823c94bc448d012a5435ebde9bfffc99d4c0a44f4c4d432609c67b069",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-partial-fixture.json": "1a6e7fc89bf9aa1a41a8fbae6ea72381162353b3b06e866488c5de4515d8b2c1",
+            "data/backfill/phase3/pilot/dots.json": "eb5745ced29f21dd581a129f8f7008c57d46684d43bbc92626c10c692a7a04b5",
+            "data/backfill/phase3/pilot/hermes.json": "37ff564619d356c0009eea7120705558c7c564780a5fa457b0d01c61a83ef853",
+            "data/backfill/phase3/pilot/openclaw.json": "64d86bce2cfdc1cbcd74b979c457e6de10e73ab9879522cb2748106120bc99b1",
+            "data/backfill/phase3/scale/emerging.json": "b9cde0a966e91bb478a07bd3e9abc5ede9ba53a559b0c53c138917a550d53e12",
+            "data/backfill/phase3/scale/managed.json": "d2689907395a9612c0712631cb2e904643089d46bafd9993c6f927ee3371581b",
+            "data/backfill/phase3/scale/self-hosted.json": "278ed1fa88cd569919a8e612915be2b23ec8a85cbc3f1e8004cb5ea1dd429404",
+            "data/capabilities.json": "35fc4b0c07f2962c148ed3171ef8a45e66a9e55ff83885baf5e71c8557e88edb",
+            "data/capability-assessment-coverage.json": "e8de1aed9c57a894e955dcc0abfe85de01012942f73cadfb416dfe63719c708a",
+            "data/capability-assessments.json": "98ab174b8508e8e47a3c36e6131d44c897df6f0d71c76dcc25ae76f6e4728f20",
+            "data/capability-taxonomy-v2.json": "e29fa28a60cdc93f45f2dd095f3110e2ee717357556ad0c056e949c25436cd56",
+            "data/catalog.json": "8b6c779f6a4a0ab38ae149cbf74ab76fe44303b1eb78816eef3c48bc4f79941b",
+            "data/changes.json": "a96c374c735976032b9e243f49ce2f9f59ec9bdbdea5b4bf19aa893a8fbbb391",
+            "data/controllability-lens.json": "dbedc5ff3cf3c1d075cf9463de0ee1e584f96812dcc39647a3c817a21cf9e726",
+            "data/mappings.json": "39e8ca4912013589ceb33794343a62d36d35fe5e432d49e7eea9cf32c657ff6a",
+            "data/market-coverage.json": "f76f5929692b791c530c92a5f07547584f7566825f56ecc945d20376cad7a32e",
+            "data/releases.json": "b7578d84571f8589b0305f1c67b7562fb2a0fa8c4bdb5c5df6dafce2d666f029",
+            "data/use-case-candidates.json": "ef18dfec899ed1743fe823f6278063414ad73b7135d7204efa45bb58d9653d35",
+            "data/use-case-collection-runs.json": "695f099276b77fd18130de5e435c5363f5592090dabe33bc94b1ffad8fd34de5",
+            "data/use-case-curation-audit.json": "8a04ce330141bb289087b759a7a1d82cd83017fca0d1ecc6cae25339999286a1",
+            "data/use-case-curation-reviews.json": "dcd20dfc1e3ec53ec09dd0a6b1659ec834a644da71fa0fc7e36198b44a04127d",
+            "data/use-case-sources.json": "68c018f952e349ae3e13c61062f662f661eaa15b721fd93bc5d6585d282af9c0",
+            "data/use-cases.json": "1a6571a4d382d0f09b7f9dc184793dd3a1aa25ac9942232c0d68c9ed1bd24dc3",
+            "data/workflow-steps.json": "6c4d4ce0e08cfd0af2b65f51d56e927da35e69f441f29cf1177a8ae5e927422a",
+            "data/workflows.json": "5fca58692fefcaaec6db376ff5a887866ec7ea990d59926af9f91317da1b1d4c",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-freeze.json": "5c2c0bc4862980799761ce8f441841ffa562ca68508799ed301f11c5987640f6",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-v1.schema.json": "de35ae82a455d324314cdf8f60dafa4d6dbc24485c72002abd1b85990ded55f8",
+            "docs/engineering/phase3-capability-atlas/contracts/c309-coverage-freeze-v1.json": "98e585ba01c0ce6fc702d17e288dd518b29ee49cc0da4f83c5d0ebe501b560e1",
+            "docs/engineering/phase3-capability-atlas/contracts/c314-partition-v1.json": "2fdcf15c7a295461109bf62f6dd5113eba1616800ee4a3f0fa119c035cf6593d",
+            "docs/engineering/phase3-capability-atlas/contracts/c318-integration-v1.json": "8f7b77fd4b9cce840db4f6e02ea446612da7786fd8ea5923c1667d8ab6c12829"
+          },
+          "acceptedParentOverlaySha256": "9ed9c36f07d129b5a5c18fe77642eaeb849dc5fbf9ff4b780d95eef099d20003",
+          "sourceScopeRevision": 1,
+          "sourceScopeSha256": "89b4df6742ce2f9cc48cdc219a98f99b2e09905812f10978b9f038b2a37df7ba",
+          "waveId": "pilot",
+          "laneId": "self-hosted",
+          "author": "cee03-pilot-hermes-research",
+          "createdAt": "2026-12-31T21:10:00.370Z",
+          "assignedKeys": [
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-delegation"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "task-planning"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "trace-access"
+            }
+          ],
+          "dispositions": [
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-delegation",
+              "attemptedAt": "2026-12-31T21:08:14Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "Direct delegate_task example sends goal and context; introductory description says child works with isolated context and returns a final summary.",
+                  "locator": "Single Task",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Single Task",
+              "limitations": [
+                "Child privileges inherit applicable tool access; no broader autonomy assertion."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:08:14Z",
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "attemptedAt": "2026-12-31T21:09:36Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/security",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "Default smart mode sends serious-risk shell actions to human approval; manual mode prompts on dangerous commands, off bypasses checks.",
+                  "locator": "Approval Modes",
+                  "failureReason": null
+                },
+                {
+                  "url": "https://hermesagent.com/docs/user-guide/security",
+                  "locator": "Per-Tool Approval Policy (approvals.tools)",
+                  "note": "Explicit ask rule for named tool or argument matching changes default allow behavior to approval before execution; unattended matching call blocked.",
+                  "sourceId": "hermes-docs",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:09:36Z",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Approval Modes | Per-Tool Approval Policy (approvals.tools)",
+              "limitations": [
+                "Low-risk commands may run automatically and high-risk commands may be denied; not every command prompts. Policy may be disabled. Unattended sessions have distinct policy.",
+                "Per-tool ask rule requires explicit configuration and does not establish OS sandbox containment."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:09:36Z",
+              "assessmentIds": [
+                "hermes-cee03-approval-gates",
+                "hermes-cee03-approval-gates-configured-tool-confirmation"
+              ],
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution",
+              "attemptedAt": "2026-12-31T21:08:14Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/features/cron",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "One-off and recurring jobs launch an agent session; cronjob_manage exposes management. Agent jobs require running gateway.",
+                  "locator": "What cron can do now; CLI tick",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "hermes-github",
+                  "url": "https://github.com/NousResearch/hermes-agent/releases",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "Stable patch release lists a trial scheduling offer; excluded from mechanism evidence because limited cohort and not the base cron mechanism.",
+                  "locator": "Hermes Agent v1.1.2 —  New: an offer to repeat a finished task",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "What cron can do now; CLI tick | Hermes Agent v1.1.2 —  New: an offer to repeat a finished task",
+              "limitations": [
+                "Gateway must run to execute agent jobs; job delivery and external services are separate."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:08:14Z",
+              "assessmentIds": [
+                "hermes-cee03-schedule-execution"
+              ],
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "attemptedAt": "2026-12-31T21:08:14Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/sessions",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "A session stores conversation history; on each turn Hermes includes the current conversation window and explicitly injected material; older messages can be compacted.",
+                  "locator": "What Counts Toward Context",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "What Counts Toward Context",
+              "limitations": [
+                "Not all past input is repeatedly injected; compression and context selection limit available history. This is not long-term memory."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:08:14Z",
+              "assessmentIds": [
+                "hermes-cee03-short-term-memory"
+              ],
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "attemptedAt": "2026-12-31T21:09:36Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/reference/tools-reference",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "web_search returns titles, URLs, descriptions and web_extract retrieves page contents. Neither establishes source-to-claim citation attachment.",
+                  "locator": "web toolset",
+                  "failureReason": null
+                },
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/features/tools",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "Web search/extract are tools; no source-to-claim citation mechanism in inspected section.",
+                  "locator": "Available Tools",
+                  "failureReason": null
+                },
+                {
+                  "url": "https://hermesagent.com/docs/user-guide/skills/bundled/research/research-grounded-citations",
+                  "locator": "When to Use; Prerequisites; Procedure",
+                  "note": "Bundled Grounded Citations skill registers retrieved URLs in a ledger, assigns inline source IDs to supported sentences, renders and verifies a source list; uses standard tools.",
+                  "sourceId": "hermes-docs",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:09:36Z",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "web toolset | Available Tools | When to Use; Prerequisites; Procedure",
+              "limitations": [
+                "Applies to tasks for which bundled citation skill is invoked and sources retrieved; not automatic universal citation behavior."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:09:36Z",
+              "assessmentIds": [
+                "hermes-cee03-source-citations-bundled-grounded-citations"
+              ],
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "task-planning",
+              "attemptedAt": "2026-12-31T21:08:14Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/features/skills",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "Built-in /plan inspects relevant context and writes a Markdown implementation plan instead of executing.",
+                  "locator": "Using Skills",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Using Skills",
+              "limitations": [
+                "Plan writing is not execution."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:08:14Z",
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption",
+              "attemptedAt": "2026-12-31T21:09:36Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/sessions",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "CLI can load a saved conversation, but the crash-interrupted turn is not replayed and may have already produced side effects; confirmation discards unknown turn.",
+                  "locator": "Discard a Turn Lost in a Gateway Crash; CLI Session Resume",
+                  "failureReason": null
+                },
+                {
+                  "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+                  "locator": "Steering a Running Subagent > From the parent agent (model-facing); Automatic resume (delegation.auto_resume, opt-in)",
+                  "note": "Durable child record persists across gateway restart/crash; explicit continue reconstructs same child with saved transcript and retained worktree; opt-in automatic resume applies to eligible timed-limit/crash cases.",
+                  "sourceId": "hermes-docs",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:09:36Z",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Discard a Turn Lost in a Gateway Crash; CLI Session Resume | Steering a Running Subagent > From the parent agent (model-facing); Automatic resume (delegation.auto_resume, opt-in)",
+              "limitations": [
+                "Applies to recoverable child delegation state; ordinary lost gateway turns are not replayed. External side effects require verification and cannot be presumed safe to retry."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:09:36Z",
+              "assessmentIds": [
+                "hermes-cee03-task-resumption-automatic-child-resume",
+                "hermes-cee03-task-resumption-manual-child-continue"
+              ],
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "attemptedAt": "2026-12-31T21:08:14Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/features/tools",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "Built-in terminal executes commands; local backend default runs on the user machine; other environments optional.",
+                  "locator": "Terminal Backends",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Terminal Backends",
+              "limitations": [
+                "Subject to tool access, host permissions and shell approval policy; other backends have separate requirements."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:08:14Z",
+              "assessmentIds": [
+                "hermes-cee03-terminal-execution"
+              ],
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "trace-access",
+              "attemptedAt": "2026-12-31T21:08:14Z",
+              "accessed": true,
+              "outcome": "documented",
+              "sourceChecks": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/sessions",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:14Z",
+                  "note": "CLI exports a session trace locally as Claude Code JSONL; trace defaults to secret redaction; optional upload is separate.",
+                  "locator": "Traces (HF Agent Trace Viewer)",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Traces (HF Agent Trace Viewer)",
+              "limitations": [
+                "Transcript export is not full runtime observability; no external upload required."
+              ],
+              "nextAction": null,
+              "lastSuccessAt": "2026-12-31T21:08:14Z",
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            }
+          ],
+          "records": [
+            {
+              "id": "hermes-cee03-approval-gates",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "pathKey": "cee03-approval-gates",
+              "pathTitle": "Smart-mode shell action approval",
+              "pathSummary": "The builtin shell approval system requires human confirmation for escalated serious-risk commands in the default smart policy.",
+              "scope": {
+                "product": "hermes",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "Self-hosted Hermes Agent",
+                "prerequisites": [
+                  "Attended session with smart approval policy active"
+                ],
+                "permissions": [
+                  "Authorized approver"
+                ]
+              },
+              "mode": "native",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "The builtin shell approval system requires human confirmation for escalated serious-risk commands in the default smart policy.",
+              "limitations": [
+                "Low-risk commands may run automatically and high-risk commands may be denied; not every command prompts. Policy may be disabled. Unattended sessions have distinct policy."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/security",
+                  "kind": "official-doc",
+                  "locator": "Approval Modes"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:08:14Z",
+              "sourcePublishedAt": null,
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "id": "hermes-cee03-approval-gates-configured-tool-confirmation",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "pathKey": "cee03-configured-tool-confirmation",
+              "pathTitle": "Configured per-tool action approval",
+              "pathSummary": "An explicit per-tool ask policy requires human approval for matching tool invocations before execution.",
+              "scope": {
+                "product": "hermes",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "Self-hosted Hermes Agent",
+                "prerequisites": [
+                  "Explicit matching approvals.tools ask rule in config; attended context for approval"
+                ],
+                "permissions": [
+                  "Authorized approver"
+                ]
+              },
+              "mode": "configurable",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "An explicit per-tool ask policy requires human approval for matching tool invocations before execution.",
+              "limitations": [
+                "Rule can have a more restrictive deny match, and unattended matching calls block. A session/always exact-call approval may suppress a repeated prompt. Not an OS containment guarantee."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/security",
+                  "kind": "official-doc",
+                  "locator": "Per-Tool Approval Policy (approvals.tools)"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:09:36Z",
+              "sourcePublishedAt": null,
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "id": "hermes-cee03-schedule-execution",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution",
+              "pathKey": "cee03-schedule-execution",
+              "pathTitle": "Built-in cron scheduler",
+              "pathSummary": "The agent can start one-off or recurring scheduled jobs with cronjob_manage; agent tasks run through the gateway.",
+              "scope": {
+                "product": "hermes",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "Self-hosted Hermes Agent",
+                "prerequisites": [
+                  "Running Hermes gateway; cronjob_manage available"
+                ],
+                "permissions": []
+              },
+              "mode": "native",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "The agent can start one-off or recurring scheduled jobs with cronjob_manage; agent tasks run through the gateway.",
+              "limitations": [
+                "Gateway must run to execute agent jobs; job delivery and external services are separate."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/features/cron",
+                  "kind": "official-doc",
+                  "locator": "What cron can do now; CLI tick"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:08:14Z",
+              "sourcePublishedAt": null,
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "id": "hermes-cee03-short-term-memory",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "pathKey": "cee03-short-term-memory",
+              "pathTitle": "Current-session conversation context",
+              "pathSummary": "Hermes retains the conversation across turns and supplies its current conversation window to the model.",
+              "scope": {
+                "product": "hermes",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "Self-hosted Hermes Agent",
+                "prerequisites": [
+                  "Continuing the same session"
+                ],
+                "permissions": []
+              },
+              "mode": "native",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "Hermes retains the conversation across turns and supplies its current conversation window to the model.",
+              "limitations": [
+                "Not all past input is repeatedly injected; compression and context selection limit available history. This is not long-term memory."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/sessions",
+                  "kind": "official-doc",
+                  "locator": "What Counts Toward Context"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:08:14Z",
+              "sourcePublishedAt": null,
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "id": "hermes-cee03-source-citations-bundled-grounded-citations",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "pathKey": "cee03-bundled-grounded-citations",
+              "pathTitle": "Bundled Grounded Citations skill",
+              "pathSummary": "The bundled citation skill connects individual researched claims to source ledger IDs and renders and verifies the source list.",
+              "scope": {
+                "product": "hermes",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "Self-hosted Hermes Agent",
+                "prerequisites": [
+                  "Bundled Grounded Citations skill present and invoked",
+                  "Python 3; standard toolset; retrieved source material"
+                ],
+                "permissions": []
+              },
+              "mode": "native",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "The bundled citation skill connects individual researched claims to source ledger IDs and renders and verifies the source list.",
+              "limitations": [
+                "Applies where skill is used; does not claim all answers are cited automatically. Retrieval tools may have separate dependencies."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/skills/bundled/research/research-grounded-citations",
+                  "kind": "official-doc",
+                  "locator": "When to Use; Prerequisites; Procedure"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:09:36Z",
+              "sourcePublishedAt": null,
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "id": "hermes-cee03-task-resumption-automatic-child-resume",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption",
+              "pathKey": "cee03-automatic-child-resume",
+              "pathTitle": "Opt-in automatic halted-child recovery",
+              "pathSummary": "When automatic delegation resume is enabled, the gateway resumes eligible interrupted background children in the original child conversation and worktree.",
+              "scope": {
+                "product": "hermes",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "Self-hosted Hermes Agent",
+                "prerequisites": [
+                  "delegation.auto_resume: true",
+                  "Gateway serving parent; eligible AUTO_AT or AUTO_ON_BOOT child; valid record and retained worktree"
+                ],
+                "permissions": []
+              },
+              "mode": "configurable",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "When automatic delegation resume is enabled, the gateway resumes eligible interrupted background children in the original child conversation and worktree.",
+              "limitations": [
+                "Not universal; disabled by default, excludes nested children, deliberate stops and permanent failures. Deadline and two attempts bound resumption. Unknown last-call side effect is not safe to repeat."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+                  "kind": "official-doc",
+                  "locator": "Steering a Running Subagent > From the parent agent (model-facing); Automatic resume (delegation.auto_resume, opt-in)"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:09:36Z",
+              "sourcePublishedAt": null,
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "id": "hermes-cee03-task-resumption-manual-child-continue",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption",
+              "pathKey": "cee03-manual-child-continue",
+              "pathTitle": "Explicit recovery of an interrupted delegated child",
+              "pathSummary": "Hermes can continue an eligible interrupted child from its retained transcript and worktree after a gateway restart or crash.",
+              "scope": {
+                "product": "hermes",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "Self-hosted Hermes Agent",
+                "prerequisites": [
+                  "Recoverable background child record; same provider and endpoint; owning conversation or ancestor; retained worktree"
+                ],
+                "permissions": []
+              },
+              "mode": "native",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "Hermes can continue an eligible interrupted child from its retained transcript and worktree after a gateway restart or crash.",
+              "limitations": [
+                "Fresh terminal; old running processes are gone. Resume modes may require waiting or fixing the cause. Expiring records or dropped worktree pins constrain recovery. Not offered in one-shot or managed worker sessions; confirm previous external side effects."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+                  "kind": "official-doc",
+                  "locator": "Steering a Running Subagent > From the parent agent (model-facing); Automatic resume (delegation.auto_resume, opt-in)"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:09:36Z",
+              "sourcePublishedAt": null,
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            },
+            {
+              "id": "hermes-cee03-terminal-execution",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "pathKey": "cee03-terminal-execution",
+              "pathTitle": "Built-in local terminal execution",
+              "pathSummary": "Hermes executes shell commands through its included terminal tool with local machine execution as the default backend.",
+              "scope": {
+                "product": "hermes",
+                "version": null,
+                "plan": null,
+                "platform": null,
+                "geography": null,
+                "deployment": "Self-hosted Hermes Agent",
+                "prerequisites": [
+                  "Installed Hermes Agent; terminal toolset available; local shell"
+                ],
+                "permissions": []
+              },
+              "mode": "native",
+              "evidenceState": "documented-conditional",
+              "lifecycle": "released",
+              "assertion": "positive",
+              "evidenceNote": "Hermes executes shell commands through its included terminal tool with local machine execution as the default backend.",
+              "limitations": [
+                "Subject to tool access, host permissions and shell approval policy; other backends have separate requirements."
+              ],
+              "evidenceRefs": [
+                {
+                  "sourceId": "hermes-docs",
+                  "url": "https://hermesagent.com/docs/user-guide/features/tools",
+                  "kind": "official-doc",
+                  "locator": "Terminal Backends"
+                }
+              ],
+              "checkedAt": "2026-12-31T21:08:14Z",
+              "sourcePublishedAt": null,
+              "observedEventDate": null,
+              "reviewRef": "cee03-pilot-hermes-independent-review"
+            }
+          ],
+          "evidenceReceipts": [
+            {
+              "recordId": "hermes-cee03-approval-gates",
+              "capabilityEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/security",
+                "locator": "Approval Modes",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:08:14Z",
+                "paraphrase": "Serious-risk flagged commands require a human decision before execution."
+              },
+              "mechanismEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/security",
+                "locator": "Approval Modes",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:08:14Z",
+                "paraphrase": "The default smart policy uses an auxiliary risk evaluator and escalates specified serious risks to the approval prompt."
+              },
+              "dependency": "built-in",
+              "required": false,
+              "rationale": "The default smart policy uses an auxiliary risk evaluator and escalates specified serious risks to the approval prompt."
+            },
+            {
+              "recordId": "hermes-cee03-approval-gates-configured-tool-confirmation",
+              "capabilityEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/security",
+                "locator": "Per-Tool Approval Policy (approvals.tools)",
+                "checkedAt": "2026-12-31T21:09:36Z",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "paraphrase": "Hermes pauses matching tool invocation for approval; unattended context without approver blocks it."
+              },
+              "mechanismEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/security",
+                "locator": "Per-Tool Approval Policy (approvals.tools)",
+                "checkedAt": "2026-12-31T21:09:36Z",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "paraphrase": "The approvals.tools configuration supplies an explicit ask rule for a tool name or argument predicate; default behavior is allow, stricter deny overrides ask."
+              },
+              "dependency": "built-in-configuration",
+              "required": true,
+              "rationale": "The approvals.tools configuration supplies an explicit ask rule for a tool name or argument predicate; default behavior is allow, stricter deny overrides ask."
+            },
+            {
+              "recordId": "hermes-cee03-schedule-execution",
+              "capabilityEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/features/cron",
+                "locator": "What cron can do now; CLI tick",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:08:14Z",
+                "paraphrase": "One-shot and recurring scheduled jobs start automatically in fresh agent sessions."
+              },
+              "mechanismEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/features/cron",
+                "locator": "What cron can do now; CLI tick",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:08:14Z",
+                "paraphrase": "Hermes includes cronjob_manage and a gateway scheduler; scheduling the job is ordinary invocation, not an external integration."
+              },
+              "dependency": "built-in",
+              "required": false,
+              "rationale": "Hermes includes cronjob_manage and a gateway scheduler; scheduling the job is ordinary invocation, not an external integration."
+            },
+            {
+              "recordId": "hermes-cee03-short-term-memory",
+              "capabilityEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/sessions",
+                "locator": "What Counts Toward Context",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:08:14Z",
+                "paraphrase": "Session information persists across successive turns, beyond one independent prompt."
+              },
+              "mechanismEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/sessions",
+                "locator": "What Counts Toward Context",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:08:14Z",
+                "paraphrase": "Hermes stores session history and constructs each model input from the current conversation window plus selected content."
+              },
+              "dependency": "built-in",
+              "required": false,
+              "rationale": "Hermes stores session history and constructs each model input from the current conversation window plus selected content."
+            },
+            {
+              "recordId": "hermes-cee03-source-citations-bundled-grounded-citations",
+              "capabilityEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/skills/bundled/research/research-grounded-citations",
+                "locator": "When to Use; Prerequisites; Procedure",
+                "checkedAt": "2026-12-31T21:09:36Z",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "paraphrase": "The skill instructs the agent to place an assigned source ID after the sentence it supports, then renders the corresponding source references and verifies the draft."
+              },
+              "mechanismEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/skills/bundled/research/research-grounded-citations",
+                "locator": "When to Use; Prerequisites; Procedure",
+                "checkedAt": "2026-12-31T21:09:36Z",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "paraphrase": "Bundled ledger scripts use standard Python and the normal toolset; retrieval routes can vary and no additional external dependency is required by the citation mechanism itself."
+              },
+              "dependency": "built-in",
+              "required": false,
+              "rationale": "Bundled ledger scripts use standard Python and the normal toolset; retrieval routes can vary and no additional external dependency is required by the citation mechanism itself."
+            },
+            {
+              "recordId": "hermes-cee03-task-resumption-automatic-child-resume",
+              "capabilityEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+                "locator": "Steering a Running Subagent > From the parent agent (model-facing); Automatic resume (delegation.auto_resume, opt-in)",
+                "checkedAt": "2026-12-31T21:09:36Z",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "paraphrase": "Eligible child runs resume after a known usage reset or when gateway returns after crash or shutdown."
+              },
+              "mechanismEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+                "locator": "Steering a Running Subagent > From the parent agent (model-facing); Automatic resume (delegation.auto_resume, opt-in)",
+                "checkedAt": "2026-12-31T21:09:36Z",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "paraphrase": "Requires delegation.auto_resume: true (default false); gateway polls per-agent state and claims recovery through built-in continue path."
+              },
+              "dependency": "built-in-configuration",
+              "required": true,
+              "rationale": "Requires delegation.auto_resume: true (default false); gateway polls per-agent state and claims recovery through built-in continue path."
+            },
+            {
+              "recordId": "hermes-cee03-task-resumption-manual-child-continue",
+              "capabilityEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+                "locator": "Steering a Running Subagent > From the parent agent (model-facing); Automatic resume (delegation.auto_resume, opt-in)",
+                "checkedAt": "2026-12-31T21:09:36Z",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "paraphrase": "A previously interrupted child can be reconstructed using durable child state and continue work in its retained directory/worktree."
+              },
+              "mechanismEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+                "locator": "Steering a Running Subagent > From the parent agent (model-facing); Automatic resume (delegation.auto_resume, opt-in)",
+                "checkedAt": "2026-12-31T21:09:36Z",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "paraphrase": "Built-in delegate_task continue uses its durable state.db record and saved transcript; invoking continue does not require custom integration or a new configuration setting."
+              },
+              "dependency": "built-in",
+              "required": false,
+              "rationale": "Built-in delegate_task continue uses its durable state.db record and saved transcript; invoking continue does not require custom integration or a new configuration setting."
+            },
+            {
+              "recordId": "hermes-cee03-terminal-execution",
+              "capabilityEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/features/tools",
+                "locator": "Terminal Backends",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:08:14Z",
+                "paraphrase": "The terminal tool runs commands in the selected environment."
+              },
+              "mechanismEvidence": {
+                "sourceId": "hermes-docs",
+                "url": "https://hermesagent.com/docs/user-guide/features/tools",
+                "locator": "Terminal Backends",
+                "sourcePublishedAt": null,
+                "observedEventDate": null,
+                "checkedAt": "2026-12-31T21:08:14Z",
+                "paraphrase": "Local terminal is the default provided backend; alternate backends are optional rather than required for local execution."
+              },
+              "dependency": "built-in",
+              "required": false,
+              "rationale": "Local terminal is the default provided backend; alternate backends are optional rather than required for local execution."
+            }
+          ],
+          "operations": [
+            {
+              "kind": "disposition",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-delegation"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "task-planning"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "trace-access"
+            },
+            {
+              "kind": "add",
+              "recordId": "hermes-cee03-approval-gates",
+              "previousIds": []
+            },
+            {
+              "kind": "add",
+              "recordId": "hermes-cee03-approval-gates-configured-tool-confirmation",
+              "previousIds": []
+            },
+            {
+              "kind": "add",
+              "recordId": "hermes-cee03-schedule-execution",
+              "previousIds": []
+            },
+            {
+              "kind": "add",
+              "recordId": "hermes-cee03-short-term-memory",
+              "previousIds": []
+            },
+            {
+              "kind": "add",
+              "recordId": "hermes-cee03-source-citations-bundled-grounded-citations",
+              "previousIds": []
+            },
+            {
+              "kind": "add",
+              "recordId": "hermes-cee03-task-resumption-automatic-child-resume",
+              "previousIds": []
+            },
+            {
+              "kind": "add",
+              "recordId": "hermes-cee03-task-resumption-manual-child-continue",
+              "previousIds": []
+            },
+            {
+              "kind": "add",
+              "recordId": "hermes-cee03-terminal-execution",
+              "previousIds": []
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "manifestId": "cee-v1",
+          "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+          "immutableBaseCommit": "8b1f3742e94a5cb37ccf9fa7283cf3c3b5a29cca",
+          "immutableBaseTree": "e9117a9b20dece15496aab34038eedf97f1d72a8",
+          "baselineSha256": {
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-actual.json": "27df90d40c0a148905932e515fa3b1ec0644d0ea113fcda3853f417eb524f9a3",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-failure-fixture.json": "8568ce6823c94bc448d012a5435ebde9bfffc99d4c0a44f4c4d432609c67b069",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-partial-fixture.json": "1a6e7fc89bf9aa1a41a8fbae6ea72381162353b3b06e866488c5de4515d8b2c1",
+            "data/backfill/phase3/pilot/dots.json": "eb5745ced29f21dd581a129f8f7008c57d46684d43bbc92626c10c692a7a04b5",
+            "data/backfill/phase3/pilot/hermes.json": "37ff564619d356c0009eea7120705558c7c564780a5fa457b0d01c61a83ef853",
+            "data/backfill/phase3/pilot/openclaw.json": "64d86bce2cfdc1cbcd74b979c457e6de10e73ab9879522cb2748106120bc99b1",
+            "data/backfill/phase3/scale/emerging.json": "b9cde0a966e91bb478a07bd3e9abc5ede9ba53a559b0c53c138917a550d53e12",
+            "data/backfill/phase3/scale/managed.json": "d2689907395a9612c0712631cb2e904643089d46bafd9993c6f927ee3371581b",
+            "data/backfill/phase3/scale/self-hosted.json": "278ed1fa88cd569919a8e612915be2b23ec8a85cbc3f1e8004cb5ea1dd429404",
+            "data/capabilities.json": "35fc4b0c07f2962c148ed3171ef8a45e66a9e55ff83885baf5e71c8557e88edb",
+            "data/capability-assessment-coverage.json": "e8de1aed9c57a894e955dcc0abfe85de01012942f73cadfb416dfe63719c708a",
+            "data/capability-assessments.json": "98ab174b8508e8e47a3c36e6131d44c897df6f0d71c76dcc25ae76f6e4728f20",
+            "data/capability-taxonomy-v2.json": "e29fa28a60cdc93f45f2dd095f3110e2ee717357556ad0c056e949c25436cd56",
+            "data/catalog.json": "8b6c779f6a4a0ab38ae149cbf74ab76fe44303b1eb78816eef3c48bc4f79941b",
+            "data/changes.json": "a96c374c735976032b9e243f49ce2f9f59ec9bdbdea5b4bf19aa893a8fbbb391",
+            "data/controllability-lens.json": "dbedc5ff3cf3c1d075cf9463de0ee1e584f96812dcc39647a3c817a21cf9e726",
+            "data/mappings.json": "39e8ca4912013589ceb33794343a62d36d35fe5e432d49e7eea9cf32c657ff6a",
+            "data/market-coverage.json": "f76f5929692b791c530c92a5f07547584f7566825f56ecc945d20376cad7a32e",
+            "data/releases.json": "b7578d84571f8589b0305f1c67b7562fb2a0fa8c4bdb5c5df6dafce2d666f029",
+            "data/use-case-candidates.json": "ef18dfec899ed1743fe823f6278063414ad73b7135d7204efa45bb58d9653d35",
+            "data/use-case-collection-runs.json": "695f099276b77fd18130de5e435c5363f5592090dabe33bc94b1ffad8fd34de5",
+            "data/use-case-curation-audit.json": "8a04ce330141bb289087b759a7a1d82cd83017fca0d1ecc6cae25339999286a1",
+            "data/use-case-curation-reviews.json": "dcd20dfc1e3ec53ec09dd0a6b1659ec834a644da71fa0fc7e36198b44a04127d",
+            "data/use-case-sources.json": "68c018f952e349ae3e13c61062f662f661eaa15b721fd93bc5d6585d282af9c0",
+            "data/use-cases.json": "1a6571a4d382d0f09b7f9dc184793dd3a1aa25ac9942232c0d68c9ed1bd24dc3",
+            "data/workflow-steps.json": "6c4d4ce0e08cfd0af2b65f51d56e927da35e69f441f29cf1177a8ae5e927422a",
+            "data/workflows.json": "5fca58692fefcaaec6db376ff5a887866ec7ea990d59926af9f91317da1b1d4c",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-freeze.json": "5c2c0bc4862980799761ce8f441841ffa562ca68508799ed301f11c5987640f6",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-v1.schema.json": "de35ae82a455d324314cdf8f60dafa4d6dbc24485c72002abd1b85990ded55f8",
+            "docs/engineering/phase3-capability-atlas/contracts/c309-coverage-freeze-v1.json": "98e585ba01c0ce6fc702d17e288dd518b29ee49cc0da4f83c5d0ebe501b560e1",
+            "docs/engineering/phase3-capability-atlas/contracts/c314-partition-v1.json": "2fdcf15c7a295461109bf62f6dd5113eba1616800ee4a3f0fa119c035cf6593d",
+            "docs/engineering/phase3-capability-atlas/contracts/c318-integration-v1.json": "8f7b77fd4b9cce840db4f6e02ea446612da7786fd8ea5923c1667d8ab6c12829"
+          },
+          "acceptedParentOverlaySha256": "9ed9c36f07d129b5a5c18fe77642eaeb849dc5fbf9ff4b780d95eef099d20003",
+          "sourceScopeRevision": 1,
+          "sourceScopeSha256": "89b4df6742ce2f9cc48cdc219a98f99b2e09905812f10978b9f038b2a37df7ba",
+          "waveId": "pilot",
+          "laneId": "emerging",
+          "author": "cee03-poke-research",
+          "createdAt": "2026-12-31T21:08:23.863Z",
+          "assignedKeys": [
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-delegation"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "task-planning"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "trace-access"
+            }
+          ],
+          "dispositions": [
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-delegation",
+              "attemptedAt": "2026-12-31T21:08:05Z",
+              "accessed": true,
+              "outcome": "partial",
+              "sourceChecks": [
+                {
+                  "sourceId": "poke-notes",
+                  "url": "https://poke.com/docs/release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:05Z",
+                  "note": "The multi-agent coordination language names Devin Bots, a distinct product; Poke Human delegates to humans, not a distinct AI agent. Neither establishes Poke agent-to-agent assignment and result return.",
+                  "locator": "2026-11-17 — Devin Bots; 2026-06-25 — Poke Human",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+              "limitations": [
+                "The multi-agent coordination language names Devin Bots, a distinct product; Poke Human delegates to humans, not a distinct AI agent. Neither establishes Poke agent-to-agent assignment and result return.",
+                "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+              ],
+              "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+              "lastSuccessAt": null,
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-poke-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "attemptedAt": "2026-12-31T21:08:05Z",
+              "accessed": true,
+              "outcome": "partial",
+              "sourceChecks": [
+                {
+                  "sourceId": "poke-notes",
+                  "url": "https://poke.com/docs/release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:05Z",
+                  "note": "A resolved email-draft approval-loop issue mentions approval but does not establish a documented requirement or gate boundary; fixes alone do not establish material support.",
+                  "locator": "2025-11-03 — Fixes",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+              "limitations": [
+                "A resolved email-draft approval-loop issue mentions approval but does not establish a documented requirement or gate boundary; fixes alone do not establish material support.",
+                "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+              ],
+              "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+              "lastSuccessAt": null,
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-poke-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution",
+              "attemptedAt": "2026-12-31T21:08:05Z",
+              "accessed": true,
+              "outcome": "partial",
+              "sourceChecks": [
+                {
+                  "sourceId": "poke-notes",
+                  "url": "https://poke.com/docs/release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:05Z",
+                  "note": "Recipes provide automation configuration; older notes refer to scheduled-automation and reminder fixes and recurring calendar events. No positive release entry establishes the mechanism by which a Poke task starts at a specified time. Calendar events are not agent task starts.",
+                  "locator": "2026-03-19 — Poke Recipes; 2025-11-17 — Improvements/Fixes; 2025-12-01 — Improvements/Fixes",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+              "limitations": [
+                "Recipes provide automation configuration; older notes refer to scheduled-automation and reminder fixes and recurring calendar events. No positive release entry establishes the mechanism by which a Poke task starts at a specified time. Calendar events are not agent task starts.",
+                "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+              ],
+              "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+              "lastSuccessAt": null,
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-poke-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "attemptedAt": "2026-12-31T21:08:05Z",
+              "accessed": true,
+              "outcome": "partial",
+              "sourceChecks": [
+                {
+                  "sourceId": "poke-notes",
+                  "url": "https://poke.com/docs/release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:05Z",
+                  "note": "Inline replies let Poke identify a message explicitly addressed by the user. Explicitly selecting a prior message does not establish retaining relevant information across turns within a bounded session.",
+                  "locator": "2025-11-17 — Support for iMessage inline replies; 2025-12-22 — Improvements",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+              "limitations": [
+                "Inline replies let Poke identify a message explicitly addressed by the user. Explicitly selecting a prior message does not establish retaining relevant information across turns within a bounded session.",
+                "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+              ],
+              "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+              "lastSuccessAt": null,
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-poke-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "attemptedAt": "2026-12-31T21:08:05Z",
+              "accessed": true,
+              "outcome": "partial",
+              "sourceChecks": [
+                {
+                  "sourceId": "poke-notes",
+                  "url": "https://poke.com/docs/release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:05Z",
+                  "note": "Poke checks web-search sources when possible; source verification is different from attaching specific references to generated claims or content.",
+                  "locator": "2025-12-01 — Improvements",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+              "limitations": [
+                "Poke checks web-search sources when possible; source verification is different from attaching specific references to generated claims or content.",
+                "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+              ],
+              "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+              "lastSuccessAt": null,
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-poke-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "task-planning",
+              "attemptedAt": "2026-12-31T21:08:05Z",
+              "accessed": true,
+              "outcome": "partial",
+              "sourceChecks": [
+                {
+                  "sourceId": "poke-notes",
+                  "url": "https://poke.com/docs/release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:05Z",
+                  "note": "The work-breakdown description explicitly concerns Devin Bots; Poke Human handles hard tasks but no structured plan is described.",
+                  "locator": "2026-11-17 — Devin Bots; 2026-06-25 — Poke Human",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+              "limitations": [
+                "The work-breakdown description explicitly concerns Devin Bots; Poke Human handles hard tasks but no structured plan is described.",
+                "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+              ],
+              "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+              "lastSuccessAt": null,
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-poke-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption",
+              "attemptedAt": "2026-12-31T21:08:05Z",
+              "accessed": true,
+              "outcome": "partial",
+              "sourceChecks": [
+                {
+                  "sourceId": "poke-notes",
+                  "url": "https://poke.com/docs/release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:05Z",
+                  "note": "Revisiting a past conversation by selecting an inline reply does not demonstrate interrupted task state recovery or resumption from a checkpoint.",
+                  "locator": "2025-11-17 — Support for iMessage inline replies",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+              "limitations": [
+                "Revisiting a past conversation by selecting an inline reply does not demonstrate interrupted task state recovery or resumption from a checkpoint.",
+                "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+              ],
+              "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+              "lastSuccessAt": null,
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-poke-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "attemptedAt": "2026-12-31T21:08:05Z",
+              "accessed": true,
+              "outcome": "partial",
+              "sourceChecks": [
+                {
+                  "sourceId": "poke-notes",
+                  "url": "https://poke.com/docs/release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:05Z",
+                  "note": "Poke website creation and deployment does not establish command-shell access; the separate Devin Bot cloud-machine description likewise cannot establish Poke shell execution.",
+                  "locator": "2026-06-18 — Website building; 2026-11-17 — Devin Bots",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+              "limitations": [
+                "Poke website creation and deployment does not establish command-shell access; the separate Devin Bot cloud-machine description likewise cannot establish Poke shell execution.",
+                "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+              ],
+              "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+              "lastSuccessAt": null,
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-poke-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "trace-access",
+              "attemptedAt": "2026-12-31T21:08:05Z",
+              "accessed": true,
+              "outcome": "partial",
+              "sourceChecks": [
+                {
+                  "sourceId": "poke-notes",
+                  "url": "https://poke.com/docs/release-notes",
+                  "status": "checked",
+                  "checkedAt": "2026-12-31T21:08:05Z",
+                  "note": "No documented Poke execution-trace or scoped diagnostic-log access found; automation setup and a separate product’s parallel workers do not establish trace access.",
+                  "locator": "2026-11-17 — Devin Bots; 2026-03-19 — Poke Recipes; full release-note scan",
+                  "failureReason": null
+                }
+              ],
+              "searchScope": "Fresh full official release-notes inspection (direct HTML and web indexed text; dated entries 2025-11-03 through 2026-11-17). Exact leaf only; no linked off-scope page retrieved.",
+              "limitations": [
+                "No documented Poke execution-trace or scoped diagnostic-log access found; automation setup and a separate product’s parallel workers do not establish trace access.",
+                "Official release-note coverage explicitly switched to major updates only on 2026-03-19; no other Poke identity approved for this pilot. No negative claim."
+              ],
+              "nextAction": "Seek independent review; if unresolved, propose separate official Poke documentation source-scope revision for exact mechanism, subject to owner approval.",
+              "lastSuccessAt": null,
+              "assessmentIds": [],
+              "reviewRef": "cee03-pilot-poke-independent-review"
+            }
+          ],
+          "records": [],
+          "evidenceReceipts": [],
+          "operations": [
+            {
+              "kind": "disposition",
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-delegation"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "schedule-execution"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "task-planning"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "task-resumption"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution"
+            },
+            {
+              "kind": "disposition",
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "trace-access"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

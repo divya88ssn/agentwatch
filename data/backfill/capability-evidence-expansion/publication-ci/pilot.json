@@ -1,0 +1,14 @@
+{
+  "proposalSha256": "845fea89e8781979bb4eea3e1ef9be774d4603059daaf50500c385cf6fcace60",
+  "stagedMerge": "6897e6586602ae9d02f9fa0e83eca0694a5a307d",
+  "stagedTree": "79bf6ad37a270d586b8690c930cb5557080e8a28",
+  "stageBase": "36a4a703dc004e5a77c30968aa48919ca8f5d8b6",
+  "stageHead": "44831e2d9b23498e5464347de35e355cd05cd561",
+  "mergedAt": "2026-12-31T21:37:48.000Z",
+  "ciCommand": "npm run ci",
+  "ciExitCode": 0,
+  "ciStartedAt": "2026-12-31T21:37:57.830Z",
+  "ciCompletedAt": "2026-12-31T21:38:10.590Z",
+  "ciLogSha256": "6771b45414a11d536ee3141cb6e02150bdc2377446ff3ce7bac8ea7c9ec21bf8",
+  "ciRef": "data/backfill/capability-evidence-expansion/publication-ci/pilot.txt"
+}
