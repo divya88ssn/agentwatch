@@ -6,12 +6,14 @@ import {join,dirname} from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {verifyPublicationGit,stagePath,ciPath,ciResultPath,ciHeader,ciFooter} from '../scripts/cee-publication-provenance.mjs';
-import {loadExpansionContext,validateAcceptedExpansion as validateAccepted,validateExpansionCandidate,validateStageCandidate,fingerprint,MANIFEST_SHA,sourceScopeFingerprint} from '../scripts/validate-capability-evidence-expansion.mjs';
+import {loadExpansionContext,validateAcceptedExpansion as validateAccepted,validateExpansionCandidate,validateStageCandidate,fingerprint,MANIFEST_SHA,sourceScopeFingerprint,emptyOverlay} from '../scripts/validate-capability-evidence-expansion.mjs';
 import {composeEvidenceExpansion,expansionKey as key} from '../src/capability-evidence-expansion.mjs';
 
 // SYNTHETIC fixtures only; no vendor assertions, source access or actual approval.
-// The production overlay and trusted receipts remain empty.
-const base=loadExpansionContext(), at='2027-01-01T00:00:00Z', reviewAt='2027-01-01T01:00:00Z';
+// Pin the immutable baseline, not the current production publication state.
+// Production verification remains mandatory in npm CI via its own validator.
+const fixtureContext=context=>({...context,overlay:emptyOverlay(context.manifest),receipts:{schemaVersion:1,waves:[]}});
+const base=fixtureContext(loadExpansionContext()), at='2027-01-01T00:00:00Z', reviewAt='2027-01-01T01:00:00Z';
 const validateAcceptedExpansion=x=>validateAccepted(x,{asOf:Date.parse('2027-01-01T09:00:00Z')});
 const lanes=['managed','self-hosted','emerging'], clone=structuredClone;
 const pick=({agentId,targetKind,targetId})=>({agentId,targetKind,targetId});
@@ -36,6 +38,13 @@ function publish(packets=[material(),packet('self-hosted'),packet('emerging')]){
 }
 test('empty accepted overlay preserves exact historical objects and candidate does not publish',()=>{
  const result=validateAcceptedExpansion(base);assert.equal(result.assessments,base.assessments);assert.equal(result.coverage,base.coverage);assert.equal(result.summary.material,0);assert.equal(validateExpansionCandidate(material(),base).candidateOnly,true);assert.equal(base.overlay.waves.length,0);
+});
+test('synthetic fixture reset is independent of an already populated overlay and registry',()=>{
+ const populated=publish(),isolated=fixtureContext(populated);
+ assert.equal(populated.overlay.waves.length,1);assert.equal(populated.receipts.waves.length,1);
+ assert.equal(isolated.overlay.waves.length,0);assert.equal(isolated.receipts.waves.length,0);
+ assert.equal(isolated.assessments,populated.assessments);assert.equal(isolated.coverage,populated.coverage);
+ assert.equal(validateExpansionCandidate(material(),isolated).candidateOnly,true);
 });
 test('synthetic publication requires all three lanes, exact receipt, and only adds scoped records',()=>{
  const result=validateAcceptedExpansion(publish());assert.equal(result.assessments.records.length,base.assessments.records.length+1);assert.deepEqual(result.assessments.records.slice(0,-1),base.assessments.records);assert.equal(result.summary.attempted,1);assert.equal(result.summary.accessed,1);assert.equal(result.summary.reviewed,1);assert.equal(result.summary.material,1);assert.equal(result.summary.outcomes['not-attempted'],26);assert.deepEqual(result.coverage.cells.find(c=>c.agentId==='dots'&&c.targetId==='terminal-execution').assessmentIds,['synthetic-fixture-terminal']);
