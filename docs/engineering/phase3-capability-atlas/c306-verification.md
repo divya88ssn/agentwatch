@@ -17,3 +17,9 @@ Base: independently accepted feature integration `3143efce8beb7c69ffee2c1d047270
 Author targeted tests: 8/8; TypeScript build passes. Full combined CI and strict status checks below. All C306 criteria partial until independent exact-head semantic review and reconciliation.
 
 - Combined CI passed: 128/128 tests, all five validators (empty actual assessments), production build; strict task/phase text and JSON reports and diff check passed. C301–C305 verified, C306 partial; 5/22 tasks and 15/66 criteria, 0/6 product gates.
+
+## Independent reviewer blockers corrected
+
+First candidate `a9525e9772b6d52300f9657eb7db6d98ff8d6748` incorrectly treated a future planned alternative as a current conflict and grouped a structurally valid positive `removed-withdrawn` observation under native/current mode. Revised selector separates planned metadata from comparable current claims; a documented plan never transitions to released merely when its target date passes. Per-mode status, lifecycle/evidence state, freshness and source record IDs preserve qualification: a planned configurable route does not borrow current native availability. Positive withdrawals move to history and cannot contribute current native or unsupported group credit; unresolved comparable withdrawal is unknown, while explicit scoped authoritative negative can still establish scoped withdrawal. Independent current routes remain applicable. Before/after future target dates, lone and superseding/unsuperseded positive withdrawals, authoritative negative correction and canonical count regression fixtures added. Original records retained; C305, data, legacy modules and other gates unchanged. C306 remains author-partial pending fresh exact-head review.
+
+- Revised full CI 129/129 (nine selector tests), five validators, build, strict task/phase text and JSON reports and diff check pass; exact source/data/legacy bytes untouched.

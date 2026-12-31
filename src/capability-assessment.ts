@@ -18,9 +18,16 @@ export type SelectionOptions = {
 export type Applicability = 'not-filtered'|'matched'|'indeterminate'|'prerequisites-unmet'|'outside-scope';
 export type Freshness = 'recorded'|'stale'|'source-failed'|'unknown';
 export type ScopedStatus = 'documented'|'conditional'|'preview'|'planned'|'withdrawn'|'unsupported'|'unverified'|'conflicting';
+export type ModeDetail = {
+  mode:ImplementationMode; status:ScopedStatus; freshness:Freshness; lastEvidenceCheck:string|null;
+  documentedCurrent:boolean; recordIds:string[];
+};
 export type AssessedPath = {
   key:string; pathKey:string; scope:Scope; applicability:Applicability;
   active:AssessmentRecord[]; history:AssessmentRecord[];
+  /** Unsuperseded future promises retained as documentary metadata, not comparable current claims. */
+  planned:AssessmentRecord[];
+  modeDetails:ModeDetail[];
   status:ScopedStatus; freshness:Freshness; lastEvidenceCheck:string|null;
   modes:ImplementationMode[]; evidenceStates:EvidenceState[]; lifecycles:Lifecycle[];
   /** True only for a fresh released positive record within this path's applicable scope, never the agent. */
@@ -39,6 +46,7 @@ export const assessmentTargetKey=(q:AssessmentQuery)=>JSON.stringify([q.agentId,
 export const scopedPathKey=(r:AssessmentRecord)=>JSON.stringify([assessmentTargetKey(r),r.pathKey,keyScope(r.scope)]);
 const orderRecord=(a:AssessmentRecord,b:AssessmentRecord)=>Date.parse(b.checkedAt)-Date.parse(a.checkedAt)||compare(a.id,b.id);
 const asMs=(s:string)=>Date.parse(s);
+const positiveWithdrawal=(r:AssessmentRecord)=>r.lifecycle==='removed-withdrawn'&&r.assertion==='positive';
 const explicitMode=(r:AssessmentRecord)=>r.mode!=='unsupported'&&r.mode!=='unverified'&&r.assertion==='positive';
 /** Defensive check: a contextual change/observation alone cannot create a material mode.
  * C305 validates lineage; independent source review adjudicates exact wording (including
@@ -128,27 +136,48 @@ export function selectCapabilityAssessment(records:readonly AssessmentRecord[],c
     grouped.set(key,[...(grouped.get(key)??[]),r]);
   }
   const paths=[...grouped].sort(([a],[b])=>compare(a,b)).map(([key,all]):AssessedPath=>{
-    const active=all.filter(r=>!superseded.has(r.id)),history=all.filter(r=>superseded.has(r.id));
+    const active=all.filter(r=>!superseded.has(r.id)&&!positiveWithdrawal(r));
+    const history=all.filter(r=>superseded.has(r.id)||positiveWithdrawal(r));
+    const planned=active.filter(r=>r.lifecycle==='planned');
+    const comparable=active.filter(r=>r.lifecycle!=='planned');
+    const currentClaims=comparable.filter(material), futureClaims=planned.filter(material);
+    // A positive withdrawal describes history, not current native/configurable support.
+    // Where it remains unresolved in this exact scope, keep earlier observations
+    // available, but withhold current mode credit until a scoped correction is reviewed.
+    const unresolvedWithdrawal=all.some(r=>positiveWithdrawal(r)&&material(r)&&!superseded.has(r.id))&&
+      !currentClaims.some(r=>r.assertion==='negative');
     const representative=active[0]??all[0];
     const scope=representative.scope;
     const applicable=applicability(scope,options.scope);
-    const status=effectiveStatus(active);
-    const fresh=freshness(active,coverage,options);
+    const status:ScopedStatus=unresolvedWithdrawal?'unverified':currentClaims.length?effectiveStatus(comparable):futureClaims.length?'planned':'unverified';
+    const fresh=freshness(currentClaims.length?comparable:planned,coverage,options);
+    if(fresh.lastEvidenceCheck===null)fresh.lastEvidenceCheck=history.find(material)?.checkedAt??null;
+    const applicableNow=['not-filtered','matched'].includes(applicable);
     const known=active.filter(material);
-    const modes=IMPLEMENTATION_MODES.filter(mode=>known.some(r=>r.mode===mode)||mode==='unverified'&&active.some(r=>!material(r)));
-    const documentedCurrent=status==='documented'&&fresh.freshness==='recorded'&&['not-filtered','matched'].includes(applicable);
+    const modes=IMPLEMENTATION_MODES.filter(mode=>known.some(r=>r.mode===mode)||mode==='unverified'&&(status==='unverified'||active.some(r=>!material(r))));
+    const documentedCurrent=status==='documented'&&fresh.freshness==='recorded'&&applicableNow;
+    const modeDetails=IMPLEMENTATION_MODES.flatMap((mode):ModeDetail[]=>{
+      const current=currentClaims.filter(r=>r.mode===mode), future=futureClaims.filter(r=>r.mode===mode);
+      if(!current.length&&!future.length)return [];
+      const records=current.length?current:future;
+      const modeStatus:ScopedStatus=current.length?status:'planned';
+      const modeFresh=freshness(records,coverage,options);
+      return [{mode,status:modeStatus,...modeFresh,documentedCurrent:modeStatus==='documented'&&modeFresh.freshness==='recorded'&&applicableNow,recordIds:records.map(r=>r.id)}];
+    });
     const reason=applicable==='outside-scope'?'Documented in another scope; no claim for this selection.':
       applicable==='prerequisites-unmet'?'Prerequisites or permissions are not satisfied; not unsupported.':
       applicable==='indeterminate'?'Selected context cannot be established from the recorded scope.':
       fresh.freshness==='source-failed'?'Source check failed or is partial; previous evidence retained.':
       fresh.freshness==='stale'?'Evidence exceeds selected freshness policy; previous evidence retained.':
       status==='conflicting'?'Conflicting claims in the same scoped path; review both sources.':
+      unresolvedWithdrawal?'Historical positive withdrawal; current scope requires authoritative clarification.':
       status==='unverified'?'No qualifying explicit evidence for this path.':
+      status==='planned'?'Documented plan, not released even after the planned date.':
       status==='withdrawn'?'Scoped withdrawal; earlier evidence retained in history.':
       'Scoped documentary observation; no global support or runtime execution implied.';
-    return {key,pathKey:representative.pathKey,scope,applicability:applicable,active,history,status,...fresh,modes:[...modes],evidenceStates:[...new Set(active.map(r=>r.evidenceState))].sort(compare),lifecycles:[...new Set(active.map(r=>r.lifecycle))].sort(compare),documentedCurrent,reason};
+    return {key,pathKey:representative.pathKey,scope,applicability:applicable,active,history,planned,modeDetails,status,...fresh,modes:[...modes],evidenceStates:[...new Set((active.length?active:history).map(r=>r.evidenceState))].sort(compare),lifecycles:[...new Set((active.length?active:history).map(r=>r.lifecycle))].sort(compare),documentedCurrent,reason};
   });
-  const unresolved=paths.some(p=>p.status==='unverified'||p.status==='conflicting'||p.modes.includes('unverified')||p.freshness!=='recorded'||!['not-filtered','matched'].includes(p.applicability));
+  const unresolved=paths.some(p=>p.status==='unverified'||p.status==='conflicting'||p.modes.includes('unverified')||p.freshness!=='recorded'||p.modeDetails.some(m=>m.freshness!=='recorded')||!['not-filtered','matched'].includes(p.applicability));
   const hasApplicable=paths.some(p=>p.status!=='unverified'&&p.status!=='conflicting'&&p.freshness==='recorded'&&['not-filtered','matched'].includes(p.applicability));
   const reason=paths.find(p=>p.status==='conflicting'||p.freshness==='source-failed'||p.freshness==='stale'||!['not-filtered','matched'].includes(p.applicability))?.reason??coverageReason(coverage);
   return {query,paths,coverage,unverifiedReason:!hasApplicable?reason:unresolved||coverage&&coverage.status!=='documented'?reason:null};
@@ -158,9 +187,19 @@ export type ModeGroup={mode:ImplementationMode;paths:AssessedPath[];placeholder:
  * paths do not contribute an applicable positive or negative mode member.
  */
 export function groupAssessmentModes(assessment:CapabilityAssessment):ModeGroup[]{
-  const eligible=(p:AssessedPath)=>p.freshness==='recorded'&&['not-filtered','matched'].includes(p.applicability)&&p.status!=='conflicting'&&p.status!=='unverified';
+  const eligible=(p:AssessedPath,d:Pick<ModeDetail,'freshness'|'status'>)=>d.freshness==='recorded'&&['not-filtered','matched'].includes(p.applicability)&&d.status!=='conflicting'&&d.status!=='unverified';
   return IMPLEMENTATION_MODES.map(mode=>({mode,
-    paths:assessment.paths.filter(p=>mode==='unverified'?!eligible(p)||p.modes.includes('unverified'):eligible(p)&&p.modes.includes(mode)),
+    paths:assessment.paths.flatMap(p=>{
+      if(mode==='unverified')return !eligible(p,p)||p.modes.includes('unverified')||p.modeDetails.some(d=>!eligible(p,d))?[p]:[];
+      const d=p.modeDetails.find(d=>d.mode===mode);
+      if(!d||!eligible(p,d))return [];
+      // Mode-group projection carries its own qualification: a planned alternate
+      // mode never borrows the current released mode's status or freshness.
+      const supporting=p.active.filter(r=>d.recordIds.includes(r.id));
+      return [{...p,status:d.status,freshness:d.freshness,lastEvidenceCheck:d.lastEvidenceCheck,documentedCurrent:d.documentedCurrent,
+        evidenceStates:[...new Set(supporting.map(r=>r.evidenceState))].sort(compare),lifecycles:[...new Set(supporting.map(r=>r.lifecycle))].sort(compare),
+        reason:d.status==='planned'?'Documented plan, not released even after the planned date.':p.reason}];
+    }),
     placeholder:mode==='unverified'?assessment.unverifiedReason:null}));
 }
 export function projectCanonicalProfiles(catalog:Pick<Catalog,'agents'>,taxonomy:CapabilitiesDataset,records:readonly AssessmentRecord[],coverage:readonly CoverageCell[],options:SelectionOptions={}){

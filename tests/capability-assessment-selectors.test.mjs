@@ -48,7 +48,7 @@ test('C306 modes, evidence and lifecycle axes remain independent; only stable di
     const excluded=unverified||evidenceState==='unknown'||evidenceState==='reproducibly-tested'||negative&&evidenceState==='analyst-inferred';
     assert.equal(p.documentedCurrent,!excluded&&!negative&&evidenceState==='documented-direct'&&lifecycle==='released');
     assert.deepEqual(p.evidenceStates,[evidenceState]);assert.deepEqual(p.lifecycles,[lifecycle]);
-    if(excluded)assert.equal(p.status,'unverified');
+    if(excluded||!negative&&lifecycle==='removed-withdrawn')assert.equal(p.status,'unverified');
     else if(lifecycle==='beta-preview')assert.equal(p.status,'preview');
     else if(lifecycle==='planned')assert.equal(p.status,'planned');
     else if(lifecycle==='removed-withdrawn')assert.equal(p.status,'withdrawn');
@@ -74,8 +74,20 @@ test('C306 exact scope supersession and withdrawal, different scope preserves cu
  const before=select([removal,original,other],[],target,{asOf:'2026-12-23'});
  assert(before.paths.every(p=>p.status==='documented'));assert(before.paths.every(p=>p.history.length===0));
  const planned={...removal,assertion:'positive',mode:'configurable',lifecycle:'planned',observedEventDate:'2027-01-01'};
- const future=only([planned,original]);
- assert(future.active.some(a=>a.id===original.id));assert.equal(future.status,'conflicting');
+ for(const asOf of ['2026-12-26','2027-01-02']){
+  const future=select([planned,original,other],[],target,{asOf});
+  const path=future.paths.find(p=>p.scope.version==='1');
+  assert(path.active.some(a=>a.id===original.id));assert.equal(path.status,'documented');assert.equal(path.documentedCurrent,true);
+  assert.deepEqual(path.planned,[planned]);assert.deepEqual(path.history,[]);
+  const groups=group(future);
+  assert.equal(groups.find(g=>g.mode==='native').paths.length,2);
+  const promised=groups.find(g=>g.mode==='configurable').paths[0];
+  assert.equal(promised.status,'planned');assert.equal(promised.documentedCurrent,false);assert.deepEqual(promised.lifecycles,['planned']);
+  assert(groups.find(g=>g.mode==='native').paths.every(p=>p.documentedCurrent&&p.lifecycles.join()==='released'));
+  assert.equal(groups.find(g=>g.mode==='unsupported').paths.length,0);
+ }
+ const planOnly=only([planned],{asOf:'2027-01-02'});
+ assert.equal(planOnly.status,'planned');assert.equal(planOnly.documentedCurrent,false);
 });
 test('C306 contradictions are scoped and both exact record references preserved, no global negative',()=>{
  const a=record(),negative=record({id:'synthetic-no',mode:'unsupported',assertion:'negative',evidenceRefs:[{...evidence,locator:'Synthetic negative excerpt'}]});
@@ -161,4 +173,25 @@ test('C306 legacy release/workflow outputs remain unchanged by assessment projec
  assert(withHistory);
  const r=select([],[],{agentId:withHistory.a.id,targetKind:'legacy',targetId:withHistory.c.id});
  assert.equal(r.paths.length,0);assert(r.unverifiedReason);
+});
+
+test('C306 positive withdrawal remains historical and receives no current native or scoped unsupported credit',()=>{
+ const a=record(), withdrawn=record({id:'synthetic-positive-withdrawal',lifecycle:'removed-withdrawn',checkedAt:'2026-12-25',observedEventDate:'2026-12-24',supersedes:[a.id]});
+ const other=record({id:'synthetic-other-path',pathKey:'independent-current'});
+ for(const input of [[withdrawn],[a,withdrawn],[a,{...withdrawn,supersedes:[]}]]) {
+  const assessment=select(input,[],target,{asOf:'2026-12-26'});
+  const p=assessment.paths[0];
+  assert.equal(p.status,'unverified');assert.equal(p.documentedCurrent,false);
+  assert(p.history.some(r=>r.id===withdrawn.id));assert(!p.active.some(r=>r.id===withdrawn.id));
+  assert.equal(modes(assessment).native,0);assert.equal(modes(assessment).unsupported,0);assert.equal(modes(assessment).unverified,1);
+ }
+ const mixed=select([a,withdrawn,other],[],target,{asOf:'2026-12-26'});
+ assert.equal(modes(mixed).native,1);assert.equal(mixed.paths.find(p=>p.pathKey==='independent-current').documentedCurrent,true);
+ const historical=select([a,withdrawn],[],target,{asOf:'2026-12-23'});
+ assert.equal(historical.paths[0].documentedCurrent,true);
+ const negative=record({...withdrawn,id:'synthetic-negative-withdrawal',assertion:'negative',mode:'unsupported',checkedAt:'2026-12-27',supersedes:[withdrawn.id]});
+ const corrected=select([a,withdrawn,negative],[],target,{asOf:'2026-12-28'});
+ assert.equal(corrected.paths[0].status,'withdrawn');assert.equal(modes(corrected).unsupported,1);assert.equal(modes(corrected).native,0);
+ const profile=project(catalog,taxonomy,[{...withdrawn,agentId:catalog.agents[0].id}],[]);
+ assert.equal(profile.get(catalog.agents[0].id).modeMembers.native.length,0);
 });
