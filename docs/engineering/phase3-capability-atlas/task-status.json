@@ -547,46 +547,56 @@
       "id": "C312",
       "title": "Implement scoped path drilldown and compatible routes",
       "specAcceptance": "Stable new routes and original valid legacy hash/typed routes retained; invalid/malformed routes safe fallback; browser history and focus behavior; safe stable agent-profile and canonical capability routes, scoped path detail and return across profile/domain/comparison/controls, legacy historical comparison preserved; Cell detail shows exact scope, mode/evidence/lifecycle, source link, source/check dates, limitations, freshness and related history; back links work; Fixture tests validate source href, legacy agent/release/capability/workflow/use-case paths and no unsafe navigation.",
-      "implementation": "partial",
-      "verification": "partial",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c312-01",
           "criterion": "Stable new routes and original valid legacy hash/typed routes retained; invalid/malformed routes safe fallback; browser history and focus behavior; safe stable agent-profile and canonical capability routes, scoped path detail and return across profile/domain/comparison/controls, legacy historical comparison preserved",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c312-verification.md",
             "src/atlas-routing.ts",
             "src/CapabilityPathDetail.tsx",
-            "tests/capability-atlas-routing.test.mjs"
+            "src/CapabilityAtlas.tsx",
+            "src/capability-atlas-view.ts",
+            "tests/capability-atlas-routing.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/48#issuecomment-8257937377",
+            "https://github.com/divya88ssn/agentwatch/commit/5fdbe16fb4140431cd8ae9bd9a88f0d455c7d003"
           ]
         },
         {
           "id": "c312-02",
           "criterion": "Cell detail shows exact scope, mode/evidence/lifecycle, source link, source/check dates, limitations, freshness and related history; back links work",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c312-verification.md",
             "src/atlas-routing.ts",
             "src/CapabilityPathDetail.tsx",
-            "tests/capability-atlas-routing.test.mjs"
+            "src/CapabilityAtlas.tsx",
+            "src/capability-atlas-view.ts",
+            "tests/capability-atlas-routing.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/48#issuecomment-8257937377",
+            "https://github.com/divya88ssn/agentwatch/commit/5fdbe16fb4140431cd8ae9bd9a88f0d455c7d003"
           ]
         },
         {
           "id": "c312-03",
           "criterion": "Fixture tests validate source href, legacy agent/release/capability/workflow/use-case paths and no unsafe navigation",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c312-verification.md",
             "src/atlas-routing.ts",
             "src/CapabilityPathDetail.tsx",
-            "tests/capability-atlas-routing.test.mjs"
+            "src/CapabilityAtlas.tsx",
+            "src/capability-atlas-view.ts",
+            "tests/capability-atlas-routing.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/48#issuecomment-8257937377",
+            "https://github.com/divya88ssn/agentwatch/commit/5fdbe16fb4140431cd8ae9bd9a88f0d455c7d003"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head review and accepted feature integration required. C313 implements reserved controllability UI; C321 formal end-to-end QA remains separate."
-      ]
+      "remaining": []
     },
     {
       "id": "C313",
@@ -674,91 +684,190 @@
       "id": "C315",
       "title": "Managed agents research lane",
       "specAcceptance": "Every frozen target for eight managed agents has actual source-backed review or explicit unavailable/not-attempted disposition; Dots pilot retained; managed 144 canonical targets separate from granular/control targets, all 18 per agent; All new material assertions independently checked against exact official product/source, scope, lifecycle/implementation mode and date; correct or downgrade unsupported claims; Exact-head batch validates; provenance and unresolved gaps documented, no duplicate pilot or accepted dataset modification.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c315-01",
           "criterion": "Every frozen target for eight managed agents has actual source-backed review or explicit unavailable/not-attempted disposition; Dots pilot retained; managed 144 canonical targets separate from granular/control targets, all 18 per agent",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/backfill/phase3/scale/managed.json",
+            "docs/engineering/phase3-capability-atlas/scale/managed.md",
+            "docs/engineering/phase3-capability-atlas/scale-verification-2026-12-31.md",
+            "scripts/validate-phase3-partition.mjs",
+            "https://github.com/divya88ssn/agentwatch/commit/08db0063963f318007334e30001f0fe09b3e39f0",
+            "https://github.com/divya88ssn/agentwatch/commit/ccfc2ae20be5a2e77f8724e4f4abcca16ae9f8f2",
+            "https://github.com/divya88ssn/agentwatch/commit/612f79dceb7c588cbabaf575167ac26314641598",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257807380",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257852441",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257874195",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257904359"
+          ]
         },
         {
           "id": "c315-02",
           "criterion": "All new material assertions independently checked against exact official product/source, scope, lifecycle/implementation mode and date; correct or downgrade unsupported claims",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/backfill/phase3/scale/managed.json",
+            "docs/engineering/phase3-capability-atlas/scale/managed.md",
+            "docs/engineering/phase3-capability-atlas/scale-verification-2026-12-31.md",
+            "scripts/validate-phase3-partition.mjs",
+            "https://github.com/divya88ssn/agentwatch/commit/08db0063963f318007334e30001f0fe09b3e39f0",
+            "https://github.com/divya88ssn/agentwatch/commit/ccfc2ae20be5a2e77f8724e4f4abcca16ae9f8f2",
+            "https://github.com/divya88ssn/agentwatch/commit/612f79dceb7c588cbabaf575167ac26314641598",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257807380",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257852441",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257874195",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257904359"
+          ]
         },
         {
           "id": "c315-03",
           "criterion": "Exact-head batch validates; provenance and unresolved gaps documented, no duplicate pilot or accepted dataset modification",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/backfill/phase3/scale/managed.json",
+            "docs/engineering/phase3-capability-atlas/scale/managed.md",
+            "docs/engineering/phase3-capability-atlas/scale-verification-2026-12-31.md",
+            "scripts/validate-phase3-partition.mjs",
+            "https://github.com/divya88ssn/agentwatch/commit/08db0063963f318007334e30001f0fe09b3e39f0",
+            "https://github.com/divya88ssn/agentwatch/commit/ccfc2ae20be5a2e77f8724e4f4abcca16ae9f8f2",
+            "https://github.com/divya88ssn/agentwatch/commit/612f79dceb7c588cbabaf575167ac26314641598",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257807380",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257852441",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257874195",
+            "https://github.com/divya88ssn/agentwatch/pull/46#issuecomment-8257904359"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify C315 per F3-05; wait for verified C314 before execution."
-      ]
+      "remaining": []
     },
     {
       "id": "C316",
       "title": "OSS/self-hosted agents research lane",
       "specAcceptance": "Every frozen target for six OSS agents has actual review or explicit unavailable/not-attempted disposition; Hermes/OpenClaw pilot retained; OSS 108 canonical targets separate from granular/control targets, all 18 per agent; All new material assertions independently checked against exact official product/source, scope, lifecycle and mode/date; correct or downgrade unsupported claims; Exact-head batch validates; gaps documented; no duplicate pilot or accepted dataset modification.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c316-01",
           "criterion": "Every frozen target for six OSS agents has actual review or explicit unavailable/not-attempted disposition; Hermes/OpenClaw pilot retained; OSS 108 canonical targets separate from granular/control targets, all 18 per agent",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/backfill/phase3/scale/self-hosted.json",
+            "docs/engineering/phase3-capability-atlas/scale/self-hosted.md",
+            "docs/engineering/phase3-capability-atlas/scale-verification-2026-12-31.md",
+            "scripts/validate-phase3-partition.mjs",
+            "https://github.com/divya88ssn/agentwatch/commit/6ee9ae6c8134922965371b5a7c516572d6b851f9",
+            "https://github.com/divya88ssn/agentwatch/commit/52fad10b050d3633fee16a7dc9f7ac44cb8f785e",
+            "https://github.com/divya88ssn/agentwatch/commit/e8e8e8c9e44fbbbafc32720499312c71990e3895",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257854580",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257906280",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257928729"
+          ]
         },
         {
           "id": "c316-02",
           "criterion": "All new material assertions independently checked against exact official product/source, scope, lifecycle and mode/date; correct or downgrade unsupported claims",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/backfill/phase3/scale/self-hosted.json",
+            "docs/engineering/phase3-capability-atlas/scale/self-hosted.md",
+            "docs/engineering/phase3-capability-atlas/scale-verification-2026-12-31.md",
+            "scripts/validate-phase3-partition.mjs",
+            "https://github.com/divya88ssn/agentwatch/commit/6ee9ae6c8134922965371b5a7c516572d6b851f9",
+            "https://github.com/divya88ssn/agentwatch/commit/52fad10b050d3633fee16a7dc9f7ac44cb8f785e",
+            "https://github.com/divya88ssn/agentwatch/commit/e8e8e8c9e44fbbbafc32720499312c71990e3895",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257854580",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257906280",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257928729"
+          ]
         },
         {
           "id": "c316-03",
           "criterion": "Exact-head batch validates; gaps documented; no duplicate pilot or accepted dataset modification",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/backfill/phase3/scale/self-hosted.json",
+            "docs/engineering/phase3-capability-atlas/scale/self-hosted.md",
+            "docs/engineering/phase3-capability-atlas/scale-verification-2026-12-31.md",
+            "scripts/validate-phase3-partition.mjs",
+            "https://github.com/divya88ssn/agentwatch/commit/6ee9ae6c8134922965371b5a7c516572d6b851f9",
+            "https://github.com/divya88ssn/agentwatch/commit/52fad10b050d3633fee16a7dc9f7ac44cb8f785e",
+            "https://github.com/divya88ssn/agentwatch/commit/e8e8e8c9e44fbbbafc32720499312c71990e3895",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257854580",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257906280",
+            "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257928729"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify C316 per F3-05; wait for verified C314 before execution."
-      ]
+      "remaining": []
     },
     {
       "id": "C317",
       "title": "Emerging agents research lane",
       "specAcceptance": "Every frozen target for seven emerging agents has actual review or explicit unavailable/not-attempted disposition and current product identity; emerging 126 canonical targets separate from granular/control targets, all 18 per agent; All new material assertions independently checked against exact official product/source, scope/lifecycle/mode/date; unknown not inferred as unsupported; Exact-head batch validates; gaps documented; no accepted data modification or fabricated claims.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c317-01",
           "criterion": "Every frozen target for seven emerging agents has actual review or explicit unavailable/not-attempted disposition and current product identity; emerging 126 canonical targets separate from granular/control targets, all 18 per agent",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/backfill/phase3/scale/emerging.json",
+            "docs/engineering/phase3-capability-atlas/scale/emerging.md",
+            "docs/engineering/phase3-capability-atlas/scale-verification-2026-12-31.md",
+            "scripts/validate-phase3-partition.mjs",
+            "https://github.com/divya88ssn/agentwatch/commit/a0cfb2a382211f880542001df56f3c73f8723403",
+            "https://github.com/divya88ssn/agentwatch/commit/8efba1e866fd9389da1f907839a99fc93d353b89",
+            "https://github.com/divya88ssn/agentwatch/commit/140aedf87aefd840b1fc0836b5b0b512d92dffe5",
+            "https://github.com/divya88ssn/agentwatch/pull/47#issuecomment-8257805273",
+            "https://github.com/divya88ssn/agentwatch/pull/47#issuecomment-8257843993",
+            "https://github.com/divya88ssn/agentwatch/pull/47#issuecomment-8257871592"
+          ]
         },
         {
           "id": "c317-02",
           "criterion": "All new material assertions independently checked against exact official product/source, scope/lifecycle/mode/date; unknown not inferred as unsupported",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/backfill/phase3/scale/emerging.json",
+            "docs/engineering/phase3-capability-atlas/scale/emerging.md",
+            "docs/engineering/phase3-capability-atlas/scale-verification-2026-12-31.md",
+            "scripts/validate-phase3-partition.mjs",
+            "https://github.com/divya88ssn/agentwatch/commit/a0cfb2a382211f880542001df56f3c73f8723403",
+            "https://github.com/divya88ssn/agentwatch/commit/8efba1e866fd9389da1f907839a99fc93d353b89",
+            "https://github.com/divya88ssn/agentwatch/commit/140aedf87aefd840b1fc0836b5b0b512d92dffe5",
+            "https://github.com/divya88ssn/agentwatch/pull/47#issuecomment-8257805273",
+            "https://github.com/divya88ssn/agentwatch/pull/47#issuecomment-8257843993",
+            "https://github.com/divya88ssn/agentwatch/pull/47#issuecomment-8257871592"
+          ]
         },
         {
           "id": "c317-03",
           "criterion": "Exact-head batch validates; gaps documented; no accepted data modification or fabricated claims",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/backfill/phase3/scale/emerging.json",
+            "docs/engineering/phase3-capability-atlas/scale/emerging.md",
+            "docs/engineering/phase3-capability-atlas/scale-verification-2026-12-31.md",
+            "scripts/validate-phase3-partition.mjs",
+            "https://github.com/divya88ssn/agentwatch/commit/a0cfb2a382211f880542001df56f3c73f8723403",
+            "https://github.com/divya88ssn/agentwatch/commit/8efba1e866fd9389da1f907839a99fc93d353b89",
+            "https://github.com/divya88ssn/agentwatch/commit/140aedf87aefd840b1fc0836b5b0b512d92dffe5",
+            "https://github.com/divya88ssn/agentwatch/pull/47#issuecomment-8257805273",
+            "https://github.com/divya88ssn/agentwatch/pull/47#issuecomment-8257843993",
+            "https://github.com/divya88ssn/agentwatch/pull/47#issuecomment-8257871592"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify C317 per F3-05; wait for verified C314 before execution."
-      ]
+      "remaining": []
     },
     {
       "id": "C318",
