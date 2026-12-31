@@ -43,7 +43,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-v2-leaf-long-term-memory",
@@ -85,7 +85,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-long-term-memory-inspect",
@@ -129,7 +129,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-v2-leaf-content-ingestion",
@@ -171,7 +171,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-legacy-web-research",
@@ -213,7 +213,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-legacy-state-recovery",
@@ -255,7 +255,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-v2-leaf-task-resumption",
@@ -297,7 +297,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-v2-leaf-procedural-memory",
@@ -339,7 +339,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-v2-leaf-skill-authoring",
@@ -379,7 +379,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-skill-authoring-edit",
@@ -421,7 +421,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-v2-leaf-trace-access",
@@ -461,7 +461,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-legacy-observability",
@@ -501,7 +501,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-legacy-model-provider",
@@ -543,7 +543,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-model-provider-edit",
@@ -587,7 +587,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-legacy-coding-delegation",
@@ -631,7 +631,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-legacy-notifications",
@@ -675,7 +675,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-legacy-tool-execution",
@@ -717,7 +717,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-legacy-human-approval",
@@ -757,7 +757,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-approval-gates-approve",
@@ -799,7 +799,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-v2-leaf-background-execution",
@@ -839,7 +839,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-legacy-interface-access",
@@ -879,7 +879,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-v2-leaf-mcp-client",
@@ -921,7 +921,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "id": "c310-openclaw-v2-leaf-chat-interface",
@@ -961,7 +961,7 @@
       "checkedAt": "2026-12-31T14:40:27Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     }
   ],
   "cells": [
@@ -990,7 +990,7 @@
       "assessmentIds": [
         "c310-openclaw-legacy-persistent-memory"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1015,7 +1015,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1042,7 +1042,7 @@
       "assessmentIds": [
         "c310-openclaw-legacy-state-recovery"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1067,7 +1067,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1092,7 +1092,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1119,7 +1119,7 @@
       "assessmentIds": [
         "c310-openclaw-legacy-notifications"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1146,7 +1146,7 @@
       "assessmentIds": [
         "c310-openclaw-legacy-web-research"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1171,7 +1171,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1196,7 +1196,7 @@
       ],
       "nextAction": "Seek approved product-specific documentation for agent-driven file operations and permission scope; do not infer agent support from user-side file actions.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1223,7 +1223,7 @@
       "assessmentIds": [
         "c310-openclaw-legacy-tool-execution"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1250,7 +1250,7 @@
       "assessmentIds": [
         "c310-openclaw-legacy-coding-delegation"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1275,7 +1275,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1300,7 +1300,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1327,7 +1327,7 @@
       "assessmentIds": [
         "c310-openclaw-legacy-human-approval"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1352,7 +1352,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1379,7 +1379,7 @@
       "assessmentIds": [
         "c310-openclaw-legacy-observability"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1406,7 +1406,7 @@
       "assessmentIds": [
         "c310-openclaw-legacy-model-provider"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1433,7 +1433,7 @@
       "assessmentIds": [
         "c310-openclaw-legacy-interface-access"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1460,7 +1460,7 @@
       "assessmentIds": [
         "c310-openclaw-v2-leaf-content-ingestion"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1485,7 +1485,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1512,7 +1512,7 @@
       "assessmentIds": [
         "c310-openclaw-v2-leaf-long-term-memory"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1539,7 +1539,7 @@
       "assessmentIds": [
         "c310-openclaw-v2-leaf-procedural-memory"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1564,7 +1564,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1589,7 +1589,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1614,7 +1614,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1639,7 +1639,7 @@
       ],
       "nextAction": "Seek approved product-specific documentation for agent-driven file operations and permission scope; do not infer agent support from user-side file actions.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1666,7 +1666,7 @@
       "assessmentIds": [
         "c310-openclaw-v2-leaf-mcp-client"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1691,7 +1691,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1716,7 +1716,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1741,7 +1741,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1766,7 +1766,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1791,7 +1791,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1818,7 +1818,7 @@
       "assessmentIds": [
         "c310-openclaw-v2-leaf-skill-authoring"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1843,7 +1843,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1870,7 +1870,7 @@
       "assessmentIds": [
         "c310-openclaw-v2-leaf-background-execution"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1897,7 +1897,7 @@
       "assessmentIds": [
         "c310-openclaw-v2-leaf-task-resumption"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1922,7 +1922,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1947,7 +1947,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1974,7 +1974,7 @@
       "assessmentIds": [
         "c310-openclaw-v2-leaf-trace-access"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -1999,7 +1999,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -2026,7 +2026,7 @@
       "assessmentIds": [
         "c310-openclaw-v2-leaf-chat-interface"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -2051,7 +2051,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -2078,7 +2078,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -2107,7 +2107,7 @@
       "assessmentIds": [
         "c310-openclaw-long-term-memory-inspect"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -2136,7 +2136,7 @@
       "assessmentIds": [
         "c310-openclaw-skill-authoring-edit"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -2165,7 +2165,7 @@
       "assessmentIds": [
         "c310-openclaw-model-provider-edit"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -2192,7 +2192,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -2221,7 +2221,7 @@
       "assessmentIds": [
         "c310-openclaw-approval-gates-approve"
       ],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     },
     {
       "agentId": "openclaw",
@@ -2248,7 +2248,7 @@
       ],
       "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C310-openclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558 (reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30)"
     }
   ]
 }

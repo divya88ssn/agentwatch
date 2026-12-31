@@ -1,6 +1,6 @@
 # C310 OpenClaw pilot: source research candidate
 
-Base: `cc305ce09be06fe44075c690cb5722b8dff9e79a`; frozen scope v1; OpenClaw (open-source/self-hosted). Author: OpenClaw C310 research lane. Candidate evidence and dispositions are provisional; independent semantic review at exact PR head is pending. The timestamps below record the end of public retrieval/check batches (UTC), not source publication date. No private account access, live execution, runtime evaluation, or source-registry expansion. Version numbers are release identifiers, not inferred publication dates; documentation publication and event dates not independently stated in checked sections are null.
+Base: `cc305ce09be06fe44075c690cb5722b8dff9e79a`; frozen scope v1; OpenClaw (open-source/self-hosted). Author: OpenClaw C310 research lane. Independent semantic review accepted the corrected candidate (23 material records and all 49 dispositions) at exact reviewed head c9b7cf15c46cb6408c9f29ec70fcd8726a4b8b30; [review permalink](https://github.com/divya88ssn/agentwatch/pull/40#issuecomment-8257165558). This remains a candidate pending integration/publication. The timestamps below record the end of public retrieval/check batches (UTC), not source publication date. No private account access, live execution, runtime evaluation, or source-registry expansion. Version numbers are release identifiers, not inferred publication dates; documentation publication and event dates not independently stated in checked sections are null.
 
 ## Official source check log
 
@@ -23,9 +23,9 @@ Base: `cc305ce09be06fe44075c690cb5722b8dff9e79a`; frozen scope v1; OpenClaw (ope
 
 ## Per-target evidence and unresolved gaps
 
-`data/backfill/phase3/pilot/openclaw.json` is the detailed candidate cell log (exact scope, mode, locator, limits, check timestamp and status). Independent reviewer must confirm the directness and precise permissions of every material candidate; if missing, downgrade rather than assume support. No unsupported claims were identified. Source check completion indicates bounded documentary effort, not assessed runtime functionality or adoption.
+`data/backfill/phase3/pilot/openclaw.json` is the detailed candidate cell log (exact scope, mode, locator, limits, check timestamp and status). The independent reviewer checked directness and scope; two initially overbroad file claims were downgraded before acceptance. No unsupported claims were identified. Source check completion indicates bounded documentary effort, not assessed runtime functionality or adoption.
 
-| Target | Provisional status | Evidence/limitation |
+| Target | Reviewed candidate status | Evidence/limitation |
 |---|---|---|
 | legacy/persistent-memory | documented | Knowledge configuration only, not a claim for default memory-core. |
 | legacy/session-context | partial | Reconnection and continuity headline did not specify retained state mechanism. |
@@ -92,8 +92,8 @@ Proposed retrieval: manual public HTTPS product-documentation check, after sourc
 
 ## Review correction (revision of C310 candidate)
 
-Initial independent review reopened the original 12 sources and identified that two file claims conflated user-side MCP Apps interactions with agent execution. Both candidate records were removed and their cells downgraded to partial, with original source checks retained and no last-success date. The MCP client statement is separately scoped to host-client connectivity and supported app resources/approval, not arbitrary autonomous invocation. Corrected candidate has 23 provisional positives (10 canonical, 9 granular, 4 controls), 26 partial and zero negatives. All references remain provisional pending fresh exact-head review.
+Initial independent review reopened the original 12 sources and identified that two file claims conflated user-side MCP Apps interactions with agent execution. Both candidate records were removed and their cells downgraded to partial, with original source checks retained and no last-success date. The MCP client statement is separately scoped to host-client connectivity and supported app resources/approval, not arbitrary autonomous invocation. Corrected candidate has 23 scoped positives (10 canonical, 9 granular, 4 controls), 26 partial and zero negatives. The corrected claims and coverage dispositions were independently accepted at the reviewed head above; the subsequent provenance-only revision binds each record/cell to that review.
 
 ## Verification
 
-Structural subset validation includes all 147 frozen pilot cells, with other agents unattempted and this candidate only. Any validator count of “reviewed” uses provisional author references structurally; no independent review has taken place. Exact-head independent semantic review and integration CI remain mandatory.
+Structural subset validation includes all 147 frozen pilot cells, with other agents unattempted and this candidate only. The fresh provenance-bound structural pilot check reuses the independent disposition. Exact-head reconciliation must verify that only review references changed in the JSON, and integration CI remains mandatory.
