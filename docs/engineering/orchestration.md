@@ -17,3 +17,6 @@ The owner defines intended product behavior and retains merge/publish authority.
 4. Owner makes final merge/publish decision. Post-merge recheck on actual trunk SHA; report regressions instead of hiding failures.
 ## Configuration
 Project-scoped Codex profiles in .codex/agents/ define roles, descriptions and instructions. They inherit parent model/provider/permissions; instructions are not a sandbox or GitHub identity. Profiles are not running processes or scheduler. Use an eligible trusted local Codex client; model availability depends on account. See [official Codex subagent docs](https://learn.chatgpt.com/docs/agent-configuration/subagents). If client cannot load profiles, use equivalent scoped prompts and report limitation.
+
+## Execution continuity and efficiency
+Follow the [owner execution-efficiency policy](execution-efficiency.md) for every backlog: parallel disjoint lanes and rolling independent review, reuse proven validators and exact-equivalent test evidence, consolidate wave reports, and continue without unnecessary scheduled pauses or owner prompts. Required approvals, exact-head review, actual merged-main CI and feature-specific publication gates remain unchanged.
