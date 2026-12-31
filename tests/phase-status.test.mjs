@@ -30,11 +30,24 @@ import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 const p3root=fileURLToPath(new URL('..',import.meta.url));
 const p3path='docs/engineering/phase3-capability-atlas/product-phase-status.json';
-function p3Fixture(change,re){
+function p3Fixture(change,re,unverifiedPrerequisite=false){
  const root=mkdtempSync(join(tmpdir(),'phase3-product-'));
  try{
   cpSync(join(p3root,'docs'),join(root,'docs'),{recursive:true});
   cpSync(join(p3root,'data'),join(root,'data'),{recursive:true});
+  // The forged-product-pass negative case must be independent of real progress.
+  // Reset only the missing C321 prerequisite and its dependent C322 in this
+  // temporary copy, so the fixture remains false even after their real acceptance.
+  if(unverifiedPrerequisite){
+   const tasksPath=join(root,'docs/engineering/phase3-capability-atlas/task-status.json');
+   const ledger=JSON.parse(readFileSync(tasksPath));
+   for(const task of ledger.tasks.filter(t=>['C321','C322'].includes(t.id))){
+    task.implementation='not-started';task.verification='not-run';
+    task.remaining=['Synthetic missing prerequisite'];
+    for(const criterion of task.acceptance){criterion.status='pending';criterion.evidence=[];}
+   }
+   writeFileSync(tasksPath,JSON.stringify(ledger));
+  }
   const path=join(root,p3path),v=JSON.parse(readFileSync(path));if(change===null)rmSync(path);else{change(v);writeFileSync(path,JSON.stringify(v))}
   assert.throws(()=>phaseStatus(root),re);
  }finally{rmSync(root,{recursive:true,force:true})}
@@ -67,5 +80,5 @@ test('Phase 3 product ledger required; rejects stale baseline, missing duplicate
  p3Fixture(v=>v.phases[0].requirements.pop(),/omits requirements/);
  p3Fixture(v=>v.phases[0].requirements[1].id='P3-01',/Invalid requirement/);
  p3Fixture(v=>v.phases[0].requirements[0].specAcceptance='changed',/Invalid requirement/);
- p3Fixture(v=>{const r=v.phases[0].requirements[0];r.status='passed';r.evidence=['fixture'];r.remaining=''},/before verified task prerequisites/);
+ p3Fixture(v=>{const r=v.phases[0].requirements[0];r.status='passed';r.evidence=['fixture'];r.remaining=''},/before verified task prerequisites/,true);
 });
