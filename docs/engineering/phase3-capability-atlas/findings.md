@@ -11,3 +11,6 @@
 | F3-F05 | Existing weekly audit tracks 51 official sources, with scoped pilots and real runs Jan4/Jan11 pending; use-case curation is manual. | F3-05/F3-06 C309–320 | Use exact existing source identities; proposal for new sources/access scope only after independent review, owner approval for live schedule expansion. Keep operational evidence separate. |
 
 Future agents append stable findings IDs with source/test/PR/accepted SHA, affected spec/task, reviewer disposition, limitation and next action. Changes to accepted research assertions go through reviewed candidate data PR, not this file alone. Record material findings in repo rather than relying on chat updates.
+
+## December 31 owner clarification
+F3-F06: Agent-first canonical profile and within-capability mode grouping are the default; retain domain browser, agent comparison, evidence drilldown and controllability. Existing taxonomy is six themes/18 IDs; preserve all 18 rows per agent. F3-F07: 378 canonical cells in separate denominator; stable targetKind/targetId/path identity, no crosswalk transfer, nonexclusive distinct-ID mode counts. CI tests collisions, overlaps, all 18 unknown placeholders and outside-target leaves. Previous approved specification preserved in Git history; no implementation credit.

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "workstream": "phase3-capability-atlas",
-  "baselineCommit": "ef6bc9a263aea62852b2521ceaf79310f93970a1",
-  "updatedAt": "2026-12-30",
+  "baselineCommit": "426686c896e5b6d981ce6468af70f145d544bcda",
+  "updatedAt": "2026-12-31",
   "tasks": [
     {
       "id": "C301",
       "title": "Register isolated Phase 3 tracking",
-      "specAcceptance": "Phase 3 draft ledger and P3 rows validate against exact canonical acceptance and pinned independent baseline; Existing Phase 1/2 accepted counts, legacy 22-task aggregate, source/use-case ledgers and cycle baseline preserved; Phase 3 and expanded totals separately labeled; Tests reject malformed or omitted registered ledger, stale baseline, false completion and changed requirement; strict task and phase CLIs plus full CI pass.",
+      "specAcceptance": "Phase 3 draft ledger and P3 rows validate against exact canonical acceptance and pinned independent baseline; registration uses revised agent-first spec and three separately labeled coverage denominators; Existing Phase 1/2 accepted counts, legacy 22-task aggregate, source/use-case ledgers and cycle baseline preserved; Phase 3 and expanded totals separately labeled; Tests reject malformed or omitted registered ledger, stale baseline, false completion and changed requirement; strict task and phase CLIs plus full CI pass.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c301-01",
-          "criterion": "Phase 3 draft ledger and P3 rows validate against exact canonical acceptance and pinned independent baseline",
+          "criterion": "Phase 3 draft ledger and P3 rows validate against exact canonical acceptance and pinned independent baseline; registration uses revised agent-first spec and three separately labeled coverage denominators",
           "status": "pending",
           "evidence": []
         },
@@ -36,14 +36,14 @@
     },
     {
       "id": "C302",
-      "title": "Freeze domain/leaf taxonomy and legacy crosswalk",
-      "specAcceptance": "All 12 named domains, agreed 56 minimum leaf definitions or reviewed documented amendments, one owning domain per leaf and retained model-provider facet; All 18 existing legacy IDs mapped exactly once with relation/rationale; no automatic child support or changed legacy data; Independent definition/collision review and versioned contract hash frozen prior to downstream implementation.",
+      "title": "Freeze two-level taxonomy and canonical agent grouping",
+      "specAcceptance": "All 12 named domains, agreed 56 minimum leaf definitions or reviewed documented amendments, one owning domain per leaf and retained model-provider facet; use the six existing theme groups and 18 canonical IDs/order as default agent profile categories, retaining 12-domain and 56-leaf companion taxonomy; All 18 existing legacy IDs mapped exactly once with relation/rationale; no automatic child support or changed legacy data; Independent definition/collision review and versioned contract hash frozen prior to downstream implementation.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c302-01",
-          "criterion": "All 12 named domains, agreed 56 minimum leaf definitions or reviewed documented amendments, one owning domain per leaf and retained model-provider facet",
+          "criterion": "All 12 named domains, agreed 56 minimum leaf definitions or reviewed documented amendments, one owning domain per leaf and retained model-provider facet; use the six existing theme groups and 18 canonical IDs/order as default agent profile categories, retaining 12-domain and 56-leaf companion taxonomy",
           "status": "pending",
           "evidence": []
         },
@@ -66,8 +66,8 @@
     },
     {
       "id": "C303",
-      "title": "Implement taxonomy validator and backwards-compatible join",
-      "specAcceptance": "Validator rejects duplicate/orphan/invalid references, missing old IDs, enum/rationale errors and conflicts with legacy IDs; Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; New taxonomy validator integrated into full CI; existing tests and strict ledgers pass.",
+      "title": "Implement taxonomy validator and canonical agent profile skeleton",
+      "specAcceptance": "Validator rejects duplicate/orphan/invalid references, missing old IDs, enum/rationale errors and conflicts with legacy IDs; Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21×18 canonical profile skeleton rows with exact theme ordering and explicit unknowns; New taxonomy validator integrated into full CI; existing tests and strict ledgers pass.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
@@ -79,7 +79,7 @@
         },
         {
           "id": "c303-02",
-          "criterion": "Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks",
+          "criterion": "Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21×18 canonical profile skeleton rows with exact theme ordering and explicit unknowns",
           "status": "pending",
           "evidence": []
         },
@@ -96,14 +96,14 @@
     },
     {
       "id": "C304",
-      "title": "Freeze scoped assessment + provenance contracts",
-      "specAcceptance": "Implementation mode, evidence state, lifecycle, assertion, scope, dates, source and review references independently represented with explicit unknowns; Canonical IDs and multi-context/multi-mode/supersession semantics defined; release history and contextual legacy docs not rewritten; Independent contract review and exact schema fixture version pinned before UI, candidate pipeline or research.",
+      "title": "Freeze scoped implementation-path and provenance contracts",
+      "specAcceptance": "Implementation mode, evidence state, lifecycle, assertion, scope, dates, source and review references independently represented with explicit unknowns; stable agent, targetKind/targetId and scoped path key/title/summary; explicit legacy, granular, facet and control distinctions; Canonical IDs and multi-context/multi-mode/supersession semantics defined; release history and contextual legacy docs not rewritten; Independent contract review and exact schema fixture version pinned before UI, candidate pipeline or research.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c304-01",
-          "criterion": "Implementation mode, evidence state, lifecycle, assertion, scope, dates, source and review references independently represented with explicit unknowns",
+          "criterion": "Implementation mode, evidence state, lifecycle, assertion, scope, dates, source and review references independently represented with explicit unknowns; stable agent, targetKind/targetId and scoped path key/title/summary; explicit legacy, granular, facet and control distinctions",
           "status": "pending",
           "evidence": []
         },
@@ -127,7 +127,7 @@
     {
       "id": "C305",
       "title": "Implement deterministic assessment and source validator",
-      "specAcceptance": "Reject malformed/unknown IDs, source-to-agent and release/change mismatches, invalid enums/dates/URLs and duplicate or cyclic supersession; Reject unsupported without scoped negative evidence, false tested status without artifact and positive unverified assertion; prohibit use-case/marketing inference; Validator runs from CI, positive and negative fixtures cover each field and scope, existing validators pass.",
+      "specAcceptance": "Reject malformed/unknown IDs, source-to-agent and release/change mismatches, invalid enums/dates/URLs and duplicate or cyclic supersession; Reject unsupported without scoped negative evidence, false tested status without artifact and positive unverified assertion; prohibit use-case/marketing inference; reject automatic crosswalk support in either direction, direct-to-native inference and target-kind collision/mismatched path; Validator runs from CI, positive and negative fixtures cover each field and scope, existing validators pass.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
@@ -139,7 +139,7 @@
         },
         {
           "id": "c305-02",
-          "criterion": "Reject unsupported without scoped negative evidence, false tested status without artifact and positive unverified assertion; prohibit use-case/marketing inference",
+          "criterion": "Reject unsupported without scoped negative evidence, false tested status without artifact and positive unverified assertion; prohibit use-case/marketing inference; reject automatic crosswalk support in either direction, direct-to-native inference and target-kind collision/mismatched path",
           "status": "pending",
           "evidence": []
         },
@@ -156,14 +156,14 @@
     },
     {
       "id": "C306",
-      "title": "Derive scoped evidence and conflict states",
-      "specAcceptance": "Detect multiple modes, preview and inferred conditional, scope-specific removal, contradiction and explicit negative vs unknown; no global support flag; Stable deterministic ordering regardless of input order; no positive from parent mapping, ordinary fixes/security, missing or stale evidence; Fixture tests cover all mode/evidence/lifecycle combinations, conflict and no-evidence cases, preserved legacy workflow outputs.",
+      "title": "Derive scoped paths, mode grouping and conflict states",
+      "specAcceptance": "Detect multiple modes, preview and inferred conditional, scope-specific removal, contradiction and explicit negative vs unknown; no global support flag; derive per-capability mode groups in canonical profile, distinct IDs per applicable mode with overlap and explicit unverified placeholders; Stable deterministic ordering regardless of input order; no positive from parent mapping, ordinary fixes/security, missing or stale evidence; Fixture tests cover all mode/evidence/lifecycle combinations, conflict and no-evidence cases, preserved legacy workflow outputs.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c306-01",
-          "criterion": "Detect multiple modes, preview and inferred conditional, scope-specific removal, contradiction and explicit negative vs unknown; no global support flag",
+          "criterion": "Detect multiple modes, preview and inferred conditional, scope-specific removal, contradiction and explicit negative vs unknown; no global support flag; derive per-capability mode groups in canonical profile, distinct IDs per applicable mode with overlap and explicit unverified placeholders",
           "status": "pending",
           "evidence": []
         },
@@ -187,13 +187,13 @@
     {
       "id": "C307",
       "title": "Link legacy history and source-level evidence",
-      "specAcceptance": "Every displayed material observation resolves exact source/locator, scope and review; related legacy history and current docs labeled separately; No synthetic history migration or new positive leaf inferred; supersession retains prior evidence and source dates; Tests reject dangling or cross-agent refs and preserve prior release IDs/date/status/mappings, source links and coverage semantics.",
+      "specAcceptance": "Every displayed material observation resolves exact source/locator, scope and review; related legacy history and current docs labeled separately; exact agent plus canonical/granular/control target and concrete path evidence drilldown; No synthetic history migration or new positive leaf inferred; supersession retains prior evidence and source dates; Tests reject dangling or cross-agent refs and preserve prior release IDs/date/status/mappings, source links and coverage semantics.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c307-01",
-          "criterion": "Every displayed material observation resolves exact source/locator, scope and review; related legacy history and current docs labeled separately",
+          "criterion": "Every displayed material observation resolves exact source/locator, scope and review; related legacy history and current docs labeled separately; exact agent plus canonical/granular/control target and concrete path evidence drilldown",
           "status": "pending",
           "evidence": []
         },
@@ -216,8 +216,8 @@
     },
     {
       "id": "C308",
-      "title": "Freeze controllability probe/action taxonomy",
-      "specAcceptance": "Seven control groups represented by stable probe IDs, exact action definitions/exclusions, allowed target IDs including model-provider facet and links; Probe-specific evidence required, generic capability cannot establish inspect/edit/export/replay/approval or portability; Freeze at least one representative probe per seven groups, including model-provider choice, before pilot; implement probe and target validation in the assessment validator wired into CI; independent review and negative fixtures.",
+      "title": "Freeze control probes and profile distribution tests",
+      "specAcceptance": "Seven control groups represented by stable probe IDs, exact action definitions/exclusions, allowed target IDs including model-provider facet and links; Probe-specific evidence required, generic capability cannot establish inspect/edit/export/replay/approval or portability; Freeze at least one representative probe per seven groups, including model-provider choice, before pilot; implement probe and target validation in the assessment validator wired into CI; independent review and negative fixtures; shared fixtures also verify profile mode grouping, distinct capability totals with nonexclusive overlap, same-mode duplicates and targetKind collision.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
@@ -235,25 +235,25 @@
         },
         {
           "id": "c308-03",
-          "criterion": "Freeze at least one representative probe per seven groups, including model-provider choice, before pilot; implement probe and target validation in the assessment validator wired into CI; independent review and negative fixtures",
+          "criterion": "Freeze at least one representative probe per seven groups, including model-provider choice, before pilot; implement probe and target validation in the assessment validator wired into CI; independent review and negative fixtures; shared fixtures also verify profile mode grouping, distinct capability totals with nonexclusive overlap, same-mode duplicates and targetKind collision",
           "status": "pending",
           "evidence": []
         }
       ],
       "remaining": [
-        "Implement and independently verify C308 per F3-04; wait for verified C305 before execution."
+        "Implement and independently verify C308 per F3-04; wait for verified C306 before execution."
       ]
     },
     {
       "id": "C309",
-      "title": "Freeze bounded research manifest and pilot protocol",
-      "specAcceptance": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims; Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes.",
+      "title": "Freeze three separate research matrices and pilot protocol",
+      "specAcceptance": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21×18 canonical profile cells (378), separate 21×24 granular (504) and at least 21×7 control (147) with target-kind keys; Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims; Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c309-01",
-          "criterion": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum",
+          "criterion": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21×18 canonical profile cells (378), separate 21×24 granular (504) and at least 21×7 control (147) with target-kind keys",
           "status": "pending",
           "evidence": []
         },
@@ -276,14 +276,14 @@
     },
     {
       "id": "C310",
-      "title": "Research and independently review three-agent pilot",
-      "specAcceptance": "All frozen leaf/control targets for Hermes/OpenClaw/Dots checked or honestly blocked with actual source/scope/check date or not-attempted reason; Every material scoped positive/negative/conditional/removal assertion linked to official evidence and exact candidate revision; independent semantic review with corrections or downgrade; Pilot integrated into approved feature branch only after validators/CI and exact-head reviewer; coverage and unresolved gaps explicit, no tested claims.",
+      "title": "Research and review three agent profiles and companion targets",
+      "specAcceptance": "All frozen leaf/control targets for Hermes/OpenClaw/Dots checked or honestly blocked with actual source/scope/check date or not-attempted reason; pilot 54 canonical, 72 granular and at least 21 control cells separately, reviewed scoped path classifications and unknowns; Every material scoped positive/negative/conditional/removal assertion linked to official evidence and exact candidate revision; independent semantic review with corrections or downgrade; Pilot integrated into approved feature branch only after validators/CI and exact-head reviewer; coverage and unresolved gaps explicit, no tested claims.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c310-01",
-          "criterion": "All frozen leaf/control targets for Hermes/OpenClaw/Dots checked or honestly blocked with actual source/scope/check date or not-attempted reason",
+          "criterion": "All frozen leaf/control targets for Hermes/OpenClaw/Dots checked or honestly blocked with actual source/scope/check date or not-attempted reason; pilot 54 canonical, 72 granular and at least 21 control cells separately, reviewed scoped path classifications and unknowns",
           "status": "pending",
           "evidence": []
         },
@@ -306,14 +306,14 @@
     },
     {
       "id": "C311",
-      "title": "Implement responsive domain and agent comparison",
-      "specAcceptance": "Browse 12 domains and model-provider facet; select all or several agents and filter by category, mode, evidence state, lifecycle and scope; Render scoped paths, unknown/partial/conflict/unreviewed and out-of-scope; truthful denominators and accessible labels without ranking; Deterministic UI tests for filter combinations, all 21 agent identities, empty results and representative matrix cells.",
+      "title": "Implement agent-first profile plus domain and side-by-side comparison",
+      "specAcceptance": "Browse 12 domains and model-provider facet; select all or several agents and filter by category, mode, evidence state, lifecycle and scope; default agent-wise selector followed by six existing themes and all 18 canonical capability rows then implementation-mode paths; preserve companion domain and multi-agent comparisons; Render scoped paths, unknown/partial/conflict/unreviewed and out-of-scope; truthful denominators and accessible labels without ranking; Deterministic UI tests for filter combinations, all 21 agent identities, empty results and representative matrix cells.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c311-01",
-          "criterion": "Browse 12 domains and model-provider facet; select all or several agents and filter by category, mode, evidence state, lifecycle and scope",
+          "criterion": "Browse 12 domains and model-provider facet; select all or several agents and filter by category, mode, evidence state, lifecycle and scope; default agent-wise selector followed by six existing themes and all 18 canonical capability rows then implementation-mode paths; preserve companion domain and multi-agent comparisons",
           "status": "pending",
           "evidence": []
         },
@@ -336,14 +336,14 @@
     },
     {
       "id": "C312",
-      "title": "Implement source drilldown, route compatibility and navigation",
-      "specAcceptance": "Stable new routes and original valid legacy hash/typed routes retained; invalid/malformed routes safe fallback; browser history and focus behavior; Cell detail shows exact scope, mode/evidence/lifecycle, source link, source/check dates, limitations, freshness and related history; back links work; Fixture tests validate source href, legacy agent/release/capability/workflow/use-case paths and no unsafe navigation.",
+      "title": "Implement scoped path drilldown and compatible routes",
+      "specAcceptance": "Stable new routes and original valid legacy hash/typed routes retained; invalid/malformed routes safe fallback; browser history and focus behavior; safe stable agent-profile and canonical capability routes, scoped path detail and return across profile/domain/comparison/controls, legacy historical comparison preserved; Cell detail shows exact scope, mode/evidence/lifecycle, source link, source/check dates, limitations, freshness and related history; back links work; Fixture tests validate source href, legacy agent/release/capability/workflow/use-case paths and no unsafe navigation.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c312-01",
-          "criterion": "Stable new routes and original valid legacy hash/typed routes retained; invalid/malformed routes safe fallback; browser history and focus behavior",
+          "criterion": "Stable new routes and original valid legacy hash/typed routes retained; invalid/malformed routes safe fallback; browser history and focus behavior; safe stable agent-profile and canonical capability routes, scoped path detail and return across profile/domain/comparison/controls, legacy historical comparison preserved",
           "status": "pending",
           "evidence": []
         },
@@ -366,14 +366,14 @@
     },
     {
       "id": "C313",
-      "title": "Implement controllability comparison lens",
-      "specAcceptance": "Reserved controls route and seven groups, filters by group/action/agent/evidence/scope; same canonical assessment data no duplicate support flags; Control path detail shows explicit permissions/constraints/source and unknown or conditional states, no portability or quality score; UI and schema fixture tests validate target/action/probe references/filters, screen-reader labels, route/back and representative two-agent evidence comparison.",
+      "title": "Implement profile mode distribution and controllability comparison",
+      "specAcceptance": "Reserved controls route and seven groups, filters by group/action/agent/evidence/scope; same canonical assessment data no duplicate support flags; link standalone controllability from agent profile and preserve comparison with multiple agents; canonical-profile mode counts per agent/theme with overlap and visible/full denominator, filters/reset; Control path detail shows explicit permissions/constraints/source and unknown or conditional states, no portability or quality score; UI and schema fixture tests validate target/action/probe references/filters, screen-reader labels, route/back and representative two-agent evidence comparison.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c313-01",
-          "criterion": "Reserved controls route and seven groups, filters by group/action/agent/evidence/scope; same canonical assessment data no duplicate support flags",
+          "criterion": "Reserved controls route and seven groups, filters by group/action/agent/evidence/scope; same canonical assessment data no duplicate support flags; link standalone controllability from agent profile and preserve comparison with multiple agents; canonical-profile mode counts per agent/theme with overlap and visible/full denominator, filters/reset",
           "status": "pending",
           "evidence": []
         },
@@ -391,13 +391,13 @@
         }
       ],
       "remaining": [
-        "Implement and independently verify C313 per F3-04; wait for verified C308,C310,C311 before execution."
+        "Implement and independently verify C313 per F3-04; wait for C308,C310,C311,C312."
       ]
     },
     {
       "id": "C314",
-      "title": "Partition and validate full roster research lanes",
-      "specAcceptance": "Freeze approved pilot and data contract; all 21 agents partitioned exactly 8 managed, 6 OSS, 7 emerging including pinned pilot IDs; Each lane uses same 24 leaf probes and frozen control targets, explicit disposition/check scope and dedup keys; non-pilot scope intact; Cross-lane validation rejects overlaps, missing cells, invalid source attribution and denominator drift; pilot reuse counted once.",
+      "title": "Partition and validate three full-roster research matrices",
+      "specAcceptance": "Freeze approved pilot and data contract; all 21 agents partitioned exactly 8 managed, 6 OSS, 7 emerging including pinned pilot IDs; Each lane uses same 24 leaf probes and frozen control targets, explicit disposition/check scope and dedup keys; non-pilot scope intact; every lane also researches same 18 canonical IDs per agent for 144/108/126 cells, separate from granular/control targets; Cross-lane validation rejects overlaps, missing cells, invalid source attribution and denominator drift; pilot reuse counted once.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
@@ -409,7 +409,7 @@
         },
         {
           "id": "c314-02",
-          "criterion": "Each lane uses same 24 leaf probes and frozen control targets, explicit disposition/check scope and dedup keys; non-pilot scope intact",
+          "criterion": "Each lane uses same 24 leaf probes and frozen control targets, explicit disposition/check scope and dedup keys; non-pilot scope intact; every lane also researches same 18 canonical IDs per agent for 144/108/126 cells, separate from granular/control targets",
           "status": "pending",
           "evidence": []
         },
@@ -427,13 +427,13 @@
     {
       "id": "C315",
       "title": "Managed agents research lane",
-      "specAcceptance": "Every frozen target for eight managed agents has actual source-backed review or explicit unavailable/not-attempted disposition; Dots pilot retained; All new material assertions independently checked against exact official product/source, scope, lifecycle/implementation mode and date; correct or downgrade unsupported claims; Exact-head batch validates; provenance and unresolved gaps documented, no duplicate pilot or accepted dataset modification.",
+      "specAcceptance": "Every frozen target for eight managed agents has actual source-backed review or explicit unavailable/not-attempted disposition; Dots pilot retained; managed 144 canonical targets separate from granular/control targets, all 18 per agent; All new material assertions independently checked against exact official product/source, scope, lifecycle/implementation mode and date; correct or downgrade unsupported claims; Exact-head batch validates; provenance and unresolved gaps documented, no duplicate pilot or accepted dataset modification.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c315-01",
-          "criterion": "Every frozen target for eight managed agents has actual source-backed review or explicit unavailable/not-attempted disposition; Dots pilot retained",
+          "criterion": "Every frozen target for eight managed agents has actual source-backed review or explicit unavailable/not-attempted disposition; Dots pilot retained; managed 144 canonical targets separate from granular/control targets, all 18 per agent",
           "status": "pending",
           "evidence": []
         },
@@ -457,13 +457,13 @@
     {
       "id": "C316",
       "title": "OSS/self-hosted agents research lane",
-      "specAcceptance": "Every frozen target for six OSS agents has actual review or explicit unavailable/not-attempted disposition; Hermes/OpenClaw pilot retained; All new material assertions independently checked against exact official product/source, scope, lifecycle and mode/date; correct or downgrade unsupported claims; Exact-head batch validates; gaps documented; no duplicate pilot or accepted dataset modification.",
+      "specAcceptance": "Every frozen target for six OSS agents has actual review or explicit unavailable/not-attempted disposition; Hermes/OpenClaw pilot retained; OSS 108 canonical targets separate from granular/control targets, all 18 per agent; All new material assertions independently checked against exact official product/source, scope, lifecycle and mode/date; correct or downgrade unsupported claims; Exact-head batch validates; gaps documented; no duplicate pilot or accepted dataset modification.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c316-01",
-          "criterion": "Every frozen target for six OSS agents has actual review or explicit unavailable/not-attempted disposition; Hermes/OpenClaw pilot retained",
+          "criterion": "Every frozen target for six OSS agents has actual review or explicit unavailable/not-attempted disposition; Hermes/OpenClaw pilot retained; OSS 108 canonical targets separate from granular/control targets, all 18 per agent",
           "status": "pending",
           "evidence": []
         },
@@ -487,13 +487,13 @@
     {
       "id": "C317",
       "title": "Emerging agents research lane",
-      "specAcceptance": "Every frozen target for seven emerging agents has actual review or explicit unavailable/not-attempted disposition and current product identity; All new material assertions independently checked against exact official product/source, scope/lifecycle/mode/date; unknown not inferred as unsupported; Exact-head batch validates; gaps documented; no accepted data modification or fabricated claims.",
+      "specAcceptance": "Every frozen target for seven emerging agents has actual review or explicit unavailable/not-attempted disposition and current product identity; emerging 126 canonical targets separate from granular/control targets, all 18 per agent; All new material assertions independently checked against exact official product/source, scope/lifecycle/mode/date; unknown not inferred as unsupported; Exact-head batch validates; gaps documented; no accepted data modification or fabricated claims.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c317-01",
-          "criterion": "Every frozen target for seven emerging agents has actual review or explicit unavailable/not-attempted disposition and current product identity",
+          "criterion": "Every frozen target for seven emerging agents has actual review or explicit unavailable/not-attempted disposition and current product identity; emerging 126 canonical targets separate from granular/control targets, all 18 per agent",
           "status": "pending",
           "evidence": []
         },
@@ -516,14 +516,14 @@
     },
     {
       "id": "C318",
-      "title": "Integrate reviewed market baseline and report coverage",
-      "specAcceptance": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; Every material claim reviewed, all canonical IDs/URLs/lineage validated; no overwrite of release, legacy mapping, workflow or use-case data; Report actual reviewed/partial/unavailable/unreviewed and scoped assertions; exact feature tree validators and CI pass, no runtime adoption claim.",
+      "title": "Integrate agent profiles and granular/control evidence",
+      "specAcceptance": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21×18 skeletons and nonexclusive mode summaries; Every material claim reviewed, all canonical IDs/URLs/lineage validated; no overwrite of release, legacy mapping, workflow or use-case data; Report actual reviewed/partial/unavailable/unreviewed and scoped assertions; exact feature tree validators and CI pass, no runtime adoption claim.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c318-01",
-          "criterion": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed",
+          "criterion": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21×18 skeletons and nonexclusive mode summaries",
           "status": "pending",
           "evidence": []
         },
@@ -546,14 +546,14 @@
     },
     {
       "id": "C319",
-      "title": "Implement candidate-only incremental refresh CLI",
-      "specAcceptance": "Normalize and compare exact accepted scope/source inputs with material change, explicit correction/removal, no-change/partial/failure distinctions and retained history; Candidate path only; reject stale base/fingerprint, invalid scope/evidence or duplicate/no-op correction and unreviewed promotion; Offline tests verify deterministic repeat, preserved last-success and history, failed/retry/no-change behavior; no schedule/source scope activation.",
+      "title": "Implement candidate-only assessment path refresh",
+      "specAcceptance": "Normalize and compare exact accepted scope/source inputs with material change, explicit correction/removal, no-change/partial/failure distinctions and retained history; refresh precise agent/target-kind/path identity and scope without reclassifying unrelated profile or companion records; Candidate path only; reject stale base/fingerprint, invalid scope/evidence or duplicate/no-op correction and unreviewed promotion; Offline tests verify deterministic repeat, preserved last-success and history, failed/retry/no-change behavior; no schedule/source scope activation.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c319-01",
-          "criterion": "Normalize and compare exact accepted scope/source inputs with material change, explicit correction/removal, no-change/partial/failure distinctions and retained history",
+          "criterion": "Normalize and compare exact accepted scope/source inputs with material change, explicit correction/removal, no-change/partial/failure distinctions and retained history; refresh precise agent/target-kind/path identity and scope without reclassifying unrelated profile or companion records",
           "status": "pending",
           "evidence": []
         },
@@ -577,13 +577,13 @@
     {
       "id": "C320",
       "title": "Run bounded actual source/candidate rehearsal and handoff",
-      "specAcceptance": "Actual bounded official-source attempt and candidate comparison at pinned accepted input; repeat and reproduce no-change or material diff; source/current checks have actual date/time; Failure/partial recovery replay uses legitimate fixture or observed error labeled correctly, retains prior data and last-success; no scheduled-run claim; Independent semantic review and report of exact scopes, limitations and approved/nonapproved sources; Monday audit and use-case boundary unchanged.",
+      "specAcceptance": "Actual bounded official-source attempt and candidate comparison at pinned accepted input; repeat and reproduce no-change or material diff; source/current checks have actual date/time; verify affected canonical/granular/control path and derived mode grouping against exact candidate evidence; Failure/partial recovery replay uses legitimate fixture or observed error labeled correctly, retains prior data and last-success; no scheduled-run claim; Independent semantic review and report of exact scopes, limitations and approved/nonapproved sources; Monday audit and use-case boundary unchanged.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
         {
           "id": "c320-01",
-          "criterion": "Actual bounded official-source attempt and candidate comparison at pinned accepted input; repeat and reproduce no-change or material diff; source/current checks have actual date/time",
+          "criterion": "Actual bounded official-source attempt and candidate comparison at pinned accepted input; repeat and reproduce no-change or material diff; source/current checks have actual date/time; verify affected canonical/granular/control path and derived mode grouping against exact candidate evidence",
           "status": "pending",
           "evidence": []
         },
@@ -606,8 +606,8 @@
     },
     {
       "id": "C321",
-      "title": "Integrated graphical QA and exact-tree CI",
-      "specAcceptance": "Run full offline CI, new validators and strict task/phase CLIs; verify exact merged feature tree, no unintended legacy/data/provenance/schedule changes; Actual graphical QA all 21 agent routes at 320/375/768/1024/1440 plus all domains, representative control groups and unknown/conflict/stale/filter cases; check focus/source/back links and no page-wide overflow; Independent reviewer checks requirement-by-task evidence and exact source claims; block high-impact findings, remediate and re-review updated head.",
+      "title": "Integrated agent-first, domain, comparison and control QA",
+      "specAcceptance": "Run full offline CI, new validators and strict task/phase CLIs; verify exact merged feature tree, no unintended legacy/data/provenance/schedule changes; Actual graphical QA all 21 agent routes at 320/375/768/1024/1440 plus all domains, representative control groups and unknown/conflict/stale/filter cases; check focus/source/back links and no page-wide overflow; all 21 default agent profiles show 18 canonical rows in six themes and mode groups, overlap, filter/reset/switch, all 12 domains, side-by-side comparison and controllability; Independent reviewer checks requirement-by-task evidence and exact source claims; block high-impact findings, remediate and re-review updated head.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
@@ -619,7 +619,7 @@
         },
         {
           "id": "c321-02",
-          "criterion": "Actual graphical QA all 21 agent routes at 320/375/768/1024/1440 plus all domains, representative control groups and unknown/conflict/stale/filter cases; check focus/source/back links and no page-wide overflow",
+          "criterion": "Actual graphical QA all 21 agent routes at 320/375/768/1024/1440 plus all domains, representative control groups and unknown/conflict/stale/filter cases; check focus/source/back links and no page-wide overflow; all 21 default agent profiles show 18 canonical rows in six themes and mode groups, overlap, filter/reset/switch, all 12 domains, side-by-side comparison and controllability",
           "status": "pending",
           "evidence": []
         },
@@ -637,7 +637,7 @@
     {
       "id": "C322",
       "title": "Owner-reviewed Phase 3 publication and reconciliation",
-      "specAcceptance": "Owner approves exact reviewed feature/data PR sequence, serialized merge with expected head and actual integration tree; separate data-only publication when appropriate; Post-merge fetch actual accepted SHA/tree, full CI and strict phase/task gates (no prior workflow/provenance regressions); record PR/reviewer evidence; Reconcile all actual completed criteria and Phase 3 requirement gates with exact evidence; keep remaining source audit live gates independent, no new schedule or deployment.",
+      "specAcceptance": "Owner approves exact reviewed feature/data PR sequence, serialized merge with expected head and actual integration tree; separate data-only publication when appropriate; Post-merge fetch actual accepted SHA/tree, full CI and strict phase/task gates (no prior workflow/provenance regressions); record PR/reviewer evidence; Reconcile all actual completed criteria and Phase 3 requirement gates with exact evidence; keep remaining source audit live gates independent, no new schedule or deployment; reconcile canonical profile, granular/control coverage, six revised product requirements and actual mode-specific evidence separately.",
       "implementation": "not-started",
       "verification": "not-run",
       "acceptance": [
@@ -655,7 +655,7 @@
         },
         {
           "id": "c322-03",
-          "criterion": "Reconcile all actual completed criteria and Phase 3 requirement gates with exact evidence; keep remaining source audit live gates independent, no new schedule or deployment",
+          "criterion": "Reconcile all actual completed criteria and Phase 3 requirement gates with exact evidence; keep remaining source audit live gates independent, no new schedule or deployment; reconcile canonical profile, granular/control coverage, six revised product requirements and actual mode-specific evidence separately",
           "status": "pending",
           "evidence": []
         }
