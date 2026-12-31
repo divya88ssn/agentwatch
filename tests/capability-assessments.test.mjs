@@ -26,7 +26,7 @@ test('actual checked-in documentary dataset is shape-valid',()=>{
 test('separate native and integration paths and typed leaf/facet/control records',()=>{
  valid(fixture,record({id:'synthetic-b',mode:'integration-dependent',pathKey:'slack',scope:{...fixture.scope,prerequisites:['Authorized account','Configured Slack target']}}),
  record({id:'synthetic-c',targetKind:'v2-leaf',targetId:'recurring-execution'}),
- record({id:'synthetic-d',targetKind:'facet',targetId:'platform-model-provider',controlProbeId:'fixture-probe',controlAction:'inspect'}));
+ record({id:'synthetic-d',targetKind:'facet',targetId:'platform-model-provider',controlProbeId:'model-provider-edit',controlAction:'edit',evidenceNote:'Probe model-provider-edit/edit: fictional exact model selection mechanism.',limitations:['Fictional deployment only']}));
  // The same canonical path may have separately scoped versions and modes.
  valid(fixture,record({id:'synthetic-b',scope:{...fixture.scope,version:'fixture-2'},lifecycle:'beta-preview'}),
  record({id:'synthetic-c',mode:'configurable',evidenceState:'documented-conditional'}));
@@ -142,4 +142,18 @@ test('generic multi-product collections cannot authorize arbitrary descendant pa
  valid({...siri,evidenceRefs:[{sourceId:'siri-news',url:'https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/',kind:'official-doc',locator:'Synthetic fixture section'}]});
  const release=context.releases.entries.find(e=>e.agentId==='siri'&&e.sourceId==='siri-newsroom');
  assert.ok(release); valid({...siri,evidenceRefs:[{sourceId:release.sourceId,url:release.url,kind:'official-release',releaseId:release.id,locator:'Synthetic fixture section'}]});
+});
+
+test('C305/C308 evidence href requires explicit absolute HTTPS authority before WHATWG normalization',()=>{
+ const host='hermesagent.com/docs/synthetic-fixture';
+ for(const url of [
+   'https:'+host,'https:/'+host,'https:///'+host,'https:////'+host,
+   'https://\\'+host,'https:\\'+host,
+   'https://hermesagent.com/\t/docs/synthetic-fixture',
+   'https://hermesagent.com/docs/synthetic-fixture\u0000',
+   'https://hermesagent.com/docs/synthetic-fixture\u007f',
+   'http://'+host,'//'+host,'https://@'+host
+ ]) invalid(/URL|Invalid text/,record({evidenceRefs:[ref({url})]}));
+ // Explicit absolute HTTPS remains accepted, including source locator fragment.
+ valid(record({evidenceRefs:[ref({url:'https://'+host+'#exact-section'})]}));
 });

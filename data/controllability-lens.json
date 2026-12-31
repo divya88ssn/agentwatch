@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "id": "instructions-configuration",
+      "name": "Instructions and configuration"
+    },
+    {
+      "id": "context-memory",
+      "name": "Context and memory"
+    },
+    {
+      "id": "skills-expertise",
+      "name": "Skills and expertise"
+    },
+    {
+      "id": "execution-integrations",
+      "name": "Execution and integrations"
+    },
+    {
+      "id": "visibility-evaluation",
+      "name": "Visibility and evaluation"
+    },
+    {
+      "id": "governance-deployment",
+      "name": "Governance and deployment"
+    },
+    {
+      "id": "portability-conditions",
+      "name": "Portability conditions"
+    }
+  ],
+  "probes": [
+    {
+      "groupId": "instructions-configuration",
+      "id": "profile-instruction-edit",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "action": "edit",
+      "definition": "Change the instructions/configuration assigned to a specific agent profile, within documented permissions.",
+      "evidenceRequired": "Official product documentation must locate an exact supported edit mechanism and identify the profile scope and permissions or restrictions.",
+      "exclusions": "Creating a profile, prompting, inspecting configuration, or changing a global preference does not establish profile instruction editing.",
+      "rationale": "High leverage starting point for independent behavior changes; not evidence of versioning, approval or rollback."
+    },
+    {
+      "groupId": "context-memory",
+      "id": "long-term-memory-inspect",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "action": "inspect",
+      "definition": "Inspect persisted long-term memory contents through an explicitly documented interface.",
+      "evidenceRequired": "Locate documented read/inspection of stored memory with product, retention/deployment and access scope; distinguish memory from conversation history.",
+      "exclusions": "Recall, retrieval, conversation history, raw document storage, or editing memory alone do not establish memory inspection.",
+      "rationale": "Directly addresses inspection of accumulated context; does not establish edit or export."
+    },
+    {
+      "groupId": "skills-expertise",
+      "id": "skill-authoring-edit",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "action": "edit",
+      "definition": "Modify an existing reusable procedural skill artifact that the agent consumes, within documented permitted scope.",
+      "evidenceRequired": "Locate independently documented modification of an existing reusable skill artifact, including the exact editing mechanism, product scope, permissions and configuration prerequisites.",
+      "exclusions": "Creation or authoring alone (including immutable create-only skills), generic configuration or file editing, invoking a skill, and writing a one-off prompt do not establish modification of an existing skill consumed by the agent.",
+      "rationale": "Determines whether an explicit reusable procedure can be maintained; no claim of validated expertise."
+    },
+    {
+      "groupId": "execution-integrations",
+      "id": "model-provider-edit",
+      "targetKind": "facet",
+      "targetId": "platform-model-provider",
+      "action": "edit",
+      "definition": "Select or change the actual model or provider used by the agent, within documented deployment and plan constraints.",
+      "evidenceRequired": "Locate the agent-specific model/provider choice mechanism, scope, supported selection and access or configuration prerequisites.",
+      "exclusions": "Underlying model branding, a model in an adjacent product, or automatic opaque routing does not establish user-controlled selection.",
+      "rationale": "Model choice is the required facet; no inheritance from the legacy model-provider ID."
+    },
+    {
+      "groupId": "visibility-evaluation",
+      "id": "trace-access-inspect",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "action": "inspect",
+      "definition": "Inspect recorded agent execution traces with documented step or tool-call visibility.",
+      "evidenceRequired": "Locate trace access documentation identifying visible artifacts, granularity, permissions and deployment limitations.",
+      "exclusions": "Generic usage analytics, a completion message, or a chat transcript does not establish trace access, replay or evaluation.",
+      "rationale": "Tests a prerequisite for behavioral debugging without claiming replay or test execution."
+    },
+    {
+      "groupId": "governance-deployment",
+      "id": "approval-gates-approve",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "action": "approve",
+      "definition": "Approve or deny a gated agent action before that action proceeds in the documented enforcement context.",
+      "evidenceRequired": "Locate documentation of the actual pre-action gate, action scope, approver and permission or enforcement limitations.",
+      "exclusions": "An optional instruction to ask, a notification after completion, or a generic security setting does not establish a pre-action approval gate.",
+      "rationale": "Separates documented control over a scoped action from hard enforcement or platform-wide guarantees."
+    },
+    {
+      "groupId": "portability-conditions",
+      "id": "skill-export",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "action": "export",
+      "definition": "Export a reusable skill or its procedure as a documented portable artifact or explicitly documented file format.",
+      "evidenceRequired": "Locate an export or documented artifact extraction route, format, dependencies and constraints; destination compatibility only if explicitly documented.",
+      "exclusions": "Sharing a link, marketplace listing, or generic file access does not establish skill export; export does not establish successful transfer or equivalent behavior.",
+      "rationale": "Identifies a bounded transfer prerequisite; no runtime experiment, destination compatibility or expertise-portability claim."
+    }
+  ]
+}
