@@ -28,3 +28,8 @@ F3-F06: Agent-first canonical profile and within-capability mode grouping are th
 Additive taxonomy with 12 domains, 56 specified leaves, one explicit model-provider facet and 18 unique scoped legacy crosswalk links. Exact candidate and legacy file hashes, relation decisions and test-fixture limitations are in [C302 verification](c302-verification.md). No support inferred by association; independent review required before integration.
 
 - C302-F01: independent exact-head semantic definition, crosswalk, typed identity/collision and freeze-hash review PASS for `e91a61371d9d54d16b10da262479ecb0cd0d6355` ([disposition](https://github.com/divya88ssn/agentwatch/pull/30#issuecomment-8255709120)); frozen bytes unchanged. C302 verification reconciled; C301 unchanged, no P3 product gate or coverage credit. Next: integrate independently verified C302 and start C303/C304 from the accepted integration head.
+
+## C303 author candidate
+Frozen taxonomy validator enforces reviewed hashes and structural negative cases; canonical skeleton exposes all 378 rows without asserting support. Typed discovery relations never project evidence. C303 partial until independent exact-head review; C304 remains isolated. See [C303 verification](c303-verification.md).
+
+- C303-F01: independent exact-head review PASS of `edacb4b44f72ae1654b130bd03f1296460881bad` ([disposition](https://github.com/divya88ssn/agentwatch/pull/31#issuecomment-8255815319)); C303 alone reconciled to 3/3 acceptance criteria passed. The exact frozen taxonomy and canonical profile skeleton remain unchanged; no new support evidence or P3 product gate. Next: check reconciliation CI, integrate with the independent C304 lane and execute downstream evidence projection.
