@@ -1,0 +1,416 @@
+{
+  "actualSha": "15aacf7d12e4ec1517ef293be7be66ad362c2a7f",
+  "priorSha": "de1e0775117c3f770019b5bd574c7589708bb2e9",
+  "work": 1109,
+  "untouched": 67,
+  "leafCells": 1176,
+  "material": 422,
+  "releasedOrPreview": 413,
+  "plannedOnly": 3,
+  "unknownLifecycleOnly": 6,
+  "noMaterial": 754,
+  "records": 630,
+  "coverageCells": 1701,
+  "nonLeafPreserved": {
+    "facet control": 21,
+    "legacy": 378,
+    "v2-leaf control": 126
+  },
+  "genericFacetsOutsideScope": 21,
+  "leafOutcomes": {
+    "checked-no-qualifying-evidence": 147,
+    "documented": 330,
+    "partial": 699
+  },
+  "leafPositivePathLifecycles": {
+    "beta-preview": 70,
+    "planned": 3,
+    "released": 350,
+    "unknown": 6
+  },
+  "leafPositivePathModes": {
+    "configurable": 91,
+    "custom-build-required": 3,
+    "integration-dependent": 97,
+    "native": 238
+  },
+  "waves": [
+    {
+      "wave": "pilot",
+      "attempted": 27,
+      "accessed": 27,
+      "reviewed": 27,
+      "materialCells": 8,
+      "paths": 11,
+      "blocked": 0,
+      "outcomes": {
+        "checked-no-qualifying-evidence": 7,
+        "documented": 11,
+        "partial": 9
+      },
+      "sourceChecks": 50
+    },
+    {
+      "wave": "depth",
+      "attempted": 425,
+      "accessed": 425,
+      "reviewed": 425,
+      "materialCells": 65,
+      "paths": 66,
+      "blocked": 0,
+      "outcomes": {
+        "checked-no-qualifying-evidence": 54,
+        "documented": 88,
+        "partial": 283
+      },
+      "sourceChecks": 1135
+    },
+    {
+      "wave": "high-breadth",
+      "attempted": 366,
+      "accessed": 366,
+      "reviewed": 366,
+      "materialCells": 126,
+      "paths": 128,
+      "blocked": 0,
+      "outcomes": {
+        "checked-no-qualifying-evidence": 49,
+        "documented": 86,
+        "partial": 231
+      },
+      "sourceChecks": 981
+    },
+    {
+      "wave": "remaining-breadth",
+      "attempted": 291,
+      "accessed": 291,
+      "reviewed": 291,
+      "materialCells": 107,
+      "paths": 108,
+      "blocked": 0,
+      "outcomes": {
+        "checked-no-qualifying-evidence": 37,
+        "documented": 78,
+        "partial": 176
+      },
+      "sourceChecks": 777
+    }
+  ],
+  "byAgent": {
+    "dots": {
+      "total": 56,
+      "material": 22,
+      "releasedOrPreview": 22,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 34
+    },
+    "duet": {
+      "total": 56,
+      "material": 21,
+      "releasedOrPreview": 21,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 35
+    },
+    "muse": {
+      "total": 56,
+      "material": 18,
+      "releasedOrPreview": 18,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 38
+    },
+    "spark": {
+      "total": 56,
+      "material": 27,
+      "releasedOrPreview": 27,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 29
+    },
+    "grok-bot": {
+      "total": 56,
+      "material": 29,
+      "releasedOrPreview": 29,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 27
+    },
+    "perplexity": {
+      "total": 56,
+      "material": 29,
+      "releasedOrPreview": 26,
+      "plannedOnly": 3,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 27
+    },
+    "manus-cue": {
+      "total": 56,
+      "material": 22,
+      "releasedOrPreview": 22,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 34
+    },
+    "siri": {
+      "total": 56,
+      "material": 7,
+      "releasedOrPreview": 7,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 49
+    },
+    "openclaw": {
+      "total": 56,
+      "material": 46,
+      "releasedOrPreview": 46,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 10
+    },
+    "hermes": {
+      "total": 56,
+      "material": 52,
+      "releasedOrPreview": 52,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 4
+    },
+    "nod": {
+      "total": 56,
+      "material": 26,
+      "releasedOrPreview": 26,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 30
+    },
+    "khoj": {
+      "total": 56,
+      "material": 9,
+      "releasedOrPreview": 9,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 47
+    },
+    "open-interpreter": {
+      "total": 56,
+      "material": 7,
+      "releasedOrPreview": 5,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 2,
+      "noMaterial": 49
+    },
+    "nanoclaw": {
+      "total": 56,
+      "material": 25,
+      "releasedOrPreview": 21,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 4,
+      "noMaterial": 31
+    },
+    "instinct": {
+      "total": 56,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 56
+    },
+    "poke": {
+      "total": 56,
+      "material": 5,
+      "releasedOrPreview": 5,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 51
+    },
+    "alien": {
+      "total": 56,
+      "material": 10,
+      "releasedOrPreview": 10,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 46
+    },
+    "fo": {
+      "total": 56,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 56
+    },
+    "town": {
+      "total": 56,
+      "material": 31,
+      "releasedOrPreview": 31,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 25
+    },
+    "lindy": {
+      "total": 56,
+      "material": 31,
+      "releasedOrPreview": 31,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 25
+    },
+    "tomo": {
+      "total": 56,
+      "material": 5,
+      "releasedOrPreview": 5,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 51
+    }
+  },
+  "byDomain": {
+    "governance": {
+      "total": 147,
+      "material": 56,
+      "releasedOrPreview": 54,
+      "plannedOnly": 2,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 91
+    },
+    "memory": {
+      "total": 105,
+      "material": 37,
+      "releasedOrPreview": 37,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 68
+    },
+    "integration": {
+      "total": 105,
+      "material": 38,
+      "releasedOrPreview": 38,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 67
+    },
+    "execution": {
+      "total": 84,
+      "material": 35,
+      "releasedOrPreview": 34,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 1,
+      "noMaterial": 49
+    },
+    "persistence": {
+      "total": 63,
+      "material": 24,
+      "releasedOrPreview": 23,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 1,
+      "noMaterial": 39
+    },
+    "reasoning": {
+      "total": 84,
+      "material": 16,
+      "releasedOrPreview": 16,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 68
+    },
+    "system-creation": {
+      "total": 84,
+      "material": 16,
+      "releasedOrPreview": 16,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 68
+    },
+    "knowledge-management": {
+      "total": 126,
+      "material": 33,
+      "releasedOrPreview": 32,
+      "plannedOnly": 1,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 93
+    },
+    "interaction": {
+      "total": 126,
+      "material": 80,
+      "releasedOrPreview": 78,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 2,
+      "noMaterial": 46
+    },
+    "orchestration": {
+      "total": 84,
+      "material": 24,
+      "releasedOrPreview": 24,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 60
+    },
+    "learning": {
+      "total": 84,
+      "material": 26,
+      "releasedOrPreview": 26,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 0,
+      "noMaterial": 58
+    },
+    "automation": {
+      "total": 84,
+      "material": 37,
+      "releasedOrPreview": 35,
+      "plannedOnly": 0,
+      "unknownLifecycleOnly": 2,
+      "noMaterial": 47
+    }
+  },
+  "plannedKeys": [
+    [
+      "perplexity",
+      "v2-leaf",
+      "approval-gates"
+    ],
+    [
+      "perplexity",
+      "v2-leaf",
+      "audit-trails"
+    ],
+    [
+      "perplexity",
+      "v2-leaf",
+      "source-citations"
+    ]
+  ],
+  "unknownLifecycleKeys": [
+    [
+      "nanoclaw",
+      "v2-leaf",
+      "background-execution"
+    ],
+    [
+      "nanoclaw",
+      "v2-leaf",
+      "chat-interface"
+    ],
+    [
+      "nanoclaw",
+      "v2-leaf",
+      "event-execution"
+    ],
+    [
+      "nanoclaw",
+      "v2-leaf",
+      "recurring-execution"
+    ],
+    [
+      "open-interpreter",
+      "v2-leaf",
+      "browser-execution"
+    ],
+    [
+      "open-interpreter",
+      "v2-leaf",
+      "chat-interface"
+    ]
+  ]
+}

@@ -1,0 +1,4412 @@
+{
+  "classification": "actual accepted main production build",
+  "projection": {
+    "caseCount": 200,
+    "expectedCellObservations": 11067,
+    "actualCellObservations": 11067,
+    "discrepancies": [],
+    "pageErrors": [],
+    "blockedExternalRequests": []
+  },
+  "recordDetails": {
+    "total": 429,
+    "passed": 429,
+    "fields": 12013,
+    "fieldsPassed": 12013
+  },
+  "walkthroughs": [
+    {
+      "name": "OSS Memory mode and detail/back/focus",
+      "passed": true
+    },
+    {
+      "name": "Managed Dots Integration positive and unverified",
+      "passed": true
+    },
+    {
+      "name": "Emerging unknown vs peer and actual empty modes",
+      "passed": true
+    },
+    {
+      "name": "Generic facet unknown and no control inference",
+      "passed": true
+    },
+    {
+      "name": "Dots reviewed unresolved detail",
+      "passed": true
+    },
+    {
+      "name": "Historical navigation, compare, controllability, mobile direct details",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "blocked": [],
+  "remainingBreadthDetails": [
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "api-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "api-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "conditional-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "dashboard-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "database-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "durable-checkpoints"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "experience-accumulation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "mcp-server"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "messaging-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "result-delivery"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "schedule-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "skill-reuse"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "voice-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "webhook-integration"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    }
+  ]
+}

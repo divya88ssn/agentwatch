@@ -1,7 +1,14 @@
 import fs from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
 import {loadExpansionContext,fingerprint,verifyAcceptedExpansion} from '../../../../../../scripts/validate-capability-evidence-expansion.mjs';
 import {composeEvidenceExpansion,expansionKey as key} from '../../../../../../src/capability-evidence-expansion.mjs';
-const c=loadExpansionContext(),args=process.argv.slice(2),classification=args.length?'candidate-only':'actual accepted main';
+const c=loadExpansionContext(),args=process.argv.slice(2);
+const root=fileURLToPath(new URL('../../../../../../',import.meta.url));
+// A committed activation candidate can validate stage proofs without being on main.
+// Caller must fetch the canonical remote before using the actual-main label.
+const ref=(r)=>execFileSync('git',['rev-parse',r],{cwd:root,encoding:'utf8'}).trim();
+const classification=args.length?'candidate-only':ref('HEAD')===ref('refs/remotes/origin/main')?'actual accepted main':'validated committed candidate — not actual main';
 const overlay=args.length?{...c.overlay,waves:[...c.overlay.waves,{waveId:'remaining-breadth',packets:args.map(p=>JSON.parse(fs.readFileSync(p,'utf8')))}]}:c.overlay;
 if(!args.length)verifyAcceptedExpansion(c);
 const check=(x,msg)=>{if(!x)throw Error(msg)};

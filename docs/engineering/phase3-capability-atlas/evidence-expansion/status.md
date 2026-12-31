@@ -1,20 +1,20 @@
-# CEE status — high breadth accepted; final remaining-breadth candidate under integration
+# CEE status — all four source-evidence expansion waves active; actual cumulative UI audit verified
 
-**Updated December 31, 2026, Eastern.** Documentary research dispositions, not runtime support.
+**Updated December 31, 2026, Eastern.** Actual accepted proof and counts, not runtime support.
 
-- Pilot and depth accepted ([PR72](https://github.com/divya88ssn/agentwatch/pull/72#issuecomment-8266546380), [PR76](https://github.com/divya88ssn/agentwatch/pull/76#issuecomment-8267316935)); high breadth actually active at `de1e0775117c3f770019b5bd574c7589708bb2e9` ([PR79 actual CI/UI audit](https://github.com/divya88ssn/agentwatch/pull/79#issuecomment-8267715024)). Actual accepted 818/1,109 expansion keys,199 newly material including 3 planned. 885/1,176 leaf cells reviewed,315 materially recorded including planned. 522 records/1,410 coverage cells.
-- Final 291-cell wave ran immediately after high breadth acceptance with concurrent original-source authors and independent reviewers. All 291 attempted/accessed/reviewed, 107 new material cells/108 paths,78 documented,176 partial,37 checked no qualifying,0 blocked. [Final candidate and complete per-agent/domain coverage projection](remaining-breadth/README.md). Candidate-only until owner stage and actual-proof activation. Task 09 actual all-cell audit must be recorded on actual final accepted main.
-- User-approved execution instructions active; no new source identities or scheduled maintenance activation.
+- All original pilot/depth/high-breadth/final breadth waves activated; final actual accepted main `15aacf7d12e4ec1517ef293be7be66ad362c2a7f` / tree `38a894f77773e93debbe387fb8e9c8cbccc8c565` ([PR82](https://github.com/divya88ssn/agentwatch/pull/82)). Actual 211/211 tests, seven validators and build, strict existing gates. All actual four stage proof receipts validated.
+- [Final cumulative acceptance and actual exhaustive audit](final-acceptance/README.md): 1,176/1,176 leaf cells reviewed, 422 materially recorded incl 3 planned-only and 6 other unknown lifecycle, 754 without material. 0 pending/blocked exact expansion cells. Actual 1,197/1,197 all-leaf+facet routes, 8,379 checks; 200 filter/reset scenarios, 11,067 observations; 429 record drilldowns, 12,013 fields, 291 final-wave routes, 6 walkthroughs. No discrepancies or errors.
+- Task 08 complete; task 09 actual technical verification complete, E10 final owner review of acceptance report pending. Tasks 10–12 remain separately scoped weekly maintenance implementation/operational verification, not part of this one-time evidence exercise. No source scope/schedule changes. Legacy Phase 3 task and criterion ledgers remain unchanged.
 
-| Wave | Planned | Accepted attempted/accessed/reviewed | New accepted material | Accepted not attempted |
-|---|---:|---:|---:|---:|
-| Pilot | 27 | 27/27/27 | 8 | 0 |
-| Depth | 425 | 425/425/425 | 65 | 0 |
-| High breadth | 366 | 366/366/366 | 126 | 0 |
-| Remaining breadth | 291 | 0/0/0 | 0 | 291 |
-| Total | 1109 | 818/818/818 | 199 | 291 |
+| Wave | Planned | Accepted attempted/accessed/reviewed | Newly material cells | New paths | Pending/blocked |
+|---|---:|---:|---:|---:|---:|
+| Pilot | 27 | 27/27/27 | 8 | 11 | 0 |
+| Depth | 425 | 425/425/425 | 65 | 66 | 0 |
+| High breadth | 366 | 366/366/366 | 126 | 128 | 0 |
+| Remaining breadth | 291 | 291/291/291 | 107 | 108 | 0 |
+| Total | 1109 | 1109/1109/1109 | 306 | 313 | 0 |
 
-**IMO tasks 7/12 accepted; IMO08 final candidate integration and owner gates pending; IMO09 final actual UI verification pending.** Tasks 10–12 separate maintenance engineering/operational gates, not completed by scheduling alone. Original Phase3 ledger unchanged.
+**Consolidated IMO: 9/12 technically verified, with final owner E10 review of task 09 report pending.** 67 excluded originally documented baseline leaves preserved, canonical/control/facet boundaries unchanged. The three remaining tasks require maintenance engineering and a real scheduled run; no further maintenance work authorized by this checkpoint.
 
 ## Historical checkpoint record (as recorded at candidate stage)
 
