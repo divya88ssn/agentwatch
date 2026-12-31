@@ -1,0 +1,35 @@
+{
+  "base": "f7ff8fb2e3633a4b09464e1f2193cb440c14f259",
+  "baseTree": "ec918e0bdb39f15b4175dc9c4c4dbe10131c590c",
+  "browserVersion": "158.0.8127.0",
+  "syntheticConflictFixture": false,
+  "checks": [
+    {
+      "check": "1440/age-display-policy",
+      "result": "pass",
+      "observed": {
+        "clockSnapshot": "2027-04-10T12:00:00.000Z",
+        "cutoffs": [
+          7,
+          30,
+          90
+        ],
+        "all21CanonicalGranularControl": true,
+        "lastSuccessPreserved": true,
+        "researchFollowupLabel": true,
+        "resetRestoresDefault": true
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "1440-stale-detail.png",
+      "sha256": "916c50e803d86f68786d42b49f60ed0487aa40b108511723a591f27929ae74da"
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "summary": {
+    "pass": 1
+  }
+}

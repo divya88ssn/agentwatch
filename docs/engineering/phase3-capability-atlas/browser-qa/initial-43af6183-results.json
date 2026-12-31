@@ -1,0 +1,2979 @@
+{
+  "base": "43af6183af36a6ac1e9d9f84b9062f5dcc981480",
+  "baseTree": "0e465a943a046083eed82695f97955d895098a8c",
+  "browserVersion": "158.0.8127.0",
+  "checks": [
+    {
+      "check": "320/profile/dots",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/duet",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 4,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 6
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 4,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 6
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/muse",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 5,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 11
+        },
+        "modeVisible": {
+          "native": 5,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 11
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/spark",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 6,
+          "integration-dependent": 3,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 6,
+          "integration-dependent": 3,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/grok-bot",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "modeVisible": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/perplexity",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 1,
+          "configurable": 2,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 15
+        },
+        "modeVisible": {
+          "native": 1,
+          "configurable": 2,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 15
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/manus-cue",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 2,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 12
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 2,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 12
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/siri",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/openclaw",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 2,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 8
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 2,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 8
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/hermes",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 9,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 9,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "320/profile/nod",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 11,
+          "configurable": 1,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 4
+        },
+        "modeVisible": {
+          "native": 11,
+          "configurable": 1,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 4
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/khoj",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/open-interpreter",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/nanoclaw",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 3,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 9
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 3,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 9
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/instinct",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/poke",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "320/profile/alien",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "320/profile/fo",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "320/profile/town",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 4,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 4,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "320/profile/lindy",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 5,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 5,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "320/profile/tomo",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "320/profile-filters",
+      "result": "pass",
+      "observed": [
+        {
+          "rows": 18,
+          "modeFull": {
+            "native": 6,
+            "configurable": 2,
+            "integration-dependent": 2,
+            "custom-build-required": 0,
+            "unsupported": 0,
+            "unverified": 8
+          },
+          "modeVisible": {
+            "native": 6,
+            "configurable": 2,
+            "integration-dependent": 2,
+            "custom-build-required": 0,
+            "unsupported": 0,
+            "unverified": 8
+          },
+          "overlap": false
+        },
+        null
+      ]
+    },
+    {
+      "check": "320/domains",
+      "result": "pass",
+      "observed": {
+        "domains": 12,
+        "leaves": 56,
+        "facet": 1
+      }
+    },
+    {
+      "check": "320/comparison",
+      "result": "pass",
+      "observed": {
+        "maxAgents": 21,
+        "canonicalTargets": 18,
+        "granularAndFacetTargets": 57
+      }
+    },
+    {
+      "check": "320/controls",
+      "result": "pass",
+      "observed": {
+        "groups": 7,
+        "typedProbeDrilldowns": 7
+      }
+    },
+    {
+      "check": "320/continuity",
+      "result": "pass",
+      "observed": {
+        "exactOfficialSource": "https://docs.openclaw.ai/releases/2026.11.10",
+        "legacyVsLeaf": true,
+        "contextBack": true
+      }
+    },
+    {
+      "check": "320/legacy-routes",
+      "result": "pass",
+      "observed": {
+        "invalidFallbacks": 5
+      }
+    },
+    {
+      "check": "375/profile/dots",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/duet",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 4,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 6
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 4,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 6
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/muse",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 5,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 11
+        },
+        "modeVisible": {
+          "native": 5,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 11
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/spark",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 6,
+          "integration-dependent": 3,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 6,
+          "integration-dependent": 3,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/grok-bot",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "modeVisible": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/perplexity",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 1,
+          "configurable": 2,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 15
+        },
+        "modeVisible": {
+          "native": 1,
+          "configurable": 2,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 15
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/manus-cue",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 2,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 12
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 2,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 12
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/siri",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/openclaw",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 2,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 8
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 2,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 8
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/hermes",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 9,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 9,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "375/profile/nod",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 11,
+          "configurable": 1,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 4
+        },
+        "modeVisible": {
+          "native": 11,
+          "configurable": 1,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 4
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/khoj",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/open-interpreter",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/nanoclaw",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 3,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 9
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 3,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 9
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/instinct",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/poke",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "375/profile/alien",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "375/profile/fo",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "375/profile/town",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 4,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 4,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "375/profile/lindy",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 5,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 5,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "375/profile/tomo",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "375/profile-filters",
+      "result": "pass",
+      "observed": [
+        {
+          "rows": 18,
+          "modeFull": {
+            "native": 6,
+            "configurable": 2,
+            "integration-dependent": 2,
+            "custom-build-required": 0,
+            "unsupported": 0,
+            "unverified": 8
+          },
+          "modeVisible": {
+            "native": 6,
+            "configurable": 2,
+            "integration-dependent": 2,
+            "custom-build-required": 0,
+            "unsupported": 0,
+            "unverified": 8
+          },
+          "overlap": false
+        },
+        null
+      ]
+    },
+    {
+      "check": "375/domains",
+      "result": "pass",
+      "observed": {
+        "domains": 12,
+        "leaves": 56,
+        "facet": 1
+      }
+    },
+    {
+      "check": "375/comparison",
+      "result": "pass",
+      "observed": {
+        "maxAgents": 21,
+        "canonicalTargets": 18,
+        "granularAndFacetTargets": 57
+      }
+    },
+    {
+      "check": "375/controls",
+      "result": "pass",
+      "observed": {
+        "groups": 7,
+        "typedProbeDrilldowns": 7
+      }
+    },
+    {
+      "check": "375/continuity",
+      "result": "pass",
+      "observed": {
+        "exactOfficialSource": "https://docs.openclaw.ai/releases/2026.11.10",
+        "legacyVsLeaf": true,
+        "contextBack": true
+      }
+    },
+    {
+      "check": "375/legacy-routes",
+      "result": "pass",
+      "observed": {
+        "invalidFallbacks": 5
+      }
+    },
+    {
+      "check": "768/profile/dots",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/duet",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 4,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 6
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 4,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 6
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/muse",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 5,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 11
+        },
+        "modeVisible": {
+          "native": 5,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 11
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/spark",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 6,
+          "integration-dependent": 3,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 6,
+          "integration-dependent": 3,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/grok-bot",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "modeVisible": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/perplexity",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 1,
+          "configurable": 2,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 15
+        },
+        "modeVisible": {
+          "native": 1,
+          "configurable": 2,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 15
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/manus-cue",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 2,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 12
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 2,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 12
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/siri",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/openclaw",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 2,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 8
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 2,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 8
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/hermes",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 9,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 9,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "768/profile/nod",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 11,
+          "configurable": 1,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 4
+        },
+        "modeVisible": {
+          "native": 11,
+          "configurable": 1,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 4
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/khoj",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/open-interpreter",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/nanoclaw",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 3,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 9
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 3,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 9
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/instinct",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/poke",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "768/profile/alien",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "768/profile/fo",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "768/profile/town",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 4,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 4,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "768/profile/lindy",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 5,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 5,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "768/profile/tomo",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "768/profile-filters",
+      "result": "pass",
+      "observed": [
+        {
+          "rows": 18,
+          "modeFull": {
+            "native": 6,
+            "configurable": 2,
+            "integration-dependent": 2,
+            "custom-build-required": 0,
+            "unsupported": 0,
+            "unverified": 8
+          },
+          "modeVisible": {
+            "native": 6,
+            "configurable": 2,
+            "integration-dependent": 2,
+            "custom-build-required": 0,
+            "unsupported": 0,
+            "unverified": 8
+          },
+          "overlap": false
+        },
+        null
+      ]
+    },
+    {
+      "check": "768/domains",
+      "result": "pass",
+      "observed": {
+        "domains": 12,
+        "leaves": 56,
+        "facet": 1
+      }
+    },
+    {
+      "check": "768/comparison",
+      "result": "pass",
+      "observed": {
+        "maxAgents": 21,
+        "canonicalTargets": 18,
+        "granularAndFacetTargets": 57
+      }
+    },
+    {
+      "check": "768/controls",
+      "result": "pass",
+      "observed": {
+        "groups": 7,
+        "typedProbeDrilldowns": 7
+      }
+    },
+    {
+      "check": "768/continuity",
+      "result": "pass",
+      "observed": {
+        "exactOfficialSource": "https://docs.openclaw.ai/releases/2026.11.10",
+        "legacyVsLeaf": true,
+        "contextBack": true
+      }
+    },
+    {
+      "check": "768/legacy-routes",
+      "result": "pass",
+      "observed": {
+        "invalidFallbacks": 5
+      }
+    },
+    {
+      "check": "1024/profile/dots",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/duet",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 4,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 6
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 4,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 6
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/muse",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 5,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 11
+        },
+        "modeVisible": {
+          "native": 5,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 11
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/spark",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 6,
+          "integration-dependent": 3,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 6,
+          "integration-dependent": 3,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/grok-bot",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "modeVisible": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/perplexity",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 1,
+          "configurable": 2,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 15
+        },
+        "modeVisible": {
+          "native": 1,
+          "configurable": 2,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 15
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/manus-cue",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 2,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 12
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 2,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 12
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/siri",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/openclaw",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 2,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 8
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 2,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 8
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/hermes",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 9,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 9,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1024/profile/nod",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 11,
+          "configurable": 1,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 4
+        },
+        "modeVisible": {
+          "native": 11,
+          "configurable": 1,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 4
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/khoj",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/open-interpreter",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/nanoclaw",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 3,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 9
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 3,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 9
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/instinct",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/poke",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1024/profile/alien",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1024/profile/fo",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1024/profile/town",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 4,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 4,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1024/profile/lindy",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 5,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 5,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1024/profile/tomo",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1024/profile-filters",
+      "result": "pass",
+      "observed": [
+        {
+          "rows": 18,
+          "modeFull": {
+            "native": 6,
+            "configurable": 2,
+            "integration-dependent": 2,
+            "custom-build-required": 0,
+            "unsupported": 0,
+            "unverified": 8
+          },
+          "modeVisible": {
+            "native": 6,
+            "configurable": 2,
+            "integration-dependent": 2,
+            "custom-build-required": 0,
+            "unsupported": 0,
+            "unverified": 8
+          },
+          "overlap": false
+        },
+        null
+      ]
+    },
+    {
+      "check": "1024/domains",
+      "result": "pass",
+      "observed": {
+        "domains": 12,
+        "leaves": 56,
+        "facet": 1
+      }
+    },
+    {
+      "check": "1024/comparison",
+      "result": "pass",
+      "observed": {
+        "maxAgents": 21,
+        "canonicalTargets": 18,
+        "granularAndFacetTargets": 57
+      }
+    },
+    {
+      "check": "1024/controls",
+      "result": "pass",
+      "observed": {
+        "groups": 7,
+        "typedProbeDrilldowns": 7
+      }
+    },
+    {
+      "check": "1024/continuity",
+      "result": "pass",
+      "observed": {
+        "exactOfficialSource": "https://docs.openclaw.ai/releases/2026.11.10",
+        "legacyVsLeaf": true,
+        "contextBack": true
+      }
+    },
+    {
+      "check": "1024/legacy-routes",
+      "result": "pass",
+      "observed": {
+        "invalidFallbacks": 5
+      }
+    },
+    {
+      "check": "1440/profile/dots",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/duet",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 4,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 6
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 4,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 6
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/muse",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 5,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 11
+        },
+        "modeVisible": {
+          "native": 5,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 11
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/spark",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 6,
+          "integration-dependent": 3,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 6,
+          "integration-dependent": 3,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 5
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/grok-bot",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "modeVisible": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/perplexity",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 1,
+          "configurable": 2,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 15
+        },
+        "modeVisible": {
+          "native": 1,
+          "configurable": 2,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 15
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/manus-cue",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 2,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 12
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 2,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 12
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/siri",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/openclaw",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 6,
+          "configurable": 2,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 8
+        },
+        "modeVisible": {
+          "native": 6,
+          "configurable": 2,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 8
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/hermes",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 9,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 9,
+          "configurable": 5,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1440/profile/nod",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 11,
+          "configurable": 1,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 4
+        },
+        "modeVisible": {
+          "native": 11,
+          "configurable": 1,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 4
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/khoj",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 10
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/open-interpreter",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 14
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/nanoclaw",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 3,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 9
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 3,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 9
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/instinct",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/poke",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 0,
+          "integration-dependent": 2,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1440/profile/alien",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 1,
+          "integration-dependent": 1,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1440/profile/fo",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 0,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": false
+      }
+    },
+    {
+      "check": "1440/profile/town",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 4,
+          "configurable": 4,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 4,
+          "configurable": 4,
+          "integration-dependent": 6,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1440/profile/lindy",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 5,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 3,
+          "configurable": 4,
+          "integration-dependent": 5,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1440/profile/tomo",
+      "result": "pass",
+      "observed": {
+        "rows": 18,
+        "modeFull": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "modeVisible": {
+          "native": 2,
+          "configurable": 0,
+          "integration-dependent": 0,
+          "custom-build-required": 0,
+          "unsupported": 0,
+          "unverified": 18
+        },
+        "overlap": true
+      }
+    },
+    {
+      "check": "1440/profile-filters",
+      "result": "pass",
+      "observed": [
+        {
+          "rows": 18,
+          "modeFull": {
+            "native": 6,
+            "configurable": 2,
+            "integration-dependent": 2,
+            "custom-build-required": 0,
+            "unsupported": 0,
+            "unverified": 8
+          },
+          "modeVisible": {
+            "native": 6,
+            "configurable": 2,
+            "integration-dependent": 2,
+            "custom-build-required": 0,
+            "unsupported": 0,
+            "unverified": 8
+          },
+          "overlap": false
+        },
+        null
+      ]
+    },
+    {
+      "check": "1440/domains",
+      "result": "pass",
+      "observed": {
+        "domains": 12,
+        "leaves": 56,
+        "facet": 1
+      }
+    },
+    {
+      "check": "1440/comparison",
+      "result": "pass",
+      "observed": {
+        "maxAgents": 21,
+        "canonicalTargets": 18,
+        "granularAndFacetTargets": 57
+      }
+    },
+    {
+      "check": "1440/controls",
+      "result": "pass",
+      "observed": {
+        "groups": 7,
+        "typedProbeDrilldowns": 7
+      }
+    },
+    {
+      "check": "1440/continuity",
+      "result": "pass",
+      "observed": {
+        "exactOfficialSource": "https://docs.openclaw.ai/releases/2026.11.10",
+        "legacyVsLeaf": true,
+        "contextBack": true
+      }
+    },
+    {
+      "check": "1440/legacy-routes",
+      "result": "pass",
+      "observed": {
+        "invalidFallbacks": 5
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "320-profile.png",
+      "sha256": "afcb8d979a89159a9762cdc02a66f49a78ddd30c55ed256fa9f0c5f4730b9ce4"
+    },
+    {
+      "file": "320-domains.png",
+      "sha256": "f7b784be7d993d422dd43ff305f3914d3a9245168e267876e2af259edd5def98"
+    },
+    {
+      "file": "320-compare.png",
+      "sha256": "6237dbd936a110f4c2043f6ae208c523cddb4f00d47b99e53c651297a2c2b684"
+    },
+    {
+      "file": "320-controls.png",
+      "sha256": "a0b61d6ef6d51e62907325723f6ebd9c8721f1606e420f5d274af58e9bb35e90"
+    },
+    {
+      "file": "320-detail.png",
+      "sha256": "2f2945c884ff73ca0d38f2f6c29a7f1224fdec6d9a48c5dac22ca030f159d82e"
+    },
+    {
+      "file": "375-profile.png",
+      "sha256": "73ab1ae68a088f667dacf085110f8d5f30d85c6e3dc127d0a7001579ee5bb775"
+    },
+    {
+      "file": "375-domains.png",
+      "sha256": "21ac59d9d3d8ee2544da2a258c48635da07b2ef55eda5ba2142a59c606cf1790"
+    },
+    {
+      "file": "375-compare.png",
+      "sha256": "b4d5c07cf70d0bd8e8d519f7dbfa3b6aaef3ca1b9ea4ac2e1b0556272cf3aeea"
+    },
+    {
+      "file": "375-controls.png",
+      "sha256": "ca20f8dc91c9e16b6a6eaba2e83a589fca88ec5c10676a2a6f78f74fcb0238cf"
+    },
+    {
+      "file": "375-detail.png",
+      "sha256": "3e66ac56239a0f4218251d2d21caed5ffbc3b11558610b1d897a2c3fe1af013b"
+    },
+    {
+      "file": "768-profile.png",
+      "sha256": "4001c04535e7e078eba1127e9fbfc65721d008370433b429b1172c7bc7b60c42"
+    },
+    {
+      "file": "768-domains.png",
+      "sha256": "50627ad28f7daa0c0ce3c3ad1d53b492470c814f4ee7ae380bd10ec790090064"
+    },
+    {
+      "file": "768-compare.png",
+      "sha256": "810010b16529d85c96b31b36a98f38b28b80a4c2d1c893a871e10d30f45b0860"
+    },
+    {
+      "file": "768-controls.png",
+      "sha256": "51d4f2a87c5281f1e7f45da111880e3d6f86f2bb6c22d01b0868d99a3f532071"
+    },
+    {
+      "file": "768-detail.png",
+      "sha256": "9550a7e4727fb88f15075e0222ad04c9280ea02cedd4671d3bf4007a81c3c808"
+    },
+    {
+      "file": "1024-profile.png",
+      "sha256": "115665214293ae1663c27e7d62760601c3014bc5479124b515c288ff30dd724b"
+    },
+    {
+      "file": "1024-domains.png",
+      "sha256": "a9fa6c90a313d86abe997ad2144842a1a787e1541a3a67554286b8560e540b6f"
+    },
+    {
+      "file": "1024-compare.png",
+      "sha256": "525e2e08b0996dd59d873ef4358ef288ca5d0f494e1ff2b60ad961c4f117f025"
+    },
+    {
+      "file": "1024-controls.png",
+      "sha256": "fc839b1933beb0724415026542d4563a46223cd71dc5488b949dc00ab2bf9291"
+    },
+    {
+      "file": "1024-detail.png",
+      "sha256": "696d11aeb73f7e1e704d14924834b04d5bca5551115226652e1e5b329382b18f"
+    },
+    {
+      "file": "1440-profile.png",
+      "sha256": "feb5401ac3422a5568c1c5b4a565ff1bbd58344fe48382f1f047f6d5b1fb1483"
+    },
+    {
+      "file": "1440-domains.png",
+      "sha256": "a19032f69e5626cb93b147b44484907a9d1d26ac1af2a9f04036a943c2f90b10"
+    },
+    {
+      "file": "1440-compare.png",
+      "sha256": "e47b64e71377cea222cda0109c860d3f24c2211180b078154b2613e8d7c7b429"
+    },
+    {
+      "file": "1440-controls.png",
+      "sha256": "f1250eddcd09e71ec19edab8aebb4f574bf789dfc9a4e6335dbe6086ac5c31d2"
+    },
+    {
+      "file": "1440-detail.png",
+      "sha256": "c8a148171870d3e1a053c6985a94e36fde4baab3e5c83f1ab0447b887c7cb41a"
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "summary": {
+    "pass": 135
+  }
+}
