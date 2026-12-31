@@ -735,30 +735,45 @@
       "id": "C319",
       "title": "Implement candidate-only assessment path refresh",
       "specAcceptance": "Normalize and compare exact accepted scope/source inputs with material change, explicit correction/removal, no-change/partial/failure distinctions and retained history; refresh precise agent/target-kind/path identity and scope without reclassifying unrelated profile or companion records; Candidate path only; reject stale base/fingerprint, invalid scope/evidence or duplicate/no-op correction and unreviewed promotion; Offline tests verify deterministic repeat, preserved last-success and history, failed/retry/no-change behavior; no schedule/source scope activation.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "partial",
       "acceptance": [
         {
           "id": "c319-01",
           "criterion": "Normalize and compare exact accepted scope/source inputs with material change, explicit correction/removal, no-change/partial/failure distinctions and retained history; refresh precise agent/target-kind/path identity and scope without reclassifying unrelated profile or companion records",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "scripts/capability-assessment-candidates.mjs",
+            "tests/capability-assessment-candidates.test.mjs",
+            "data/backfill/phase3/candidates/README.md",
+            "docs/engineering/phase3-capability-atlas/c319-verification.md"
+          ]
         },
         {
           "id": "c319-02",
           "criterion": "Candidate path only; reject stale base/fingerprint, invalid scope/evidence or duplicate/no-op correction and unreviewed promotion",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "scripts/capability-assessment-candidates.mjs",
+            "tests/capability-assessment-candidates.test.mjs",
+            "data/backfill/phase3/candidates/README.md",
+            "docs/engineering/phase3-capability-atlas/c319-verification.md"
+          ]
         },
         {
           "id": "c319-03",
           "criterion": "Offline tests verify deterministic repeat, preserved last-success and history, failed/retry/no-change behavior; no schedule/source scope activation",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "scripts/capability-assessment-candidates.mjs",
+            "tests/capability-assessment-candidates.test.mjs",
+            "data/backfill/phase3/candidates/README.md",
+            "docs/engineering/phase3-capability-atlas/c319-verification.md"
+          ]
         }
       ],
       "remaining": [
-        "Implement and independently verify C319 per F3-06; wait for verified C305,C307,C310 before execution."
+        "Independent exact-head review and integration; C320 actual bounded source rehearsal separate."
       ]
     },
     {
