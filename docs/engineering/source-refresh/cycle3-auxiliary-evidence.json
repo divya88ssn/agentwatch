@@ -554,5 +554,6 @@
       "status": "not-attempted",
       "nextAction": "Manual source review; honor applicable delay and scope before any automatic pilot."
     }
-  ]
+  ],
+  "metadataDigestAlgorithm": "SHA-256 hex digest of UTF-8 sorted strings identity + one ASCII space + metadataFingerprint, joined with LF, no trailing LF; each metadataFingerprint is SHA-256 hex of JSON.stringify([url,guid,title,publishedAt]). Exact implementation auxiliaryMetadataDigest in scripts/source-auxiliary-feeds.mjs."
 }

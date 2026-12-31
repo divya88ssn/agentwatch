@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {AUXILIARIES,parseAuxiliary,evaluateRobots,compareRegisteredArticle,retrieveAuxiliary,compareAuxiliary} from '../scripts/source-auxiliary-feeds.mjs';
+import {AUXILIARIES,parseAuxiliary,auxiliaryMetadataDigest,evaluateRobots,compareRegisteredArticle,retrieveAuxiliary,compareAuxiliary} from '../scripts/source-auxiliary-feeds.mjs';
 const rss=(...items)=>'<rss version="2.0"><channel>'+items.join('')+'</channel></rss>';
 const item=(url,title='Fixture title',date='Tue, 25 Aug 2026 00:00:00 GMT',guid=url)=>'<item><title>'+title+'</title><link>'+url+'</link><guid>'+guid+'</guid><pubDate>'+date+'</pubDate></item>';
 const robots='User-agent: *\nAllow: /\nDisallow: /api/\n';
@@ -35,6 +35,10 @@ test('strict RSS discovery identity, date, duplicate and publisher-scope guards'
   item(w1.url+'?x=1'),
  ])assert.throws(()=>parseAuxiliary('wajo',rss(bad)),/No valid/);
  assert.throws(()=>parseAuxiliary('wajo',rss(item(w1.url),item(w1.url))),/duplicate/);
+ for(const [tag,value] of [['title','Other fixture title'],['link',w2.url],['guid',w2.url],['pubDate','Sat, 26 Sep 2026 00:00:00 GMT']]){
+  const malformed=item(w1.url).replace('</item>','<'+tag+'>'+value+'</'+tag+'></item>');
+  assert.throws(()=>parseAuxiliary('wajo',rss(malformed)),/Ambiguous duplicate required RSS/);
+ }
  assert.throws(()=>parseAuxiliary('wajo','<!DOCTYPE rss>'+wfeed));
  const meta=AUXILIARIES.meta.pages[0];
  assert.equal(parseAuxiliary('meta',rss(item(meta.url,'Fixture','Mon, 21 Dec 2026 20:20:58 +0000','https://about.fb.com/?p=51675'))).items[0].publishedAt,'2026-12-21T20:20:58.000Z');
@@ -49,6 +53,7 @@ test('official article metadata and source-scoped paragraph fingerprint keep unk
  assert.equal(compareRegisteredArticle(cfg,w1,page(w1,'2026-08-25','Changed title'),items).equivalentMetadata,false);
  assert.throws(()=>compareRegisteredArticle(cfg,w1,page(w1,'2026-02-30'),items),/publication date/);
  assert.throws(()=>compareRegisteredArticle(cfg,w1,page(w1).replace(w1.canonical,w2.canonical),items),/identity mismatch/);
+ assert.throws(()=>compareRegisteredArticle(cfg,w1,page(w1).replace('</title>','</title><title>Conflicting title</title>'),items),/ambiguous page title/);
  const t=AUXILIARIES.tomo.pages[0],ti=parseAuxiliary('tomo',rss(item(t.canonical))).items;
  const tp=page(t).replace('href="/blog/rss.xml"','href="https://tomo.ai/blog/rss.xml"');
  const tResult=compareRegisteredArticle(AUXILIARIES.tomo,t,tp,ti);
@@ -99,6 +104,11 @@ test('a changed scoped body is review-required; title/date metadata changed and 
 });
 test('committed sanitized live evidence and feasibility counts preserve canonical inventory',async()=>{
  const {readFile}=await import('node:fs/promises');
+ const {createHash}=await import('node:crypto');
+ const sample=parseAuxiliary('wajo',wfeed).items;
+ const canonicalLines=sample.map(x=>x.identity+' '+x.metadataFingerprint).sort().join('\n');
+ assert.equal(auxiliaryMetadataDigest(sample),createHash('sha256').update(canonicalLines,'utf8').digest('hex'));
+ assert.equal(auxiliaryMetadataDigest([...sample].reverse()),auxiliaryMetadataDigest(sample));
  const load=async path=>JSON.parse(await readFile(new URL(path,import.meta.url),'utf8'));
  const catalog=await load('../data/catalog.json'),feas=await load('../docs/engineering/source-refresh/feasibility.json'),e=await load('../docs/engineering/source-refresh/cycle3-auxiliary-evidence.json');
  const canonical=catalog.agents.flatMap(a=>a.sources.map(s=>s.id)).sort();

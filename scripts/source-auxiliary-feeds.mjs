@@ -101,7 +101,12 @@ function rssDate(s){
  const d=new Date(p);if(isNaN(d)||d.toUTCString()!==p)throw Error('Invalid RSS date roundtrip');
  return {date:d.toISOString().slice(0,10),publishedAt:d.toISOString()};
 }
-const field=(s,t)=>{const m=s.match(new RegExp('<'+t+'(?:\\s[^>]*)?>([\\s\\S]*?)</'+t+'>'));return normalize((m?.[1]??'').replace(/^<!\[CDATA\[([\s\S]*)\]\]>$/,'$1'))};
+function field(s,t){
+ const matches=[...s.matchAll(new RegExp('<'+t+'(?:\\s[^>]*)?>([\\s\\S]*?)</'+t+'>','g'))];
+ if(matches.length>1)throw Error('Ambiguous duplicate required RSS '+t);
+ return normalize((matches[0]?.[1]??'').replace(/^<!\[CDATA\[([\s\S]*)\]\]>$/,'$1'));
+}
+export const auxiliaryMetadataDigest=items=>sha(items.map(x=>x.identity+' '+x.metadataFingerprint).sort().join('\n'));
 function validLink(kind,link,guid,date){
  const u=new URL(link);
  if(u.protocol!=='https:'||u.username||u.password||u.port||u.search)return false;
@@ -124,7 +129,7 @@ export function parseAuxiliary(kind,raw){
    links.add(url);guids.add(guid);
    items.push({identity:url,url,guid,title,...d,status:'unknown',itemType:'publisher-discovery',requiresHumanReview:true,
     metadataFingerprint:sha(JSON.stringify([url,guid,title,d.publishedAt]))});
-  } catch(e){if(e.message==='Ambiguous duplicate auxiliary identity')throw e;invalid++;}
+  } catch(e){if(e.message==='Ambiguous duplicate auxiliary identity'||e.message.startsWith('Ambiguous duplicate required RSS'))throw e;invalid++;}
  }
  if(!items.length)throw Error('No valid auxiliary items');
  return {items,invalid,totalItems:records.length,scope:'Bounded publisher discovery only; no inferred product, release, status or supported capability'};
@@ -160,7 +165,9 @@ export function compareRegisteredArticle(config,page,raw,items){
  const head=clean(raw.split(/<\/head>/i)[0]);
  const canonical=single(attrList(head,'link').filter(a=>a.rel==='canonical').map(a=>a.href),'canonical link');
  if(canonical!==page.canonical)throw Error('Registered article canonical identity mismatch');
- let title=normalize(head.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]??'');
+ const titleTags=[...head.matchAll(/<title[^>]*>([\s\S]*?)<\/title>/gi)];
+ if(titleTags.length!==1)throw Error('Missing or ambiguous page title');
+ let title=normalize(titleTags[0][1]);
  if(config.kind==='wajo')title=title.replace(/ – Wajo Fieldnotes$/,'');
  else if(config.kind==='tomo')title=title.replace(/ - Tomo Blog$/,'');
  if(!title)throw Error('Page title absent');

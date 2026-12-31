@@ -1,5 +1,5 @@
 import {mkdir,readFile,writeFile,rename} from 'node:fs/promises';
-import {AUXILIARIES,retrieveAuxiliary,compareAuxiliary} from './source-auxiliary-feeds.mjs';
+import {AUXILIARIES,retrieveAuxiliary,compareAuxiliary,auxiliaryMetadataDigest} from './source-auxiliary-feeds.mjs';
 const ids=process.argv.slice(2);
 if(!ids.length||new Set(ids).size!==ids.length||ids.some(x=>!Object.hasOwn(AUXILIARIES,x)))throw Error('Usage: node scripts/source-auxiliary-cli.mjs '+Object.keys(AUXILIARIES).join('|'));
 await mkdir('.evidence',{recursive:true});
@@ -8,7 +8,7 @@ for(const id of ids){
  const path='.evidence/auxiliary-'+id+'.json';let saved=null;
  try{saved=JSON.parse(await readFile(path,'utf8'))}catch(e){if(e.code!=='ENOENT')throw e}
  const current=await retrieveAuxiliary(id,{previous:saved?.current??null}),delta=compareAuxiliary(saved,current);
- const checks=[...(saved?.checks??[]),{id,attemptedAt:current.attemptedAt,finishedAt:current.finishedAt??null,lastSuccessAt:current.lastSuccessAt,status:current.status,policy:current.policy,reason:current.reason??null,feedItemCount:current.feed?.items.length??null,pages:current.pages.map(p=>({sourceId:p.sourceId,checkedAt:p.checkedAt,status:p.status,reason:p.reason??null}))}];
+ const checks=[...(saved?.checks??[]),{id,attemptedAt:current.attemptedAt,finishedAt:current.finishedAt??null,lastSuccessAt:current.lastSuccessAt,status:current.status,policy:current.policy,reason:current.reason??null,feedItemCount:current.feed?.items.length??null,metadataDigest:current.feed?auxiliaryMetadataDigest(current.feed.items):null,pages:current.pages.map(p=>({sourceId:p.sourceId,checkedAt:p.checkedAt,status:p.status,reason:p.reason??null}))}];
  if(checks.length>5000)throw Error('Auxiliary check history cap; retain prior checks and review');
  const history=[...(saved?.history??[]),...delta.metadataChanges.map(change=>({at:current.attemptedAt,scope:'feed-metadata',...change})),...delta.pageChanges.map(change=>({at:current.attemptedAt,scope:'page-metadata-or-paragraphs',...change}))];
  if(history.length>5000)throw Error('Auxiliary evidence cap; retain file and review before next run');
