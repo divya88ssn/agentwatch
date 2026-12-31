@@ -602,49 +602,56 @@
       "id": "C313",
       "title": "Implement profile mode distribution and controllability comparison",
       "specAcceptance": "Reserved controls route and seven groups, filters by group/action/agent/evidence/scope; same canonical assessment data no duplicate support flags; link standalone controllability from agent profile and preserve comparison with multiple agents; canonical-profile mode counts per agent/theme with overlap and visible/full denominator, filters/reset; Control path detail shows explicit permissions/constraints/source and unknown or conditional states, no portability or quality score; UI and schema fixture tests validate target/action/probe references/filters, screen-reader labels, route/back and representative two-agent evidence comparison.",
-      "implementation": "partial",
-      "verification": "partial",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c313-01",
           "criterion": "Reserved controls route and seven groups, filters by group/action/agent/evidence/scope; same canonical assessment data no duplicate support flags; link standalone controllability from agent profile and preserve comparison with multiple agents; canonical-profile mode counts per agent/theme with overlap and visible/full denominator, filters/reset",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c313-verification.md",
             "src/capability-controls-view.ts",
             "src/CapabilityAtlas.tsx",
+            "src/CapabilityPathDetail.tsx",
             "src/atlas-routing.ts",
-            "tests/capability-controls-ui.test.mjs"
+            "tests/capability-controls-ui.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/51#issuecomment-8258403614",
+            "https://github.com/divya88ssn/agentwatch/commit/3f46d73c720dfaffac7b72f36e33bf946cefd523"
           ]
         },
         {
           "id": "c313-02",
           "criterion": "Control path detail shows explicit permissions/constraints/source and unknown or conditional states, no portability or quality score",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c313-verification.md",
             "src/capability-controls-view.ts",
             "src/CapabilityAtlas.tsx",
+            "src/CapabilityPathDetail.tsx",
             "src/atlas-routing.ts",
-            "tests/capability-controls-ui.test.mjs"
+            "tests/capability-controls-ui.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/51#issuecomment-8258403614",
+            "https://github.com/divya88ssn/agentwatch/commit/3f46d73c720dfaffac7b72f36e33bf946cefd523"
           ]
         },
         {
           "id": "c313-03",
           "criterion": "UI and schema fixture tests validate target/action/probe references/filters, screen-reader labels, route/back and representative two-agent evidence comparison",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c313-verification.md",
             "src/capability-controls-view.ts",
             "src/CapabilityAtlas.tsx",
+            "src/CapabilityPathDetail.tsx",
             "src/atlas-routing.ts",
-            "tests/capability-controls-ui.test.mjs"
+            "tests/capability-controls-ui.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/51#issuecomment-8258403614",
+            "https://github.com/divya88ssn/agentwatch/commit/3f46d73c720dfaffac7b72f36e33bf946cefd523"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head review and verified feature integration remain required. C321 formal end-to-end graphical QA and P3 product gates remain separate."
-      ]
+      "remaining": []
     },
     {
       "id": "C314",
