@@ -668,6 +668,18 @@
       "rationale": "Budgeted rolling subagent fan-out: A large group of delegated child agents can be queued and admitted in a rolling window under a spending limit."
     },
     {
+      "changeId": "hermes:github-500218646:repeat-task-offer",
+      "capabilityId": "human-approval",
+      "relevance": "inferred",
+      "rationale": "Schedule is saved only after approval, within a restricted cohort; conditional evidence, not broad approval enforcement."
+    },
+    {
+      "changeId": "hermes:github-500218646:repeat-task-offer",
+      "capabilityId": "scheduled-tasks",
+      "relevance": "inferred",
+      "rationale": "A bounded opt-in UI experiment can offer a repeating task; excludes existing installs/messaging and does not prove completed scheduled execution."
+    },
+    {
       "changeId": "khoj:github-114072727:llama",
       "capabilityId": "interface-access",
       "relevance": "direct",
@@ -1662,6 +1674,18 @@
       "capabilityId": "state-recovery",
       "relevance": "direct",
       "rationale": "Block known incompatible downgrade: Extended-stable update checks prevent choosing a release known to be unable to open the current database; unknown compatibility prompts a backup recommendation."
+    },
+    {
+      "changeId": "openclaw:github-501891999:queued-access-recheck",
+      "capabilityId": "access-security",
+      "relevance": "direct",
+      "rationale": "Specific recheck of chat access before queued or background results; security hardening alone does not establish general capability."
+    },
+    {
+      "changeId": "openclaw:github-501891999:summary-fallback",
+      "capabilityId": "model-provider",
+      "relevance": "inferred",
+      "rationale": "Fallback during automatic summarization is supported only with configured acceptable alternatives."
     },
     {
       "changeId": "perplexity:2026-03-12:approval",

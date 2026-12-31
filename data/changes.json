@@ -220,6 +220,14 @@
       "sourceFingerprint": "sha256:866e3def8763f7f7886fea0045bdde1401f58e70b0bcfd05b3f90efafd43ee6a"
     },
     {
+      "releaseId": "hermes:github-500218646",
+      "status": "partial",
+      "summary": "Scoped patch rollup; limited scheduled-repeat trial and Desktop file history. Official narrative date Dec 27 differs from GitHub publication date Dec 28; latter is recorded.",
+      "checkedAt": "2026-12-31",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "sourceFingerprint": "sha256:4cea7812f7a3468e35d092d78337e458f5b845f97990fa80892b666afd3d8b74"
+    },
+    {
       "releaseId": "khoj:github-114072727",
       "status": "partial",
       "summary": "Offline model choice added with editor configuration.",
@@ -582,6 +590,13 @@
       "checkedAt": "2026-12-25",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
       "sourceFingerprint": "sha256:df5596a53b8870741e8a35506c035dbf0b29864ae484215d56f52dd70ba856dd"
+    },
+    {
+      "releaseId": "openclaw:github-501891999",
+      "status": "partial",
+      "summary": "Selected patch findings: fallback during automatic summarization and chat access rechecks. Version date differs from GitHub actual Dec 29 publication; linked official release notes inspected.",
+      "checkedAt": "2026-12-31",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23"
     },
     {
       "releaseId": "perplexity:2026-03-12",
@@ -1507,6 +1522,24 @@
       "kind": "improved",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
       "evidenceNote": "About this release; lists rolling-window scheduling and a spend ceiling for large fan-outs."
+    },
+    {
+      "id": "hermes:github-500218646:desktop-file-history",
+      "releaseId": "hermes:github-500218646",
+      "title": "Desktop file history controls",
+      "summary": "The release rollup describes file-version history within Desktop, including browsing versions, comparing them, and restoring a previous version.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "evidenceNote": "Official patch rollup, About this release; the source does not date individual additions within the covered window."
+    },
+    {
+      "id": "hermes:github-500218646:repeat-task-offer",
+      "releaseId": "hermes:github-500218646",
+      "title": "Limited trial: offer to schedule a completed task",
+      "summary": "A suitable completed task may prompt a schedule suggestion at most once per chat; writing the next message dismisses it, and nothing is saved without approval. The trial is limited to half of new installations that opt into usage metrics; existing installations and messaging apps are excluded.",
+      "kind": "added",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "evidenceNote": "Official patch notes, section on repeat-task offer; consent and trial scope explicitly stated."
     },
     {
       "id": "khoj:github-114072727:llama",
@@ -2695,6 +2728,24 @@
       "kind": "improved",
       "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
       "evidenceNote": "Official linked changelog (2026.12.20): Updates and Maintenance; #231265 and #231261 distinguish known and unknown database compatibility. https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.20.md"
+    },
+    {
+      "id": "openclaw:github-501891999:queued-access-recheck",
+      "releaseId": "openclaw:github-501891999",
+      "title": "Queued work access recheck",
+      "summary": "The Gateway verifies current chat authorization again before acting on queued messages or results of background commands.",
+      "kind": "security",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+      "evidenceNote": "Linked official patch notes https://docs.openclaw.ai/releases/2026.12.23, Security and Privacy; security hardening, not new workflow execution."
+    },
+    {
+      "id": "openclaw:github-501891999:summary-fallback",
+      "releaseId": "openclaw:github-501891999",
+      "title": "Configured provider fallback during chat summarization",
+      "summary": "When a primary model is rate-limited during automatic long-chat summarization, a configured saved account or allowed backup model may be tried.",
+      "kind": "improved",
+      "sourceUrl": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+      "evidenceNote": "Linked official patch notes https://docs.openclaw.ai/releases/2026.12.23, Models and Providers; fallback configuration required."
     },
     {
       "id": "perplexity:2026-03-12:approval",
