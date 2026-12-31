@@ -45,3 +45,13 @@
 .atlas-domain-chip.unsupported{background:#fff1ee;color:#874338;border-color:#e5bcb5}
 .atlas-advanced{margin:12px 0}.atlas-advanced summary{cursor:pointer;font-size:13px;font-weight:650;color:#12675d}
 @media(max-width:450px){.atlas-domain-toolbar label{flex-basis:100%}.atlas-domain-card summary{padding:10px}.atlas-domain-row li{align-items:flex-start;flex-direction:column}}
+
+/* IMO-02 scoped interactive rationale, outside the normal page layout. */
+.atlas-group-title{display:flex;align-items:center;gap:8px}
+.atlas-rationale-trigger{flex:0 0 auto;width:25px;height:25px;display:inline-grid;place-items:center;border:1px solid #9ebdb7;border-radius:50%;background:white;color:#12675d;font:700 14px/1 system-ui;cursor:help}
+.atlas-rationale-trigger:focus-visible{outline:3px solid #008c81;outline-offset:2px}
+.atlas-rationale-trigger[aria-expanded=true]{background:#e1f2ee;border-color:#69a99c}
+.atlas-rationale-popup{position:fixed;z-index:1000;width:min(320px,calc(100vw - 16px));box-sizing:border-box;max-height:calc(100vh - 16px);overflow:auto;padding:12px 14px;border:1px solid #b7cbd0;border-radius:10px;background:white;color:#183348;box-shadow:0 8px 24px #1234;overflow-wrap:anywhere;font-size:13px;line-height:1.5}
+.atlas-rationale-popup[hidden]{display:none}
+.atlas-rationale-popup p{margin:6px 0}.atlas-rationale-popup small{display:block;color:#526775;font-size:11px}
+.atlas-uncertainty{font-weight:500}
