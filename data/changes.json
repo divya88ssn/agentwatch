@@ -1536,7 +1536,7 @@
       "id": "hermes:github-500218646:repeat-task-offer",
       "releaseId": "hermes:github-500218646",
       "title": "Limited trial: offer to schedule a completed task",
-      "summary": "A supported task may prompt a single schedule suggestion after completion; nothing is saved without approval. The trial is limited to half of new installations that opt into usage metrics; existing installs and messaging apps are excluded.",
+      "summary": "A suitable completed task may prompt a schedule suggestion at most once per chat; writing the next message dismisses it, and nothing is saved without approval. The trial is limited to half of new installations that opt into usage metrics; existing installations and messaging apps are excluded.",
       "kind": "added",
       "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
       "evidenceNote": "Official patch notes, section on repeat-task offer; consent and trial scope explicitly stated."

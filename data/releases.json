@@ -270,7 +270,7 @@
       "date": "2026-12-29",
       "version": "v2026.12.23",
       "title": "openclaw 2026.12.23",
-      "summary": "Stable patch release focused on chat follow-ups, reconnection, plugin updates and provider switching.",
+      "summary": "Stable patch release focused on chat follow-ups, reconnection, plugin updates and model switching.",
       "status": "released",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
       "checkedAt": "2026-12-31"
