@@ -20,3 +20,11 @@ Exact base: `2fd4f46900d2bfab720d4b1d8cba1d5d6d380c2a`, independently verified C
 ## Independent blocker correction (author revision)
 
 Initial draft review identified that same-scope supersession could clone a positive assertion and flip its mode/assertion/lifecycle without any new documentary provenance, and generic provider collections could authorize unrelated descendants. Both are addressed with regression fixtures for adversarial copied removals, later-check-only reclassification, superficial note edits, reviewed corrections/withdrawals, generic Apple and Meta descendants and the exact registered or catalogue-attributed Siri release path. The revision also removes trailing whitespace; diff check runs against the exact parent baseline, not only working-copy changes. C305 remains author-partial pending fresh exact-head review.
+
+## Independent exact-head acceptance reconciliation
+
+Independent reviewer PASS for `48e547009edf246aefb4ada42cfad280d0f81d0a` (tree `24ffc1e8cc415d97c5430ce76567ba04b094ef23`): [review disposition](https://github.com/divya88ssn/agentwatch/pull/33#issuecomment-8256124484). C305 only reconciled to implemented/passed with all three criteria passed. C301–304 and all remaining tasks, product gates and research counts unchanged. The accepted validator, tests, C304 contract/freeze, original data and UI bytes are unchanged; no fixture adjustments during reconciliation.
+
+Independent review reiterates that the structural validator is not proof that a source excerpt semantically entails a scoped capability. C309/C310 require exact product-specific source entailment, mode/lifecycle/scope evidence and independent semantic review of each actual candidate claim; a generic provider index alone is insufficient. Missing exact official pages require a proposed source registration, appropriate approval and documented scope before use. No new source, live schedule, claim or output publication is authorized by C305 acceptance.
+
+- Reconciliation full CI: 120/120 tests, five validators, production build; strict task/phase text and JSON and exact-base diff check pass. Phase 3 verification 5/22 tasks and 15/66 criteria. No accepted assessment records, manifest or product gate credited. Next: independently reviewed integration before C306.

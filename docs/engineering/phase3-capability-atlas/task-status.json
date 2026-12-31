@@ -202,42 +202,46 @@
       "title": "Implement deterministic assessment and source validator",
       "specAcceptance": "Reject malformed/unknown IDs, source-to-agent and release/change mismatches, invalid enums/dates/URLs and duplicate or cyclic supersession; Reject unsupported without scoped negative evidence, false tested status without artifact and positive unverified assertion; prohibit use-case/marketing inference; reject automatic crosswalk support in either direction, direct-to-native inference and target-kind collision/mismatched path; Validator runs from CI, positive and negative fixtures cover each field and scope, existing validators pass.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c305-01",
           "criterion": "Reject malformed/unknown IDs, source-to-agent and release/change mismatches, invalid enums/dates/URLs and duplicate or cyclic supersession",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c305-verification.md",
             "scripts/validate-capability-assessments.mjs",
-            "tests/capability-assessments.test.mjs"
+            "tests/capability-assessments.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/33#issuecomment-8256124484",
+            "https://github.com/divya88ssn/agentwatch/commit/48e547009edf246aefb4ada42cfad280d0f81d0a"
           ]
         },
         {
           "id": "c305-02",
           "criterion": "Reject unsupported without scoped negative evidence, false tested status without artifact and positive unverified assertion; prohibit use-case/marketing inference; reject automatic crosswalk support in either direction, direct-to-native inference and target-kind collision/mismatched path",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c305-verification.md",
             "scripts/validate-capability-assessments.mjs",
-            "tests/capability-assessments.test.mjs"
+            "tests/capability-assessments.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/33#issuecomment-8256124484",
+            "https://github.com/divya88ssn/agentwatch/commit/48e547009edf246aefb4ada42cfad280d0f81d0a"
           ]
         },
         {
           "id": "c305-03",
           "criterion": "Validator runs from CI, positive and negative fixtures cover each field and scope, existing validators pass",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c305-verification.md",
             "scripts/validate-capability-assessments.mjs",
-            "tests/capability-assessments.test.mjs"
+            "tests/capability-assessments.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/33#issuecomment-8256124484",
+            "https://github.com/divya88ssn/agentwatch/commit/48e547009edf246aefb4ada42cfad280d0f81d0a"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head review of author implementation and all acceptance criteria; source semantic review remains separately required by C310+ for actual assertions."
-      ]
+      "remaining": []
     },
     {
       "id": "C306",
