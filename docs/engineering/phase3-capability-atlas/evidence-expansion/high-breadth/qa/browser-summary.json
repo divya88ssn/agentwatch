@@ -1,0 +1,5537 @@
+{
+  "classification": "actual isolated high-breadth candidate preview, NOT accepted",
+  "projection": {
+    "caseCount": 200,
+    "expectedCellObservations": 10980,
+    "actualCellObservations": 10980,
+    "discrepancies": [],
+    "pageErrors": [],
+    "blockedExternalRequests": []
+  },
+  "recordDetails": {
+    "total": 321,
+    "passed": 321,
+    "fields": 8989,
+    "fieldsPassed": 8989
+  },
+  "walkthroughs": [
+    {
+      "name": "OSS Memory mode and detail/back/focus",
+      "passed": true
+    },
+    {
+      "name": "Managed Dots Integration positive and unverified",
+      "passed": true
+    },
+    {
+      "name": "Emerging unknown vs peer and actual empty modes",
+      "passed": true
+    },
+    {
+      "name": "Generic facet unknown and no control inference",
+      "passed": true
+    },
+    {
+      "name": "Dots reviewed unresolved detail",
+      "passed": true
+    },
+    {
+      "name": "Historical navigation, compare, controllability, mobile direct details",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "blocked": [],
+  "highBreadthDetails": [
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "agent-coordination"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "agent-profiles"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "approval-gates"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "audit-trails"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "code-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "content-indexing"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "controlled-change-rollback"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "decision-rules"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "episodic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "graph-rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "permission-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "rag"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "reflection"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "sandbox-controls"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "semantic-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "short-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "source-citations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "terminal-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    }
+  ]
+}
