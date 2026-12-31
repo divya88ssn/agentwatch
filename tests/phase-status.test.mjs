@@ -54,9 +54,11 @@ test('legacy phase ratios stay distinct; Phase 3 and expanded totals independent
  assert.equal(s.expandedBacklog.criteria.total,137);
  assert.equal(s.expandedBacklog.tasks.passed,s.overallBacklog.tasks.passed+s.phase3.workstream.tasks.passed);
  assert.equal(s.expandedBacklog.criteria.passed,s.overallBacklog.criteria.passed+s.phase3.workstream.criteria.passed);
- assert.deepEqual(s.phase3.researchTargets.canonical,{planned:378,actualReviewed:null});
- assert.deepEqual(s.phase3.researchTargets.granular,{planned:504,actualReviewed:null});
- assert.deepEqual(s.phase3.researchTargets.control,{plannedMinimum:147,actualReviewed:null});
+ const ledger=JSON.parse(readFileSync(resolve(p3root,'docs/engineering/phase3-capability-atlas/task-status.json'),'utf8'));
+ const verified=ledger.tasks.find(t=>t.id==='C318').verification==='passed';
+ assert.deepEqual(s.phase3.researchTargets.canonical,{planned:378,actualReviewed:verified?378:null});
+ assert.deepEqual(s.phase3.researchTargets.granular,{planned:504,actualReviewed:verified?504:null});
+ assert.deepEqual(s.phase3.researchTargets.control,{plannedMinimum:147,actualReviewed:verified?147:null});
 });
 test('Phase 3 product ledger required; rejects stale baseline, missing duplicate changed clauses and false completion',()=>{
  p3Fixture(null,/ENOENT/);

@@ -2,6 +2,7 @@ import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {loadStatus,readPhase3Baseline,phase3Stream} from './task-status.mjs';
+import {checkMatrices} from './integrate-phase3-matrices.mjs';
 
 // Counts are unweighted acceptance gates, not effort estimates or market coverage.
 export const ratio=(passed,total)=>({passed,total,percent:total?Math.round(passed*1000/total)/10:null});
@@ -74,6 +75,11 @@ export function phaseStatus(root){
       group(phase3,'Parallel implementation and research',['C311','C312','C313','C314','C315','C316','C317','C318','C319']),
       group(phase3,'Integration and release',['C320','C321','C322'])]},
     researchTargets:{canonical:{planned:378,actualReviewed:null},granular:{planned:504,actualReviewed:null},control:{plannedMinimum:147,actualReviewed:null},note:'Approved planning denominators only; no assessed coverage computed by C301. Actual evidence requires C309/C310 and later reviewed data. Separate axes; do not sum.'}};
+  if(verifiedTasks.has('C318')){
+    const report=checkMatrices(root);
+    phase3Track.researchTargets={canonical:{planned:378,actualReviewed:report.reviewedDispositions.canonical},granular:{planned:504,actualReviewed:report.reviewedDispositions.granular},control:{plannedMinimum:147,actualReviewed:report.reviewedDispositions.controls},note:'Independently reviewed bounded dispositions; partial and no-evidence are not unsupported. Material evidence is not released availability or runtime support. Separate axes; do not sum.'};
+    phase3Track.researchCoverage=report;
+  }
   const expandedBacklog={tasks:ratio(source.verifiedComplete+usecase.verifiedComplete+phase3.verifiedComplete,source.totalTasks+usecase.totalTasks+phase3.totalTasks),criteria:ratio(source.passedCriteria+usecase.passedCriteria+phase3.passedCriteria,source.totalCriteria+usecase.totalCriteria+phase3.totalCriteria)};
   const groups=[group(source,'Weekly audit delivery',['S1','S2','S3','S4','S5','S6','S7']),
     group(source,'P0 adapter feasibility and pilots',['A1','A2']),
@@ -116,7 +122,12 @@ if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.u
       const w=s.phase3.workstream;console.log('  Tasks: '+fmt(w.tasks)+'; criteria: '+fmt(w.criteria));
       for(const p of w.phases)console.log('  '+p.label+': '+fmt(p.tasks)+' tasks; '+fmt(p.criteria)+' criteria');
       console.log('Expanded backlog (legacy + Phase 3): '+fmt(s.expandedBacklog.tasks)+' tasks; '+fmt(s.expandedBacklog.criteria)+' criteria');
-      console.log('Phase 3 planned research scope (not evidence coverage): canonical 378; granular 504; controls at least 147. Actual reviewed: not computed by C301.');
+      if(s.phase3.researchCoverage){
+        const r=s.phase3.researchCoverage;
+        console.log('Phase 3 reviewed dispositions (NOT runtime or current generally available support): canonical '+r.reviewedDispositions.canonical+'/378; granular '+r.reviewedDispositions.granular+'/504; controls '+r.reviewedDispositions.controls+'/147.');
+        console.log('  Material scoped cells: '+r.currentMaterialCells.canonical+' canonical; '+r.currentMaterialCells.granular+' granular; '+r.currentMaterialCells.controls+' controls.');
+        console.log('  Documentary assertions: '+r.freshAssertions.positive+' positive, '+r.freshAssertions.negative+' negative; lifecycle released '+r.lifecycle.released+', beta-preview '+r.lifecycle['beta-preview']+', planned '+r.lifecycle.planned+', withdrawn '+r.lifecycle['removed-withdrawn']+', unknown '+r.lifecycle.unknown+'.');
+      }else console.log('Phase 3 planned research scope (not evidence coverage): canonical 378; granular 504; controls at least 147. Actual reviewed: not computed by C301.');
       console.log('\nMarket evidence coverage (NOT implementation or adoption)');
       for(const [k,v] of Object.entries(s.coverage))console.log('  '+k+': '+(typeof v==='number'?v:fmt(v)));
     }
