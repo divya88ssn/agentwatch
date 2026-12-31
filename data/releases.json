@@ -4,14 +4,14 @@
   "coverage": {
     "openclaw-github": {
       "status": "partial",
-      "checkedAt": "2026-12-25",
-      "detail": "Sampled 10 official stable release bodies and linked changelogs where present; retained all existing release records. Not a complete feed refresh.",
+      "checkedAt": "2026-12-31",
+      "detail": "One exact stable release and selected official linked notes independently scoped as a development candidate; not full feed or weekly audit.",
       "lastSuccessAt": "2026-12-25"
     },
     "hermes-github": {
       "status": "partial",
-      "checkedAt": "2026-12-25",
-      "detail": "Sampled 10 official stable release bodies and linked changelogs where present; retained all existing release records. Not a complete feed refresh.",
+      "checkedAt": "2026-12-31",
+      "detail": "One exact stable release and selected official linked notes independently scoped as a development candidate; not full feed or weekly audit.",
       "lastSuccessAt": "2026-12-25"
     },
     "khoj-github": {
@@ -263,6 +263,30 @@
     }
   },
   "entries": [
+    {
+      "id": "openclaw:github-501891999",
+      "agentId": "openclaw",
+      "sourceId": "openclaw-github",
+      "date": "2026-12-29",
+      "version": "v2026.12.23",
+      "title": "openclaw 2026.12.23",
+      "summary": "Stable patch release focused on chat follow-ups, reconnection, plugin updates and provider switching.",
+      "status": "released",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "hermes:github-500218646",
+      "agentId": "hermes",
+      "sourceId": "hermes-github",
+      "date": "2026-12-28",
+      "version": "v1.1.2",
+      "title": "Hermes Agent v1.1.2",
+      "summary": "Stable patch rollup with a limited schedule-suggestion experiment and desktop workflow improvements.",
+      "status": "released",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "checkedAt": "2026-12-31"
+    },
     {
       "id": "hermes:github-495731916",
       "agentId": "hermes",
