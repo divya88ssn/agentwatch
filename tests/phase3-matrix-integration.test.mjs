@@ -57,6 +57,14 @@ test('C318 phase-report gate retains C301 null baseline until verified, refuses 
    dependent.implementation='not-started';dependent.verification='not-run';dependent.remaining=['Synthetic baseline pending verified prerequisite'];
    for(const c of dependent.acceptance){c.status='pending';c.evidence=[];}
   }
+  // A published real product ledger must not make this earlier synthetic
+  // C318 gate incoherent. Product acceptance is held pending in both branches.
+  const productPath=join(dir,'docs/engineering/phase3-capability-atlas/product-phase-status.json');
+  const productLedger=JSON.parse(readFileSync(productPath));
+  for(const requirement of productLedger.phases[0].requirements){
+   requirement.status='pending';requirement.evidence=[];requirement.remaining='Synthetic product baseline pending';
+  }
+  writeFileSync(productPath,JSON.stringify(productLedger,null,2));
   const apply=(passed)=>{task.implementation='implemented';task.verification=passed?'passed':'partial';task.remaining=passed?[]:['Independent review pending'];for(const c of task.acceptance){c.status=passed?'passed':'partial';c.evidence=['synthetic fixture review'];}writeFileSync(p,JSON.stringify(ledger,null,2));};
   apply(false);const before=phaseStatus(dir);assert.equal(before.phase3.researchTargets.canonical.actualReviewed,null);
   apply(true);const after=phaseStatus(dir);assert.equal(after.phase3.researchTargets.canonical.actualReviewed,378);assert.deepEqual(after.phase3.researchCoverage.currentMaterialCells,{canonical:166,granular:116,controls:35});

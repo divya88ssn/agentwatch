@@ -48,7 +48,13 @@ function p3Fixture(change,re,unverifiedPrerequisite=false){
    }
    writeFileSync(tasksPath,JSON.stringify(ledger));
   }
-  const path=join(root,p3path),v=JSON.parse(readFileSync(path));if(change===null)rmSync(path);else{change(v);writeFileSync(path,JSON.stringify(v))}
+  const path=join(root,p3path),v=JSON.parse(readFileSync(path));
+  // In the forged-pass case, no copied real product gate may be passed.
+  // Forge only P3-01 below, then require its missing-prerequisite exception.
+  if(unverifiedPrerequisite)for(const requirement of v.phases[0].requirements){
+   requirement.status='pending';requirement.evidence=[];requirement.remaining='Synthetic product baseline pending';
+  }
+  if(change===null)rmSync(path);else{change(v);writeFileSync(path,JSON.stringify(v))}
   assert.throws(()=>phaseStatus(root),re);
  }finally{rmSync(root,{recursive:true,force:true})}
 }
