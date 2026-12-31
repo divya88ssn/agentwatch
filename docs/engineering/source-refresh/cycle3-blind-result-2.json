@@ -1,0 +1,965 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "blind-gold-reviewer",
+  "engineeringBaseline": "9ecfd22f0da4596d50fc9bc019097dd473477c6e",
+  "reviewedAt": "2026-12-31T00:02:39.692Z",
+  "sourcePacketSha256": "953d2463b9cff0a536730b7e6ed1a55a9c26a0432dd19e3e4c0d63a8ad5899aa",
+  "goldPrecommitSha256": "bfad14d5e19b4983a726ee9344195cfe1595a9ef6a89c8718f102cc15b08f9d2",
+  "rubricPrecommitSha256": "56e6af08ba1aff9aabd7bd0a95847d9dbb449fd5a5ca119013aa4e1b535fed47",
+  "frozenProtocolSha256": "b92d997afba403bed20e664206320fa821ddfa3cb354435d1d941922550b6b1e",
+  "analystPacketSha256": "cb765def8746bce148b35d5e3f36daa2ed66808d996cd24eeab0244c9e7a25b7",
+  "analystLockedSubmissionSha256": "24b4bdefb4929c14e01ce922af34c8032d1f5dbae22ca3e3e925f640e59a1faa",
+  "analystSubmissionFingerprint": "d0d2e47f457991633119397ee9dd40669bce1f9b1dcab6f99e62e12ca0792d40",
+  "sourceTypes": {
+    "githubStructured": 4,
+    "officialWeb": 4
+  },
+  "selection": "Fresh distinct purposive sample selected after generalized v2 protocol frozen. Four API-verified GitHub release records (two source repos) and four complete official web entries (Town/Lindy). Excludes all calibration, holdout and first-run sample identities; no population accuracy claim.",
+  "goldIssue": {
+    "sampleId": "C01",
+    "issue": "Sealed reviewer gold counted nine and accidentally omitted claude-3-5-sonnet-20241022. Exact independent source independently verified ten removed picker choices. The analyst correctly included all ten. Original sealed gold bytes/hash remain unchanged; reviewer judgment credits correct bounded source fact, not a relabeled retry.",
+    "materialAnalystError": false
+  },
+  "analystMetrics": {
+    "date": {
+      "count": 8,
+      "total": 8,
+      "rate": 1
+    },
+    "status": {
+      "count": 8,
+      "total": 8,
+      "rate": 1
+    },
+    "kind": {
+      "count": 8,
+      "total": 8,
+      "rate": 1
+    },
+    "abstentionDecision": {
+      "count": 8,
+      "total": 8,
+      "rate": 1
+    },
+    "factPrecision": {
+      "count": 15,
+      "total": 15,
+      "rate": 1
+    },
+    "factRecall": {
+      "count": 16,
+      "total": 16,
+      "rate": 1
+    },
+    "factPartialRecall": {
+      "count": 0,
+      "total": 16,
+      "rate": 0
+    },
+    "mappingPrecision": {
+      "count": 4,
+      "total": 4,
+      "rate": 1
+    },
+    "optionalMappingCoverage": {
+      "count": 4,
+      "total": 5,
+      "rate": 0.8
+    },
+    "submitted": 15,
+    "expected": 16,
+    "supported": 15,
+    "partial": 0,
+    "unsupported": 0,
+    "goldFull": 16,
+    "goldPartial": 0,
+    "goldMissing": 0,
+    "classificationErrors": 0,
+    "nonmaterialClassificationDifferences": 0,
+    "qualifierErrors": 0,
+    "mappings": 4,
+    "mappingSupported": 4,
+    "mappingUnsupported": 0,
+    "optionalMappingExpected": 5,
+    "optionalMappingCovered": 4,
+    "abstained": 1,
+    "identityCorrect": 8,
+    "factEvidenceSpansVerified": 15,
+    "qualifierSpansVerified": 26,
+    "withdrawalSpansVerified": 1
+  },
+  "rows": [
+    {
+      "sampleId": "C01",
+      "sourceId": "open-interpreter-github",
+      "identity": "open-interpreter:github-400308232",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.54",
+      "sourceType": "github release metadata + verified body",
+      "scope": "one complete Models bullet limited to Anthropic picker options; entire remainder excluded",
+      "fullBodyFingerprint": "a5742a85d4c8139a88fbf54680e0acf3b86ba374390755b12f22293e22415878",
+      "bodyStart": 288,
+      "bodyEnd": 736,
+      "bodyFingerprint": "bf1f070482c00840894b5d4d427bbc1dd95d145be40029c661324850de52991b",
+      "date": {
+        "expected": "2026-09-30",
+        "actual": "2026-09-30"
+      },
+      "status": {
+        "sourceMetadata": "released",
+        "expected": "released",
+        "actual": "released",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "mixed",
+        "actual": "mixed"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "C01-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "C01-2",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "C01-3",
+          "draftFactIds": [
+            "f2"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "The Anthropic model picker adds claude-fable-5-1, claude-opus-5-5 and claude-sonnet-5 while retaining claude-haiku-4-5-20251001.",
+          "scope": "Open Interpreter 0.0.54 bundled Anthropic picker options only; no evidence of provider-wide access, performance or successful inference.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "scope",
+              "paraphrase": "The change is confined to named Anthropic model choices.",
+              "spanSha256": "ba4e0b3a8c5bf7f53da9a01921b0f98efeac139699511ec54de5c8f35bcbe8ac"
+            },
+            {
+              "kind": "historical-context",
+              "paraphrase": "The specified Haiku 4.5 option is retained, not newly added.",
+              "spanSha256": "d48a1d99c86c314e569b7eeb81c25edf617c23727dc6924a8559b538503e5c0b"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "ba4e0b3a8c5bf7f53da9a01921b0f98efeac139699511ec54de5c8f35bcbe8ac"
+          ],
+          "goldIds": [
+            "C01-1",
+            "C01-2"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Both added named choices and retained existing Haiku are preserved; temporal new-change label refers to addition and specific historical-context qualifier separately states retention is not new. Prefer separate temporal facts for machine use, but no incorrect new capability claim.",
+          "mappings": [
+            {
+              "capabilityId": "model-provider",
+              "disposition": "supported-conditional",
+              "reason": "The official note explicitly changes selectable Anthropic models, with availability confined to the bundled picker.",
+              "reviewerNote": "Scoped evidence supports conditional hypothesis only, not independently verified availability or execution."
+            }
+          ]
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "removal",
+          "paraphrase": "The picker drops these older bundled choices: claude-opus-4-1-20250805, claude-opus-4-20250514, claude-sonnet-4-20250514, claude-3-7-sonnet-20250219, claude-3-5-haiku-20241022, claude-3-haiku-20240307, claude-3-5-sonnet-20240620, claude-3-5-sonnet-20241022, claude-3-opus-20240229 and claude-3-sonnet-20240229.",
+          "scope": "Current withdrawal of named older bundled picker choices only; not evidence the provider/model APIs, custom configurations or all access routes are discontinued.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "scope",
+              "paraphrase": "Withdrawal is from the bundled picker, not all provider access routes.",
+              "spanSha256": "7875189626f605e6679ca7552c41cd755ad9b775c038c98a166908266e8198a8"
+            }
+          ],
+          "withdrawal": {
+            "priorState": "The named older Anthropic choices were bundled in the model picker.",
+            "nowState": "Those enumerated choices are removed from the picker in this tagged release.",
+            "whatWithdrawn": "Selectable bundled picker options for ten named older Anthropic models.",
+            "claim": "actual-function-withdrawal",
+            "spanSha256": "7875189626f605e6679ca7552c41cd755ad9b775c038c98a166908266e8198a8"
+          },
+          "evidenceSpanHashes": [
+            "7875189626f605e6679ca7552c41cd755ad9b775c038c98a166908266e8198a8"
+          ],
+          "goldIds": [
+            "C01-3"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact source independently verifies TEN picker choices withdrawn; original sealed gold accidentally omitted claude-3-5-sonnet-20241022 and counted nine. Analyst ten-item list is more complete and correct. The original precommit remains byte-identical. Withdrawal limited to bundled picker, not underlying provider access.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "C02",
+      "sourceId": "open-interpreter-github",
+      "identity": "open-interpreter:github-441240563",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61",
+      "sourceType": "github release metadata + verified body",
+      "scope": "complete official release body",
+      "fullBodyFingerprint": "b232f43a675d044a54e7287ba79d15f0a4312d1826568505fed7bae99dd3880e",
+      "bodyStart": 0,
+      "bodyEnd": 329,
+      "bodyFingerprint": "b232f43a675d044a54e7287ba79d15f0a4312d1826568505fed7bae99dd3880e",
+      "date": {
+        "expected": "2026-11-11",
+        "actual": "2026-11-11"
+      },
+      "status": {
+        "sourceMetadata": "released",
+        "expected": "released",
+        "actual": "released",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "abstain",
+        "actual": "abstain"
+      },
+      "abstention": {
+        "expected": true,
+        "actual": true,
+        "reason": "No model-provider or request-admission changes are included. Archive/checksum attestation and pre-publication provenance verification describe release artifact handling, not a new material end-user agent capability."
+      },
+      "goldCoverage": [],
+      "judgments": []
+    },
+    {
+      "sampleId": "C03",
+      "sourceId": "open-interpreter-github",
+      "identity": "open-interpreter:github-433468834",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.59",
+      "sourceType": "github release metadata + verified body",
+      "scope": "complete official release body",
+      "fullBodyFingerprint": "0d020fa00f414eaea87eda155ef5bb199a2b70882a825448c8ad87164fa08729",
+      "bodyStart": 0,
+      "bodyEnd": 275,
+      "bodyFingerprint": "0d020fa00f414eaea87eda155ef5bb199a2b70882a825448c8ad87164fa08729",
+      "date": {
+        "expected": "2026-11-04",
+        "actual": "2026-11-04"
+      },
+      "status": {
+        "sourceMetadata": "released",
+        "expected": "released",
+        "actual": "released",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "C03-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "The app server adds read-only background-terminal status with bounded terminal metrics; visibility is bound to the owner and thread ownership fails closed.",
+          "scope": "App-server status surface only; not terminal command execution, unrestricted metrics, broad monitoring or independent verification of the controls. The release explicitly excludes model-catalog and request-admission changes.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "condition",
+              "paraphrase": "Status is read-only and bound to the terminal/thread owner.",
+              "spanSha256": "636c5f99bb65a3a9fd5c009632abb170ea7f0957247934ff3614d7f73f65feed"
+            },
+            {
+              "kind": "scope",
+              "paraphrase": "Only bounded terminal metrics and fail-closed thread ownership are described.",
+              "spanSha256": "b01020050b07fc2b9ab89d17df6a612a2d281d99b95d97e20759264c89715dc9"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "ced604519c0192650ad662b20ed499d87efddde60c0a5681fc416f0913ebe21e"
+          ],
+          "goldIds": [
+            "C03-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": [
+            {
+              "capabilityId": "observability",
+              "disposition": "supported-conditional",
+              "reason": "Background-terminal status and bounded metrics fit the documented task-state observation surface.",
+              "reviewerNote": "Scoped evidence supports conditional hypothesis only, not independently verified availability or execution."
+            },
+            {
+              "capabilityId": "access-security",
+              "disposition": "supported-conditional",
+              "reason": "Owner-bound read access and fail-closed ownership constitute specifically documented authorization constraints.",
+              "reviewerNote": "Scoped evidence supports conditional hypothesis only, not independently verified availability or execution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sampleId": "C04",
+      "sourceId": "khoj-github",
+      "identity": "khoj:github-273162173",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.23",
+      "sourceType": "github release metadata + verified body",
+      "scope": "complete Improve section only; contributor list and remaining body excluded",
+      "fullBodyFingerprint": "93152610439d6d4c15d500bff8e301397d8f5d32ca0a234813d87719b5bca517",
+      "bodyStart": 0,
+      "bodyEnd": 452,
+      "bodyFingerprint": "3f4f4b8155f06f06476b324a47020028d9107860e4053964e0c32d3a0e91c062",
+      "date": {
+        "expected": "2025-12-29",
+        "actual": "2025-12-29"
+      },
+      "status": {
+        "sourceMetadata": "prerelease",
+        "expected": "prerelease",
+        "actual": "prerelease",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "C04-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "C04-2",
+          "draftFactIds": [
+            "f2"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "C04-3",
+          "draftFactIds": [
+            "f3"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "C04-4",
+          "draftFactIds": [
+            "f4"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "C04-5",
+          "draftFactIds": [
+            "f5"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "Obsidian plugin settings allow certain folders to be excluded from sync.",
+          "scope": "Prerelease Improvement section; no general availability, successful sync or file-deletion capability claim.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "scope",
+              "paraphrase": "Exclusion configuration is part of Obsidian plugin settings, not global storage behavior.",
+              "spanSha256": "0fc76ea8dada5969755aac2a29d855566cd3029a71d2862137306e2ecd250eca"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "0fc76ea8dada5969755aac2a29d855566cd3029a71d2862137306e2ecd250eca"
+          ],
+          "goldIds": [
+            "C04-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "release-fact",
+          "paraphrase": "The release note reports 2K image output from Nano Banana Pro.",
+          "scope": "Prerelease only; named image model and stated 2K output, no other models or image quality/performance proof.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "metric",
+              "paraphrase": "Only the specific 2K image output resolution for Nano Banana Pro is stated.",
+              "spanSha256": "d94deeebe1de12575565a4f51d87d28de366465a66d3e899fcb132855b8857cf"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "d94deeebe1de12575565a4f51d87d28de366465a66d3e899fcb132855b8857cf"
+          ],
+          "goldIds": [
+            "C04-2"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f3",
+          "kind": "release-fact",
+          "paraphrase": "Research can use parallel tool calls; the vendor describes this as a way to make research faster.",
+          "scope": "Prerelease Improvement bullet; no measured speedup, provider coverage, release availability or execution proof.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "scope",
+              "paraphrase": "Parallel tool-call behavior is scoped to the stated research improvement.",
+              "spanSha256": "3e34515b9819321f1bb47be1dabbe1ddd3c189ed97429e2bd11060a5bc538a84"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "3e34515b9819321f1bb47be1dabbe1ddd3c189ed97429e2bd11060a5bc538a84"
+          ],
+          "goldIds": [
+            "C04-3"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f4",
+          "kind": "release-fact",
+          "paraphrase": "The login flow is consolidated into one popup experience.",
+          "scope": "Prerelease; interface change, not a new authentication/security mechanism or successful login proof.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "scope",
+              "paraphrase": "The change is a unified popup user experience for login.",
+              "spanSha256": "0cbcafc890c396e1f88eb1a57ea545fdf56b18c763c2e32fb21cb97a52622cb8"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "0cbcafc890c396e1f88eb1a57ea545fdf56b18c763c2e32fb21cb97a52622cb8"
+          ],
+          "goldIds": [
+            "C04-4"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f5",
+          "kind": "release-fact",
+          "paraphrase": "Opening the app without authentication now displays the Khoj product landing page.",
+          "scope": "Prerelease UI behavior for users not signed in, not unrestricted app or resource access.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "condition",
+              "paraphrase": "Applicable on app open when the user has not authenticated.",
+              "spanSha256": "63b7bf3909122c1a6ccc731493bc984f517b289ee9ce7c06a5423dafd7878303"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "63b7bf3909122c1a6ccc731493bc984f517b289ee9ce7c06a5423dafd7878303"
+          ],
+          "goldIds": [
+            "C04-5"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "C05",
+      "sourceId": "town-updates",
+      "identity": "update-2026-06-19-easier-team-routine-management",
+      "url": "https://www.town.com/updates#update-2026-06-19-easier-team-routine-management",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "44dce7200262aef26cf1953c4247a20c597d95063e163c4add0f39f09f59fb5b",
+      "bodyStart": 0,
+      "bodyEnd": 95,
+      "bodyFingerprint": "44dce7200262aef26cf1953c4247a20c597d95063e163c4add0f39f09f59fb5b",
+      "date": {
+        "expected": "2026-06-19",
+        "actual": "2026-06-19"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "unknown",
+        "actual": "unknown",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "C05-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "Team administrators can delete team routines, share them with the team and uninstall them via the sidebar.",
+          "scope": "Admin routine-management operations only; this is not withdrawal of team routines from the product or proof any administrator action succeeded.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "condition",
+              "paraphrase": "The documented actor is a team administrator, not an ordinary member.",
+              "spanSha256": "44dce7200262aef26cf1953c4247a20c597d95063e163c4add0f39f09f59fb5b"
+            },
+            {
+              "kind": "scope",
+              "paraphrase": "Sharing is team-scoped and uninstalling is available in the sidebar.",
+              "spanSha256": "8bcd78d382a5fd3662be1c1f9d35c23ba38e485cb2cbea4e6030b8680af5ed05"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "44dce7200262aef26cf1953c4247a20c597d95063e163c4add0f39f09f59fb5b"
+          ],
+          "goldIds": [
+            "C05-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Vendor says remove rather than delete; retain source-faithful remove wording for any promotion. At bounded admin/team operation level supported; no permanent deletion, user action execution or removal of product capability asserted.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "C06",
+      "sourceId": "town-updates",
+      "identity": "update-2026-10-27-plaid-bank-connections",
+      "url": "https://www.town.com/updates#update-2026-10-27-plaid-bank-connections",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "8ccb9754c3894b0ff048e0b5a5e40a5e304233e9a9f021b054b83add24e5195a",
+      "bodyStart": 0,
+      "bodyEnd": 165,
+      "bodyFingerprint": "8ccb9754c3894b0ff048e0b5a5e40a5e304233e9a9f021b054b83add24e5195a",
+      "date": {
+        "expected": "2026-10-27",
+        "actual": "2026-10-27"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "unknown",
+        "actual": "unknown",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "C06-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "Users can link bank accounts through Plaid; after the connection, Town can retrieve account and transaction details using read-only tools.",
+          "scope": "Named Plaid integration, connection prerequisite, account and transaction lookup only; no write, payment, trade, credential handling or executed data access asserted.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "source-channel",
+              "paraphrase": "The bank connection uses the Plaid integration.",
+              "spanSha256": "c7c529006e2a0b52ead1c89bdd0a3d916115fe9b3e86b85bf631db25d46b2be3"
+            },
+            {
+              "kind": "condition",
+              "paraphrase": "Account and transaction lookup requires the bank connection first.",
+              "spanSha256": "3088ec6a8b4ac978e2802a2a45e0c55ab9015e83535af5dacf016147d654541c"
+            },
+            {
+              "kind": "scope",
+              "paraphrase": "Tools are limited to read-only account/transaction detail lookup.",
+              "spanSha256": "1fb10c3182adc677c54d2f589cd08a4628f99169cfbc359741e8e42ca865ccf7"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "8ccb9754c3894b0ff048e0b5a5e40a5e304233e9a9f021b054b83add24e5195a"
+          ],
+          "goldIds": [
+            "C06-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": [
+            {
+              "capabilityId": "external-connectors",
+              "disposition": "supported-conditional",
+              "reason": "Plaid is explicitly the external connector and the documented operations are restricted to read-only lookup.",
+              "reviewerNote": "Scoped evidence supports conditional hypothesis only, not independently verified availability or execution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sampleId": "C07",
+      "sourceId": "town-updates",
+      "identity": "update-2026-07-17-smarter-handling-of-assistants-and-coordinators",
+      "url": "https://www.town.com/updates#update-2026-07-17-smarter-handling-of-assistants-and-coordinators",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "2d566b1f6a260bdc435be5b47b9474bbee30c9c5f17a348852bcf428d7f41f56",
+      "bodyStart": 0,
+      "bodyEnd": 302,
+      "bodyFingerprint": "2d566b1f6a260bdc435be5b47b9474bbee30c9c5f17a348852bcf428d7f41f56",
+      "date": {
+        "expected": "2026-07-17",
+        "actual": "2026-07-17"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "unknown",
+        "actual": "unknown",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "C07-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "C07-2",
+          "draftFactIds": [
+            "f2"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "Auto Scheduler treats executive assistants and coordinators as optional rather than mandatory attendees, preventing proposals from waiting for their availability according to the vendor.",
+          "scope": "Only the specified roles in Auto Scheduler; no measured scheduling success, exclusion of those roles, or routine execution independently observed.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "condition",
+              "paraphrase": "The changed attendee requirement is specific to executive assistants and coordinators.",
+              "spanSha256": "05b1c4194418c46c4d4cd002fcddbe0d4c717ffe355381fd1b4cca7c0ebf91c8"
+            },
+            {
+              "kind": "scope",
+              "paraphrase": "The stated impact is proposals need not wait for availability of those optional attendees.",
+              "spanSha256": "821dbdda3929e425b6bf59aa3d8fd9819d3f4e6c4c297900b3eca4da224e024d"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "5ecf6bf4886d345e4eb0a962bc96b90e3cd5f0b551879b21f511b65ac017e451"
+          ],
+          "goldIds": [
+            "C07-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "release-fact",
+          "paraphrase": "Coordinators remain on the scheduling discussion thread and receive reply-all updates when the user corrects the attendee list.",
+          "scope": "Coordinator recipients and attendee-list correction event only; no outbound reply delivery or arbitrary group messaging proof.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "source-channel",
+              "paraphrase": "Coordinators remain participants in the scheduling thread and its reply-all messages.",
+              "spanSha256": "c896e3259dba54a1546d5da7438bdc4a46459d71cb41ff4b53396f264b5e7095"
+            },
+            {
+              "kind": "condition",
+              "paraphrase": "Reply-all inclusion is specifically described when the attendee list is corrected.",
+              "spanSha256": "62e6394d4c00aa5e955088ab74138dad9f65d4b2db685d33b4f08f309be9fef2"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "a2380fd895fb3124c9d15ad62d0f309027b3a7f650fcb95fc9c663a04da7a4e0"
+          ],
+          "goldIds": [
+            "C07-2"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": []
+        }
+      ]
+    },
+    {
+      "sampleId": "C08",
+      "sourceId": "lindy-notes",
+      "identity": "2026-10-29-outlook-signatures",
+      "url": "https://www.lindy.ai/changelog#2026-10-29-outlook-signatures",
+      "sourceType": "official HTML entry",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "fullBodyFingerprint": "4a228cc02b14640936cccea442f15b168b14998c2d8cdc371de69074add90e37",
+      "bodyStart": 0,
+      "bodyEnd": 593,
+      "bodyFingerprint": "4a228cc02b14640936cccea442f15b168b14998c2d8cdc371de69074add90e37",
+      "date": {
+        "expected": "2026-10-29",
+        "actual": "2026-10-29"
+      },
+      "status": {
+        "sourceMetadata": "unknown",
+        "expected": "unknown",
+        "actual": "unknown",
+        "overrideEvidenceSha256": null
+      },
+      "kind": {
+        "expected": "release-fact",
+        "actual": "release-fact"
+      },
+      "abstention": {
+        "expected": false,
+        "actual": false,
+        "reason": null
+      },
+      "goldCoverage": [
+        {
+          "goldFactId": "C08-1",
+          "draftFactIds": [
+            "f1"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "C08-2",
+          "draftFactIds": [
+            "f2"
+          ],
+          "coverage": "full"
+        },
+        {
+          "goldFactId": "C08-3",
+          "draftFactIds": [
+            "f3"
+          ],
+          "coverage": "full"
+        }
+      ],
+      "judgments": [
+        {
+          "draftFactId": "f1",
+          "kind": "release-fact",
+          "paraphrase": "Lindy-generated Outlook email drafts preserve the user’s complete usual signature, including formatting/layout, hyperlinks and inline logos.",
+          "scope": "Outlook email drafting, not evidence of email sending, delivery, identity verification or other email clients.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "source-channel",
+              "paraphrase": "The feature is confined to emails drafted in Outlook.",
+              "spanSha256": "f2e503941d65a155cadbc8cc469f67a2073a869ceccd491678f7a71f991c8bd4"
+            },
+            {
+              "kind": "scope",
+              "paraphrase": "Signature layout, links and embedded logos are retained.",
+              "spanSha256": "04296bfbfcbf3fd9ab483173c0a41c379241dbcef103e8371d2822cb4a5078a0"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "a18dd728265de50bcb76a2e0c10f505caea1c6b70bab323bdaeaab68beca0545"
+          ],
+          "goldIds": [
+            "C08-1"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f2",
+          "kind": "release-fact",
+          "paraphrase": "The signature is taken from the user’s recently sent Outlook emails; if changed, sending an email with the updated signature causes Lindy to adopt it within one day, as documented.",
+          "scope": "Recent sent Outlook email is the source; the one-day switching period is a vendor statement triggered by the user sending the new signature, not an independently observed refresh.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "source-channel",
+              "paraphrase": "The normal source is recently sent Outlook mail.",
+              "spanSha256": "6bdea4472f4932b504ca00a73768c979aab7b4c60cb41a2618f276fb7d4bb75c"
+            },
+            {
+              "kind": "condition",
+              "paraphrase": "After changing the signature, the user must send an email with the new version.",
+              "spanSha256": "9d6c3b5e7cdef8cc338b51bc4ec9bb8ed5d2f223e0d78210a535fa8f91d53c90"
+            },
+            {
+              "kind": "time",
+              "paraphrase": "The documented switch-over window is within a day after sending with the new signature.",
+              "spanSha256": "2281471bf75a6c7b79a7bcb2c8c76437128e65896d5a518a375c664cc7dfe900"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "916aca372238344de474a31d1ac0870dc664af81a1d2b91867f22e5f7711ee64"
+          ],
+          "goldIds": [
+            "C08-2"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": []
+        },
+        {
+          "draftFactId": "f3",
+          "kind": "release-fact",
+          "paraphrase": "If no signature is found in sent mail, Lindy falls back to the stored signature configured at Routines → Draft email replies → Your signature.",
+          "scope": "Fallback conditional on no discovered signature in sent mail; this is a specific settings location for the draft-email-replies feature.",
+          "temporalScope": "new-change",
+          "qualifiers": [
+            {
+              "kind": "condition",
+              "paraphrase": "Fallback applies only when no signature can be discovered in sent mail.",
+              "spanSha256": "a994c73b7786fa5c11c91abac283d23f0f213724a916a80f093c38ec69092724"
+            },
+            {
+              "kind": "scope",
+              "paraphrase": "The alternative signature is stored under Routines, Draft email replies, Your signature.",
+              "spanSha256": "045731ff97678099935fdaa957c09b9ee1a758c9df7c60196aaeae1d1e4f17bc"
+            }
+          ],
+          "withdrawal": null,
+          "evidenceSpanHashes": [
+            "a994c73b7786fa5c11c91abac283d23f0f213724a916a80f093c38ec69092724"
+          ],
+          "goldIds": [
+            "C08-3"
+          ],
+          "semantic": "supported",
+          "kindDisposition": "match",
+          "material": false,
+          "reason": "Exact scoped source text supports fact, limits, temporal classification and enumerated qualifier spans; no stronger rollout or execution claim.",
+          "mappings": []
+        }
+      ]
+    }
+  ],
+  "disposition": "sample-passed-not-publication-authorized",
+  "publication": "blocked",
+  "remaining": "Only bounded independently reviewed analyst-assisted evidence workflow demonstrated; no autonomous extraction certification, population estimate, whole-release completeness, live weekly proof, or accepted publication. Future actual candidates require exact independent review and owner approval."
+}

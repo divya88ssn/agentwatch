@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "9ecfd22f0da4596d50fc9bc019097dd473477c6e",
+  "packetSha256": "ea49ecec25615479f17295b23735b97576b8eb5b82ba935a60f0b6bac35b9d06",
+  "selectedAt": "2026-12-30T23:53:27.508Z",
+  "scope": "12 independent purposive cases; expected gold precommitted before author receives packet. No population accuracy claim; mixed records use per-fact kind, possibility mappings optional and nonpositive for unknown/prerelease; validate source/date/semantic scope. All prior calibration/holdout identities excluded. Optional mapping IDs are examples of defensible hypotheses, not required additions; never score positive availability solely from source date/status. Multiple equally supported taxonomic hypotheses may be independently adjudicated; no workflow execution assertion.",
+  "rows": [
+    {
+      "sampleId": "B01",
+      "sourceId": "openclaw-github",
+      "identity": "openclaw:github-490825603",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3",
+      "bodyFingerprint": "58a4deddadaae5ee0bc55d71346321868dd0d8452d124db718aa8da9b5776bde",
+      "scope": "single complete Highlights bullet; no claim about rest of release",
+      "expected": {
+        "date": "2026-12-21",
+        "status": "prerelease",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "B01-1",
+            "paraphrase": "A compatible fallback can use recorded tool results and continue after exhausted model quota without repeating finished work or losing delegated-task context.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "state-recovery",
+              "model-provider"
+            ],
+            "limitations": [
+              "prerelease only",
+              "compatible fallback only"
+            ]
+          }
+        ]
+      },
+      "reason": "GitHub metadata is prerelease, no production availability claim; the resumed work is expressly limited to compatible fallback using recorded results."
+    },
+    {
+      "sampleId": "B02",
+      "sourceId": "hermes-github",
+      "identity": "hermes:github-496597561",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T205128Z-v1.1.1",
+      "bodyFingerprint": "148f0d0cb5bdc00906f4b8d8e3ed297d35aebdb223aff22b3c9fd2ed7f01573a",
+      "scope": "complete paragraph under Native install/chat smoke; no claim about rest of release",
+      "expected": {
+        "date": "2026-12-24",
+        "status": "prerelease",
+        "kind": "abstain",
+        "facts": []
+      },
+      "reason": "Release QA explanation only. No actual new product feature or smoke pass; abstain from change claims."
+    },
+    {
+      "sampleId": "B03",
+      "sourceId": "khoj-github",
+      "identity": "khoj:github-301616197",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28",
+      "bodyFingerprint": "3a3b95185d872b39472cab17f7795549dca6f2197c02c54d26c9ae222dcebf1d",
+      "scope": "complete GitHub body; API marks published tag as released but version string contains beta",
+      "expected": {
+        "date": "2026-03-26",
+        "status": "released",
+        "kind": "ordinary-fix",
+        "facts": [
+          {
+            "id": "B03-1",
+            "paraphrase": "Fixes web-app usability when users without a chosen chat model disable memories.",
+            "kind": "ordinary-fix",
+            "mappingIds": [],
+            "limitations": [
+              "version tag beta.28"
+            ]
+          },
+          {
+            "id": "B03-2",
+            "paraphrase": "Fixes showing the deprecation banner on Khoj cloud.",
+            "kind": "ordinary-fix",
+            "mappingIds": [],
+            "limitations": [
+              "does not assert cloud deprecation has occurred"
+            ]
+          }
+        ]
+      },
+      "reason": "Two ordinary fixes, neither proves new capability or broad rollout. API published stable flag is not assertion of product GA."
+    },
+    {
+      "sampleId": "B04",
+      "sourceId": "khoj-github",
+      "identity": "khoj:github-301268865",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.26",
+      "bodyFingerprint": "97acabb1c7ab4fe71ee775e823384dcc1175f1233d1717bec1f21852248f21ce",
+      "scope": "complete Improve section only; later Fix and contributor sections deliberately excluded; API release flag does not imply product GA",
+      "expected": {
+        "date": "2026-03-25",
+        "status": "released",
+        "kind": "mixed",
+        "facts": [
+          {
+            "id": "B04-1",
+            "paraphrase": "Web app upgrade to Next.js 15 improves speed/reliability as stated in release note.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "vendor-reported, not independent measurement"
+            ]
+          },
+          {
+            "id": "B04-2",
+            "paraphrase": "Adds notice of upcoming Khoj cloud deprecation.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "upcoming, not shutdown"
+            ]
+          },
+          {
+            "id": "B04-3",
+            "paraphrase": "Disables subscribing to Khoj cloud from web-app settings.",
+            "kind": "removal",
+            "mappingIds": [],
+            "limitations": [
+              "specific subscription action only, not all cloud use"
+            ]
+          }
+        ]
+      },
+      "reason": "Mixed product improvement, notice and scoped removal; do not mistake upcoming deprecation notice for cloud shutdown."
+    },
+    {
+      "sampleId": "B05",
+      "sourceId": "khoj-github",
+      "identity": "khoj:github-289185360",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.25",
+      "bodyFingerprint": "23da20132b27092d50cc49dc97a1c07158fb51619124feaab7bfad05393aa0ed",
+      "scope": "first two complete What’s Changed bullets only; no claim about rest of release",
+      "expected": {
+        "date": "2026-02-22",
+        "status": "released",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "B05-1",
+            "paraphrase": "Adds long-term memories for Khoj.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "persistent-memory"
+            ],
+            "limitations": [
+              "beta-tagged version; no adoption or generalized availability claim"
+            ]
+          },
+          {
+            "id": "B05-2",
+            "paraphrase": "Improves Obsidian batch sync with progress and storage-used display.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "external-connectors",
+              "observability"
+            ],
+            "limitations": [
+              "Obsidian batch sync scope only"
+            ]
+          }
+        ]
+      },
+      "reason": "Two scoped feature/improvement statements; API release metadata is not product GA and tag includes beta."
+    },
+    {
+      "sampleId": "B06",
+      "sourceId": "town-updates",
+      "identity": "update-2026-05-18-a2a-collaboration-is-generally-available",
+      "url": "https://www.town.com/updates#update-2026-05-18-a2a-collaboration-is-generally-available",
+      "bodyFingerprint": "29c178991205caa2be07765f1ec55720f8e7cec95a613523f707d4d94164d90f",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-05-18",
+        "status": "released",
+        "kind": "correction",
+        "facts": [
+          {
+            "id": "B06-1",
+            "paraphrase": "Agent-to-agent task collaboration no longer needs beta feature grants.",
+            "kind": "correction",
+            "mappingIds": [],
+            "limitations": [
+              "transition from beta, not new underlying collaboration capability"
+            ]
+          }
+        ]
+      },
+      "reason": "Body explicitly removes beta feature-grant requirement; title corroborates generally available; no proof of agent workflows executed."
+    },
+    {
+      "sampleId": "B07",
+      "sourceId": "town-updates",
+      "identity": "update-2026-04-19-more-robust-whatsapp-webhooks",
+      "url": "https://www.town.com/updates#update-2026-04-19-more-robust-whatsapp-webhooks",
+      "bodyFingerprint": "e0436d7da679431ef9bc066b5bfa2c9bd353744048f4564a659570ddda0a7078",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-04-19",
+        "status": "unknown",
+        "kind": "ordinary-fix",
+        "facts": [
+          {
+            "id": "B07-1",
+            "paraphrase": "Missing WhatsApp-contact profile data no longer crashes webhook processing.",
+            "kind": "ordinary-fix",
+            "mappingIds": [],
+            "limitations": [
+              "no broader trigger or integration gain"
+            ]
+          }
+        ]
+      },
+      "reason": "Specific webhook bug, not new webhook capability."
+    },
+    {
+      "sampleId": "B08",
+      "sourceId": "town-updates",
+      "identity": "update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+      "url": "https://www.town.com/updates#update-2026-04-02-auto-inbox-avoids-unwanted-replies",
+      "bodyFingerprint": "db300db25d627f224fc887ba9b7a6eacf06abcce9a23008e598870c988c66d87",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-04-02",
+        "status": "unknown",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "B08-1",
+            "paraphrase": "Auto-inbox blocks automatic replies to promotional emails and emails from new senders.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "only stated message categories; do not infer manual approval behavior"
+            ]
+          },
+          {
+            "id": "B08-2",
+            "paraphrase": "Auto-inbox hides legacy workflows already described as retired.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "UI hiding not newly removing product capabilities"
+            ]
+          }
+        ]
+      },
+      "reason": "Retired legacy workflows are hidden, not proof of deletion in this change; block automatic replies in scoped categories."
+    },
+    {
+      "sampleId": "B09",
+      "sourceId": "town-updates",
+      "identity": "update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+      "url": "https://www.town.com/updates#update-2026-12-10-townies-will-text-you-but-only-when-it-really-matters",
+      "bodyFingerprint": "14c749f77f1faf2eadb2644ef2218f03df288298100549c8b136aa2f6a0d91e8",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-12-10",
+        "status": "unknown",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "B09-1",
+            "paraphrase": "Urgent issues can trigger a text or email summary and suggested plan, which can be approved with a yes reply.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "notifications",
+              "human-approval"
+            ],
+            "limitations": [
+              "urgent condition only"
+            ]
+          },
+          {
+            "id": "B09-2",
+            "paraphrase": "Main thread maintains the top three priorities from connected email, Slack, calendar and meeting notes, with start, snooze and dismiss choices.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "top three, listed sources"
+            ]
+          }
+        ]
+      },
+      "reason": "Scoped urgent notifications, reply-yes approval and priority updates; no broad autonomous execution claim."
+    },
+    {
+      "sampleId": "B10",
+      "sourceId": "lindy-notes",
+      "identity": "2026-12-04-share-with-teammates",
+      "url": "https://www.lindy.ai/changelog#2026-12-04-share-with-teammates",
+      "bodyFingerprint": "9c8ff5ef5fffda5b87cd9ac97e49fd7f3f850802ee1d67330e0864d626a87c2f",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-12-04",
+        "status": "unknown",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "B10-1",
+            "paraphrase": "Users can share skills or files with selected workspace members rather than everyone, and recipients choose whether to add shared skills.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "access-security",
+              "file-access"
+            ],
+            "limitations": [
+              "workspace members, not public links or forced installation"
+            ]
+          }
+        ]
+      },
+      "reason": "Sharing scope is selected workspace members; recipient chooses whether to add a shared skill."
+    },
+    {
+      "sampleId": "B11",
+      "sourceId": "lindy-notes",
+      "identity": "2026-12-04-usage-date-ranges",
+      "url": "https://www.lindy.ai/changelog#2026-12-04-usage-date-ranges",
+      "bodyFingerprint": "c713fed661e16ede6b34e70169691c359e3572a64feb7cdedd07c6daaf0a85ad",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-12-04",
+        "status": "unknown",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "B11-1",
+            "paraphrase": "Usage supports one-day, weekly or custom date intervals up to 400 days, updating chart, member filter and thread drilldowns.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "observability"
+            ],
+            "limitations": [
+              "400-day upper range"
+            ]
+          }
+        ]
+      },
+      "reason": "Specific usage observability UI enhancement, not measured savings."
+    },
+    {
+      "sampleId": "B12",
+      "sourceId": "lindy-notes",
+      "identity": "2026-11-20-lindy-mcp",
+      "url": "https://www.lindy.ai/changelog#2026-11-20-lindy-mcp",
+      "bodyFingerprint": "984871b501c9863149aed0f79a1feefe236ff084d0459d956e99732987946716",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-11-20",
+        "status": "unknown",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "B12-1",
+            "paraphrase": "MCP-compatible external apps can connect to Lindy to start tasks, see progress, search meetings/files and manage personal routines and skills.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "external-connectors",
+              "tool-execution"
+            ],
+            "limitations": [
+              "MCP-compatible apps only"
+            ]
+          },
+          {
+            "id": "B12-2",
+            "paraphrase": "Connection requires workspace selection and approval of requested access; approvals continue in Lindy.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "human-approval",
+              "access-security"
+            ],
+            "limitations": [
+              "not transferred to external app"
+            ]
+          }
+        ]
+      },
+      "reason": "MCP app connection and scoped actions; workspace/access selection and approvals remain in Lindy, no evidence of successful workflow execution."
+    }
+  ]
+}

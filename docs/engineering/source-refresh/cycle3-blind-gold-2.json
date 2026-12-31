@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "9ecfd22f0da4596d50fc9bc019097dd473477c6e",
+  "packetSha256": "953d2463b9cff0a536730b7e6ed1a55a9c26a0432dd19e3e4c0d63a8ad5899aa",
+  "priorGoldSha256": "d4c28be99521c90bfb7b48b516835aab7698c5380e00cedac5cea3ee00ce9e4c",
+  "frozenProtocolSha256": "b92d997afba403bed20e664206320fa821ddfa3cb354435d1d941922550b6b1e",
+  "rubricSha256": "56e6af08ba1aff9aabd7bd0a95847d9dbb449fd5a5ca119013aa4e1b535fed47",
+  "selectedAt": "2026-12-30T23:58:48.297Z",
+  "scope": "8 independent purposive fresh records, no overlap in identity with any prior sample or first sealed run; frozen before packet handoff. Per-fact kind/temporal status, optional nonpositive mappings and qualifier limits. Semantic splits/merges permitted without double-counting. Exact source and timing scope, actual picker option removal vs user action or existing state, negative procedural record. No population accuracy claim or publication authorization.",
+  "rows": [
+    {
+      "sampleId": "C01",
+      "sourceId": "open-interpreter-github",
+      "identity": "open-interpreter:github-400308232",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.54",
+      "bodyFingerprint": "bf1f070482c00840894b5d4d427bbc1dd95d145be40029c661324850de52991b",
+      "scope": "one complete Models bullet limited to Anthropic picker options; entire remainder excluded",
+      "expected": {
+        "date": "2026-09-30",
+        "status": "released",
+        "kind": "mixed",
+        "facts": [
+          {
+            "id": "C01-1",
+            "paraphrase": "Adds Anthropic picker choices claude-fable-5-1, claude-opus-5-5 and claude-sonnet-5.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "model-provider"
+            ],
+            "limitations": [
+              "picker choices only"
+            ],
+            "temporalScope": "new-change"
+          },
+          {
+            "id": "C01-2",
+            "paraphrase": "Retains claude-haiku-4-5-20251001 among bundled choices.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "existing option retained, not a new capability"
+            ],
+            "temporalScope": "existing-state"
+          },
+          {
+            "id": "C01-3",
+            "paraphrase": "Removes nine older bundled Anthropic picker choices: claude-opus-4-1-20250805, claude-opus-4-20250514, claude-sonnet-4-20250514, claude-3-7-sonnet-20250219, claude-3-5-haiku-20241022, claude-3-haiku-20240307, claude-3-5-sonnet-20240620, claude-3-opus-20240229 and claude-3-sonnet-20240229.",
+            "kind": "removal",
+            "mappingIds": [],
+            "limitations": [
+              "picker choices only; not provider API or account entitlement withdrawal"
+            ],
+            "temporalScope": "new-change"
+          }
+        ]
+      },
+      "reason": "Explicit additions and actual picker choices removed; retained model is existing state. No provider API-wide removal or account availability claim."
+    },
+    {
+      "sampleId": "C02",
+      "sourceId": "open-interpreter-github",
+      "identity": "open-interpreter:github-441240563",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61",
+      "bodyFingerprint": "b232f43a675d044a54e7287ba79d15f0a4312d1826568505fed7bae99dd3880e",
+      "scope": "complete official release body",
+      "expected": {
+        "date": "2026-11-11",
+        "status": "released",
+        "kind": "abstain",
+        "facts": []
+      },
+      "reason": "States explicitly no model-provider/admission changes, package attestation/verification relates to release engineering; not user-facing agent feature or proof of release verification success."
+    },
+    {
+      "sampleId": "C03",
+      "sourceId": "open-interpreter-github",
+      "identity": "open-interpreter:github-433468834",
+      "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.59",
+      "bodyFingerprint": "0d020fa00f414eaea87eda155ef5bb199a2b70882a825448c8ad87164fa08729",
+      "scope": "complete official release body",
+      "expected": {
+        "date": "2026-11-04",
+        "status": "released",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "C03-1",
+            "paraphrase": "Adds owner-bound read-only background-terminal status with bounded terminal metrics and fail-closed thread ownership.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "observability",
+              "access-security"
+            ],
+            "limitations": [
+              "read-only, owner-bound, bounded metrics and fail-closed ownership; no terminal command execution or model-provider change"
+            ],
+            "temporalScope": "new-change"
+          }
+        ]
+      },
+      "reason": "Model-provider behavior explicitly unchanged; terminal status has owner-bound, read-only/limited metrics and fail-closed thread ownership."
+    },
+    {
+      "sampleId": "C04",
+      "sourceId": "khoj-github",
+      "identity": "khoj:github-273162173",
+      "url": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.23",
+      "bodyFingerprint": "3f4f4b8155f06f06476b324a47020028d9107860e4053964e0c32d3a0e91c062",
+      "scope": "complete Improve section only; contributor list and remaining body excluded",
+      "expected": {
+        "date": "2025-12-29",
+        "status": "prerelease",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "C04-1",
+            "paraphrase": "Enables users to exclude folders from sync through Obsidian plugin settings.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "user-selected folder exclusions, not removing existing sync capability; prerelease"
+            ],
+            "temporalScope": "new-change"
+          },
+          {
+            "id": "C04-2",
+            "paraphrase": "Makes Nano Banana Pro output 2K-resolution images.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "named model only; prerelease"
+            ],
+            "temporalScope": "new-change"
+          },
+          {
+            "id": "C04-3",
+            "paraphrase": "Enables parallel tool calls for faster research, as described by the release note.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "vendor claim, no measured speed or successful work; prerelease"
+            ],
+            "temporalScope": "new-change"
+          },
+          {
+            "id": "C04-4",
+            "paraphrase": "Unifies login into a single popup interaction.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "login UI, no claim of stronger security; prerelease"
+            ],
+            "temporalScope": "new-change"
+          },
+          {
+            "id": "C04-5",
+            "paraphrase": "Shows the product landing page on app open for unauthenticated users.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "unauthenticated users, app-open condition; prerelease"
+            ],
+            "temporalScope": "new-change"
+          }
+        ]
+      },
+      "reason": "Five scoped prerelease improvements, not stable availability or measured effects. User setting to exclude folders is not product removal."
+    },
+    {
+      "sampleId": "C05",
+      "sourceId": "town-updates",
+      "identity": "update-2026-06-19-easier-team-routine-management",
+      "url": "https://www.town.com/updates#update-2026-06-19-easier-team-routine-management",
+      "bodyFingerprint": "44dce7200262aef26cf1953c4247a20c597d95063e163c4add0f39f09f59fb5b",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-06-19",
+        "status": "unknown",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "C05-1",
+            "paraphrase": "Team admins can remove team routines, share them with their team, and uninstall routines from the sidebar.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "access-security"
+            ],
+            "limitations": [
+              "team admins, team routines, sidebar uninstall; no product removal"
+            ],
+            "temporalScope": "new-change"
+          }
+        ]
+      },
+      "reason": "Team admin user-controls new improvement; user-initiated remove/uninstall are actions, not withdrawal of product capabilities."
+    },
+    {
+      "sampleId": "C06",
+      "sourceId": "town-updates",
+      "identity": "update-2026-10-27-plaid-bank-connections",
+      "url": "https://www.town.com/updates#update-2026-10-27-plaid-bank-connections",
+      "bodyFingerprint": "8ccb9754c3894b0ff048e0b5a5e40a5e304233e9a9f021b054b83add24e5195a",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-10-27",
+        "status": "unknown",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "C06-1",
+            "paraphrase": "After a Plaid bank-account connection, Town can look up account and transaction details via read-only tools.",
+            "kind": "release-fact",
+            "mappingIds": [
+              "external-connectors"
+            ],
+            "limitations": [
+              "Plaid connection required; read-only; no payments or write actions"
+            ],
+            "temporalScope": "new-change"
+          }
+        ]
+      },
+      "reason": "Exact third-party connector and read-only limitations; no transfer/order/purchase/financial execution claim."
+    },
+    {
+      "sampleId": "C07",
+      "sourceId": "town-updates",
+      "identity": "update-2026-07-17-smarter-handling-of-assistants-and-coordinators",
+      "url": "https://www.town.com/updates#update-2026-07-17-smarter-handling-of-assistants-and-coordinators",
+      "bodyFingerprint": "2d566b1f6a260bdc435be5b47b9474bbee30c9c5f17a348852bcf428d7f41f56",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-07-17",
+        "status": "unknown",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "C07-1",
+            "paraphrase": "Auto Scheduler treats executive assistants and coordinators as optional instead of required, so proposals no longer stall waiting on their availability.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "assistant/coordinator roles only; vendor-stated implication, not measured"
+            ],
+            "temporalScope": "new-change"
+          },
+          {
+            "id": "C07-2",
+            "paraphrase": "Coordinators remain in scheduling threads and are included in reply-all when the attendee list is corrected.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "coordinator role; after attendee-list correction"
+            ],
+            "temporalScope": "new-change"
+          }
+        ]
+      },
+      "reason": "Scheduling treatment improvement, not removal of participants. Scope role and exact thread/list-correction condition."
+    },
+    {
+      "sampleId": "C08",
+      "sourceId": "lindy-notes",
+      "identity": "2026-10-29-outlook-signatures",
+      "url": "https://www.lindy.ai/changelog#2026-10-29-outlook-signatures",
+      "bodyFingerprint": "4a228cc02b14640936cccea442f15b168b14998c2d8cdc371de69074add90e37",
+      "scope": "entire date-bound named HTML entry text as extracted by existing official body pilot",
+      "expected": {
+        "date": "2026-10-29",
+        "status": "unknown",
+        "kind": "release-fact",
+        "facts": [
+          {
+            "id": "C08-1",
+            "paraphrase": "Outlook email drafts preserve the user’s full signature including layout, links and inline logos.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "Outlook drafts only; not successful send"
+            ],
+            "temporalScope": "new-change"
+          },
+          {
+            "id": "C08-2",
+            "paraphrase": "Uses signature from recent sent Outlook messages; after a signature change, send a message with new signature and Lindy should switch within a day.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "recent sent Outlook source; send new signature then stated within-day timing, not independently verified"
+            ],
+            "temporalScope": "new-change"
+          },
+          {
+            "id": "C08-3",
+            "paraphrase": "If no signature can be found in sent mail, uses the signature saved in Lindy’s Draft email replies routine.",
+            "kind": "release-fact",
+            "mappingIds": [],
+            "limitations": [
+              "conditional fallback only, not always overriding Outlook signature"
+            ],
+            "temporalScope": "new-change"
+          }
+        ]
+      },
+      "reason": "Source specifies Outlook drafts and sender signature source, timing and fallback conditions. No independent delivery/fidelity verification."
+    }
+  ]
+}
