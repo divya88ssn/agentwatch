@@ -51,7 +51,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-11-10",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-v2-leaf-long-term-memory",
@@ -90,7 +90,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-11-10",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-long-term-memory-inspect",
@@ -133,7 +133,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-23",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-v2-leaf-procedural-memory",
@@ -172,7 +172,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-11-10",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-scheduled-tasks",
@@ -214,7 +214,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-v2-leaf-recurring-execution",
@@ -256,7 +256,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-notifications",
@@ -306,7 +306,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-23",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-external-connectors",
@@ -347,7 +347,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-v2-leaf-app-connectors",
@@ -388,7 +388,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-web-research",
@@ -427,7 +427,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-v2-leaf-browser-execution",
@@ -466,7 +466,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-file-access",
@@ -507,7 +507,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-v2-leaf-file-operations",
@@ -548,7 +548,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-tool-execution",
@@ -587,7 +587,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-human-approval",
@@ -626,7 +626,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-approval-gates-approve",
@@ -669,7 +669,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-access-security",
@@ -708,7 +708,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-11-10",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-observability",
@@ -747,7 +747,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-11-10",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-model-provider",
@@ -788,7 +788,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-23",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-model-provider-edit",
@@ -831,7 +831,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-23",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-interface-access",
@@ -871,7 +871,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-v2-leaf-chat-interface",
@@ -910,7 +910,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-session-context",
@@ -949,7 +949,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-legacy-multi-agent-coordination",
@@ -988,7 +988,7 @@
       "checkedAt": "2026-12-31T15:03:52Z",
       "sourcePublishedAt": "2026-12-21",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-v2-leaf-parallel-agents",
@@ -1027,7 +1027,7 @@
       "checkedAt": "2026-12-31T15:03:52Z",
       "sourcePublishedAt": "2026-12-21",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nod-c316-v2-leaf-background-execution",
@@ -1069,7 +1069,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-11-10",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-legacy-persistent-memory",
@@ -1108,7 +1108,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-v2-leaf-long-term-memory",
@@ -1147,7 +1147,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-long-term-memory-inspect",
@@ -1188,7 +1188,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-legacy-web-research",
@@ -1229,7 +1229,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-legacy-tool-execution",
@@ -1270,7 +1270,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-legacy-external-connectors",
@@ -1313,7 +1313,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-v2-leaf-mcp-client",
@@ -1356,7 +1356,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-legacy-access-security",
@@ -1397,7 +1397,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-legacy-model-provider",
@@ -1440,7 +1440,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-model-provider-edit",
@@ -1485,7 +1485,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-legacy-interface-access",
@@ -1525,7 +1525,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-v2-leaf-chat-interface",
@@ -1566,7 +1566,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-legacy-session-context",
@@ -1605,7 +1605,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "khoj-c316-v2-leaf-content-ingestion",
@@ -1646,7 +1646,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "open-interpreter-c316-legacy-tool-execution",
@@ -1686,7 +1686,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "open-interpreter-c316-legacy-access-security",
@@ -1726,7 +1726,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "open-interpreter-c316-legacy-model-provider",
@@ -1768,7 +1768,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "open-interpreter-c316-model-provider-edit",
@@ -1812,7 +1812,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "open-interpreter-c316-legacy-interface-access",
@@ -1853,7 +1853,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "open-interpreter-c316-v2-leaf-chat-interface",
@@ -1893,7 +1893,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "open-interpreter-c316-v2-leaf-browser-execution",
@@ -1935,7 +1935,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-legacy-session-context",
@@ -1977,7 +1977,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-legacy-scheduled-tasks",
@@ -2019,7 +2019,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-v2-leaf-recurring-execution",
@@ -2061,7 +2061,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-legacy-notifications",
@@ -2104,7 +2104,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-legacy-event-triggers",
@@ -2147,7 +2147,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-v2-leaf-event-execution",
@@ -2190,7 +2190,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-legacy-web-research",
@@ -2230,7 +2230,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-legacy-access-security",
@@ -2272,7 +2272,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-legacy-tool-execution",
@@ -2314,7 +2314,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-legacy-model-provider",
@@ -2355,7 +2355,7 @@
       "checkedAt": "2026-12-31T15:03:52Z",
       "sourcePublishedAt": "2026-11-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-model-provider-edit",
@@ -2400,7 +2400,7 @@
       "checkedAt": "2026-12-31T15:03:52Z",
       "sourcePublishedAt": "2026-11-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-profile-instruction-edit",
@@ -2445,7 +2445,7 @@
       "checkedAt": "2026-12-31T15:03:52Z",
       "sourcePublishedAt": "2026-11-20",
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-legacy-interface-access",
@@ -2485,7 +2485,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-v2-leaf-chat-interface",
@@ -2528,7 +2528,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "id": "nanoclaw-c316-v2-leaf-background-execution",
@@ -2570,7 +2570,7 @@
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": null,
       "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     }
   ],
   "cells": [
@@ -2598,7 +2598,7 @@
       "assessmentIds": [
         "nod-c316-legacy-persistent-memory"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2624,7 +2624,7 @@
       "assessmentIds": [
         "nod-c316-legacy-session-context"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2649,7 +2649,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2676,7 +2676,7 @@
       "assessmentIds": [
         "nod-c316-legacy-scheduled-tasks"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2701,7 +2701,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2735,7 +2735,7 @@
       "assessmentIds": [
         "nod-c316-legacy-notifications"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2761,7 +2761,7 @@
       "assessmentIds": [
         "nod-c316-legacy-web-research"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2787,7 +2787,7 @@
       "assessmentIds": [
         "nod-c316-legacy-external-connectors"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2813,7 +2813,7 @@
       "assessmentIds": [
         "nod-c316-legacy-file-access"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2839,7 +2839,7 @@
       "assessmentIds": [
         "nod-c316-legacy-tool-execution"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2864,7 +2864,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2890,7 +2890,7 @@
       "assessmentIds": [
         "nod-c316-legacy-multi-agent-coordination"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2915,7 +2915,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2941,7 +2941,7 @@
       "assessmentIds": [
         "nod-c316-legacy-human-approval"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2967,7 +2967,7 @@
       "assessmentIds": [
         "nod-c316-legacy-access-security"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -2993,7 +2993,7 @@
       "assessmentIds": [
         "nod-c316-legacy-observability"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3019,7 +3019,7 @@
       "assessmentIds": [
         "nod-c316-legacy-model-provider"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3046,7 +3046,7 @@
       "assessmentIds": [
         "nod-c316-legacy-interface-access"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3071,7 +3071,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3096,7 +3096,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3122,7 +3122,7 @@
       "assessmentIds": [
         "nod-c316-v2-leaf-long-term-memory"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3148,7 +3148,7 @@
       "assessmentIds": [
         "nod-c316-v2-leaf-procedural-memory"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3173,7 +3173,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3198,7 +3198,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3224,7 +3224,7 @@
       "assessmentIds": [
         "nod-c316-v2-leaf-browser-execution"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3250,7 +3250,7 @@
       "assessmentIds": [
         "nod-c316-v2-leaf-file-operations"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3275,7 +3275,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3301,7 +3301,7 @@
       "assessmentIds": [
         "nod-c316-v2-leaf-app-connectors"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3328,7 +3328,7 @@
       "assessmentIds": [
         "nod-c316-v2-leaf-recurring-execution"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3353,7 +3353,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3378,7 +3378,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3404,7 +3404,7 @@
       "assessmentIds": [
         "nod-c316-v2-leaf-parallel-agents"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3429,7 +3429,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3454,7 +3454,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3481,7 +3481,7 @@
       "assessmentIds": [
         "nod-c316-v2-leaf-background-execution"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3506,7 +3506,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3531,7 +3531,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3556,7 +3556,7 @@
       ],
       "nextAction": "Seek exact product-specific agent feature documentation in separately approved source scope; no assumption of support.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3581,7 +3581,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3606,7 +3606,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3632,7 +3632,7 @@
       "assessmentIds": [
         "nod-c316-v2-leaf-chat-interface"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3657,7 +3657,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3684,7 +3684,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3712,7 +3712,7 @@
       "assessmentIds": [
         "nod-c316-long-term-memory-inspect"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3739,7 +3739,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3767,7 +3767,7 @@
       "assessmentIds": [
         "nod-c316-model-provider-edit"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3794,7 +3794,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3822,7 +3822,7 @@
       "assessmentIds": [
         "nod-c316-approval-gates-approve"
       ],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nod",
@@ -3849,7 +3849,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nod"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -3875,7 +3875,7 @@
       "assessmentIds": [
         "khoj-c316-legacy-persistent-memory"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -3901,7 +3901,7 @@
       "assessmentIds": [
         "khoj-c316-legacy-session-context"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -3926,7 +3926,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -3951,7 +3951,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -3976,7 +3976,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4001,7 +4001,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4027,7 +4027,7 @@
       "assessmentIds": [
         "khoj-c316-legacy-web-research"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4053,7 +4053,7 @@
       "assessmentIds": [
         "khoj-c316-legacy-external-connectors"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4078,7 +4078,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4104,7 +4104,7 @@
       "assessmentIds": [
         "khoj-c316-legacy-tool-execution"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4129,7 +4129,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4154,7 +4154,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4179,7 +4179,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4204,7 +4204,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4230,7 +4230,7 @@
       "assessmentIds": [
         "khoj-c316-legacy-access-security"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4255,7 +4255,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4281,7 +4281,7 @@
       "assessmentIds": [
         "khoj-c316-legacy-model-provider"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4308,7 +4308,7 @@
       "assessmentIds": [
         "khoj-c316-legacy-interface-access"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4334,7 +4334,7 @@
       "assessmentIds": [
         "khoj-c316-v2-leaf-content-ingestion"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4359,7 +4359,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4385,7 +4385,7 @@
       "assessmentIds": [
         "khoj-c316-v2-leaf-long-term-memory"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4410,7 +4410,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4435,7 +4435,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4460,7 +4460,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4485,7 +4485,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4510,7 +4510,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4536,7 +4536,7 @@
       "assessmentIds": [
         "khoj-c316-v2-leaf-mcp-client"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4561,7 +4561,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4586,7 +4586,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4611,7 +4611,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4636,7 +4636,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4661,7 +4661,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4686,7 +4686,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4711,7 +4711,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4736,7 +4736,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4761,7 +4761,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4786,7 +4786,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4811,7 +4811,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4836,7 +4836,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4861,7 +4861,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4887,7 +4887,7 @@
       "assessmentIds": [
         "khoj-c316-v2-leaf-chat-interface"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4912,7 +4912,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4939,7 +4939,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4967,7 +4967,7 @@
       "assessmentIds": [
         "khoj-c316-long-term-memory-inspect"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -4994,7 +4994,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -5022,7 +5022,7 @@
       "assessmentIds": [
         "khoj-c316-model-provider-edit"
       ],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -5049,7 +5049,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -5076,7 +5076,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "khoj",
@@ -5103,7 +5103,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-khoj"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5128,7 +5128,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5153,7 +5153,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5178,7 +5178,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5203,7 +5203,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5228,7 +5228,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5253,7 +5253,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5278,7 +5278,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5303,7 +5303,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5328,7 +5328,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5355,7 +5355,7 @@
       "assessmentIds": [
         "open-interpreter-c316-legacy-tool-execution"
       ],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5380,7 +5380,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5405,7 +5405,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5430,7 +5430,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5455,7 +5455,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5482,7 +5482,7 @@
       "assessmentIds": [
         "open-interpreter-c316-legacy-access-security"
       ],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5507,7 +5507,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5534,7 +5534,7 @@
       "assessmentIds": [
         "open-interpreter-c316-legacy-model-provider"
       ],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5562,7 +5562,7 @@
       "assessmentIds": [
         "open-interpreter-c316-legacy-interface-access"
       ],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5587,7 +5587,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5612,7 +5612,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5637,7 +5637,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5662,7 +5662,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5687,7 +5687,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5712,7 +5712,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5739,7 +5739,7 @@
       "assessmentIds": [
         "open-interpreter-c316-v2-leaf-browser-execution"
       ],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5764,7 +5764,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5789,7 +5789,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5814,7 +5814,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5839,7 +5839,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5864,7 +5864,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5889,7 +5889,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5914,7 +5914,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5939,7 +5939,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5964,7 +5964,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -5989,7 +5989,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6014,7 +6014,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6039,7 +6039,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6064,7 +6064,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6089,7 +6089,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6114,7 +6114,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6141,7 +6141,7 @@
       "assessmentIds": [
         "open-interpreter-c316-v2-leaf-chat-interface"
       ],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6166,7 +6166,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6193,7 +6193,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6220,7 +6220,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6247,7 +6247,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6276,7 +6276,7 @@
       "assessmentIds": [
         "open-interpreter-c316-model-provider-edit"
       ],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6303,7 +6303,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6330,7 +6330,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "open-interpreter",
@@ -6357,7 +6357,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-open-interpreter"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6382,7 +6382,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6409,7 +6409,7 @@
       "assessmentIds": [
         "nanoclaw-c316-legacy-session-context"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6434,7 +6434,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6461,7 +6461,7 @@
       "assessmentIds": [
         "nanoclaw-c316-legacy-scheduled-tasks"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6489,7 +6489,7 @@
       "assessmentIds": [
         "nanoclaw-c316-legacy-event-triggers"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6517,7 +6517,7 @@
       "assessmentIds": [
         "nanoclaw-c316-legacy-notifications"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6544,7 +6544,7 @@
       "assessmentIds": [
         "nanoclaw-c316-legacy-web-research"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6569,7 +6569,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6594,7 +6594,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6621,7 +6621,7 @@
       "assessmentIds": [
         "nanoclaw-c316-legacy-tool-execution"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6646,7 +6646,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6671,7 +6671,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6696,7 +6696,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6721,7 +6721,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6748,7 +6748,7 @@
       "assessmentIds": [
         "nanoclaw-c316-legacy-access-security"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6773,7 +6773,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6799,7 +6799,7 @@
       "assessmentIds": [
         "nanoclaw-c316-legacy-model-provider"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6826,7 +6826,7 @@
       "assessmentIds": [
         "nanoclaw-c316-legacy-interface-access"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6851,7 +6851,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6876,7 +6876,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6901,7 +6901,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6926,7 +6926,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6951,7 +6951,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -6976,7 +6976,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7001,7 +7001,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7026,7 +7026,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7051,7 +7051,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7076,7 +7076,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7103,7 +7103,7 @@
       "assessmentIds": [
         "nanoclaw-c316-v2-leaf-recurring-execution"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7131,7 +7131,7 @@
       "assessmentIds": [
         "nanoclaw-c316-v2-leaf-event-execution"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7156,7 +7156,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7181,7 +7181,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7206,7 +7206,7 @@
       ],
       "nextAction": "Seek exact product-specific agent feature documentation in separately approved source scope; no assumption of support.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7231,7 +7231,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7258,7 +7258,7 @@
       "assessmentIds": [
         "nanoclaw-c316-v2-leaf-background-execution"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7283,7 +7283,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7308,7 +7308,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7333,7 +7333,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7358,7 +7358,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7383,7 +7383,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7411,7 +7411,7 @@
       "assessmentIds": [
         "nanoclaw-c316-v2-leaf-chat-interface"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7436,7 +7436,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7464,7 +7464,7 @@
       "assessmentIds": [
         "nanoclaw-c316-profile-instruction-edit"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7491,7 +7491,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7518,7 +7518,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7546,7 +7546,7 @@
       "assessmentIds": [
         "nanoclaw-c316-model-provider-edit"
       ],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7573,7 +7573,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7600,7 +7600,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     },
     {
       "agentId": "nanoclaw",
@@ -7627,7 +7627,7 @@
       ],
       "nextAction": "Check exact product mechanism and permissions against an additionally approved official documentation source if required.",
       "assessmentIds": [],
-      "reviewRef": "pending-author-review:C316-nanoclaw"
+      "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257 (reviewed head 6ee9ae6c8134922965371b5a7c516572d6b851f9)"
     }
   ]
 }

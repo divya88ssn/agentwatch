@@ -1,6 +1,6 @@
 # C316 self-hosted candidate source research
 
-Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b105d3af327d506d9`; author C316 self-hosted research lane. Four new agents, 196 frozen cells (72 canonical, 96 granular, 28 controls); two prior pilot packets referenced by immutable hashes. No canonical, source registry, schedule or runtime changes. Candidate only, independent semantic review pending. All dates in source checks are actual public retrieval batch completion UTC, not inferred publication dates; missing dates or versions remain null. Bounded page/section checks, no downloads executed. Exact released scope distinct from Nod's available research preview; no beta is represented as GA. Main README statements are product-specific operational documentation, not inference from code presence; after independent review, README-only paths are explicitly lifecycle unknown (not asserted stable/released).
+Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b105d3af327d506d9`; author C316 self-hosted research lane. Four new agents, 196 frozen cells (72 canonical, 96 granular, 28 controls); two prior pilot packets referenced by immutable hashes. No canonical, source registry, schedule or runtime changes. Independently accepted documentary candidate, pending integration and owner-approved publication. All dates in source checks are actual public retrieval batch completion UTC, not inferred publication dates; missing dates or versions remain null. Bounded page/section checks, no downloads executed. Exact released scope distinct from Nod's available research preview; no beta is represented as GA. Main README statements are product-specific operational documentation, not inference from code presence; after independent review, README-only paths are explicitly lifecycle unknown (not asserted stable/released).
 
 ## Source receipts
 
@@ -30,7 +30,7 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 
 {'documented': 26, 'partial': 23}; all 49 attempted within scoped material.
 
-| Target | Candidate status | Review rationale / gap |
+| Target | Reviewed candidate status | Review rationale / gap |
 |---|---|---|
 | legacy/persistent-memory | documented | Cross-session retained context — Preview; retention and accuracy are vendor described, not tested. |
 | legacy/session-context | documented | Shared ongoing conversation — No claim about exact context window or recovery. |
@@ -86,7 +86,7 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 
 {'documented': 14, 'partial': 35}; all 49 attempted within scoped material.
 
-| Target | Candidate status | Review rationale / gap |
+| Target | Reviewed candidate status | Review rationale / gap |
 |---|---|---|
 | legacy/persistent-memory | documented | 2.0 cross-conversation memory — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
 | legacy/session-context | documented | Live research steering — Research-mode active context only; not general session recovery. |
@@ -142,7 +142,7 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 
 {'partial': 42, 'documented': 7}; all 49 attempted within scoped material.
 
-| Target | Candidate status | Review rationale / gap |
+| Target | Reviewed candidate status | Review rationale / gap |
 |---|---|---|
 | legacy/persistent-memory | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
 | legacy/session-context | partial | The inspected interface/model/session descriptions do not independently establish the exact target’s operation and scope. |
@@ -198,7 +198,7 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 
 {'partial': 34, 'documented': 15}; all 49 attempted within scoped material.
 
-| Target | Candidate status | Review rationale / gap |
+| Target | Reviewed candidate status | Review rationale / gap |
 |---|---|---|
 | legacy/persistent-memory | partial | Per-group memory storage and sharing described without explicit cross-session recall. |
 | legacy/session-context | documented | Shared session wiring — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established. |
@@ -266,8 +266,13 @@ Suggested method: public manual scoped retrieval, exact section/anchor and sourc
 
 ## Independent review correction
 
-[Changes-required review](https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257739030) reopened all 17 registered pages and evaluated all 64 original material candidates and 196 new dispositions. Two assertions removed (Nod workflow creation, NanoClaw skill authoring), retaining partial checks and null last-success; no new negative or unsupported assertions. Remaining candidate has 62 material positives (26 Nod preview, 14 Khoj stable, 7 Open Interpreter main Rust unknown lifecycle, 15 NanoClaw including 3 stable and 12 unknown lifecycle main v2), 134 partial. Nod interface, running-host/local-client distinction, and scheduled Telegram delivery clarified. Khoj 2.0 source publication date confirmed by reviewer as 2026-12-20; native browser and self-hosted authentication limited accordingly. Rust Open Interpreter and NanoClaw unversioned main README paths not asserted stable. Exact stable tagged NanoClaw model choice and instruction editing preserved. No fresh evidence beyond original checked sources. All review references remain author provisional pending fresh exact-head review of changed claims.
+[Changes-required review](https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257739030) reopened all 17 registered pages and evaluated all 64 original material candidates and 196 new dispositions. Two assertions removed (Nod workflow creation, NanoClaw skill authoring), retaining partial checks and null last-success; no new negative or unsupported assertions. Remaining candidate has 62 material positives (26 Nod preview, 14 Khoj stable, 7 Open Interpreter main Rust unknown lifecycle, 15 NanoClaw including 3 stable and 12 unknown lifecycle main v2), 134 partial. Nod interface, running-host/local-client distinction, and scheduled Telegram delivery clarified. Khoj 2.0 source publication date confirmed by reviewer as 2026-12-20; native browser and self-hosted authentication limited accordingly. Rust Open Interpreter and NanoClaw unversioned main README paths not asserted stable. Exact stable tagged NanoClaw model choice and instruction editing preserved. No fresh evidence beyond original checked sources. Fresh independent review accepted the corrected claims and dispositions; provenance binding follows below.
 
 ## Verification
 
-Category validation materializes the two pinned pilot references once without altering or copying their cells. No unsupported assertions, no runtime or adoption claims. All new records and cells retain provisional author references until independently reviewed and accepted. Structural count is not semantic review completion.
+Category validation materializes the two pinned pilot references once without altering or copying their cells. No unsupported assertions, no runtime or adoption claims. All new records and cells are independently accepted as documentary evidence at the reviewed head below. Structural count is not runtime or product acceptance.
+
+
+## Independent exact-head acceptance
+
+[Fresh independent PASS](https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257807257) reviewed exact corrected head `6ee9ae6c8134922965371b5a7c516572d6b851f9` and accepted 62 scoped records and 196 assigned coverage dispositions. The provenance-only revision binds those 62 records and all 196 attempted cells to that exact review; deep JSON equality ignoring reviewRef was verified, retaining prior source receipts, lifecycle metadata, timestamps, limitations, partial outcomes and pinned pilot references. 26 preview / 17 released / 19 unknown-lifecycle positives, 134 partial, zero negative. Category validation materializes 294 cells and 127 combined material positives including the immutable pilots once. Full CI and strict status gates passed. This candidate remains pending final provenance reconciliation and integration, not owner-approved publication.
