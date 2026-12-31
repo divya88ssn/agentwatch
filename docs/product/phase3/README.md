@@ -36,6 +36,10 @@ The original six Phase 3 feature contracts and canonical acceptance gates below 
 
 Use the [bounded owner-review task backlog](../../engineering/phase3-capability-atlas/capability-visibility-review-tasks.md) to freeze the accepted underlying data inventory and review its domain/mode visibility in the actual updated UI. The review has explicit checkpoints before audit, implementation and publication; distinguish display defects from evidence gaps, and do not authorize new research or functionality by this backlog. The existing canonical Phase 3 acceptance gates and ledgers remain unchanged.
 
+## Proposed capability evidence expansion
+
+The completed [visibility review](../../engineering/phase3-capability-atlas/capability-visibility-review-status.md) identified underlying evidence gaps, not a confirmed presentation defect. [Proposed capability evidence expansion](capability-evidence-expansion.md) defines a separate staged WHAT×HOW research extension, with [exact task backlog and checkpoints](../../engineering/phase3-capability-atlas/evidence-expansion/tasks.md). Scope planning only: no research or coding authorized until explicit owner approval. Historical acceptance and frozen C309/C318 evidence remain unchanged.
+
 ## Delivery order
 
 F3-01 and F3-02 contracts plus F3-04 control rubric before research and UI. Pilot F3-05 (Hermes/OpenClaw/Dots). Once reviewed, three research lanes and UI lanes may proceed in parallel from the accepted shared contract. F3-06 tracking registration first; candidate workflow after schema + pilot; final exact integrated checks and independently reviewed publication. See [22-task prioritized backlog](../../engineering/phase3-capability-atlas/tasks.md) and [CI requirements and lanes](../../engineering/phase3-capability-atlas/ci.md).
