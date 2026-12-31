@@ -1,0 +1,2342 @@
+{
+  "schemaVersion": 1,
+  "agentId": "openclaw",
+  "manifestId": "phase3-f3-05-v1",
+  "records": [
+    {
+      "id": "c310-openclaw-legacy-persistent-memory",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "persistent-memory",
+      "pathKey": "openclaw-knowledge-memory-provider",
+      "pathTitle": "Knowledge memory provider",
+      "pathSummary": "Store prior work in persistent knowledge pages for later search.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.11.10",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Enable bundled Knowledge by selecting it as memory provider or configuring plugins.slots.memory."
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The opt-in provider builds a local linked store from earlier conversations and meetings; retrieval via search or optional recall supports cross-session retained context.",
+      "limitations": [
+        "Knowledge configuration only, not a claim for default memory-core.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "kind": "official-release",
+          "locator": "Highlights > Knowledge (lines 666–672)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-v2-leaf-long-term-memory",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "pathKey": "openclaw-knowledge-recall",
+      "pathTitle": "Knowledge recall",
+      "pathSummary": "Retrieve retained information from prior work via a persistent Knowledge vault.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.11.10",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Enable bundled Knowledge by selecting it as memory provider or configuring plugins.slots.memory."
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The documented vault preserves claims with earlier versions and supports later search/optional recall over ingested conversations, rather than keeping only active-turn context.",
+      "limitations": [
+        "Optional automatic recall configured separately; default memory-core not assessed.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "kind": "official-release",
+          "locator": "Highlights > Knowledge (lines 666–672)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-long-term-memory-inspect",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "controlProbeId": "long-term-memory-inspect",
+      "controlAction": "inspect",
+      "pathKey": "openclaw-knowledge-control-ui-explorer",
+      "pathTitle": "Knowledge Control UI explorer",
+      "pathSummary": "Inspect stored Knowledge records and their supporting sources.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.11.10",
+        "plan": null,
+        "platform": "Control UI",
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Enable bundled Knowledge by selecting it as memory provider or configuring plugins.slots.memory."
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe long-term-memory-inspect/inspect: The optional Knowledge memory provider exposes persisted entries and prior versions in the explorer, with per-agent or shared stores and traceable excerpts. This documents inspection of stored memory, not just a chat transcript.",
+      "limitations": [
+        "Store-specific interface; cross-agent access permissions not fully specified by release note.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "kind": "official-release",
+          "locator": "Highlights > Knowledge (lines 666–672)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-v2-leaf-content-ingestion",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "pathKey": "openclaw-knowledge-ingestion",
+      "pathTitle": "Knowledge ingestion",
+      "pathSummary": "Curate documents, articles, prior chats and meetings into the local collection.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.11.10",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Enable bundled Knowledge by selecting it as memory provider or configuring plugins.slots.memory."
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The release describes storing source-linked material from supplied documents or conversations, and built-in scribes ingesting selected existing records while preserving originals.",
+      "limitations": [
+        "Granola meeting ingestion depends on available meeting data.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "kind": "official-release",
+          "locator": "Highlights > Knowledge (lines 666–672)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-legacy-web-research",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "web-research",
+      "pathKey": "openclaw-portable-deep-research",
+      "pathTitle": "Portable Deep Research",
+      "pathSummary": "Request a multi-source cited research report in chat.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.11.10",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Existing model and web tools."
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The portable research engine searches web sources and returns citations and gaps, using the existing model and web tools; managed Google research is a separate opt-in alternative.",
+      "limitations": [
+        "No claim of independent factual accuracy. Saved reports retained for seven days.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "kind": "official-release",
+          "locator": "Highlights > Deep Research (lines 656–661)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-legacy-state-recovery",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "state-recovery",
+      "pathKey": "openclaw-deep-research-recovery",
+      "pathTitle": "Deep Research recovery",
+      "pathSummary": "Eligible research jobs resume across Gateway restarts.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.11.10",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Eligible Deep Research job."
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The release explicitly describes eligible jobs continuing across a Gateway restart; this supports recovery of this specific job type, not all work.",
+      "limitations": [
+        "Eligibility details not specified in release note.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "kind": "official-release",
+          "locator": "Highlights > Deep Research (lines 656–658)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-v2-leaf-task-resumption",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "pathKey": "openclaw-deep-research-job-resumption",
+      "pathTitle": "Deep Research job resumption",
+      "pathSummary": "Resume eligible running research jobs after a server interruption.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.11.10",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Eligible Deep Research job."
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Research jobs are documented as eligible to resume work following Gateway restarts rather than requiring a new research request.",
+      "limitations": [
+        "Checkpoint and eligibility details not documented here.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "kind": "official-release",
+          "locator": "Highlights > Deep Research (lines 656–658)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-v2-leaf-procedural-memory",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "pathKey": "openclaw-learned-skill-workshop-procedures",
+      "pathTitle": "Learned Skill Workshop procedures",
+      "pathSummary": "Retain learned procedures for use in later sessions.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.10.5",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Skill Workshop learning enabled or manually invoke /learn."
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Skill Workshop stores reusable learned procedures and their versions; subsequent sessions consume changed skill versions. This is retained procedural learning rather than a freshly supplied prompt.",
+      "limitations": [
+        "Automatic learning can be disabled; background learning may transmit conversation/tool content and incur provider charges.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "kind": "official-release",
+          "locator": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-v2-leaf-skill-authoring",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "pathKey": "openclaw-skill-workshop-learned-procedures",
+      "pathTitle": "Skill Workshop learned procedures",
+      "pathSummary": "Author and maintain learned reusable skill artifacts.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.10.5",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Workshop saves the learned procedure artifacts themselves and tracks their changes, making this persistent skill authoring rather than a single completion.",
+      "limitations": [
+        "Version history limited to ten saved versions; learning settings differ by runtime.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "kind": "official-release",
+          "locator": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-skill-authoring-edit",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "controlProbeId": "skill-authoring-edit",
+      "controlAction": "edit",
+      "pathKey": "openclaw-skill-workshop-library-edits",
+      "pathTitle": "Skill Workshop library edits",
+      "pathSummary": "Review, revise and undo existing learned skills.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.10.5",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe skill-authoring-edit/edit: The library has explicit edit and version comparison operations for existing learned skills. New sessions consume revised skills, and undo restores earlier versions. The release distinguishes disabled automatic learning from manually requesting learning.",
+      "limitations": [
+        "Documented learned-skill library only; role-based write permissions are not detailed in release note. Earlier proposal-first settings retired; no claim of approval enforcement.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "kind": "official-release",
+          "locator": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-v2-leaf-trace-access",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "pathKey": "openclaw-processes-panel",
+      "pathTitle": "Processes panel",
+      "pathSummary": "Inspect recent command output in the parent conversation.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.10.5",
+        "plan": null,
+        "platform": "Control UI",
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The Processes panel surfaces recent command output next to delegated work, providing scoped diagnostic logs for execution rather than merely a completion notice.",
+      "limitations": [
+        "Recent output only; no complete trace, replay or retention guarantee.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "kind": "official-release",
+          "locator": "Sidebar > Sidebar navigation, organization, and work panels (lines 658–665)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-legacy-observability",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "observability",
+      "pathKey": "openclaw-subagent-and-process-activity",
+      "pathTitle": "Subagent and process activity",
+      "pathSummary": "Observe child task state and recent command output in the parent chat.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.10.5",
+        "plan": null,
+        "platform": "Control UI",
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Dedicated process and subagent panels expose delegated work and command output without leaving the parent conversation; this supports observing execution activity.",
+      "limitations": [
+        "Does not establish full execution trace or metrics retention.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "kind": "official-release",
+          "locator": "Sidebar > Sidebar navigation, organization, and work panels (lines 658–665)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-legacy-model-provider",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "model-provider",
+      "pathKey": "openclaw-chat-model-picker",
+      "pathTitle": "Chat model picker",
+      "pathSummary": "Select a model from another available provider to continue a chat.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.12.15",
+        "plan": null,
+        "platform": "chat",
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Alternate configured model/provider available to the user."
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The chat picker allows the user to select an available alternate-provider model after a provider limit; switching alone does not dispatch a request.",
+      "limitations": [
+        "Same-provider models may share limits; permitted model selection depends on deployment.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.15",
+          "kind": "official-release",
+          "locator": "Highlights > Auto-retry when your usage limit resets (lines 664–674)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-model-provider-edit",
+      "agentId": "openclaw",
+      "targetKind": "facet",
+      "targetId": "platform-model-provider",
+      "controlProbeId": "model-provider-edit",
+      "controlAction": "edit",
+      "pathKey": "openclaw-chat-model-picker-selection",
+      "pathTitle": "Chat model picker selection",
+      "pathSummary": "Select a different available provider model before continuing.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.12.15",
+        "plan": null,
+        "platform": "chat",
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Alternate configured provider/model available."
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe model-provider-edit/edit: After reaching a limit, the user can choose another provider model using the picker; a confirmed switch is followed by Continue when offered. Actual model choice is user-directed, not opaque automated routing.",
+      "limitations": [
+        "No blanket provider availability; selection does not itself send the turn.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.15",
+          "kind": "official-release",
+          "locator": "Highlights > Auto-retry when your usage limit resets (lines 664–674)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-legacy-coding-delegation",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "coding-delegation",
+      "pathKey": "openclaw-installed-coding-agent-handoff",
+      "pathTitle": "Installed coding agent handoff",
+      "pathSummary": "Send a software change to an enabled coding app via chat and receive progress.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.12.15",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Enabled and signed-in compatible coding app such as Antigravity 1.5 or later."
+        ],
+        "permissions": [
+          "OpenClaw tools and message delivery allowed if used."
+        ]
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The release describes selecting an installed coding app model, steering the running coding task, and requesting progress in the same chat from compatible apps.",
+      "limitations": [
+        "Steering does not undo edits; incompatible agents queue messages; app account charges can apply.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.15",
+          "kind": "official-release",
+          "locator": "Highlights > Change course without stopping your coding agent (lines 654–663)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-legacy-notifications",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "notifications",
+      "pathKey": "openclaw-coding-progress-delivery",
+      "pathTitle": "Coding progress delivery",
+      "pathSummary": "Receive coding agent progress in the current chat.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.12.15",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "Compatible installed coding app signed in."
+        ],
+        "permissions": [
+          "Messaging allowed."
+        ]
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "A compatible coding app can be asked to send a progress message into the conversation when work passes its tests; delivery is explicitly subject to messaging access.",
+      "limitations": [
+        "Not a guarantee for all channels or independent background alerts.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.15",
+          "kind": "official-release",
+          "locator": "Highlights > Change course without stopping your coding agent (lines 654–663)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-legacy-tool-execution",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "tool-execution",
+      "pathKey": "openclaw-code-mode-actions",
+      "pathTitle": "Code Mode actions",
+      "pathSummary": "Run several actions in a task while retaining existing controls.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.12.1",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [],
+        "permissions": [
+          "Existing task approvals and permissions apply."
+        ]
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The release explicitly describes combining multiple actions and executing them in a batch rather than merely listing tools.",
+      "limitations": [
+        "No evidence that arbitrary commands or all tools execute.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.1",
+          "kind": "official-release",
+          "locator": "Highlights > Faster multi-step tasks (lines 661–670)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-legacy-human-approval",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "human-approval",
+      "pathKey": "openclaw-new-agent-creation-proposal",
+      "pathTitle": "New-agent creation proposal",
+      "pathSummary": "Approve proposed specialist creation in the web UI before creation occurs.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.9.5",
+        "plan": null,
+        "platform": "Control UI",
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The release documents proposal review before the new-agent creation action; this is a scoped human decision boundary.",
+      "limitations": [
+        "Only new-agent creation; no general execution approval guarantee.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "kind": "official-release",
+          "locator": "Installation and Onboarding > Set up a specialist team (lines 657–674)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-approval-gates-approve",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "controlProbeId": "approval-gates-approve",
+      "controlAction": "approve",
+      "pathKey": "openclaw-new-agent-creation-approval",
+      "pathTitle": "New-agent creation approval",
+      "pathSummary": "Confirm a new-agent team proposal before it creates agent profiles.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.9.5",
+        "plan": null,
+        "platform": "Control UI",
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe approval-gates-approve/approve: The setup flow requires approving the proposed creation before anything is created in the web UI; the user who is setting up the agents is the approver.",
+      "limitations": [
+        "Role permission model not detailed in this note; only this creation gate, not universal execution enforcement.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "kind": "official-release",
+          "locator": "Installation and Onboarding > Set up a specialist team (lines 657–674)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-v2-leaf-background-execution",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "pathKey": "openclaw-independent-background-sessions",
+      "pathTitle": "Independent background sessions",
+      "pathSummary": "Launch a separate task while keeping the active chat or draft in place.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.9.6",
+        "plan": null,
+        "platform": "Web UI",
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The command palette starts independent work from text or an image in another session without switching the current conversation.",
+      "limitations": [
+        "No duration, restart or completion guarantee.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.6",
+          "kind": "official-release",
+          "locator": "Web UI > Start background work from the command palette (lines 732–740)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-legacy-interface-access",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "interface-access",
+      "pathKey": "openclaw-web-command-palette",
+      "pathTitle": "Web command palette",
+      "pathSummary": "Interact via the Web UI and launch new agent work from its command palette.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.9.6",
+        "plan": null,
+        "platform": "Web UI",
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Web-based input and task launch provide a user-facing interaction surface with established keyboard commands.",
+      "limitations": [
+        "No claim of mobile, email or other channel support.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.6",
+          "kind": "official-release",
+          "locator": "Web UI > Start background work from the command palette (lines 732–740)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-legacy-file-access",
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "file-access",
+      "pathKey": "openclaw-mcp-apps-workspace-files",
+      "pathTitle": "MCP Apps workspace files",
+      "pathSummary": "Use compatible connected apps to view or edit scoped workspace files.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.10.1",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "MCP Apps enabled and compatible server configured."
+        ],
+        "permissions": []
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The release explicitly identifies viewing or editing workspace files using supported enabled apps.",
+      "limitations": [
+        "Supported applications only; no blanket workspace authorization or file operation set.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.1",
+          "kind": "official-release",
+          "locator": "New and expanded features > MCP Apps with conversations and files (lines 672–674)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-v2-leaf-file-operations",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "pathKey": "openclaw-mcp-apps-file-operations",
+      "pathTitle": "MCP Apps file operations",
+      "pathSummary": "View or edit workspace files inside supported MCP Apps.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.10.1",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "MCP Apps enabled and compatible server configured."
+        ],
+        "permissions": []
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The enabled compatible app can operate on workspace files using its documented view/edit surface; this is more than an attachment list.",
+      "limitations": [
+        "Scope only viewing or editing supported workspace files; no assumption of deletion or arbitrary paths.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.1",
+          "kind": "official-release",
+          "locator": "New and expanded features > MCP Apps with conversations and files (lines 672–674)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-v2-leaf-mcp-client",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "pathKey": "openclaw-mcp-apps-connection",
+      "pathTitle": "MCP Apps connection",
+      "pathSummary": "Configure a compatible MCP server and work with its app beside the conversation.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.10.1",
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [
+          "MCP Apps enabled, compatible server configured."
+        ],
+        "permissions": []
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The note identifies OpenClaw using enabled MCP Apps from a compatible configured server and interacting with its forms and supported file UI; this is a client-side interaction with the server.",
+      "limitations": [
+        "MCP Apps app interaction only; no claim of all MCP resource or tool types.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.1",
+          "kind": "official-release",
+          "locator": "New and expanded features > MCP Apps with conversations and files (lines 672–674)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "id": "c310-openclaw-v2-leaf-chat-interface",
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "pathKey": "openclaw-web-chat",
+      "pathTitle": "Web chat",
+      "pathSummary": "Ask the agent for plugin recommendations and choose from its replies in web chat.",
+      "scope": {
+        "product": "OpenClaw",
+        "version": "2026.12.24",
+        "plan": null,
+        "platform": "web chat",
+        "geography": null,
+        "deployment": null,
+        "prerequisites": [],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The release identifies a user request to the agent and its responsive recommendations within chat, with the option to review results.",
+      "limitations": [
+        "Installation requires admin access; chat interaction itself is distinct.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.24",
+          "kind": "official-release",
+          "locator": "Highlights > Find and install plugins from chat (lines 654–663)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-author-review:C310-openclaw"
+    }
+  ],
+  "cells": [
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "persistent-memory",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Knowledge (lines 666–672)"
+        }
+      ],
+      "searchScope": "Highlights > Knowledge (lines 666–672); version 2026.11.10; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Knowledge configuration only, not a claim for default memory-core.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-persistent-memory"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "session-context",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.3",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Introduction > Update and session continuity"
+        }
+      ],
+      "searchScope": "Introduction > Update and session continuity; examined bounded release excerpt for legacy/session-context.",
+      "limitations": [
+        "Reconnection and continuity headline did not specify retained state mechanism.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "state-recovery",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Deep Research (lines 656–658)"
+        }
+      ],
+      "searchScope": "Highlights > Deep Research (lines 656–658); version 2026.11.10; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Eligibility details not specified in release note.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-state-recovery"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "scheduled-tasks",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Automations and Scheduling > Keep scheduled work and its outcomes current"
+        }
+      ],
+      "searchScope": "Automations and Scheduling > Keep scheduled work and its outcomes current; examined bounded release excerpt for legacy/scheduled-tasks.",
+      "limitations": [
+        "Scheduled work described primarily as fixes; actual time/recurrence configuration not established in checked excerpt.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "event-triggers",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:39:57Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-github",
+          "url": "https://github.com/openclaw/openclaw/releases",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:39:57Z",
+          "note": "v2026.12.24-beta.3 > Fixes"
+        }
+      ],
+      "searchScope": "v2026.12.24-beta.3 > Fixes; examined bounded release excerpt for legacy/event-triggers.",
+      "limitations": [
+        "MCP-event automation mentioned only in permission fix on beta.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "notifications",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.15",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Change course without stopping your coding agent (lines 654–663)"
+        }
+      ],
+      "searchScope": "Highlights > Change course without stopping your coding agent (lines 654–663); version 2026.12.15; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Not a guarantee for all channels or independent background alerts.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-notifications"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "web-research",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Deep Research (lines 656–661)"
+        }
+      ],
+      "searchScope": "Highlights > Deep Research (lines 656–661); version 2026.11.10; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "No claim of independent factual accuracy. Saved reports retained for seven days.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-web-research"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "external-connectors",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.24",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Find and install plugins from chat"
+        }
+      ],
+      "searchScope": "Highlights > Find and install plugins from chat; examined bounded release excerpt for legacy/external-connectors.",
+      "limitations": [
+        "Example calendar recommendation and install flow do not show an authorized connector actually connected.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "file-access",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.1",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "New and expanded features > MCP Apps with conversations and files (lines 672–674)"
+        }
+      ],
+      "searchScope": "New and expanded features > MCP Apps with conversations and files (lines 672–674); version 2026.10.1; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Supported applications only; no blanket workspace authorization or file operation set.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-file-access"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "tool-execution",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.1",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Faster multi-step tasks (lines 661–670)"
+        }
+      ],
+      "searchScope": "Highlights > Faster multi-step tasks (lines 661–670); version 2026.12.1; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "No evidence that arbitrary commands or all tools execute.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-tool-execution"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "coding-delegation",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.15",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Change course without stopping your coding agent (lines 654–663)"
+        }
+      ],
+      "searchScope": "Highlights > Change course without stopping your coding agent (lines 654–663); version 2026.12.15; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Steering does not undo edits; incompatible agents queue messages; app account charges can apply.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-coding-delegation"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "multi-agent-coordination",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Installation and Onboarding > Set up a specialist team"
+        }
+      ],
+      "searchScope": "Installation and Onboarding > Set up a specialist team; examined bounded release excerpt for legacy/multi-agent-coordination.",
+      "limitations": [
+        "Role setup and coordinator choice alone do not establish actual distinct agent coordination.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "evaluation-review",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Installation and Onboarding > Set up a specialist team"
+        }
+      ],
+      "searchScope": "Installation and Onboarding > Set up a specialist team; examined bounded release excerpt for legacy/evaluation-review.",
+      "limitations": [
+        "Reviewer role setup does not establish evaluation criteria or completed independent reviews.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "human-approval",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Installation and Onboarding > Set up a specialist team (lines 657–674)"
+        }
+      ],
+      "searchScope": "Installation and Onboarding > Set up a specialist team (lines 657–674); version 2026.9.5; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Only new-agent creation; no general execution approval guarantee.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-human-approval"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "access-security",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Installation and Onboarding > Start with fewer setup decisions"
+        }
+      ],
+      "searchScope": "Installation and Onboarding > Start with fewer setup decisions; examined bounded release excerpt for legacy/access-security.",
+      "limitations": [
+        "Tool profile controls described but actual precise security boundary not fully evaluated.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "observability",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Sidebar > Sidebar navigation, organization, and work panels (lines 658–665)"
+        }
+      ],
+      "searchScope": "Sidebar > Sidebar navigation, organization, and work panels (lines 658–665); version 2026.10.5; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Does not establish full execution trace or metrics retention.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-observability"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "model-provider",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.15",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Auto-retry when your usage limit resets (lines 664–674)"
+        }
+      ],
+      "searchScope": "Highlights > Auto-retry when your usage limit resets (lines 664–674); version 2026.12.15; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Same-provider models may share limits; permitted model selection depends on deployment.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-model-provider"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "legacy",
+      "targetId": "interface-access",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.6",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Web UI > Start background work from the command palette (lines 732–740)"
+        }
+      ],
+      "searchScope": "Web UI > Start background work from the command palette (lines 732–740); version 2026.9.6; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "No claim of mobile, email or other channel support.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-legacy-interface-access"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Knowledge (lines 666–672)"
+        }
+      ],
+      "searchScope": "Highlights > Knowledge (lines 666–672); version 2026.11.10; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Granola meeting ingestion depends on available meeting data.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-v2-leaf-content-ingestion"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Knowledge (lines 666–672)"
+        }
+      ],
+      "searchScope": "Highlights > Knowledge (lines 666–672); examined bounded release excerpt for v2-leaf/semantic-retrieval.",
+      "limitations": [
+        "Knowledge search by keyword/alias/date and optional recall do not independently establish meaning-based retrieval.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Knowledge (lines 666–672)"
+        }
+      ],
+      "searchScope": "Highlights > Knowledge (lines 666–672); version 2026.11.10; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Optional automatic recall configured separately; default memory-core not assessed.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-v2-leaf-long-term-memory"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696)"
+        }
+      ],
+      "searchScope": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696); version 2026.10.5; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Automatic learning can be disabled; background learning may transmit conversation/tool content and incur provider charges.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-v2-leaf-procedural-memory"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.1",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Faster multi-step tasks"
+        }
+      ],
+      "searchScope": "Highlights > Faster multi-step tasks; examined bounded release excerpt for v2-leaf/task-planning.",
+      "limitations": [
+        "Combined actions alone do not establish structured task plan.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.1",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Faster multi-step tasks"
+        }
+      ],
+      "searchScope": "Highlights > Faster multi-step tasks; examined bounded release excerpt for v2-leaf/task-decomposition.",
+      "limitations": [
+        "Combining actions does not show defined subtask boundaries.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.3",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Browser and Computer Use > Follow the agent’s browser live"
+        }
+      ],
+      "searchScope": "Browser and Computer Use > Follow the agent’s browser live; examined bounded release excerpt for v2-leaf/browser-execution.",
+      "limitations": [
+        "Live page updates and user controls documented; precise agent operation mechanism and scope not fully established in excerpt.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.1",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "New and expanded features > MCP Apps with conversations and files (lines 672–674)"
+        }
+      ],
+      "searchScope": "New and expanded features > MCP Apps with conversations and files (lines 672–674); version 2026.10.1; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Scope only viewing or editing supported workspace files; no assumption of deletion or arbitrary paths.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-v2-leaf-file-operations"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.1",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "New and expanded features > MCP Apps with conversations and files (lines 672–674)"
+        }
+      ],
+      "searchScope": "New and expanded features > MCP Apps with conversations and files (lines 672–674); version 2026.10.1; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "MCP Apps app interaction only; no claim of all MCP resource or tool types.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-v2-leaf-mcp-client"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.24",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Find and install plugins from chat"
+        }
+      ],
+      "searchScope": "Highlights > Find and install plugins from chat; examined bounded release excerpt for v2-leaf/app-connectors.",
+      "limitations": [
+        "Plugin recommendation/installation does not prove named connector is authorized and connected.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Automations and Scheduling > Keep scheduled work and its outcomes current"
+        }
+      ],
+      "searchScope": "Automations and Scheduling > Keep scheduled work and its outcomes current; examined bounded release excerpt for v2-leaf/recurring-execution.",
+      "limitations": [
+        "Scheduled work described through fixes; recurrence policy details not established.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:39:57Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-github",
+          "url": "https://github.com/openclaw/openclaw/releases",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:39:57Z",
+          "note": "v2026.12.24-beta.3 > Fixes"
+        }
+      ],
+      "searchScope": "v2026.12.24-beta.3 > Fixes; examined bounded release excerpt for v2-leaf/event-execution.",
+      "limitations": [
+        "MCP event automation mentioned in prerelease permission fix only.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Sidebar > Sidebar navigation, organization, and work panels"
+        }
+      ],
+      "searchScope": "Sidebar > Sidebar navigation, organization, and work panels; examined bounded release excerpt for v2-leaf/agent-delegation.",
+      "limitations": [
+        "Delegated work inspection is described; exact scoped delegation and return path not established.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Installation and Onboarding > Set up a specialist team"
+        }
+      ],
+      "searchScope": "Installation and Onboarding > Set up a specialist team; examined bounded release excerpt for v2-leaf/parallel-agents.",
+      "limitations": [
+        "Multiple named roles alone do not demonstrate concurrency.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696)"
+        }
+      ],
+      "searchScope": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696); version 2026.10.5; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Version history limited to ten saved versions; learning settings differ by runtime.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-v2-leaf-skill-authoring"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696)"
+        }
+      ],
+      "searchScope": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696); examined bounded release excerpt for v2-leaf/feedback-refinement.",
+      "limitations": [
+        "Existing skill revisions documented; no specific feedback loop or criterion for applying feedback to the artifact.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.6",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Web UI > Start background work from the command palette (lines 732–740)"
+        }
+      ],
+      "searchScope": "Web UI > Start background work from the command palette (lines 732–740); version 2026.9.6; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "No duration, restart or completion guarantee.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-v2-leaf-background-execution"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Deep Research (lines 656–658)"
+        }
+      ],
+      "searchScope": "Highlights > Deep Research (lines 656–658); version 2026.11.10; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Checkpoint and eligibility details not documented here.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-v2-leaf-task-resumption"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.1",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "New and expanded features > MCP Apps with conversations and files"
+        }
+      ],
+      "searchScope": "New and expanded features > MCP Apps with conversations and files; examined bounded release excerpt for v2-leaf/app-creation.",
+      "limitations": [
+        "Working with an installed app is not creating one.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.1",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Ready-made agents with Templates (lines 683–690)"
+        }
+      ],
+      "searchScope": "Highlights > Ready-made agents with Templates (lines 683–690); examined bounded release excerpt for v2-leaf/workflow-creation.",
+      "limitations": [
+        "Template includes schedules, not independently documented creation of runnable workflow.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Sidebar > Sidebar navigation, organization, and work panels (lines 658–665)"
+        }
+      ],
+      "searchScope": "Sidebar > Sidebar navigation, organization, and work panels (lines 658–665); version 2026.10.5; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Recent output only; no complete trace, replay or retention guarantee.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-v2-leaf-trace-access"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Installation and Onboarding > Set up a specialist team (lines 657–674)"
+        }
+      ],
+      "searchScope": "Installation and Onboarding > Set up a specialist team (lines 657–674); examined bounded release excerpt for v2-leaf/behavior-evaluation.",
+      "limitations": [
+        "Specialist reviewer role is not explicit behavioral evaluation.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.24",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Find and install plugins from chat (lines 654–663)"
+        }
+      ],
+      "searchScope": "Highlights > Find and install plugins from chat (lines 654–663); version 2026.12.24; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Installation requires admin access; chat interaction itself is distinct.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-v2-leaf-chat-interface"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:39:57Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:39:57Z",
+          "note": "Release notes index > November/December 2026"
+        }
+      ],
+      "searchScope": "Release notes index > November/December 2026; examined bounded release excerpt for v2-leaf/email-interface.",
+      "limitations": [
+        "No examined release summary establishes bidirectional email agent interaction.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "controlProbeId": "profile-instruction-edit",
+      "controlAction": "edit",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.1",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Ready-made agents with Templates (lines 683–690)"
+        }
+      ],
+      "searchScope": "Highlights > Ready-made agents with Templates (lines 683–690); examined bounded release excerpt for profile-instruction-edit.",
+      "limitations": [
+        "Template import and new-agent creation do not establish editing existing profile instructions.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "controlProbeId": "long-term-memory-inspect",
+      "controlAction": "inspect",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.11.10",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Knowledge (lines 666–672)"
+        }
+      ],
+      "searchScope": "Highlights > Knowledge (lines 666–672); version 2026.11.10; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Store-specific interface; cross-agent access permissions not fully specified by release note.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-long-term-memory-inspect"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "controlProbeId": "skill-authoring-edit",
+      "controlAction": "edit",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696)"
+        }
+      ],
+      "searchScope": "Skill Workshop 2.0 > Workshop editing, learning controls, and saved versions (lines 687–696); version 2026.10.5; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Documented learned-skill library only; role-based write permissions are not detailed in release note. Earlier proposal-first settings retired; no claim of approval enforcement.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-skill-authoring-edit"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "facet",
+      "targetId": "platform-model-provider",
+      "controlProbeId": "model-provider-edit",
+      "controlAction": "edit",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.15",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Auto-retry when your usage limit resets (lines 664–674)"
+        }
+      ],
+      "searchScope": "Highlights > Auto-retry when your usage limit resets (lines 664–674); version 2026.12.15; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "No blanket provider availability; selection does not itself send the turn.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-model-provider-edit"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "controlProbeId": "trace-access-inspect",
+      "controlAction": "inspect",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.10.5",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Sidebar > Sidebar navigation, organization, and work panels"
+        }
+      ],
+      "searchScope": "Sidebar > Sidebar navigation, organization, and work panels; examined bounded release excerpt for trace-access-inspect.",
+      "limitations": [
+        "Recent command output not enough to establish recorded step/tool-call trace visibility with permissions and deployment scope.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "controlProbeId": "approval-gates-approve",
+      "controlAction": "approve",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": "2026-12-31T14:40:27Z",
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.9.5",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Installation and Onboarding > Set up a specialist team (lines 657–674)"
+        }
+      ],
+      "searchScope": "Installation and Onboarding > Set up a specialist team (lines 657–674); version 2026.9.5; scoped documentary support only, author candidate pending semantic review.",
+      "limitations": [
+        "Role permission model not detailed in this note; only this creation gate, not universal execution enforcement.",
+        "Version-scoped official release note; no runtime verification or blanket deployment guarantee."
+      ],
+      "nextAction": "Independent reviewer confirm precise entailment, product scope, and version before acceptance.",
+      "assessmentIds": [
+        "c310-openclaw-approval-gates-approve"
+      ],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    },
+    {
+      "agentId": "openclaw",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "controlProbeId": "skill-export",
+      "controlAction": "export",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:27Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "openclaw-notes",
+          "url": "https://docs.openclaw.ai/releases/2026.12.1",
+          "status": "partial",
+          "checkedAt": "2026-12-31T14:40:27Z",
+          "note": "Highlights > Ready-made agents with Templates (lines 683–690)"
+        }
+      ],
+      "searchScope": "Highlights > Ready-made agents with Templates (lines 683–690); examined bounded release excerpt for skill-export.",
+      "limitations": [
+        "Template sharing includes skills but does not prove an individual reusable skill artifact extraction route or portable format.",
+        "Frozen release-note-only scope and bounded page/section budget leave verification incomplete."
+      ],
+      "nextAction": "Review product-specific documentation as an additional frozen source only after source-registry approval; no support or unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-author-review:C310-openclaw"
+    }
+  ]
+}
