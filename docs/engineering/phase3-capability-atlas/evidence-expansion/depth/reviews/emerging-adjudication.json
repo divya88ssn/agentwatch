@@ -1,0 +1,1322 @@
+{
+  "waveId": "depth",
+  "laneId": "emerging",
+  "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+  "packetSha256": "6d09abd93d867b693f86aaca01f5efef7fa0db796aae20b1f2d7634757d8942f",
+  "reviewer": "cee03-review-dots",
+  "reviewedAt": "2026-12-31T22:11:30.424Z",
+  "outcome": "pass",
+  "reviewRef": "cee05-depth-emerging-independent-review",
+  "dispositions": [
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "outcome": "partial",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "outcome": "documented",
+      "reviewRef": "cee05-depth-emerging-independent-review"
+    }
+  ],
+  "materialPaths": [
+    {
+      "recordId": "cee-depth-lindy-background-execution-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-depth-lindy-workflow-creation-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-depth-town-agent-delegation-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-depth-town-background-execution-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-depth-town-content-ingestion-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-depth-town-skill-authoring-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    }
+  ],
+  "unresolvedKeys": [
+    "[\"alien\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"alien\",\"v2-leaf\",\"app-connectors\"]",
+    "[\"alien\",\"v2-leaf\",\"app-creation\"]",
+    "[\"alien\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"alien\",\"v2-leaf\",\"content-ingestion\"]",
+    "[\"alien\",\"v2-leaf\",\"email-interface\"]",
+    "[\"alien\",\"v2-leaf\",\"event-execution\"]",
+    "[\"alien\",\"v2-leaf\",\"feedback-refinement\"]",
+    "[\"alien\",\"v2-leaf\",\"file-operations\"]",
+    "[\"alien\",\"v2-leaf\",\"long-term-memory\"]",
+    "[\"alien\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"alien\",\"v2-leaf\",\"procedural-memory\"]",
+    "[\"alien\",\"v2-leaf\",\"recurring-execution\"]",
+    "[\"alien\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"alien\",\"v2-leaf\",\"skill-authoring\"]",
+    "[\"alien\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"alien\",\"v2-leaf\",\"task-planning\"]",
+    "[\"alien\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"alien\",\"v2-leaf\",\"trace-access\"]",
+    "[\"alien\",\"v2-leaf\",\"workflow-creation\"]",
+    "[\"fo\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"fo\",\"v2-leaf\",\"app-connectors\"]",
+    "[\"fo\",\"v2-leaf\",\"app-creation\"]",
+    "[\"fo\",\"v2-leaf\",\"background-execution\"]",
+    "[\"fo\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"fo\",\"v2-leaf\",\"browser-execution\"]",
+    "[\"fo\",\"v2-leaf\",\"chat-interface\"]",
+    "[\"fo\",\"v2-leaf\",\"content-ingestion\"]",
+    "[\"fo\",\"v2-leaf\",\"email-interface\"]",
+    "[\"fo\",\"v2-leaf\",\"event-execution\"]",
+    "[\"fo\",\"v2-leaf\",\"feedback-refinement\"]",
+    "[\"fo\",\"v2-leaf\",\"file-operations\"]",
+    "[\"fo\",\"v2-leaf\",\"long-term-memory\"]",
+    "[\"fo\",\"v2-leaf\",\"mcp-client\"]",
+    "[\"fo\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"fo\",\"v2-leaf\",\"procedural-memory\"]",
+    "[\"fo\",\"v2-leaf\",\"recurring-execution\"]",
+    "[\"fo\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"fo\",\"v2-leaf\",\"skill-authoring\"]",
+    "[\"fo\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"fo\",\"v2-leaf\",\"task-planning\"]",
+    "[\"fo\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"fo\",\"v2-leaf\",\"trace-access\"]",
+    "[\"fo\",\"v2-leaf\",\"workflow-creation\"]",
+    "[\"instinct\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"instinct\",\"v2-leaf\",\"app-connectors\"]",
+    "[\"instinct\",\"v2-leaf\",\"app-creation\"]",
+    "[\"instinct\",\"v2-leaf\",\"background-execution\"]",
+    "[\"instinct\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"instinct\",\"v2-leaf\",\"browser-execution\"]",
+    "[\"instinct\",\"v2-leaf\",\"chat-interface\"]",
+    "[\"instinct\",\"v2-leaf\",\"content-ingestion\"]",
+    "[\"instinct\",\"v2-leaf\",\"email-interface\"]",
+    "[\"instinct\",\"v2-leaf\",\"event-execution\"]",
+    "[\"instinct\",\"v2-leaf\",\"feedback-refinement\"]",
+    "[\"instinct\",\"v2-leaf\",\"file-operations\"]",
+    "[\"instinct\",\"v2-leaf\",\"long-term-memory\"]",
+    "[\"instinct\",\"v2-leaf\",\"mcp-client\"]",
+    "[\"instinct\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"instinct\",\"v2-leaf\",\"procedural-memory\"]",
+    "[\"instinct\",\"v2-leaf\",\"recurring-execution\"]",
+    "[\"instinct\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"instinct\",\"v2-leaf\",\"skill-authoring\"]",
+    "[\"instinct\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"instinct\",\"v2-leaf\",\"task-planning\"]",
+    "[\"instinct\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"instinct\",\"v2-leaf\",\"trace-access\"]",
+    "[\"instinct\",\"v2-leaf\",\"workflow-creation\"]",
+    "[\"lindy\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"lindy\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"lindy\",\"v2-leaf\",\"event-execution\"]",
+    "[\"lindy\",\"v2-leaf\",\"feedback-refinement\"]",
+    "[\"lindy\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"lindy\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"lindy\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"lindy\",\"v2-leaf\",\"task-planning\"]",
+    "[\"lindy\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"lindy\",\"v2-leaf\",\"trace-access\"]",
+    "[\"poke\",\"v2-leaf\",\"app-creation\"]",
+    "[\"poke\",\"v2-leaf\",\"background-execution\"]",
+    "[\"poke\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"poke\",\"v2-leaf\",\"browser-execution\"]",
+    "[\"poke\",\"v2-leaf\",\"content-ingestion\"]",
+    "[\"poke\",\"v2-leaf\",\"email-interface\"]",
+    "[\"poke\",\"v2-leaf\",\"event-execution\"]",
+    "[\"poke\",\"v2-leaf\",\"feedback-refinement\"]",
+    "[\"poke\",\"v2-leaf\",\"long-term-memory\"]",
+    "[\"poke\",\"v2-leaf\",\"mcp-client\"]",
+    "[\"poke\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"poke\",\"v2-leaf\",\"procedural-memory\"]",
+    "[\"poke\",\"v2-leaf\",\"recurring-execution\"]",
+    "[\"poke\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"poke\",\"v2-leaf\",\"skill-authoring\"]",
+    "[\"poke\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"tomo\",\"v2-leaf\",\"agent-delegation\"]",
+    "[\"tomo\",\"v2-leaf\",\"app-connectors\"]",
+    "[\"tomo\",\"v2-leaf\",\"app-creation\"]",
+    "[\"tomo\",\"v2-leaf\",\"background-execution\"]",
+    "[\"tomo\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"tomo\",\"v2-leaf\",\"browser-execution\"]",
+    "[\"tomo\",\"v2-leaf\",\"content-ingestion\"]",
+    "[\"tomo\",\"v2-leaf\",\"email-interface\"]",
+    "[\"tomo\",\"v2-leaf\",\"event-execution\"]",
+    "[\"tomo\",\"v2-leaf\",\"feedback-refinement\"]",
+    "[\"tomo\",\"v2-leaf\",\"file-operations\"]",
+    "[\"tomo\",\"v2-leaf\",\"long-term-memory\"]",
+    "[\"tomo\",\"v2-leaf\",\"mcp-client\"]",
+    "[\"tomo\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"tomo\",\"v2-leaf\",\"procedural-memory\"]",
+    "[\"tomo\",\"v2-leaf\",\"recurring-execution\"]",
+    "[\"tomo\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"tomo\",\"v2-leaf\",\"skill-authoring\"]",
+    "[\"tomo\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"tomo\",\"v2-leaf\",\"task-planning\"]",
+    "[\"tomo\",\"v2-leaf\",\"task-resumption\"]",
+    "[\"tomo\",\"v2-leaf\",\"trace-access\"]",
+    "[\"tomo\",\"v2-leaf\",\"workflow-creation\"]",
+    "[\"town\",\"v2-leaf\",\"app-creation\"]",
+    "[\"town\",\"v2-leaf\",\"behavior-evaluation\"]",
+    "[\"town\",\"v2-leaf\",\"feedback-refinement\"]",
+    "[\"town\",\"v2-leaf\",\"long-term-memory\"]",
+    "[\"town\",\"v2-leaf\",\"mcp-client\"]",
+    "[\"town\",\"v2-leaf\",\"parallel-agents\"]",
+    "[\"town\",\"v2-leaf\",\"procedural-memory\"]",
+    "[\"town\",\"v2-leaf\",\"semantic-retrieval\"]",
+    "[\"town\",\"v2-leaf\",\"task-decomposition\"]",
+    "[\"town\",\"v2-leaf\",\"task-planning\"]",
+    "[\"town\",\"v2-leaf\",\"task-resumption\"]"
+  ]
+}

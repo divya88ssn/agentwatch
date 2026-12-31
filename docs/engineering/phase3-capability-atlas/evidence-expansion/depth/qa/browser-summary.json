@@ -1,0 +1,6422 @@
+{
+  "classification": "actual isolated depth candidate preview, NOT accepted",
+  "projection": {
+    "caseCount": 200,
+    "expectedCellObservations": 10854,
+    "actualCellObservations": 10854,
+    "discrepancies": [],
+    "pageErrors": [],
+    "blockedExternalRequests": []
+  },
+  "recordDetails": {
+    "total": 193,
+    "passed": 193,
+    "fields": 5405,
+    "fieldsPassed": 5405
+  },
+  "walkthroughs": [
+    {
+      "name": "OSS Memory mode and detail/back/focus",
+      "passed": true
+    },
+    {
+      "name": "Managed Dots Integration positive and unverified",
+      "passed": true
+    },
+    {
+      "name": "Emerging unknown vs peer and actual empty modes",
+      "passed": true
+    },
+    {
+      "name": "Generic facet unknown and no control inference",
+      "passed": true
+    },
+    {
+      "name": "Dots reviewed unresolved detail",
+      "passed": true
+    },
+    {
+      "name": "Historical navigation, compare, controllability, mobile direct details",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "blocked": [],
+  "depthDetails": [
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "dots",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "duet",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "grok-bot",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "manus-cue",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "muse",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "chat-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "perplexity",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "siri",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "spark",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "chat-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "hermes",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "khoj",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nanoclaw",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "nod",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "open-interpreter",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "openclaw",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "chat-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "alien",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "chat-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "fo",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "chat-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "instinct",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "chat-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "lindy",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "chat-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "poke",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "chat-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "tomo",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "agent-delegation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "app-connectors"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "app-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "background-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "behavior-evaluation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "browser-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "chat-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "content-ingestion"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "email-interface"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "event-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "feedback-refinement"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "file-operations"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "long-term-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "mcp-client"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "parallel-agents"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "procedural-memory"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "recurring-execution"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "semantic-retrieval"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "skill-authoring"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "task-decomposition"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "task-planning"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "task-resumption"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "trace-access"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    },
+    {
+      "key": [
+        "town",
+        "v2-leaf",
+        "workflow-creation"
+      ],
+      "checks": {
+        "identity": true,
+        "coverage": true,
+        "actualCheck": true,
+        "lastSuccessful": true,
+        "noUnsupported": true
+      },
+      "pass": true
+    }
+  ]
+}

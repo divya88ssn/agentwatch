@@ -1,0 +1,7583 @@
+{
+  "schemaVersion": 1,
+  "waveId": "depth",
+  "laneId": "managed",
+  "classification": "source access and lexical triage only; not proof of qualification",
+  "sourceMeta": [
+    {
+      "agentId": "dots",
+      "sourceId": "dots-release",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "checkedAt": "2026-12-31T22:05:58.492Z",
+      "visibleLines": 279,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          25
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          30,
+          44
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          48,
+          51
+        ],
+        [
+          53,
+          63
+        ],
+        [
+          65,
+          66
+        ]
+      ],
+      "scan": {
+        "app-creation": {
+          "count": 60,
+          "lineNumbers": [
+            31,
+            34,
+            35,
+            40,
+            41,
+            44,
+            46,
+            49,
+            50,
+            53,
+            54,
+            60
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 26,
+          "lineNumbers": [
+            14,
+            28,
+            35,
+            49,
+            54,
+            61,
+            73,
+            90,
+            129,
+            147,
+            190,
+            192
+          ]
+        },
+        "content-ingestion": {
+          "count": 18,
+          "lineNumbers": [
+            8,
+            91,
+            93,
+            95,
+            102,
+            103,
+            126,
+            131,
+            152,
+            165,
+            177,
+            184
+          ]
+        },
+        "event-execution": {
+          "count": 16,
+          "lineNumbers": [
+            21,
+            30,
+            158,
+            177,
+            184,
+            185,
+            202,
+            209,
+            212,
+            214,
+            215,
+            224
+          ]
+        },
+        "feedback-refinement": {
+          "count": 42,
+          "lineNumbers": [
+            23,
+            38,
+            42,
+            54,
+            62,
+            65,
+            78,
+            81,
+            87,
+            90,
+            118,
+            134
+          ]
+        },
+        "file-operations": {
+          "count": 39,
+          "lineNumbers": [
+            41,
+            57,
+            58,
+            59,
+            60,
+            63,
+            65,
+            70,
+            78,
+            92,
+            101,
+            103
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 6,
+          "lineNumbers": [
+            150,
+            152,
+            306,
+            307,
+            320,
+            353
+          ]
+        },
+        "procedural-memory": {
+          "count": 26,
+          "lineNumbers": [
+            23,
+            38,
+            42,
+            54,
+            62,
+            81,
+            87,
+            118,
+            134,
+            135,
+            149,
+            170
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 10,
+          "lineNumbers": [
+            6,
+            135,
+            202,
+            204,
+            214,
+            215,
+            217,
+            293,
+            297,
+            299
+          ]
+        },
+        "skill-authoring": {
+          "count": 23,
+          "lineNumbers": [
+            21,
+            53,
+            60,
+            78,
+            122,
+            126,
+            128,
+            131,
+            143,
+            170,
+            185,
+            223
+          ]
+        },
+        "task-decomposition": {
+          "count": 2,
+          "lineNumbers": [
+            185,
+            354
+          ]
+        },
+        "workflow-creation": {
+          "count": 5,
+          "lineNumbers": [
+            153,
+            186,
+            188,
+            194,
+            287
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "dots",
+      "sourceId": "dots-announce",
+      "url": "https://openai.com/index/introducing-dots/",
+      "checkedAt": "2026-12-31T22:05:58.224Z",
+      "visibleLines": 158,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "scan": {
+        "app-creation": {
+          "count": 24,
+          "lineNumbers": [
+            40,
+            49,
+            50,
+            53,
+            57,
+            60,
+            61,
+            66,
+            75,
+            84,
+            87,
+            94
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 14,
+          "lineNumbers": [
+            40,
+            61,
+            63,
+            74,
+            75,
+            78,
+            81,
+            84,
+            106,
+            108,
+            109,
+            111
+          ]
+        },
+        "content-ingestion": {
+          "count": 2,
+          "lineNumbers": [
+            56,
+            97
+          ]
+        },
+        "event-execution": {
+          "count": 12,
+          "lineNumbers": [
+            49,
+            50,
+            58,
+            59,
+            60,
+            78,
+            81,
+            87,
+            98,
+            104,
+            118,
+            120
+          ]
+        },
+        "feedback-refinement": {
+          "count": 14,
+          "lineNumbers": [
+            53,
+            57,
+            58,
+            60,
+            74,
+            75,
+            78,
+            81,
+            87,
+            105,
+            108,
+            109
+          ]
+        },
+        "file-operations": {
+          "count": 8,
+          "lineNumbers": [
+            49,
+            57,
+            69,
+            78,
+            87,
+            98,
+            115,
+            133
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 4,
+          "lineNumbers": [
+            44,
+            56,
+            113,
+            115
+          ]
+        },
+        "procedural-memory": {
+          "count": 8,
+          "lineNumbers": [
+            57,
+            58,
+            78,
+            81,
+            87,
+            108,
+            109,
+            123
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 9,
+          "lineNumbers": [
+            2,
+            81,
+            98,
+            105,
+            143,
+            145,
+            146,
+            147,
+            226
+          ]
+        },
+        "skill-authoring": {
+          "count": 6,
+          "lineNumbers": [
+            22,
+            87,
+            99,
+            108,
+            122,
+            129
+          ]
+        },
+        "task-decomposition": {
+          "count": 2,
+          "lineNumbers": [
+            69,
+            72
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "dots",
+      "sourceId": "dots-help",
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "checkedAt": "2026-12-31T22:05:57.872Z",
+      "visibleLines": 204,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          30,
+          36
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          41,
+          67
+        ]
+      ],
+      "scan": {
+        "app-creation": {
+          "count": 49,
+          "lineNumbers": [
+            14,
+            21,
+            30,
+            38,
+            39,
+            41,
+            45,
+            50,
+            56,
+            57,
+            61,
+            64
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 27,
+          "lineNumbers": [
+            21,
+            30,
+            35,
+            50,
+            57,
+            59,
+            62,
+            95,
+            96,
+            109,
+            110,
+            120
+          ]
+        },
+        "content-ingestion": {
+          "count": 22,
+          "lineNumbers": [
+            8,
+            21,
+            56,
+            71,
+            98,
+            99,
+            111,
+            113,
+            114,
+            187,
+            192,
+            193
+          ]
+        },
+        "event-execution": {
+          "count": 22,
+          "lineNumbers": [
+            41,
+            52,
+            62,
+            65,
+            66,
+            98,
+            109,
+            113,
+            114,
+            134,
+            136,
+            171
+          ]
+        },
+        "feedback-refinement": {
+          "count": 10,
+          "lineNumbers": [
+            14,
+            21,
+            26,
+            28,
+            30,
+            106,
+            132,
+            202,
+            231,
+            246
+          ]
+        },
+        "file-operations": {
+          "count": 29,
+          "lineNumbers": [
+            28,
+            30,
+            43,
+            46,
+            52,
+            60,
+            62,
+            65,
+            98,
+            110,
+            111,
+            119
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 1,
+          "lineNumbers": [
+            52
+          ]
+        },
+        "procedural-memory": {
+          "count": 10,
+          "lineNumbers": [
+            14,
+            21,
+            56,
+            66,
+            192,
+            193,
+            196,
+            229,
+            261,
+            262
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 4,
+          "lineNumbers": [
+            6,
+            21,
+            59,
+            136
+          ]
+        },
+        "skill-authoring": {
+          "count": 21,
+          "lineNumbers": [
+            21,
+            28,
+            33,
+            34,
+            66,
+            69,
+            120,
+            195,
+            201,
+            202,
+            203,
+            210
+          ]
+        },
+        "task-decomposition": {
+          "count": 2,
+          "lineNumbers": [
+            115,
+            238
+          ]
+        },
+        "workflow-creation": {
+          "count": 9,
+          "lineNumbers": [
+            129,
+            132,
+            133,
+            136,
+            207,
+            210,
+            240,
+            245,
+            263
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "duet",
+      "sourceId": "duet-changelog",
+      "url": "https://claude.com/changelog?product=claude-duet",
+      "checkedAt": "2026-12-31T22:05:59.755Z",
+      "visibleLines": 253,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          29,
+          30
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 8,
+          "lineNumbers": [
+            30,
+            69,
+            76,
+            85,
+            102,
+            107,
+            222,
+            228
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 6,
+          "lineNumbers": [
+            63,
+            65,
+            74,
+            80,
+            101,
+            221
+          ]
+        },
+        "content-ingestion": {
+          "count": 1,
+          "lineNumbers": [
+            30
+          ]
+        },
+        "email-interface": {
+          "count": 1,
+          "lineNumbers": [
+            65
+          ]
+        },
+        "event-execution": {
+          "count": 2,
+          "lineNumbers": [
+            179,
+            299
+          ]
+        },
+        "feedback-refinement": {
+          "count": 1,
+          "lineNumbers": [
+            15
+          ]
+        },
+        "file-operations": {
+          "count": 2,
+          "lineNumbers": [
+            185,
+            305
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 5,
+          "lineNumbers": [
+            27,
+            65,
+            76,
+            169,
+            289
+          ]
+        },
+        "procedural-memory": {
+          "count": 3,
+          "lineNumbers": [
+            30,
+            109,
+            230
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 8,
+          "lineNumbers": [
+            17,
+            30,
+            63,
+            65,
+            74,
+            80,
+            196,
+            316
+          ]
+        },
+        "skill-authoring": {
+          "count": 2,
+          "lineNumbers": [
+            109,
+            230
+          ]
+        },
+        "task-decomposition": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-planning": {
+          "count": 2,
+          "lineNumbers": [
+            56,
+            65
+          ]
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 8,
+          "lineNumbers": [
+            10,
+            13,
+            104,
+            157,
+            175,
+            224,
+            277,
+            295
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "duet",
+      "sourceId": "duet-announce",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "checkedAt": "2026-12-31T22:05:59.390Z",
+      "visibleLines": 282,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          29,
+          29
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 1,
+          "lineNumbers": [
+            57
+          ]
+        },
+        "app-creation": {
+          "count": 18,
+          "lineNumbers": [
+            22,
+            27,
+            49,
+            52,
+            57,
+            63,
+            71,
+            91,
+            92,
+            109,
+            111,
+            116
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 10,
+          "lineNumbers": [
+            41,
+            44,
+            49,
+            65,
+            66,
+            69,
+            92,
+            120,
+            146,
+            266
+          ]
+        },
+        "content-ingestion": {
+          "count": 4,
+          "lineNumbers": [
+            57,
+            70,
+            91,
+            133
+          ]
+        },
+        "email-interface": {
+          "count": 4,
+          "lineNumbers": [
+            66,
+            129,
+            131,
+            133
+          ]
+        },
+        "event-execution": {
+          "count": 7,
+          "lineNumbers": [
+            49,
+            56,
+            57,
+            67,
+            92,
+            224,
+            344
+          ]
+        },
+        "feedback-refinement": {
+          "count": 2,
+          "lineNumbers": [
+            44,
+            66
+          ]
+        },
+        "file-operations": {
+          "count": 7,
+          "lineNumbers": [
+            33,
+            48,
+            66,
+            91,
+            120,
+            230,
+            350
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 7,
+          "lineNumbers": [
+            49,
+            60,
+            61,
+            62,
+            66,
+            214,
+            334
+          ]
+        },
+        "procedural-memory": {
+          "count": 4,
+          "lineNumbers": [
+            44,
+            91,
+            155,
+            275
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 6,
+          "lineNumbers": [
+            20,
+            44,
+            49,
+            64,
+            241,
+            361
+          ]
+        },
+        "skill-authoring": {
+          "count": 4,
+          "lineNumbers": [
+            64,
+            91,
+            155,
+            275
+          ]
+        },
+        "task-decomposition": {
+          "count": 3,
+          "lineNumbers": [
+            49,
+            63,
+            92
+          ]
+        },
+        "task-planning": {
+          "count": 7,
+          "lineNumbers": [
+            25,
+            44,
+            49,
+            52,
+            63,
+            92,
+            109
+          ]
+        },
+        "task-resumption": {
+          "count": 1,
+          "lineNumbers": [
+            92
+          ]
+        },
+        "trace-access": {
+          "count": 8,
+          "lineNumbers": [
+            10,
+            86,
+            149,
+            202,
+            220,
+            269,
+            322,
+            340
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "duet",
+      "sourceId": "duet-help",
+      "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+      "checkedAt": "2026-12-31T22:05:58.811Z",
+      "visibleLines": 355,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 37,
+          "lineNumbers": [
+            24,
+            43,
+            66,
+            69,
+            70,
+            73,
+            80,
+            88,
+            90,
+            94,
+            109,
+            111
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 4,
+          "lineNumbers": [
+            69,
+            70,
+            150,
+            180
+          ]
+        },
+        "content-ingestion": {
+          "count": 15,
+          "lineNumbers": [
+            43,
+            66,
+            68,
+            85,
+            113,
+            132,
+            152,
+            158,
+            160,
+            200,
+            202,
+            214
+          ]
+        },
+        "email-interface": {
+          "count": 9,
+          "lineNumbers": [
+            43,
+            78,
+            80,
+            94,
+            121,
+            173,
+            200,
+            201,
+            264
+          ]
+        },
+        "event-execution": {
+          "count": 11,
+          "lineNumbers": [
+            43,
+            85,
+            130,
+            160,
+            192,
+            200,
+            202,
+            214,
+            222,
+            609,
+            610
+          ]
+        },
+        "feedback-refinement": {
+          "count": 16,
+          "lineNumbers": [
+            70,
+            114,
+            123,
+            124,
+            147,
+            150,
+            162,
+            192,
+            195,
+            202,
+            230,
+            276
+          ]
+        },
+        "file-operations": {
+          "count": 19,
+          "lineNumbers": [
+            68,
+            69,
+            70,
+            78,
+            85,
+            94,
+            113,
+            138,
+            147,
+            150,
+            162,
+            171
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "procedural-memory": {
+          "count": 15,
+          "lineNumbers": [
+            66,
+            68,
+            75,
+            113,
+            114,
+            123,
+            124,
+            132,
+            192,
+            193,
+            195,
+            202
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 7,
+          "lineNumbers": [
+            8,
+            70,
+            128,
+            130,
+            132,
+            603,
+            618
+          ]
+        },
+        "skill-authoring": {
+          "count": 2,
+          "lineNumbers": [
+            66,
+            201
+          ]
+        },
+        "task-decomposition": {
+          "count": 3,
+          "lineNumbers": [
+            69,
+            73,
+            245
+          ]
+        },
+        "task-planning": {
+          "count": 25,
+          "lineNumbers": [
+            12,
+            14,
+            44,
+            51,
+            53,
+            56,
+            58,
+            60,
+            61,
+            69,
+            73,
+            99
+          ]
+        },
+        "task-resumption": {
+          "count": 6,
+          "lineNumbers": [
+            130,
+            202,
+            214,
+            215,
+            217,
+            247
+          ]
+        },
+        "trace-access": {
+          "count": 4,
+          "lineNumbers": [
+            85,
+            202,
+            230,
+            263
+          ]
+        },
+        "workflow-creation": {
+          "count": 7,
+          "lineNumbers": [
+            75,
+            168,
+            192,
+            193,
+            227,
+            247,
+            249
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "muse",
+      "sourceId": "muse-news",
+      "url": "https://about.fb.com/news/",
+      "checkedAt": "2026-12-31T22:05:34.675Z",
+      "visibleLines": 176,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 6,
+          "lineNumbers": [
+            136,
+            141,
+            201,
+            207,
+            235,
+            241
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-ingestion": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "email-interface": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "event-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "feedback-refinement": {
+          "count": 4,
+          "lineNumbers": [
+            93,
+            116,
+            135,
+            160
+          ]
+        },
+        "file-operations": {
+          "count": 3,
+          "lineNumbers": [
+            93,
+            143,
+            234
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "procedural-memory": {
+          "count": 3,
+          "lineNumbers": [
+            116,
+            135,
+            160
+          ]
+        },
+        "recurring-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-retrieval": {
+          "count": 2,
+          "lineNumbers": [
+            159,
+            169
+          ]
+        },
+        "skill-authoring": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-decomposition": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-planning": {
+          "count": 1,
+          "lineNumbers": [
+            249
+          ]
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 3,
+          "lineNumbers": [
+            116,
+            135,
+            213
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "muse",
+      "sourceId": "muse-network",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "checkedAt": "2026-12-31T22:07:15.746Z",
+      "visibleLines": 350,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 19,
+          "lineNumbers": [
+            136,
+            141,
+            201,
+            207,
+            233,
+            250,
+            251,
+            262,
+            263,
+            270,
+            271,
+            274
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 1,
+          "lineNumbers": [
+            277
+          ]
+        },
+        "content-ingestion": {
+          "count": 5,
+          "lineNumbers": [
+            247,
+            258,
+            266,
+            273,
+            466
+          ]
+        },
+        "email-interface": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "event-execution": {
+          "count": 4,
+          "lineNumbers": [
+            260,
+            277,
+            278,
+            279
+          ]
+        },
+        "feedback-refinement": {
+          "count": 6,
+          "lineNumbers": [
+            93,
+            116,
+            135,
+            160,
+            279,
+            466
+          ]
+        },
+        "file-operations": {
+          "count": 3,
+          "lineNumbers": [
+            93,
+            143,
+            232
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 4,
+          "lineNumbers": [
+            250,
+            252,
+            256,
+            278
+          ]
+        },
+        "procedural-memory": {
+          "count": 5,
+          "lineNumbers": [
+            116,
+            135,
+            160,
+            279,
+            466
+          ]
+        },
+        "recurring-execution": {
+          "count": 7,
+          "lineNumbers": [
+            251,
+            255,
+            261,
+            263,
+            270,
+            271,
+            281
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 2,
+          "lineNumbers": [
+            159,
+            169
+          ]
+        },
+        "skill-authoring": {
+          "count": 4,
+          "lineNumbers": [
+            263,
+            273,
+            337,
+            410
+          ]
+        },
+        "task-decomposition": {
+          "count": 3,
+          "lineNumbers": [
+            252,
+            278,
+            282
+          ]
+        },
+        "task-planning": {
+          "count": 11,
+          "lineNumbers": [
+            249,
+            252,
+            255,
+            259,
+            260,
+            261,
+            270,
+            272,
+            278,
+            279,
+            282
+          ]
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 9,
+          "lineNumbers": [
+            116,
+            135,
+            212,
+            260,
+            264,
+            290,
+            330,
+            378,
+            403
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "muse",
+      "sourceId": "muse-launch",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "checkedAt": "2026-12-31T22:07:16.080Z",
+      "visibleLines": 356,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 16,
+          "lineNumbers": [
+            136,
+            141,
+            201,
+            207,
+            233,
+            251,
+            254,
+            259,
+            273,
+            276,
+            306,
+            322
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-ingestion": {
+          "count": 4,
+          "lineNumbers": [
+            247,
+            262,
+            280,
+            470
+          ]
+        },
+        "email-interface": {
+          "count": 4,
+          "lineNumbers": [
+            257,
+            259,
+            275,
+            276
+          ]
+        },
+        "event-execution": {
+          "count": 4,
+          "lineNumbers": [
+            259,
+            260,
+            273,
+            277
+          ]
+        },
+        "feedback-refinement": {
+          "count": 8,
+          "lineNumbers": [
+            93,
+            116,
+            135,
+            160,
+            251,
+            257,
+            279,
+            470
+          ]
+        },
+        "file-operations": {
+          "count": 7,
+          "lineNumbers": [
+            93,
+            143,
+            232,
+            253,
+            254,
+            261,
+            276
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 11,
+          "lineNumbers": [
+            239,
+            249,
+            250,
+            254,
+            255,
+            257,
+            260,
+            271,
+            272,
+            273,
+            285
+          ]
+        },
+        "procedural-memory": {
+          "count": 8,
+          "lineNumbers": [
+            116,
+            135,
+            160,
+            251,
+            257,
+            262,
+            279,
+            470
+          ]
+        },
+        "recurring-execution": {
+          "count": 4,
+          "lineNumbers": [
+            239,
+            251,
+            271,
+            275
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 3,
+          "lineNumbers": [
+            159,
+            169,
+            255
+          ]
+        },
+        "skill-authoring": {
+          "count": 2,
+          "lineNumbers": [
+            341,
+            414
+          ]
+        },
+        "task-decomposition": {
+          "count": 1,
+          "lineNumbers": [
+            285
+          ]
+        },
+        "task-planning": {
+          "count": 7,
+          "lineNumbers": [
+            249,
+            254,
+            257,
+            259,
+            275,
+            285,
+            287
+          ]
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 10,
+          "lineNumbers": [
+            116,
+            135,
+            212,
+            261,
+            275,
+            285,
+            294,
+            334,
+            382,
+            407
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "muse",
+      "sourceId": "muse-control",
+      "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+      "checkedAt": "2026-12-31T22:05:35.101Z",
+      "visibleLines": 212,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 1,
+          "lineNumbers": [
+            252
+          ]
+        },
+        "app-creation": {
+          "count": 16,
+          "lineNumbers": [
+            136,
+            141,
+            201,
+            207,
+            233,
+            248,
+            249,
+            252,
+            254,
+            257,
+            259,
+            260
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 4,
+          "lineNumbers": [
+            248,
+            257,
+            266,
+            280
+          ]
+        },
+        "content-ingestion": {
+          "count": 4,
+          "lineNumbers": [
+            254,
+            257,
+            260,
+            280
+          ]
+        },
+        "email-interface": {
+          "count": 7,
+          "lineNumbers": [
+            249,
+            252,
+            255,
+            257,
+            269,
+            272,
+            273
+          ]
+        },
+        "event-execution": {
+          "count": 6,
+          "lineNumbers": [
+            257,
+            259,
+            266,
+            269,
+            273,
+            277
+          ]
+        },
+        "feedback-refinement": {
+          "count": 8,
+          "lineNumbers": [
+            93,
+            116,
+            135,
+            160,
+            263,
+            271,
+            272,
+            280
+          ]
+        },
+        "file-operations": {
+          "count": 10,
+          "lineNumbers": [
+            93,
+            143,
+            232,
+            252,
+            257,
+            260,
+            263,
+            273,
+            280,
+            282
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 2,
+          "lineNumbers": [
+            252,
+            255
+          ]
+        },
+        "procedural-memory": {
+          "count": 7,
+          "lineNumbers": [
+            116,
+            135,
+            160,
+            248,
+            261,
+            263,
+            280
+          ]
+        },
+        "recurring-execution": {
+          "count": 6,
+          "lineNumbers": [
+            248,
+            253,
+            259,
+            263,
+            264,
+            266
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 4,
+          "lineNumbers": [
+            159,
+            169,
+            255,
+            282
+          ]
+        },
+        "skill-authoring": {
+          "count": 2,
+          "lineNumbers": [
+            269,
+            282
+          ]
+        },
+        "task-decomposition": {
+          "count": 2,
+          "lineNumbers": [
+            253,
+            259
+          ]
+        },
+        "task-planning": {
+          "count": 4,
+          "lineNumbers": [
+            253,
+            255,
+            259,
+            266
+          ]
+        },
+        "task-resumption": {
+          "count": 1,
+          "lineNumbers": [
+            282
+          ]
+        },
+        "trace-access": {
+          "count": 3,
+          "lineNumbers": [
+            116,
+            135,
+            212
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "muse",
+      "sourceId": "muse-eu",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "checkedAt": "2026-12-31T22:05:35.101Z",
+      "visibleLines": 200,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 15,
+          "lineNumbers": [
+            136,
+            141,
+            201,
+            207,
+            233,
+            250,
+            253,
+            254,
+            258,
+            259,
+            263,
+            264
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-ingestion": {
+          "count": 5,
+          "lineNumbers": [
+            252,
+            254,
+            262,
+            268,
+            272
+          ]
+        },
+        "email-interface": {
+          "count": 5,
+          "lineNumbers": [
+            251,
+            258,
+            262,
+            272,
+            274
+          ]
+        },
+        "event-execution": {
+          "count": 1,
+          "lineNumbers": [
+            259
+          ]
+        },
+        "feedback-refinement": {
+          "count": 7,
+          "lineNumbers": [
+            93,
+            116,
+            135,
+            160,
+            257,
+            273,
+            274
+          ]
+        },
+        "file-operations": {
+          "count": 5,
+          "lineNumbers": [
+            93,
+            143,
+            232,
+            272,
+            275
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 6,
+          "lineNumbers": [
+            239,
+            249,
+            252,
+            253,
+            257,
+            278
+          ]
+        },
+        "procedural-memory": {
+          "count": 7,
+          "lineNumbers": [
+            116,
+            135,
+            160,
+            254,
+            257,
+            268,
+            272
+          ]
+        },
+        "recurring-execution": {
+          "count": 5,
+          "lineNumbers": [
+            251,
+            254,
+            264,
+            269,
+            272
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 3,
+          "lineNumbers": [
+            159,
+            169,
+            275
+          ]
+        },
+        "skill-authoring": {
+          "count": 1,
+          "lineNumbers": [
+            269
+          ]
+        },
+        "task-decomposition": {
+          "count": 2,
+          "lineNumbers": [
+            272,
+            278
+          ]
+        },
+        "task-planning": {
+          "count": 9,
+          "lineNumbers": [
+            249,
+            250,
+            253,
+            258,
+            259,
+            269,
+            272,
+            278,
+            280
+          ]
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 5,
+          "lineNumbers": [
+            116,
+            135,
+            212,
+            254,
+            278
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "spark",
+      "sourceId": "spark-announce",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+      "checkedAt": "2026-12-31T22:05:36.033Z",
+      "visibleLines": 200,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          35
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          40,
+          43
+        ],
+        [
+          45,
+          46
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          50,
+          70
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          74,
+          77
+        ],
+        [
+          79,
+          80
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 9,
+          "lineNumbers": [
+            4,
+            25,
+            123,
+            203,
+            216,
+            226,
+            247,
+            255,
+            266
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-ingestion": {
+          "count": 1,
+          "lineNumbers": [
+            266
+          ]
+        },
+        "email-interface": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "feedback-refinement": {
+          "count": 10,
+          "lineNumbers": [
+            38,
+            56,
+            74,
+            103,
+            136,
+            152,
+            169,
+            198,
+            258,
+            266
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 6,
+          "lineNumbers": [
+            4,
+            203,
+            216,
+            222,
+            253,
+            254
+          ]
+        },
+        "procedural-memory": {
+          "count": 8,
+          "lineNumbers": [
+            38,
+            56,
+            74,
+            103,
+            136,
+            152,
+            169,
+            198
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 8,
+          "lineNumbers": [
+            16,
+            18,
+            41,
+            51,
+            112,
+            115,
+            138,
+            147
+          ]
+        },
+        "skill-authoring": {
+          "count": 3,
+          "lineNumbers": [
+            94,
+            190,
+            266
+          ]
+        },
+        "task-decomposition": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-planning": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 14,
+          "lineNumbers": [
+            32,
+            40,
+            41,
+            42,
+            43,
+            75,
+            76,
+            77,
+            105,
+            131,
+            138,
+            171
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "spark",
+      "sourceId": "spark-news",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+      "checkedAt": "2026-12-31T22:05:36.033Z",
+      "visibleLines": 172,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          33
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          38,
+          41
+        ],
+        [
+          43,
+          44
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          48,
+          68
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          72,
+          75
+        ],
+        [
+          77,
+          78
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 3,
+          "lineNumbers": [
+            23,
+            121,
+            212
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-ingestion": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "email-interface": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "feedback-refinement": {
+          "count": 8,
+          "lineNumbers": [
+            36,
+            54,
+            72,
+            101,
+            134,
+            150,
+            167,
+            196
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "procedural-memory": {
+          "count": 8,
+          "lineNumbers": [
+            36,
+            54,
+            72,
+            101,
+            134,
+            150,
+            167,
+            196
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 8,
+          "lineNumbers": [
+            14,
+            16,
+            39,
+            49,
+            110,
+            113,
+            136,
+            145
+          ]
+        },
+        "skill-authoring": {
+          "count": 2,
+          "lineNumbers": [
+            92,
+            188
+          ]
+        },
+        "task-decomposition": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-planning": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 13,
+          "lineNumbers": [
+            30,
+            38,
+            39,
+            40,
+            41,
+            73,
+            74,
+            75,
+            103,
+            129,
+            136,
+            169
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "spark",
+      "sourceId": "spark-june",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+      "checkedAt": "2026-12-31T22:05:36.033Z",
+      "visibleLines": 207,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          35
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          40,
+          43
+        ],
+        [
+          45,
+          46
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          50,
+          70
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          74,
+          77
+        ],
+        [
+          79,
+          80
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 2,
+          "lineNumbers": [
+            254,
+            265
+          ]
+        },
+        "app-creation": {
+          "count": 16,
+          "lineNumbers": [
+            4,
+            25,
+            123,
+            203,
+            216,
+            222,
+            228,
+            255,
+            259,
+            262,
+            263,
+            267
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 2,
+          "lineNumbers": [
+            263,
+            275
+          ]
+        },
+        "content-ingestion": {
+          "count": 1,
+          "lineNumbers": [
+            263
+          ]
+        },
+        "email-interface": {
+          "count": 1,
+          "lineNumbers": [
+            265
+          ]
+        },
+        "feedback-refinement": {
+          "count": 9,
+          "lineNumbers": [
+            38,
+            56,
+            74,
+            103,
+            136,
+            152,
+            169,
+            198,
+            222
+          ]
+        },
+        "mcp-client": {
+          "count": 1,
+          "lineNumbers": [
+            273
+          ]
+        },
+        "parallel-agents": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "procedural-memory": {
+          "count": 8,
+          "lineNumbers": [
+            38,
+            56,
+            74,
+            103,
+            136,
+            152,
+            169,
+            198
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 9,
+          "lineNumbers": [
+            16,
+            18,
+            41,
+            51,
+            112,
+            115,
+            138,
+            147,
+            271
+          ]
+        },
+        "skill-authoring": {
+          "count": 3,
+          "lineNumbers": [
+            94,
+            190,
+            263
+          ]
+        },
+        "task-decomposition": {
+          "count": 1,
+          "lineNumbers": [
+            265
+          ]
+        },
+        "task-planning": {
+          "count": 1,
+          "lineNumbers": [
+            265
+          ]
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 14,
+          "lineNumbers": [
+            32,
+            40,
+            41,
+            42,
+            43,
+            75,
+            76,
+            77,
+            105,
+            131,
+            138,
+            171
+          ]
+        },
+        "workflow-creation": {
+          "count": 1,
+          "lineNumbers": [
+            255
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "spark",
+      "sourceId": "spark-july",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+      "checkedAt": "2026-12-31T22:05:36.366Z",
+      "visibleLines": 206,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          35
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          40,
+          43
+        ],
+        [
+          45,
+          46
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          50,
+          70
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          74,
+          77
+        ],
+        [
+          79,
+          80
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 4,
+          "lineNumbers": [
+            25,
+            123,
+            228,
+            274
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 1,
+          "lineNumbers": [
+            260
+          ]
+        },
+        "content-ingestion": {
+          "count": 1,
+          "lineNumbers": [
+            255
+          ]
+        },
+        "email-interface": {
+          "count": 3,
+          "lineNumbers": [
+            260,
+            266,
+            268
+          ]
+        },
+        "feedback-refinement": {
+          "count": 8,
+          "lineNumbers": [
+            38,
+            56,
+            74,
+            103,
+            136,
+            152,
+            169,
+            198
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "procedural-memory": {
+          "count": 8,
+          "lineNumbers": [
+            38,
+            56,
+            74,
+            103,
+            136,
+            152,
+            169,
+            198
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 9,
+          "lineNumbers": [
+            16,
+            18,
+            41,
+            51,
+            112,
+            115,
+            138,
+            147,
+            255
+          ]
+        },
+        "skill-authoring": {
+          "count": 2,
+          "lineNumbers": [
+            94,
+            190
+          ]
+        },
+        "task-decomposition": {
+          "count": 1,
+          "lineNumbers": [
+            264
+          ]
+        },
+        "task-planning": {
+          "count": 2,
+          "lineNumbers": [
+            256,
+            264
+          ]
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 14,
+          "lineNumbers": [
+            32,
+            40,
+            41,
+            42,
+            43,
+            75,
+            76,
+            77,
+            105,
+            131,
+            138,
+            171
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "spark",
+      "sourceId": "spark-task-help",
+      "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+      "checkedAt": "2026-12-31T22:07:48.512Z",
+      "visibleLines": 346,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          30
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          34,
+          36
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 12,
+          "lineNumbers": [
+            23,
+            32,
+            42,
+            43,
+            274,
+            276,
+            295,
+            318,
+            337,
+            427,
+            429,
+            432
+          ]
+        },
+        "app-creation": {
+          "count": 64,
+          "lineNumbers": [
+            0,
+            20,
+            21,
+            23,
+            35,
+            39,
+            40,
+            42,
+            55,
+            56,
+            59,
+            76
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 8,
+          "lineNumbers": [
+            119,
+            166,
+            252,
+            304,
+            318,
+            349,
+            370,
+            384
+          ]
+        },
+        "content-ingestion": {
+          "count": 25,
+          "lineNumbers": [
+            26,
+            27,
+            38,
+            57,
+            84,
+            85,
+            188,
+            194,
+            197,
+            198,
+            225,
+            227
+          ]
+        },
+        "email-interface": {
+          "count": 10,
+          "lineNumbers": [
+            26,
+            95,
+            98,
+            287,
+            290,
+            291,
+            365,
+            366,
+            367,
+            427
+          ]
+        },
+        "feedback-refinement": {
+          "count": 47,
+          "lineNumbers": [
+            6,
+            20,
+            29,
+            35,
+            42,
+            50,
+            52,
+            73,
+            79,
+            80,
+            81,
+            82
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 10,
+          "lineNumbers": [
+            42,
+            104,
+            166,
+            201,
+            282,
+            284,
+            287,
+            289,
+            303,
+            344
+          ]
+        },
+        "procedural-memory": {
+          "count": 51,
+          "lineNumbers": [
+            20,
+            23,
+            29,
+            35,
+            42,
+            50,
+            52,
+            55,
+            71,
+            73,
+            79,
+            80
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 10,
+          "lineNumbers": [
+            28,
+            248,
+            365,
+            371,
+            380,
+            386,
+            449,
+            451,
+            453,
+            460
+          ]
+        },
+        "skill-authoring": {
+          "count": 44,
+          "lineNumbers": [
+            23,
+            25,
+            26,
+            28,
+            55,
+            71,
+            74,
+            80,
+            81,
+            89,
+            95,
+            110
+          ]
+        },
+        "task-decomposition": {
+          "count": 9,
+          "lineNumbers": [
+            59,
+            67,
+            104,
+            111,
+            114,
+            115,
+            116,
+            175,
+            400
+          ]
+        },
+        "task-planning": {
+          "count": 14,
+          "lineNumbers": [
+            23,
+            59,
+            67,
+            104,
+            111,
+            114,
+            115,
+            116,
+            175,
+            310,
+            334,
+            336
+          ]
+        },
+        "task-resumption": {
+          "count": 8,
+          "lineNumbers": [
+            59,
+            67,
+            104,
+            121,
+            124,
+            125,
+            201,
+            216
+          ]
+        },
+        "trace-access": {
+          "count": 17,
+          "lineNumbers": [
+            36,
+            55,
+            57,
+            90,
+            104,
+            106,
+            111,
+            166,
+            188,
+            215,
+            217,
+            230
+          ]
+        },
+        "workflow-creation": {
+          "count": 8,
+          "lineNumbers": [
+            21,
+            23,
+            123,
+            125,
+            337,
+            341,
+            409,
+            435
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "grok-bot",
+      "sourceId": "grok-bot-changelog",
+      "url": "https://grok.com/product/bot/changelog",
+      "checkedAt": "2026-12-31T22:06:00.018Z",
+      "visibleLines": 530,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          25,
+          43
+        ],
+        [
+          45,
+          47
+        ],
+        [
+          49,
+          50
+        ],
+        [
+          52,
+          88
+        ],
+        [
+          90,
+          124
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 18,
+          "lineNumbers": [
+            28,
+            30,
+            32,
+            38,
+            71,
+            188,
+            199,
+            216,
+            222,
+            237,
+            288,
+            290
+          ]
+        },
+        "background-execution": {
+          "count": 54,
+          "lineNumbers": [
+            33,
+            40,
+            42,
+            46,
+            53,
+            54,
+            61,
+            67,
+            68,
+            70,
+            74,
+            78
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 10,
+          "lineNumbers": [
+            70,
+            72,
+            138,
+            146,
+            169,
+            238,
+            287,
+            506,
+            529,
+            533
+          ]
+        },
+        "browser-execution": {
+          "count": 18,
+          "lineNumbers": [
+            114,
+            123,
+            150,
+            193,
+            194,
+            217,
+            236,
+            282,
+            286,
+            300,
+            301,
+            323
+          ]
+        },
+        "content-ingestion": {
+          "count": 38,
+          "lineNumbers": [
+            45,
+            54,
+            56,
+            57,
+            83,
+            108,
+            116,
+            119,
+            162,
+            166,
+            170,
+            193
+          ]
+        },
+        "email-interface": {
+          "count": 15,
+          "lineNumbers": [
+            74,
+            82,
+            94,
+            102,
+            186,
+            189,
+            197,
+            204,
+            210,
+            283,
+            293,
+            339
+          ]
+        },
+        "feedback-refinement": {
+          "count": 24,
+          "lineNumbers": [
+            31,
+            36,
+            57,
+            65,
+            111,
+            138,
+            144,
+            155,
+            173,
+            182,
+            190,
+            191
+          ]
+        },
+        "long-term-memory": {
+          "count": 9,
+          "lineNumbers": [
+            120,
+            122,
+            138,
+            227,
+            300,
+            319,
+            326,
+            412,
+            513
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 25,
+          "lineNumbers": [
+            30,
+            32,
+            38,
+            62,
+            71,
+            96,
+            101,
+            188,
+            192,
+            199,
+            216,
+            222
+          ]
+        },
+        "procedural-memory": {
+          "count": 45,
+          "lineNumbers": [
+            50,
+            54,
+            56,
+            57,
+            59,
+            72,
+            73,
+            75,
+            82,
+            83,
+            134,
+            138
+          ]
+        },
+        "recurring-execution": {
+          "count": 45,
+          "lineNumbers": [
+            59,
+            69,
+            75,
+            82,
+            103,
+            134,
+            143,
+            148,
+            152,
+            158,
+            175,
+            179
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 24,
+          "lineNumbers": [
+            47,
+            74,
+            112,
+            152,
+            198,
+            223,
+            240,
+            282,
+            288,
+            289,
+            301,
+            306
+          ]
+        },
+        "task-decomposition": {
+          "count": 9,
+          "lineNumbers": [
+            38,
+            116,
+            220,
+            229,
+            292,
+            376,
+            413,
+            415,
+            510
+          ]
+        },
+        "task-planning": {
+          "count": 14,
+          "lineNumbers": [
+            38,
+            78,
+            116,
+            159,
+            181,
+            224,
+            229,
+            237,
+            292,
+            309,
+            376,
+            413
+          ]
+        },
+        "task-resumption": {
+          "count": 13,
+          "lineNumbers": [
+            75,
+            80,
+            96,
+            119,
+            167,
+            196,
+            221,
+            222,
+            228,
+            229,
+            238,
+            300
+          ]
+        },
+        "trace-access": {
+          "count": 20,
+          "lineNumbers": [
+            67,
+            76,
+            138,
+            193,
+            236,
+            288,
+            291,
+            301,
+            302,
+            305,
+            316,
+            392
+          ]
+        },
+        "workflow-creation": {
+          "count": 31,
+          "lineNumbers": [
+            59,
+            75,
+            82,
+            134,
+            143,
+            158,
+            175,
+            179,
+            181,
+            192,
+            196,
+            203
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "url": "https://www.perplexity.ai/changelog",
+      "checkedAt": "2026-12-31T22:05:35.445Z",
+      "visibleLines": 69,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          25,
+          33
+        ],
+        [
+          35,
+          45
+        ],
+        [
+          47,
+          55
+        ],
+        [
+          57,
+          68
+        ],
+        [
+          70,
+          74
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          80,
+          80
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 5,
+          "lineNumbers": [
+            7,
+            9,
+            11,
+            13,
+            25
+          ]
+        },
+        "app-connectors": {
+          "count": 2,
+          "lineNumbers": [
+            13,
+            15
+          ]
+        },
+        "app-creation": {
+          "count": 3,
+          "lineNumbers": [
+            9,
+            11,
+            13
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 1,
+          "lineNumbers": [
+            4
+          ]
+        },
+        "browser-execution": {
+          "count": 2,
+          "lineNumbers": [
+            11,
+            29
+          ]
+        },
+        "chat-interface": {
+          "count": 2,
+          "lineNumbers": [
+            18,
+            20
+          ]
+        },
+        "content-ingestion": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "email-interface": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "event-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "feedback-refinement": {
+          "count": 2,
+          "lineNumbers": [
+            4,
+            7
+          ]
+        },
+        "long-term-memory": {
+          "count": 2,
+          "lineNumbers": [
+            7,
+            9
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 5,
+          "lineNumbers": [
+            7,
+            9,
+            11,
+            13,
+            25
+          ]
+        },
+        "procedural-memory": {
+          "count": 4,
+          "lineNumbers": [
+            11,
+            13,
+            18,
+            20
+          ]
+        },
+        "recurring-execution": {
+          "count": 1,
+          "lineNumbers": [
+            7
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 5,
+          "lineNumbers": [
+            7,
+            9,
+            27,
+            30,
+            65
+          ]
+        },
+        "skill-authoring": {
+          "count": 4,
+          "lineNumbers": [
+            11,
+            13,
+            18,
+            20
+          ]
+        },
+        "task-decomposition": {
+          "count": 1,
+          "lineNumbers": [
+            11
+          ]
+        },
+        "task-planning": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 4,
+          "lineNumbers": [
+            0,
+            7,
+            57,
+            65
+          ]
+        },
+        "workflow-creation": {
+          "count": 1,
+          "lineNumbers": [
+            18
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-announce",
+      "url": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+      "checkedAt": "2026-12-31T22:05:35.445Z",
+      "visibleLines": 103,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          33,
+          37
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          44,
+          47
+        ],
+        [
+          49,
+          51
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 2,
+          "lineNumbers": [
+            8,
+            76
+          ]
+        },
+        "app-connectors": {
+          "count": 4,
+          "lineNumbers": [
+            7,
+            8,
+            13,
+            20
+          ]
+        },
+        "app-creation": {
+          "count": 7,
+          "lineNumbers": [
+            8,
+            11,
+            13,
+            14,
+            20,
+            31,
+            68
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 3,
+          "lineNumbers": [
+            25,
+            34,
+            36
+          ]
+        },
+        "browser-execution": {
+          "count": 1,
+          "lineNumbers": [
+            80
+          ]
+        },
+        "chat-interface": {
+          "count": 3,
+          "lineNumbers": [
+            34,
+            46,
+            53
+          ]
+        },
+        "content-ingestion": {
+          "count": 6,
+          "lineNumbers": [
+            7,
+            8,
+            11,
+            13,
+            25,
+            51
+          ]
+        },
+        "email-interface": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "event-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "feedback-refinement": {
+          "count": 11,
+          "lineNumbers": [
+            8,
+            12,
+            15,
+            20,
+            25,
+            26,
+            37,
+            49,
+            51,
+            60,
+            70
+          ]
+        },
+        "long-term-memory": {
+          "count": 13,
+          "lineNumbers": [
+            7,
+            8,
+            11,
+            12,
+            13,
+            18,
+            20,
+            31,
+            45,
+            51,
+            60,
+            68
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 8,
+          "lineNumbers": [
+            8,
+            47,
+            61,
+            63,
+            66,
+            68,
+            70,
+            76
+          ]
+        },
+        "procedural-memory": {
+          "count": 11,
+          "lineNumbers": [
+            7,
+            8,
+            12,
+            13,
+            15,
+            26,
+            37,
+            49,
+            51,
+            60,
+            70
+          ]
+        },
+        "recurring-execution": {
+          "count": 7,
+          "lineNumbers": [
+            8,
+            11,
+            12,
+            23,
+            45,
+            53,
+            66
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 7,
+          "lineNumbers": [
+            11,
+            23,
+            24,
+            70,
+            78,
+            81,
+            116
+          ]
+        },
+        "skill-authoring": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-decomposition": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-planning": {
+          "count": 1,
+          "lineNumbers": [
+            11
+          ]
+        },
+        "task-resumption": {
+          "count": 2,
+          "lineNumbers": [
+            14,
+            20
+          ]
+        },
+        "trace-access": {
+          "count": 4,
+          "lineNumbers": [
+            8,
+            13,
+            108,
+            116
+          ]
+        },
+        "workflow-creation": {
+          "count": 2,
+          "lineNumbers": [
+            18,
+            20
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "manus-cue",
+      "sourceId": "manus-cue-announce",
+      "url": "https://manus.im/en/blog/introducing-manus-2-0",
+      "checkedAt": "2026-12-31T22:06:00.583Z",
+      "visibleLines": 107,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          33,
+          33
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 19,
+          "lineNumbers": [
+            46,
+            55,
+            56,
+            65,
+            77,
+            88,
+            98,
+            100,
+            101,
+            107,
+            112,
+            119
+          ]
+        },
+        "background-execution": {
+          "count": 6,
+          "lineNumbers": [
+            37,
+            64,
+            91,
+            92,
+            99,
+            100
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 5,
+          "lineNumbers": [
+            23,
+            30,
+            99,
+            100,
+            138
+          ]
+        },
+        "browser-execution": {
+          "count": 2,
+          "lineNumbers": [
+            100,
+            170
+          ]
+        },
+        "content-ingestion": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "event-execution": {
+          "count": 12,
+          "lineNumbers": [
+            29,
+            31,
+            37,
+            40,
+            46,
+            48,
+            65,
+            76,
+            88,
+            121,
+            123,
+            162
+          ]
+        },
+        "feedback-refinement": {
+          "count": 7,
+          "lineNumbers": [
+            57,
+            58,
+            69,
+            70,
+            76,
+            86,
+            89
+          ]
+        },
+        "file-operations": {
+          "count": 23,
+          "lineNumbers": [
+            14,
+            25,
+            33,
+            42,
+            51,
+            56,
+            57,
+            58,
+            60,
+            64,
+            69,
+            70
+          ]
+        },
+        "long-term-memory": {
+          "count": 3,
+          "lineNumbers": [
+            30,
+            85,
+            100
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 8,
+          "lineNumbers": [
+            23,
+            107,
+            109,
+            111,
+            114,
+            116,
+            118,
+            123
+          ]
+        },
+        "procedural-memory": {
+          "count": 1,
+          "lineNumbers": [
+            89
+          ]
+        },
+        "recurring-execution": {
+          "count": 10,
+          "lineNumbers": [
+            40,
+            46,
+            56,
+            86,
+            89,
+            98,
+            109,
+            116,
+            123,
+            139
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 2,
+          "lineNumbers": [
+            114,
+            155
+          ]
+        },
+        "skill-authoring": {
+          "count": 1,
+          "lineNumbers": [
+            100
+          ]
+        },
+        "task-decomposition": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-planning": {
+          "count": 3,
+          "lineNumbers": [
+            114,
+            158,
+            174
+          ]
+        },
+        "task-resumption": {
+          "count": 1,
+          "lineNumbers": [
+            123
+          ]
+        },
+        "trace-access": {
+          "count": 2,
+          "lineNumbers": [
+            70,
+            158
+          ]
+        },
+        "workflow-creation": {
+          "count": 6,
+          "lineNumbers": [
+            29,
+            37,
+            39,
+            40,
+            46,
+            48
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "manus-cue",
+      "sourceId": "manus-cue-help",
+      "url": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
+      "checkedAt": "2026-12-31T22:06:00.864Z",
+      "visibleLines": 126,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          29,
+          30
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 16,
+          "lineNumbers": [
+            40,
+            51,
+            53,
+            54,
+            136,
+            143,
+            145,
+            148,
+            156,
+            166,
+            169,
+            171
+          ]
+        },
+        "background-execution": {
+          "count": 4,
+          "lineNumbers": [
+            112,
+            121,
+            130,
+            145
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 5,
+          "lineNumbers": [
+            48,
+            79,
+            129,
+            136,
+            145
+          ]
+        },
+        "browser-execution": {
+          "count": 1,
+          "lineNumbers": [
+            143
+          ]
+        },
+        "content-ingestion": {
+          "count": 2,
+          "lineNumbers": [
+            12,
+            51
+          ]
+        },
+        "event-execution": {
+          "count": 16,
+          "lineNumbers": [
+            25,
+            40,
+            45,
+            47,
+            60,
+            62,
+            81,
+            105,
+            112,
+            148,
+            152,
+            157
+          ]
+        },
+        "feedback-refinement": {
+          "count": 11,
+          "lineNumbers": [
+            21,
+            32,
+            62,
+            63,
+            65,
+            84,
+            86,
+            102,
+            193,
+            205,
+            224
+          ]
+        },
+        "file-operations": {
+          "count": 23,
+          "lineNumbers": [
+            21,
+            25,
+            30,
+            32,
+            51,
+            53,
+            62,
+            63,
+            65,
+            81,
+            82,
+            86
+          ]
+        },
+        "long-term-memory": {
+          "count": 5,
+          "lineNumbers": [
+            48,
+            53,
+            100,
+            143,
+            148
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 8,
+          "lineNumbers": [
+            42,
+            169,
+            171,
+            173,
+            182,
+            193,
+            222,
+            224
+          ]
+        },
+        "procedural-memory": {
+          "count": 2,
+          "lineNumbers": [
+            21,
+            148
+          ]
+        },
+        "recurring-execution": {
+          "count": 5,
+          "lineNumbers": [
+            47,
+            148,
+            158,
+            162,
+            192
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 4,
+          "lineNumbers": [
+            10,
+            184,
+            186,
+            190
+          ]
+        },
+        "skill-authoring": {
+          "count": 11,
+          "lineNumbers": [
+            53,
+            129,
+            130,
+            143,
+            154,
+            158,
+            162,
+            164,
+            166,
+            192,
+            224
+          ]
+        },
+        "task-decomposition": {
+          "count": 1,
+          "lineNumbers": [
+            193
+          ]
+        },
+        "task-planning": {
+          "count": 1,
+          "lineNumbers": [
+            193
+          ]
+        },
+        "task-resumption": {
+          "count": 2,
+          "lineNumbers": [
+            84,
+            224
+          ]
+        },
+        "trace-access": {
+          "count": 2,
+          "lineNumbers": [
+            95,
+            166
+          ]
+        },
+        "workflow-creation": {
+          "count": 13,
+          "lineNumbers": [
+            21,
+            40,
+            47,
+            112,
+            118,
+            146,
+            148,
+            157,
+            158,
+            160,
+            166,
+            192
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "manus-cue",
+      "sourceId": "cue-help",
+      "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+      "checkedAt": "2026-12-31T22:05:34.233Z",
+      "visibleLines": 53,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 9,
+          "lineNumbers": [
+            30,
+            35,
+            36,
+            38,
+            54,
+            59,
+            60,
+            73,
+            90
+          ]
+        },
+        "background-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "behavior-evaluation": {
+          "count": 1,
+          "lineNumbers": [
+            59
+          ]
+        },
+        "browser-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-ingestion": {
+          "count": 1,
+          "lineNumbers": [
+            12
+          ]
+        },
+        "event-execution": {
+          "count": 5,
+          "lineNumbers": [
+            32,
+            41,
+            54,
+            67,
+            82
+          ]
+        },
+        "feedback-refinement": {
+          "count": 3,
+          "lineNumbers": [
+            19,
+            38,
+            73
+          ]
+        },
+        "file-operations": {
+          "count": 8,
+          "lineNumbers": [
+            26,
+            38,
+            51,
+            54,
+            59,
+            73,
+            77,
+            86
+          ]
+        },
+        "long-term-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 19,
+          "lineNumbers": [
+            19,
+            23,
+            24,
+            28,
+            39,
+            41,
+            45,
+            47,
+            56,
+            59,
+            60,
+            63
+          ]
+        },
+        "procedural-memory": {
+          "count": 1,
+          "lineNumbers": [
+            19
+          ]
+        },
+        "recurring-execution": {
+          "count": 3,
+          "lineNumbers": [
+            34,
+            41,
+            60
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 1,
+          "lineNumbers": [
+            10
+          ]
+        },
+        "skill-authoring": {
+          "count": 4,
+          "lineNumbers": [
+            35,
+            41,
+            56,
+            67
+          ]
+        },
+        "task-decomposition": {
+          "count": 1,
+          "lineNumbers": [
+            59
+          ]
+        },
+        "task-planning": {
+          "count": 4,
+          "lineNumbers": [
+            23,
+            41,
+            51,
+            59
+          ]
+        },
+        "task-resumption": {
+          "count": 2,
+          "lineNumbers": [
+            36,
+            38
+          ]
+        },
+        "trace-access": {
+          "count": 2,
+          "lineNumbers": [
+            44,
+            71
+          ]
+        },
+        "workflow-creation": {
+          "count": 1,
+          "lineNumbers": [
+            34
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "siri",
+      "sourceId": "siri-news",
+      "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "checkedAt": "2026-12-31T22:06:01.480Z",
+      "visibleLines": 256,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          29,
+          29
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 3,
+          "lineNumbers": [
+            53,
+            179,
+            238
+          ]
+        },
+        "app-connectors": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 162,
+          "lineNumbers": [
+            0,
+            21,
+            23,
+            32,
+            34,
+            40,
+            41,
+            42,
+            43,
+            47,
+            51,
+            52
+          ]
+        },
+        "background-execution": {
+          "count": 10,
+          "lineNumbers": [
+            54,
+            82,
+            107,
+            113,
+            207,
+            217,
+            239,
+            251,
+            260,
+            299
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 11,
+          "lineNumbers": [
+            148,
+            154,
+            169,
+            182,
+            206,
+            305,
+            314,
+            342,
+            351,
+            378,
+            380
+          ]
+        },
+        "content-ingestion": {
+          "count": 14,
+          "lineNumbers": [
+            41,
+            54,
+            148,
+            152,
+            153,
+            154,
+            161,
+            169,
+            229,
+            239,
+            303,
+            340
+          ]
+        },
+        "email-interface": {
+          "count": 11,
+          "lineNumbers": [
+            42,
+            47,
+            49,
+            51,
+            52,
+            53,
+            107,
+            230,
+            236,
+            237,
+            238
+          ]
+        },
+        "event-execution": {
+          "count": 16,
+          "lineNumbers": [
+            74,
+            82,
+            106,
+            120,
+            122,
+            152,
+            154,
+            161,
+            178,
+            180,
+            207,
+            212
+          ]
+        },
+        "feedback-refinement": {
+          "count": 26,
+          "lineNumbers": [
+            42,
+            47,
+            75,
+            77,
+            99,
+            101,
+            106,
+            113,
+            116,
+            181,
+            183,
+            218
+          ]
+        },
+        "file-operations": {
+          "count": 39,
+          "lineNumbers": [
+            42,
+            47,
+            53,
+            60,
+            99,
+            101,
+            104,
+            106,
+            109,
+            113,
+            116,
+            185
+          ]
+        },
+        "long-term-memory": {
+          "count": 43,
+          "lineNumbers": [
+            34,
+            42,
+            43,
+            47,
+            52,
+            55,
+            59,
+            63,
+            69,
+            71,
+            81,
+            97
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "procedural-memory": {
+          "count": 9,
+          "lineNumbers": [
+            149,
+            154,
+            169,
+            181,
+            219,
+            301,
+            303,
+            340,
+            374
+          ]
+        },
+        "recurring-execution": {
+          "count": 20,
+          "lineNumbers": [
+            34,
+            40,
+            41,
+            42,
+            110,
+            112,
+            206,
+            218,
+            228,
+            229,
+            230,
+            258
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 8,
+          "lineNumbers": [
+            23,
+            52,
+            53,
+            59,
+            125,
+            237,
+            238,
+            241
+          ]
+        },
+        "skill-authoring": {
+          "count": 17,
+          "lineNumbers": [
+            42,
+            52,
+            82,
+            115,
+            117,
+            123,
+            132,
+            143,
+            154,
+            169,
+            176,
+            230
+          ]
+        },
+        "task-decomposition": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-planning": {
+          "count": 4,
+          "lineNumbers": [
+            55,
+            240,
+            305,
+            342
+          ]
+        },
+        "task-resumption": {
+          "count": 5,
+          "lineNumbers": [
+            53,
+            71,
+            207,
+            238,
+            243
+          ]
+        },
+        "trace-access": {
+          "count": 8,
+          "lineNumbers": [
+            52,
+            71,
+            125,
+            187,
+            195,
+            206,
+            237,
+            243
+          ]
+        },
+        "workflow-creation": {
+          "count": 3,
+          "lineNumbers": [
+            123,
+            143,
+            268
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "url": "https://www.apple.com/newsroom/",
+      "checkedAt": "2026-12-31T22:05:35.753Z",
+      "visibleLines": 18,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          29,
+          29
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-connectors": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 4,
+          "lineNumbers": [
+            0,
+            21,
+            23,
+            31
+          ]
+        },
+        "background-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "behavior-evaluation": {
+          "count": 1,
+          "lineNumbers": [
+            31
+          ]
+        },
+        "content-ingestion": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "email-interface": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "event-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "feedback-refinement": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "file-operations": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "long-term-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "procedural-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "recurring-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-retrieval": {
+          "count": 1,
+          "lineNumbers": [
+            23
+          ]
+        },
+        "skill-authoring": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-decomposition": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-planning": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-resumption": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "trace-access": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "url": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode",
+      "releaseId": "perplexity:2026-11-06",
+      "checkedAt": "2026-12-31T22:06:07.558Z",
+      "visibleLines": 173,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          35,
+          39
+        ],
+        [
+          41,
+          43
+        ],
+        [
+          45,
+          46
+        ],
+        [
+          48,
+          48
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 8,
+          "lineNumbers": [
+            2,
+            7,
+            9,
+            11,
+            15,
+            160,
+            165,
+            173
+          ]
+        },
+        "app-connectors": {
+          "count": 7,
+          "lineNumbers": [
+            33,
+            36,
+            37,
+            38,
+            43,
+            133,
+            170
+          ]
+        },
+        "app-creation": {
+          "count": 19,
+          "lineNumbers": [
+            18,
+            22,
+            28,
+            35,
+            41,
+            46,
+            48,
+            50,
+            55,
+            63,
+            72,
+            77
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 11,
+          "lineNumbers": [
+            9,
+            31,
+            62,
+            84,
+            96,
+            103,
+            112,
+            128,
+            131,
+            141,
+            146
+          ]
+        },
+        "browser-execution": {
+          "count": 4,
+          "lineNumbers": [
+            35,
+            82,
+            122,
+            177
+          ]
+        },
+        "chat-interface": {
+          "count": 17,
+          "lineNumbers": [
+            9,
+            28,
+            56,
+            58,
+            60,
+            61,
+            62,
+            66,
+            67,
+            69,
+            74,
+            136
+          ]
+        },
+        "content-ingestion": {
+          "count": 11,
+          "lineNumbers": [
+            9,
+            13,
+            18,
+            32,
+            37,
+            42,
+            45,
+            83,
+            99,
+            160,
+            168
+          ]
+        },
+        "email-interface": {
+          "count": 4,
+          "lineNumbers": [
+            12,
+            14,
+            73,
+            146
+          ]
+        },
+        "event-execution": {
+          "count": 5,
+          "lineNumbers": [
+            99,
+            128,
+            142,
+            143,
+            152
+          ]
+        },
+        "feedback-refinement": {
+          "count": 25,
+          "lineNumbers": [
+            15,
+            25,
+            35,
+            45,
+            46,
+            50,
+            53,
+            55,
+            58,
+            61,
+            65,
+            74
+          ]
+        },
+        "long-term-memory": {
+          "count": 13,
+          "lineNumbers": [
+            9,
+            14,
+            18,
+            37,
+            41,
+            58,
+            65,
+            84,
+            88,
+            122,
+            145,
+            160
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 18,
+          "lineNumbers": [
+            2,
+            7,
+            9,
+            11,
+            15,
+            36,
+            37,
+            39,
+            66,
+            97,
+            99,
+            117
+          ]
+        },
+        "procedural-memory": {
+          "count": 28,
+          "lineNumbers": [
+            9,
+            15,
+            18,
+            25,
+            35,
+            36,
+            37,
+            42,
+            45,
+            55,
+            65,
+            76
+          ]
+        },
+        "recurring-execution": {
+          "count": 8,
+          "lineNumbers": [
+            12,
+            13,
+            14,
+            119,
+            125,
+            158,
+            160,
+            163
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 17,
+          "lineNumbers": [
+            61,
+            72,
+            86,
+            88,
+            91,
+            92,
+            96,
+            99,
+            102,
+            104,
+            109,
+            119
+          ]
+        },
+        "skill-authoring": {
+          "count": 16,
+          "lineNumbers": [
+            9,
+            32,
+            36,
+            37,
+            42,
+            45,
+            77,
+            79,
+            81,
+            82,
+            84,
+            85
+          ]
+        },
+        "task-decomposition": {
+          "count": 7,
+          "lineNumbers": [
+            9,
+            23,
+            36,
+            37,
+            63,
+            73,
+            119
+          ]
+        },
+        "task-planning": {
+          "count": 7,
+          "lineNumbers": [
+            9,
+            36,
+            37,
+            38,
+            63,
+            73,
+            149
+          ]
+        },
+        "task-resumption": {
+          "count": 3,
+          "lineNumbers": [
+            53,
+            62,
+            163
+          ]
+        },
+        "trace-access": {
+          "count": 6,
+          "lineNumbers": [
+            14,
+            58,
+            79,
+            82,
+            205,
+            213
+          ]
+        },
+        "workflow-creation": {
+          "count": 2,
+          "lineNumbers": [
+            37,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "url": "https://www.perplexity.ai/changelog/personal-computer-for-all-users-on-mac",
+      "releaseId": "perplexity:2026-05-10",
+      "checkedAt": "2026-12-31T22:06:07.558Z",
+      "visibleLines": 84,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          31
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          35,
+          37
+        ],
+        [
+          39,
+          39
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 1,
+          "lineNumbers": [
+            53
+          ]
+        },
+        "app-connectors": {
+          "count": 4,
+          "lineNumbers": [
+            9,
+            26,
+            39,
+            41
+          ]
+        },
+        "app-creation": {
+          "count": 4,
+          "lineNumbers": [
+            9,
+            12,
+            23,
+            42
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 3,
+          "lineNumbers": [
+            14,
+            29,
+            31
+          ]
+        },
+        "browser-execution": {
+          "count": 4,
+          "lineNumbers": [
+            9,
+            12,
+            13,
+            57
+          ]
+        },
+        "chat-interface": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-ingestion": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "email-interface": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "event-execution": {
+          "count": 1,
+          "lineNumbers": [
+            23
+          ]
+        },
+        "feedback-refinement": {
+          "count": 9,
+          "lineNumbers": [
+            16,
+            19,
+            21,
+            24,
+            33,
+            45,
+            46,
+            48,
+            50
+          ]
+        },
+        "long-term-memory": {
+          "count": 4,
+          "lineNumbers": [
+            12,
+            42,
+            43,
+            48
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 1,
+          "lineNumbers": [
+            53
+          ]
+        },
+        "procedural-memory": {
+          "count": 3,
+          "lineNumbers": [
+            16,
+            33,
+            45
+          ]
+        },
+        "recurring-execution": {
+          "count": 1,
+          "lineNumbers": [
+            9
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 6,
+          "lineNumbers": [
+            13,
+            39,
+            42,
+            55,
+            58,
+            93
+          ]
+        },
+        "skill-authoring": {
+          "count": 4,
+          "lineNumbers": [
+            12,
+            30,
+            42,
+            44
+          ]
+        },
+        "task-decomposition": {
+          "count": 1,
+          "lineNumbers": [
+            12
+          ]
+        },
+        "task-planning": {
+          "count": 3,
+          "lineNumbers": [
+            12,
+            26,
+            30
+          ]
+        },
+        "task-resumption": {
+          "count": 1,
+          "lineNumbers": [
+            23
+          ]
+        },
+        "trace-access": {
+          "count": 3,
+          "lineNumbers": [
+            42,
+            85,
+            93
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "url": "https://www.perplexity.ai/changelog/personal-computer-on-mac-launch-and-computer-updates---april-17-2026",
+      "releaseId": "perplexity:2026-04-16",
+      "checkedAt": "2026-12-31T22:06:07.558Z",
+      "visibleLines": 139,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          13,
+          28
+        ],
+        [
+          30,
+          82
+        ],
+        [
+          84,
+          92
+        ],
+        [
+          94,
+          118
+        ],
+        [
+          120,
+          128
+        ],
+        [
+          130,
+          141
+        ],
+        [
+          143,
+          147
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          151,
+          151
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 4,
+          "lineNumbers": [
+            33,
+            35,
+            62,
+            98
+          ]
+        },
+        "app-connectors": {
+          "count": 14,
+          "lineNumbers": [
+            9,
+            22,
+            31,
+            44,
+            45,
+            46,
+            47,
+            48,
+            50,
+            51,
+            52,
+            53
+          ]
+        },
+        "app-creation": {
+          "count": 16,
+          "lineNumbers": [
+            9,
+            11,
+            14,
+            15,
+            16,
+            22,
+            28,
+            33,
+            38,
+            43,
+            52,
+            60
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 9,
+          "lineNumbers": [
+            27,
+            40,
+            42,
+            57,
+            77,
+            82,
+            85,
+            86,
+            87
+          ]
+        },
+        "browser-execution": {
+          "count": 10,
+          "lineNumbers": [
+            9,
+            37,
+            38,
+            42,
+            59,
+            66,
+            88,
+            90,
+            92,
+            102
+          ]
+        },
+        "chat-interface": {
+          "count": 4,
+          "lineNumbers": [
+            9,
+            42,
+            45,
+            64
+          ]
+        },
+        "content-ingestion": {
+          "count": 2,
+          "lineNumbers": [
+            42,
+            86
+          ]
+        },
+        "email-interface": {
+          "count": 3,
+          "lineNumbers": [
+            16,
+            38,
+            42
+          ]
+        },
+        "event-execution": {
+          "count": 3,
+          "lineNumbers": [
+            18,
+            21,
+            33
+          ]
+        },
+        "feedback-refinement": {
+          "count": 18,
+          "lineNumbers": [
+            9,
+            19,
+            23,
+            24,
+            30,
+            31,
+            36,
+            42,
+            43,
+            45,
+            50,
+            51
+          ]
+        },
+        "long-term-memory": {
+          "count": 9,
+          "lineNumbers": [
+            22,
+            28,
+            33,
+            38,
+            42,
+            45,
+            61,
+            77,
+            82
+          ]
+        },
+        "mcp-client": {
+          "count": 3,
+          "lineNumbers": [
+            45,
+            49,
+            51
+          ]
+        },
+        "parallel-agents": {
+          "count": 9,
+          "lineNumbers": [
+            32,
+            33,
+            35,
+            38,
+            60,
+            62,
+            63,
+            92,
+            98
+          ]
+        },
+        "procedural-memory": {
+          "count": 16,
+          "lineNumbers": [
+            9,
+            19,
+            23,
+            30,
+            31,
+            36,
+            42,
+            43,
+            45,
+            51,
+            53,
+            57
+          ]
+        },
+        "recurring-execution": {
+          "count": 7,
+          "lineNumbers": [
+            15,
+            23,
+            27,
+            33,
+            40,
+            64,
+            92
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 22,
+          "lineNumbers": [
+            14,
+            22,
+            28,
+            33,
+            38,
+            40,
+            42,
+            53,
+            57,
+            60,
+            63,
+            64
+          ]
+        },
+        "skill-authoring": {
+          "count": 7,
+          "lineNumbers": [
+            9,
+            33,
+            42,
+            70,
+            71,
+            89,
+            95
+          ]
+        },
+        "task-decomposition": {
+          "count": 4,
+          "lineNumbers": [
+            22,
+            38,
+            60,
+            72
+          ]
+        },
+        "task-planning": {
+          "count": 4,
+          "lineNumbers": [
+            14,
+            22,
+            38,
+            60
+          ]
+        },
+        "task-resumption": {
+          "count": 2,
+          "lineNumbers": [
+            9,
+            16
+          ]
+        },
+        "trace-access": {
+          "count": 13,
+          "lineNumbers": [
+            16,
+            33,
+            36,
+            39,
+            42,
+            71,
+            86,
+            87,
+            92,
+            94,
+            102,
+            130
+          ]
+        },
+        "workflow-creation": {
+          "count": 6,
+          "lineNumbers": [
+            22,
+            23,
+            27,
+            45,
+            60,
+            87
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "url": "https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026",
+      "releaseId": "perplexity:2026-03-12",
+      "checkedAt": "2026-12-31T22:08:32.912Z",
+      "visibleLines": 128,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          153
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 1,
+          "lineNumbers": [
+            98
+          ]
+        },
+        "app-connectors": {
+          "count": 13,
+          "lineNumbers": [
+            9,
+            22,
+            31,
+            44,
+            45,
+            46,
+            47,
+            48,
+            51,
+            52,
+            53,
+            58
+          ]
+        },
+        "app-creation": {
+          "count": 13,
+          "lineNumbers": [
+            11,
+            14,
+            15,
+            16,
+            22,
+            28,
+            33,
+            38,
+            60,
+            62,
+            63,
+            73
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 9,
+          "lineNumbers": [
+            27,
+            40,
+            42,
+            57,
+            77,
+            82,
+            85,
+            86,
+            87
+          ]
+        },
+        "browser-execution": {
+          "count": 7,
+          "lineNumbers": [
+            37,
+            38,
+            42,
+            88,
+            90,
+            92,
+            102
+          ]
+        },
+        "chat-interface": {
+          "count": 3,
+          "lineNumbers": [
+            9,
+            45,
+            64
+          ]
+        },
+        "content-ingestion": {
+          "count": 1,
+          "lineNumbers": [
+            86
+          ]
+        },
+        "email-interface": {
+          "count": 2,
+          "lineNumbers": [
+            38,
+            42
+          ]
+        },
+        "event-execution": {
+          "count": 1,
+          "lineNumbers": [
+            33
+          ]
+        },
+        "feedback-refinement": {
+          "count": 11,
+          "lineNumbers": [
+            9,
+            19,
+            31,
+            36,
+            43,
+            51,
+            53,
+            58,
+            66,
+            84,
+            89
+          ]
+        },
+        "long-term-memory": {
+          "count": 8,
+          "lineNumbers": [
+            22,
+            28,
+            33,
+            38,
+            45,
+            61,
+            77,
+            82
+          ]
+        },
+        "mcp-client": {
+          "count": 3,
+          "lineNumbers": [
+            45,
+            49,
+            51
+          ]
+        },
+        "parallel-agents": {
+          "count": 5,
+          "lineNumbers": [
+            38,
+            60,
+            63,
+            92,
+            98
+          ]
+        },
+        "procedural-memory": {
+          "count": 11,
+          "lineNumbers": [
+            9,
+            19,
+            31,
+            36,
+            43,
+            51,
+            53,
+            58,
+            66,
+            84,
+            95
+          ]
+        },
+        "recurring-execution": {
+          "count": 6,
+          "lineNumbers": [
+            15,
+            23,
+            27,
+            33,
+            64,
+            92
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 18,
+          "lineNumbers": [
+            14,
+            22,
+            28,
+            38,
+            40,
+            53,
+            57,
+            60,
+            63,
+            64,
+            65,
+            69
+          ]
+        },
+        "skill-authoring": {
+          "count": 5,
+          "lineNumbers": [
+            9,
+            70,
+            71,
+            89,
+            95
+          ]
+        },
+        "task-decomposition": {
+          "count": 4,
+          "lineNumbers": [
+            22,
+            38,
+            60,
+            72
+          ]
+        },
+        "task-planning": {
+          "count": 4,
+          "lineNumbers": [
+            14,
+            22,
+            38,
+            60
+          ]
+        },
+        "task-resumption": {
+          "count": 2,
+          "lineNumbers": [
+            9,
+            16
+          ]
+        },
+        "trace-access": {
+          "count": 10,
+          "lineNumbers": [
+            16,
+            33,
+            36,
+            39,
+            71,
+            86,
+            87,
+            92,
+            130,
+            138
+          ]
+        },
+        "workflow-creation": {
+          "count": 6,
+          "lineNumbers": [
+            22,
+            23,
+            27,
+            45,
+            60,
+            87
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "releaseId": "siri:2026-12-14",
+      "checkedAt": "2026-12-31T22:12:06.750Z",
+      "visibleLines": 78,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          117
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-connectors": {
+          "count": 1,
+          "lineNumbers": [
+            51
+          ]
+        },
+        "app-creation": {
+          "count": 35,
+          "lineNumbers": [
+            0,
+            21,
+            23,
+            32,
+            39,
+            40,
+            42,
+            43,
+            46,
+            47,
+            48,
+            50
+          ]
+        },
+        "background-execution": {
+          "count": 1,
+          "lineNumbers": [
+            89
+          ]
+        },
+        "behavior-evaluation": {
+          "count": 2,
+          "lineNumbers": [
+            60,
+            63
+          ]
+        },
+        "content-ingestion": {
+          "count": 1,
+          "lineNumbers": [
+            51
+          ]
+        },
+        "email-interface": {
+          "count": 1,
+          "lineNumbers": [
+            42
+          ]
+        },
+        "event-execution": {
+          "count": 5,
+          "lineNumbers": [
+            44,
+            47,
+            50,
+            92,
+            95
+          ]
+        },
+        "feedback-refinement": {
+          "count": 7,
+          "lineNumbers": [
+            47,
+            56,
+            65,
+            76,
+            78,
+            83,
+            85
+          ]
+        },
+        "file-operations": {
+          "count": 7,
+          "lineNumbers": [
+            42,
+            53,
+            57,
+            60,
+            63,
+            78,
+            83
+          ]
+        },
+        "long-term-memory": {
+          "count": 10,
+          "lineNumbers": [
+            39,
+            40,
+            42,
+            46,
+            52,
+            57,
+            73,
+            87,
+            89,
+            113
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "procedural-memory": {
+          "count": 1,
+          "lineNumbers": [
+            47
+          ]
+        },
+        "recurring-execution": {
+          "count": 3,
+          "lineNumbers": [
+            56,
+            59,
+            71
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 2,
+          "lineNumbers": [
+            23,
+            52
+          ]
+        },
+        "skill-authoring": {
+          "count": 1,
+          "lineNumbers": [
+            117
+          ]
+        },
+        "task-decomposition": {
+          "count": 2,
+          "lineNumbers": [
+            43,
+            56
+          ]
+        },
+        "task-planning": {
+          "count": 2,
+          "lineNumbers": [
+            43,
+            56
+          ]
+        },
+        "task-resumption": {
+          "count": 1,
+          "lineNumbers": [
+            97
+          ]
+        },
+        "trace-access": {
+          "count": 2,
+          "lineNumbers": [
+            89,
+            117
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "url": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/",
+      "releaseId": "siri:2026-10-26",
+      "checkedAt": "2026-12-31T22:12:06.750Z",
+      "visibleLines": 59,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          95
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-connectors": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 24,
+          "lineNumbers": [
+            0,
+            21,
+            23,
+            29,
+            39,
+            44,
+            45,
+            47,
+            49,
+            50,
+            60,
+            65
+          ]
+        },
+        "background-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "behavior-evaluation": {
+          "count": 2,
+          "lineNumbers": [
+            91,
+            93
+          ]
+        },
+        "content-ingestion": {
+          "count": 2,
+          "lineNumbers": [
+            40,
+            61
+          ]
+        },
+        "email-interface": {
+          "count": 2,
+          "lineNumbers": [
+            39,
+            60
+          ]
+        },
+        "event-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "feedback-refinement": {
+          "count": 6,
+          "lineNumbers": [
+            39,
+            49,
+            50,
+            60,
+            69,
+            70
+          ]
+        },
+        "file-operations": {
+          "count": 6,
+          "lineNumbers": [
+            31,
+            39,
+            49,
+            60,
+            69,
+            91
+          ]
+        },
+        "long-term-memory": {
+          "count": 2,
+          "lineNumbers": [
+            39,
+            60
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "procedural-memory": {
+          "count": 2,
+          "lineNumbers": [
+            50,
+            70
+          ]
+        },
+        "recurring-execution": {
+          "count": 2,
+          "lineNumbers": [
+            49,
+            69
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 1,
+          "lineNumbers": [
+            23
+          ]
+        },
+        "skill-authoring": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-decomposition": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-planning": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-resumption": {
+          "count": 2,
+          "lineNumbers": [
+            41,
+            62
+          ]
+        },
+        "trace-access": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+      "releaseId": "siri:2026-06-08",
+      "checkedAt": "2026-12-31T22:12:06.750Z",
+      "visibleLines": 94,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          136
+        ]
+      ],
+      "scan": {
+        "agent-delegation": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-connectors": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "app-creation": {
+          "count": 44,
+          "lineNumbers": [
+            0,
+            21,
+            23,
+            32,
+            38,
+            40,
+            41,
+            42,
+            44,
+            47,
+            49,
+            53
+          ]
+        },
+        "background-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "behavior-evaluation": {
+          "count": 1,
+          "lineNumbers": [
+            43
+          ]
+        },
+        "content-ingestion": {
+          "count": 7,
+          "lineNumbers": [
+            38,
+            41,
+            44,
+            53,
+            56,
+            59,
+            67
+          ]
+        },
+        "email-interface": {
+          "count": 4,
+          "lineNumbers": [
+            41,
+            63,
+            66,
+            132
+          ]
+        },
+        "event-execution": {
+          "count": 6,
+          "lineNumbers": [
+            64,
+            67,
+            88,
+            92,
+            105,
+            132
+          ]
+        },
+        "feedback-refinement": {
+          "count": 8,
+          "lineNumbers": [
+            66,
+            101,
+            128,
+            130,
+            131,
+            132,
+            133,
+            135
+          ]
+        },
+        "file-operations": {
+          "count": 11,
+          "lineNumbers": [
+            66,
+            70,
+            73,
+            79,
+            81,
+            116,
+            119,
+            128,
+            130,
+            131,
+            132
+          ]
+        },
+        "long-term-memory": {
+          "count": 19,
+          "lineNumbers": [
+            40,
+            42,
+            44,
+            53,
+            56,
+            59,
+            61,
+            63,
+            65,
+            66,
+            70,
+            86
+          ]
+        },
+        "mcp-client": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "parallel-agents": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "procedural-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "recurring-execution": {
+          "count": 1,
+          "lineNumbers": [
+            136
+          ]
+        },
+        "semantic-retrieval": {
+          "count": 9,
+          "lineNumbers": [
+            23,
+            53,
+            56,
+            59,
+            70,
+            78,
+            113,
+            120,
+            124
+          ]
+        },
+        "skill-authoring": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "task-decomposition": {
+          "count": 1,
+          "lineNumbers": [
+            112
+          ]
+        },
+        "task-planning": {
+          "count": 2,
+          "lineNumbers": [
+            49,
+            55
+          ]
+        },
+        "task-resumption": {
+          "count": 3,
+          "lineNumbers": [
+            88,
+            92,
+            105
+          ]
+        },
+        "trace-access": {
+          "count": 2,
+          "lineNumbers": [
+            105,
+            106
+          ]
+        },
+        "workflow-creation": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    }
+  ]
+}
