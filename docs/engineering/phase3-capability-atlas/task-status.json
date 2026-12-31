@@ -874,51 +874,55 @@
       "title": "Integrate agent profiles and granular/control evidence",
       "specAcceptance": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21×18 skeletons and nonexclusive mode summaries; Every material claim reviewed, all canonical IDs/URLs/lineage validated; no overwrite of release, legacy mapping, workflow or use-case data; Report actual reviewed/partial/unavailable/unreviewed and scoped assertions; exact feature tree validators and CI pass, no runtime adoption claim.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c318-01",
           "criterion": "Deterministically integrate nonoverlapping reviewed batches including pilot once; strict full-roster validator reconciles 21×24 leaf cells and 21×frozen controls separately, rejects missing or extra sibling/agent cells, explicit unknown/unreviewed; strict reconcile 378 canonical cells separate from granular/control sets, validate full 21×18 skeletons and nonexclusive mode summaries",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "scripts/integrate-phase3-matrices.mjs",
             "tests/phase3-matrix-integration.test.mjs",
             "docs/engineering/phase3-capability-atlas/contracts/c318-integration-v1.json",
             "docs/engineering/phase3-capability-atlas/c318-verification.md",
             "data/capability-assessments.json",
-            "data/capability-assessment-coverage.json"
+            "data/capability-assessment-coverage.json",
+            "https://github.com/divya88ssn/agentwatch/pull/50#issuecomment-8258191787",
+            "https://github.com/divya88ssn/agentwatch/commit/1ca50cfb68952872e2f82c25bb280bd8b2f828bc"
           ]
         },
         {
           "id": "c318-02",
           "criterion": "Every material claim reviewed, all canonical IDs/URLs/lineage validated; no overwrite of release, legacy mapping, workflow or use-case data",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "scripts/integrate-phase3-matrices.mjs",
             "tests/phase3-matrix-integration.test.mjs",
             "docs/engineering/phase3-capability-atlas/contracts/c318-integration-v1.json",
             "docs/engineering/phase3-capability-atlas/c318-verification.md",
             "data/capability-assessments.json",
-            "data/capability-assessment-coverage.json"
+            "data/capability-assessment-coverage.json",
+            "https://github.com/divya88ssn/agentwatch/pull/50#issuecomment-8258191787",
+            "https://github.com/divya88ssn/agentwatch/commit/1ca50cfb68952872e2f82c25bb280bd8b2f828bc"
           ]
         },
         {
           "id": "c318-03",
           "criterion": "Report actual reviewed/partial/unavailable/unreviewed and scoped assertions; exact feature tree validators and CI pass, no runtime adoption claim",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "scripts/integrate-phase3-matrices.mjs",
             "tests/phase3-matrix-integration.test.mjs",
             "docs/engineering/phase3-capability-atlas/contracts/c318-integration-v1.json",
             "docs/engineering/phase3-capability-atlas/c318-verification.md",
             "data/capability-assessments.json",
-            "data/capability-assessment-coverage.json"
+            "data/capability-assessment-coverage.json",
+            "https://github.com/divya88ssn/agentwatch/pull/50#issuecomment-8258191787",
+            "https://github.com/divya88ssn/agentwatch/commit/1ca50cfb68952872e2f82c25bb280bd8b2f828bc"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head review and feature integration; C320/321/322 separate."
-      ]
+      "remaining": []
     },
     {
       "id": "C319",

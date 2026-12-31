@@ -21,3 +21,9 @@ Author baseline checks: rebuilt twice byte-identically, exact `check` passed, ta
 Combined branch preparation merges independently verified C312 base `d921d30db78b302d65d5531fe9c19ac2ed644fe9` without force; C312 implementation/test and verified ledger preserved, C318 frozen original research receipt unchanged. Shared ledger/findings merged by task identity, C318 partial only. No route or app implementation changes in C318.
 
 Combined-tree author verification: 183/183 tests, all six validators and TypeScript/Vite production build, strict-default task/phase text + JSON and deterministic exact accepted-candidate rebuild check. C312 passed preserved, C318 partial; no P3 gate or runtime publication.
+
+## Independent reconciliation
+
+Independent exact combined-head PASS `1ca50cfb68952872e2f82c25bb280bd8b2f828bc` (tree `795fa5c459b71713ba1d94d5da2b9d17e38ce46e`): [review disposition](https://github.com/divya88ssn/agentwatch/pull/50#issuecomment-8258191787). Reconciled C318 only to 3/3 acceptance criteria; accepted candidate matrices, pinned reviewed receipts, rebuild/check/phase-report and tests unchanged. This activates the C318-gated verified research reporting for the exact integrated candidate; no P3 product gate, schedule, source, runtime or owner publication credit.
+
+Ledger-only reconciliation verification: exact rebuild/check, strict all-sibling validation, full CI 183/183 plus six validators/build, strict-default task/phase text and JSON all pass. Phase report now displays verified reviewed dispositions 378/378 canonical, 504/504 granular, 147/147 controls; material 166/116/35; 317 positive, zero negative, lifecycle 256 released-labeled/42 beta/19 unknown. Product gate remains pending. No data/code/test edits after independent review.
