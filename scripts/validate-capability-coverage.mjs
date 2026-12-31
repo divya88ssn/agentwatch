@@ -23,17 +23,37 @@ const targetList=m=>[...m.canonicalTargets,...m.granularTargets,...m.controlTarg
 const material=r=>r.assertion!=='unknown';
 // Provider-wide discovery indexes may be checked, but cannot alone qualify a material claim.
 const providerIndexes=new Set(['muse-news','spark-news','siri-newsroom','instinct-blog']);
-const normalizedScope=s=>[...['product','version','plan','platform','geography','deployment'].map(k=>s[k]===null?null:s[k].normalize('NFC')),...['prerequisites','permissions'].map(k=>s[k].map(x=>x.normalize('NFC')).sort())];
-const comparablePath=r=>JSON.stringify([r.pathKey,normalizedScope(r.scope)]);
-const conflictingClaims=records=>{
- const superseded=new Set(records.flatMap(r=>r.supersedes??[]));
+const normalizedScope=s=>[...['product','version','plan','platform','geography','deployment'].map(k=>s[k]===null?null:s[k].trim().normalize('NFC')),...['prerequisites','permissions'].map(k=>[...new Set(s[k].map(x=>x.trim().normalize('NFC')))].sort())];
+const comparablePath=r=>JSON.stringify([targetKey(r),r.pathKey,normalizedScope(r.scope)]);
+const positiveWithdrawal=r=>r.lifecycle==='removed-withdrawn'&&r.assertion==='positive';
+// Mirror C306 effective supersession: only an applicable non-planned reviewed
+// observation can supersede the earlier comparable assertion. A roadmap date
+// passing is not evidence of release. Positive withdrawal remains history.
+function conflictingClaims(records,asOf){
+ const horizon=timestamp(asOf,'coverage snapshot');
+ const matching=records.filter(r=>timestamp(r.checkedAt,r.id)<=horizon);
+ const byId=new Map(matching.map(r=>[r.id,r])),superseded=new Set();
+ for(const r of matching){
+  if(!material(r)||r.lifecycle==='planned'||r.observedEventDate!==null&&timestamp(r.observedEventDate,r.id)>horizon)continue;
+  for(const id of r.supersedes??[]){
+   const old=byId.get(id);
+   if(old&&comparablePath(old)===comparablePath(r)&&timestamp(old.checkedAt,old.id)<=timestamp(r.checkedAt,r.id))superseded.add(id);
+  }
+ }
  const groups=new Map();
- for(const r of records.filter(r=>!superseded.has(r.id)&&r.lifecycle!=='planned')){
+ for(const r of matching.filter(r=>material(r)&&!superseded.has(r.id)&&r.lifecycle!=='planned'&&!positiveWithdrawal(r))){
   const key=comparablePath(r),group=groups.get(key)??new Set();
   group.add(JSON.stringify([r.mode,r.assertion,r.lifecycle]));groups.set(key,group);
  }
+ // C306 treats unresolved positive withdrawal as unknown unless the same
+ // exact scope has an explicit negative; do not create conflict from history.
+ for(const r of matching.filter(r=>positiveWithdrawal(r)&&!superseded.has(r.id))){
+  const key=comparablePath(r);
+  const hasNegative=matching.some(x=>material(x)&&x.assertion==='negative'&&x.lifecycle!=='planned'&&!superseded.has(x.id)&&comparablePath(x)===key);
+  if(!hasNegative)groups.delete(key);
+ }
  return [...groups.values()].some(group=>group.size>1);
-};
+}
 
 // Interpret only the constructs used by the frozen C304 coverage schema. This
 // does not replace semantic checks or independent review of source wording.
@@ -147,7 +167,12 @@ export function validateCoverage(dataset,assessments,mode='full',context=loadAss
    guard(timestamp(r.checkedAt,label+' assessment checkedAt')<=checked,'Assessment postdates cell check');
    // Preserve historical evidence, but it does not establish a fresh reviewed claim.
    if(timestamp(r.checkedAt,label)>=earliest&&material(r)){
-    const located=r.evidenceRefs.filter(ref=>ref.locator&&!ref.changeId&&!ref.observationId&&!providerIndexes.has(ref.sourceId));
+    const located=r.evidenceRefs.filter(ref=>ref.locator&&!ref.changeId&&!ref.observationId&&(
+     !providerIndexes.has(ref.sourceId)||(
+      ref.kind==='official-release'&&ref.releaseId&&releases.some(rel=>rel.id===ref.releaseId&&rel.agentId===r.agentId&&rel.sourceId===ref.sourceId&&urlKey(rel.url)===urlKey(ref.url))&&
+      urlKey(f.sources[r.agentId].find(s=>s.id===ref.sourceId).url)!==urlKey(ref.url)
+     )
+    ));
     guard(located.length>0,'Provider index alone cannot qualify current material assessment');
     guard(r.evidenceRefs.every(ref=>{
      const s=checks.get(JSON.stringify([ref.sourceId,urlKey(ref.url)]));
@@ -158,6 +183,7 @@ export function validateCoverage(dataset,assessments,mode='full',context=loadAss
   });
   const fresh=refs.filter(r=>material(r)&&timestamp(r.checkedAt,label)>=earliest);
   const documentary=fresh.filter(r=>['documented-direct','documented-conditional'].includes(r.evidenceState));
+  const comparableConflict=conflictingClaims(refs,c.checkedAt);
   if(c.status==='unavailable'){
    guard(inaccessible&&fresh.length===0,'Unavailable cannot imply successful check or new material assessment');
    guard(c.limitations.length>0&&text(c.nextAction),'Unavailable requires blocker and next action');
@@ -166,9 +192,9 @@ export function validateCoverage(dataset,assessments,mode='full',context=loadAss
   }else{
    guard(complete&&success===checked,'Completed review requires fully checked sources and actual last success');
    if(c.status==='checked-no-qualifying-evidence')guard(fresh.length===0&&c.limitations.length>0&&text(c.nextAction),'No qualifying evidence cannot assert current material support/unsupported');
+   if(c.status==='documented')guard(!comparableConflict,'Comparable contradictory evidence must be labeled conflicting');
    if(c.status==='documented')guard(documentary.length>=1,'Documented requires actual reviewed documentary evidence');
-   if(c.status==='conflicting')guard(conflictingClaims(documentary)&&c.limitations.length>0&&text(c.nextAction),'Conflicting requires distinct comparable documentary claims and unresolved reason');
-   if(c.status==='documented')guard(!conflictingClaims(documentary),'Comparable contradictory evidence must be labeled conflicting');
+   if(c.status==='conflicting')guard(comparableConflict&&c.limitations.length>0&&text(c.nextAction),'Conflicting requires distinct comparable documentary claims and unresolved reason');
   }
   if(c.status==='partial'||c.status==='unavailable'){
    guard(success===null||success<earliest,'Partial/unavailable check cannot create a new success');
