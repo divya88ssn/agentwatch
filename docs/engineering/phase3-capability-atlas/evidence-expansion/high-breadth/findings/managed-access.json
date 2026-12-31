@@ -1,0 +1,5587 @@
+{
+  "schemaVersion": 1,
+  "waveId": "high-breadth",
+  "laneId": "managed",
+  "classification": "source access and lexical triage metadata only; not proof of qualification",
+  "sourceMeta": [
+    {
+      "agentId": "dots",
+      "sourceId": "dots-release",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "checkedAt": "2026-12-31T22:48:15.145Z",
+      "visibleLines": 337,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          143,
+          698
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            260,
+            397
+          ]
+        },
+        "agent-profiles": {
+          "count": 26,
+          "lineNumbers": [
+            143,
+            145,
+            157,
+            170,
+            185,
+            223,
+            226,
+            231,
+            233,
+            385,
+            424,
+            434
+          ]
+        },
+        "audit-trails": {
+          "count": 18,
+          "lineNumbers": [
+            165,
+            177,
+            195,
+            196,
+            267,
+            268,
+            282,
+            289,
+            383,
+            387,
+            444,
+            445
+          ]
+        },
+        "code-execution": {
+          "count": 13,
+          "lineNumbers": [
+            170,
+            209,
+            374,
+            375,
+            383,
+            444,
+            445,
+            474,
+            479,
+            492,
+            509,
+            511
+          ]
+        },
+        "content-indexing": {
+          "count": 25,
+          "lineNumbers": [
+            202,
+            204,
+            214,
+            215,
+            217,
+            251,
+            254,
+            259,
+            293,
+            297,
+            299,
+            375
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 5,
+          "lineNumbers": [
+            223,
+            238,
+            246,
+            415,
+            445
+          ]
+        },
+        "decision-rules": {
+          "count": 12,
+          "lineNumbers": [
+            143,
+            170,
+            185,
+            195,
+            223,
+            226,
+            231,
+            233,
+            243,
+            385,
+            424,
+            641
+          ]
+        },
+        "episodic-memory": {
+          "count": 25,
+          "lineNumbers": [
+            180,
+            182,
+            212,
+            214,
+            215,
+            246,
+            258,
+            259,
+            260,
+            261,
+            262,
+            268
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 49,
+          "lineNumbers": [
+            157,
+            170,
+            171,
+            177,
+            188,
+            193,
+            194,
+            195,
+            243,
+            250,
+            253,
+            306
+          ]
+        },
+        "rag": {
+          "count": 29,
+          "lineNumbers": [
+            162,
+            177,
+            202,
+            204,
+            214,
+            215,
+            217,
+            250,
+            293,
+            297,
+            299,
+            387
+          ]
+        },
+        "reflection": {
+          "count": 31,
+          "lineNumbers": [
+            147,
+            190,
+            192,
+            196,
+            197,
+            214,
+            243,
+            293,
+            299,
+            306,
+            382,
+            387
+          ]
+        },
+        "sandbox-controls": {
+          "count": 1,
+          "lineNumbers": [
+            479
+          ]
+        },
+        "semantic-memory": {
+          "count": 37,
+          "lineNumbers": [
+            149,
+            172,
+            179,
+            210,
+            262,
+            275,
+            286,
+            290,
+            389,
+            453,
+            476,
+            484
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "dots",
+      "sourceId": "dots-announce",
+      "url": "https://openai.com/index/introducing-dots/",
+      "checkedAt": "2026-12-31T22:48:15.520Z",
+      "visibleLines": 145,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          20,
+          226
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 1,
+          "lineNumbers": [
+            183
+          ]
+        },
+        "agent-profiles": {
+          "count": 12,
+          "lineNumbers": [
+            42,
+            44,
+            49,
+            63,
+            99,
+            105,
+            108,
+            110,
+            111,
+            112,
+            113,
+            115
+          ]
+        },
+        "audit-trails": {
+          "count": 4,
+          "lineNumbers": [
+            63,
+            84,
+            87,
+            104
+          ]
+        },
+        "code-execution": {
+          "count": 1,
+          "lineNumbers": [
+            87
+          ]
+        },
+        "content-indexing": {
+          "count": 12,
+          "lineNumbers": [
+            50,
+            59,
+            69,
+            81,
+            91,
+            98,
+            105,
+            143,
+            145,
+            146,
+            147,
+            226
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 5,
+          "lineNumbers": [
+            50,
+            99,
+            104,
+            108,
+            215
+          ]
+        },
+        "episodic-memory": {
+          "count": 3,
+          "lineNumbers": [
+            50,
+            84,
+            91
+          ]
+        },
+        "graph-rag": {
+          "count": 1,
+          "lineNumbers": [
+            50
+          ]
+        },
+        "permission-controls": {
+          "count": 17,
+          "lineNumbers": [
+            38,
+            40,
+            50,
+            61,
+            63,
+            68,
+            75,
+            77,
+            78,
+            87,
+            98,
+            100
+          ]
+        },
+        "rag": {
+          "count": 12,
+          "lineNumbers": [
+            81,
+            91,
+            98,
+            104,
+            105,
+            143,
+            145,
+            146,
+            147,
+            180,
+            190,
+            226
+          ]
+        },
+        "reflection": {
+          "count": 17,
+          "lineNumbers": [
+            40,
+            53,
+            57,
+            58,
+            60,
+            63,
+            74,
+            75,
+            78,
+            81,
+            84,
+            105
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 8,
+          "lineNumbers": [
+            57,
+            58,
+            78,
+            81,
+            87,
+            108,
+            109,
+            123
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "dots",
+      "sourceId": "dots-help",
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "checkedAt": "2026-12-31T22:48:16.032Z",
+      "visibleLines": 204,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          272
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 1,
+          "lineNumbers": [
+            161
+          ]
+        },
+        "agent-profiles": {
+          "count": 25,
+          "lineNumbers": [
+            33,
+            34,
+            38,
+            52,
+            110,
+            113,
+            117,
+            119,
+            120,
+            147,
+            154,
+            181
+          ]
+        },
+        "audit-trails": {
+          "count": 9,
+          "lineNumbers": [
+            28,
+            61,
+            89,
+            96,
+            105,
+            106,
+            132,
+            136,
+            240
+          ]
+        },
+        "code-execution": {
+          "count": 2,
+          "lineNumbers": [
+            28,
+            106
+          ]
+        },
+        "content-indexing": {
+          "count": 10,
+          "lineNumbers": [
+            6,
+            20,
+            21,
+            24,
+            59,
+            136,
+            173,
+            174,
+            206,
+            217
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 3,
+          "lineNumbers": [
+            206,
+            210,
+            217
+          ]
+        },
+        "decision-rules": {
+          "count": 11,
+          "lineNumbers": [
+            120,
+            174,
+            190,
+            201,
+            202,
+            203,
+            237,
+            238,
+            242,
+            243,
+            245
+          ]
+        },
+        "episodic-memory": {
+          "count": 11,
+          "lineNumbers": [
+            20,
+            21,
+            56,
+            187,
+            192,
+            193,
+            195,
+            196,
+            217,
+            261,
+            262
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 33,
+          "lineNumbers": [
+            30,
+            38,
+            41,
+            64,
+            65,
+            66,
+            79,
+            89,
+            91,
+            104,
+            105,
+            109
+          ]
+        },
+        "rag": {
+          "count": 12,
+          "lineNumbers": [
+            6,
+            20,
+            21,
+            56,
+            59,
+            107,
+            109,
+            111,
+            136,
+            195,
+            217,
+            231
+          ]
+        },
+        "reflection": {
+          "count": 27,
+          "lineNumbers": [
+            21,
+            26,
+            30,
+            35,
+            57,
+            59,
+            62,
+            95,
+            96,
+            106,
+            109,
+            110
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 9,
+          "lineNumbers": [
+            14,
+            21,
+            56,
+            192,
+            193,
+            196,
+            261,
+            262,
+            272
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "duet",
+      "sourceId": "duet-changelog",
+      "url": "https://claude.com/changelog?product=claude-duet",
+      "checkedAt": "2026-12-31T22:48:16.327Z",
+      "visibleLines": 247,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          326
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            172,
+            292
+          ]
+        },
+        "agent-profiles": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "approval-gates": {
+          "count": 9,
+          "lineNumbers": [
+            59,
+            61,
+            65,
+            70,
+            72,
+            76,
+            81,
+            97,
+            217
+          ]
+        },
+        "audit-trails": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "code-execution": {
+          "count": 1,
+          "lineNumbers": [
+            30
+          ]
+        },
+        "content-indexing": {
+          "count": 8,
+          "lineNumbers": [
+            17,
+            30,
+            59,
+            61,
+            70,
+            76,
+            192,
+            312
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 12,
+          "lineNumbers": [
+            191,
+            194,
+            195,
+            200,
+            201,
+            206,
+            311,
+            314,
+            315,
+            320,
+            321,
+            326
+          ]
+        },
+        "episodic-memory": {
+          "count": 3,
+          "lineNumbers": [
+            30,
+            175,
+            295
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 1,
+          "lineNumbers": [
+            72
+          ]
+        },
+        "rag": {
+          "count": 11,
+          "lineNumbers": [
+            6,
+            17,
+            30,
+            59,
+            61,
+            70,
+            76,
+            166,
+            192,
+            286,
+            312
+          ]
+        },
+        "reflection": {
+          "count": 7,
+          "lineNumbers": [
+            15,
+            59,
+            61,
+            70,
+            76,
+            97,
+            217
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 5,
+          "lineNumbers": [
+            30,
+            103,
+            140,
+            224,
+            260
+          ]
+        },
+        "short-term-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "source-citations": {
+          "count": 5,
+          "lineNumbers": [
+            6,
+            79,
+            81,
+            166,
+            286
+          ]
+        },
+        "terminal-execution": {
+          "count": 1,
+          "lineNumbers": [
+            34
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "duet",
+      "sourceId": "duet-announce",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "checkedAt": "2026-12-31T22:48:16.637Z",
+      "visibleLines": 193,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          255
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            57,
+            221
+          ]
+        },
+        "agent-profiles": {
+          "count": 3,
+          "lineNumbers": [
+            64,
+            67,
+            108
+          ]
+        },
+        "approval-gates": {
+          "count": 13,
+          "lineNumbers": [
+            25,
+            44,
+            49,
+            56,
+            63,
+            92,
+            94,
+            99,
+            100,
+            103,
+            104,
+            120
+          ]
+        },
+        "audit-trails": {
+          "count": 2,
+          "lineNumbers": [
+            86,
+            101
+          ]
+        },
+        "code-execution": {
+          "count": 1,
+          "lineNumbers": [
+            120
+          ]
+        },
+        "content-indexing": {
+          "count": 11,
+          "lineNumbers": [
+            20,
+            44,
+            49,
+            55,
+            64,
+            81,
+            91,
+            103,
+            104,
+            133,
+            241
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 1,
+          "lineNumbers": [
+            76
+          ]
+        },
+        "decision-rules": {
+          "count": 9,
+          "lineNumbers": [
+            64,
+            67,
+            133,
+            240,
+            243,
+            244,
+            249,
+            250,
+            255
+          ]
+        },
+        "episodic-memory": {
+          "count": 3,
+          "lineNumbers": [
+            91,
+            101,
+            224
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 3,
+          "lineNumbers": [
+            72,
+            94,
+            104
+          ]
+        },
+        "rag": {
+          "count": 15,
+          "lineNumbers": [
+            6,
+            14,
+            20,
+            44,
+            49,
+            56,
+            57,
+            64,
+            91,
+            92,
+            109,
+            118
+          ]
+        },
+        "reflection": {
+          "count": 7,
+          "lineNumbers": [
+            44,
+            49,
+            92,
+            100,
+            103,
+            120,
+            146
+          ]
+        },
+        "sandbox-controls": {
+          "count": 1,
+          "lineNumbers": [
+            92
+          ]
+        },
+        "semantic-memory": {
+          "count": 6,
+          "lineNumbers": [
+            44,
+            91,
+            108,
+            133,
+            153,
+            189
+          ]
+        },
+        "short-term-memory": {
+          "count": 11,
+          "lineNumbers": [
+            57,
+            66,
+            91,
+            92,
+            93,
+            96,
+            101,
+            102,
+            108,
+            109,
+            120
+          ]
+        },
+        "source-citations": {
+          "count": 8,
+          "lineNumbers": [
+            6,
+            14,
+            35,
+            56,
+            99,
+            104,
+            118,
+            215
+          ]
+        },
+        "terminal-execution": {
+          "count": 1,
+          "lineNumbers": [
+            86
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "duet",
+      "sourceId": "duet-help",
+      "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+      "checkedAt": "2026-12-31T22:48:17.413Z",
+      "visibleLines": 361,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          628
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 1,
+          "lineNumbers": [
+            101
+          ]
+        },
+        "agent-profiles": {
+          "count": 3,
+          "lineNumbers": [
+            178,
+            201,
+            207
+          ]
+        },
+        "approval-gates": {
+          "count": 17,
+          "lineNumbers": [
+            44,
+            58,
+            69,
+            70,
+            80,
+            121,
+            123,
+            124,
+            125,
+            157,
+            173,
+            174
+          ]
+        },
+        "audit-trails": {
+          "count": 2,
+          "lineNumbers": [
+            68,
+            85
+          ]
+        },
+        "code-execution": {
+          "count": 1,
+          "lineNumbers": [
+            218
+          ]
+        },
+        "content-indexing": {
+          "count": 16,
+          "lineNumbers": [
+            8,
+            70,
+            106,
+            128,
+            130,
+            132,
+            135,
+            137,
+            153,
+            171,
+            249,
+            271
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 3,
+          "lineNumbers": [
+            150,
+            153,
+            264
+          ]
+        },
+        "decision-rules": {
+          "count": 6,
+          "lineNumbers": [
+            201,
+            207,
+            208,
+            625,
+            626,
+            627
+          ]
+        },
+        "episodic-memory": {
+          "count": 10,
+          "lineNumbers": [
+            66,
+            68,
+            85,
+            113,
+            128,
+            130,
+            132,
+            208,
+            250,
+            603
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 22,
+          "lineNumbers": [
+            43,
+            44,
+            47,
+            53,
+            54,
+            60,
+            111,
+            113,
+            138,
+            152,
+            173,
+            174
+          ]
+        },
+        "rag": {
+          "count": 13,
+          "lineNumbers": [
+            8,
+            43,
+            69,
+            70,
+            128,
+            130,
+            132,
+            189,
+            193,
+            225,
+            603,
+            611
+          ]
+        },
+        "reflection": {
+          "count": 6,
+          "lineNumbers": [
+            69,
+            70,
+            180,
+            279,
+            281,
+            615
+          ]
+        },
+        "sandbox-controls": {
+          "count": 1,
+          "lineNumbers": [
+            101
+          ]
+        },
+        "semantic-memory": {
+          "count": 14,
+          "lineNumbers": [
+            66,
+            68,
+            113,
+            114,
+            123,
+            124,
+            132,
+            149,
+            152,
+            195,
+            202,
+            230
+          ]
+        },
+        "short-term-memory": {
+          "count": 24,
+          "lineNumbers": [
+            43,
+            61,
+            66,
+            68,
+            69,
+            85,
+            101,
+            105,
+            106,
+            130,
+            132,
+            137
+          ]
+        },
+        "source-citations": {
+          "count": 8,
+          "lineNumbers": [
+            121,
+            123,
+            125,
+            132,
+            249,
+            267,
+            273,
+            614
+          ]
+        },
+        "terminal-execution": {
+          "count": 1,
+          "lineNumbers": [
+            213
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "muse",
+      "sourceId": "muse-news",
+      "url": "https://about.fb.com/news/",
+      "checkedAt": "2026-12-31T22:48:17.905Z",
+      "visibleLines": 369,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          524
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            247,
+            249
+          ]
+        },
+        "agent-profiles": {
+          "count": 2,
+          "lineNumbers": [
+            295,
+            520
+          ]
+        },
+        "approval-gates": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "audit-trails": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "code-execution": {
+          "count": 2,
+          "lineNumbers": [
+            71,
+            85
+          ]
+        },
+        "content-indexing": {
+          "count": 12,
+          "lineNumbers": [
+            159,
+            169,
+            175,
+            188,
+            249,
+            263,
+            367,
+            385,
+            428,
+            437,
+            440,
+            458
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 9,
+          "lineNumbers": [
+            222,
+            274,
+            422,
+            424,
+            495,
+            497,
+            513,
+            517,
+            520
+          ]
+        },
+        "episodic-memory": {
+          "count": 3,
+          "lineNumbers": [
+            187,
+            200,
+            520
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 8,
+          "lineNumbers": [
+            105,
+            107,
+            124,
+            126,
+            371,
+            391,
+            444,
+            464
+          ]
+        },
+        "rag": {
+          "count": 6,
+          "lineNumbers": [
+            159,
+            169,
+            274,
+            361,
+            415,
+            488
+          ]
+        },
+        "reflection": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 5,
+          "lineNumbers": [
+            116,
+            135,
+            160,
+            352,
+            520
+          ]
+        },
+        "short-term-memory": {
+          "count": 8,
+          "lineNumbers": [
+            143,
+            234,
+            249,
+            272,
+            350,
+            352,
+            389,
+            462
+          ]
+        },
+        "source-citations": {
+          "count": 4,
+          "lineNumbers": [
+            274,
+            361,
+            415,
+            488
+          ]
+        },
+        "terminal-execution": {
+          "count": 1,
+          "lineNumbers": [
+            520
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "muse",
+      "sourceId": "muse-network",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "checkedAt": "2026-12-31T22:48:18.187Z",
+      "visibleLines": 250,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          152,
+          470
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 17,
+          "lineNumbers": [
+            239,
+            247,
+            249,
+            250,
+            251,
+            255,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263
+          ]
+        },
+        "agent-profiles": {
+          "count": 4,
+          "lineNumbers": [
+            252,
+            263,
+            270,
+            466
+          ]
+        },
+        "approval-gates": {
+          "count": 3,
+          "lineNumbers": [
+            250,
+            262,
+            277
+          ]
+        },
+        "audit-trails": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "code-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-indexing": {
+          "count": 12,
+          "lineNumbers": [
+            159,
+            169,
+            175,
+            188,
+            249,
+            278,
+            313,
+            331,
+            374,
+            383,
+            386,
+            404
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 8,
+          "lineNumbers": [
+            221,
+            368,
+            370,
+            441,
+            443,
+            459,
+            463,
+            466
+          ]
+        },
+        "episodic-memory": {
+          "count": 5,
+          "lineNumbers": [
+            187,
+            200,
+            259,
+            278,
+            466
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 5,
+          "lineNumbers": [
+            262,
+            317,
+            337,
+            390,
+            410
+          ]
+        },
+        "rag": {
+          "count": 6,
+          "lineNumbers": [
+            159,
+            169,
+            259,
+            307,
+            361,
+            434
+          ]
+        },
+        "reflection": {
+          "count": 1,
+          "lineNumbers": [
+            277
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 5,
+          "lineNumbers": [
+            160,
+            259,
+            261,
+            279,
+            466
+          ]
+        },
+        "short-term-memory": {
+          "count": 7,
+          "lineNumbers": [
+            232,
+            249,
+            259,
+            262,
+            277,
+            335,
+            408
+          ]
+        },
+        "source-citations": {
+          "count": 5,
+          "lineNumbers": [
+            259,
+            261,
+            307,
+            361,
+            434
+          ]
+        },
+        "terminal-execution": {
+          "count": 1,
+          "lineNumbers": [
+            466
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "muse",
+      "sourceId": "muse-launch",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "checkedAt": "2026-12-31T22:48:18.491Z",
+      "visibleLines": 284,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          111,
+          469
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            257,
+            305
+          ]
+        },
+        "agent-profiles": {
+          "count": 7,
+          "lineNumbers": [
+            239,
+            249,
+            250,
+            254,
+            257,
+            271,
+            285
+          ]
+        },
+        "approval-gates": {
+          "count": 2,
+          "lineNumbers": [
+            259,
+            273
+          ]
+        },
+        "audit-trails": {
+          "count": 1,
+          "lineNumbers": [
+            275
+          ]
+        },
+        "code-execution": {
+          "count": 1,
+          "lineNumbers": [
+            287
+          ]
+        },
+        "content-indexing": {
+          "count": 13,
+          "lineNumbers": [
+            159,
+            169,
+            175,
+            188,
+            249,
+            255,
+            272,
+            317,
+            335,
+            378,
+            387,
+            390
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 7,
+          "lineNumbers": [
+            221,
+            372,
+            374,
+            445,
+            447,
+            463,
+            467
+          ]
+        },
+        "episodic-memory": {
+          "count": 5,
+          "lineNumbers": [
+            187,
+            200,
+            257,
+            262,
+            279
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 13,
+          "lineNumbers": [
+            124,
+            126,
+            252,
+            259,
+            262,
+            273,
+            276,
+            277,
+            282,
+            321,
+            341,
+            394
+          ]
+        },
+        "rag": {
+          "count": 8,
+          "lineNumbers": [
+            159,
+            169,
+            250,
+            255,
+            257,
+            311,
+            365,
+            438
+          ]
+        },
+        "reflection": {
+          "count": 1,
+          "lineNumbers": [
+            251
+          ]
+        },
+        "sandbox-controls": {
+          "count": 5,
+          "lineNumbers": [
+            251,
+            254,
+            271,
+            278,
+            282
+          ]
+        },
+        "semantic-memory": {
+          "count": 7,
+          "lineNumbers": [
+            116,
+            135,
+            160,
+            251,
+            257,
+            262,
+            279
+          ]
+        },
+        "short-term-memory": {
+          "count": 10,
+          "lineNumbers": [
+            143,
+            232,
+            249,
+            251,
+            260,
+            262,
+            278,
+            282,
+            339,
+            412
+          ]
+        },
+        "source-citations": {
+          "count": 5,
+          "lineNumbers": [
+            257,
+            260,
+            311,
+            365,
+            438
+          ]
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "muse",
+      "sourceId": "muse-control",
+      "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+      "checkedAt": "2026-12-31T22:48:18.832Z",
+      "visibleLines": 262,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          136,
+          461
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            252,
+            297
+          ]
+        },
+        "agent-profiles": {
+          "count": 1,
+          "lineNumbers": [
+            252
+          ]
+        },
+        "approval-gates": {
+          "count": 10,
+          "lineNumbers": [
+            248,
+            249,
+            254,
+            255,
+            257,
+            258,
+            259,
+            266,
+            277,
+            280
+          ]
+        },
+        "audit-trails": {
+          "count": 1,
+          "lineNumbers": [
+            266
+          ]
+        },
+        "code-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-indexing": {
+          "count": 14,
+          "lineNumbers": [
+            159,
+            169,
+            175,
+            188,
+            255,
+            269,
+            273,
+            282,
+            309,
+            327,
+            370,
+            379
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 7,
+          "lineNumbers": [
+            221,
+            364,
+            366,
+            437,
+            439,
+            455,
+            459
+          ]
+        },
+        "episodic-memory": {
+          "count": 6,
+          "lineNumbers": [
+            187,
+            200,
+            248,
+            261,
+            263,
+            280
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 13,
+          "lineNumbers": [
+            249,
+            255,
+            256,
+            257,
+            258,
+            259,
+            266,
+            277,
+            278,
+            313,
+            333,
+            386
+          ]
+        },
+        "rag": {
+          "count": 8,
+          "lineNumbers": [
+            159,
+            169,
+            255,
+            273,
+            282,
+            303,
+            357,
+            430
+          ]
+        },
+        "reflection": {
+          "count": 6,
+          "lineNumbers": [
+            248,
+            257,
+            266,
+            271,
+            272,
+            280
+          ]
+        },
+        "sandbox-controls": {
+          "count": 1,
+          "lineNumbers": [
+            271
+          ]
+        },
+        "semantic-memory": {
+          "count": 5,
+          "lineNumbers": [
+            160,
+            248,
+            261,
+            263,
+            280
+          ]
+        },
+        "short-term-memory": {
+          "count": 8,
+          "lineNumbers": [
+            143,
+            232,
+            251,
+            260,
+            271,
+            272,
+            331,
+            404
+          ]
+        },
+        "source-citations": {
+          "count": 5,
+          "lineNumbers": [
+            269,
+            273,
+            303,
+            357,
+            430
+          ]
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "muse",
+      "sourceId": "muse-eu",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "checkedAt": "2026-12-31T22:48:19.149Z",
+      "visibleLines": 262,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          136,
+          465
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            258,
+            296
+          ]
+        },
+        "agent-profiles": {
+          "count": 8,
+          "lineNumbers": [
+            239,
+            249,
+            250,
+            252,
+            258,
+            268,
+            278,
+            461
+          ]
+        },
+        "approval-gates": {
+          "count": 3,
+          "lineNumbers": [
+            254,
+            259,
+            281
+          ]
+        },
+        "audit-trails": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "code-execution": {
+          "count": 2,
+          "lineNumbers": [
+            249,
+            280
+          ]
+        },
+        "content-indexing": {
+          "count": 11,
+          "lineNumbers": [
+            159,
+            169,
+            175,
+            188,
+            275,
+            308,
+            326,
+            369,
+            378,
+            381,
+            399
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 8,
+          "lineNumbers": [
+            221,
+            363,
+            365,
+            436,
+            438,
+            454,
+            458,
+            461
+          ]
+        },
+        "episodic-memory": {
+          "count": 8,
+          "lineNumbers": [
+            187,
+            200,
+            254,
+            257,
+            268,
+            269,
+            272,
+            461
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 8,
+          "lineNumbers": [
+            254,
+            259,
+            265,
+            272,
+            312,
+            332,
+            385,
+            405
+          ]
+        },
+        "rag": {
+          "count": 8,
+          "lineNumbers": [
+            159,
+            169,
+            253,
+            258,
+            275,
+            302,
+            356,
+            429
+          ]
+        },
+        "reflection": {
+          "count": 2,
+          "lineNumbers": [
+            273,
+            274
+          ]
+        },
+        "sandbox-controls": {
+          "count": 1,
+          "lineNumbers": [
+            273
+          ]
+        },
+        "semantic-memory": {
+          "count": 6,
+          "lineNumbers": [
+            160,
+            254,
+            257,
+            268,
+            272,
+            461
+          ]
+        },
+        "short-term-memory": {
+          "count": 8,
+          "lineNumbers": [
+            143,
+            232,
+            253,
+            262,
+            273,
+            274,
+            330,
+            403
+          ]
+        },
+        "source-citations": {
+          "count": 4,
+          "lineNumbers": [
+            258,
+            302,
+            356,
+            429
+          ]
+        },
+        "terminal-execution": {
+          "count": 1,
+          "lineNumbers": [
+            461
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "spark",
+      "sourceId": "spark-announce",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/",
+      "checkedAt": "2026-12-31T22:48:19.549Z",
+      "visibleLines": 244,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          333
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            29,
+            128
+          ]
+        },
+        "agent-profiles": {
+          "count": 5,
+          "lineNumbers": [
+            253,
+            254,
+            270,
+            277,
+            296
+          ]
+        },
+        "approval-gates": {
+          "count": 2,
+          "lineNumbers": [
+            293,
+            303
+          ]
+        },
+        "audit-trails": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "code-execution": {
+          "count": 3,
+          "lineNumbers": [
+            281,
+            303,
+            314
+          ]
+        },
+        "content-indexing": {
+          "count": 9,
+          "lineNumbers": [
+            16,
+            18,
+            41,
+            51,
+            112,
+            115,
+            138,
+            147,
+            283
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 3,
+          "lineNumbers": [
+            88,
+            183,
+            307
+          ]
+        },
+        "episodic-memory": {
+          "count": 5,
+          "lineNumbers": [
+            258,
+            259,
+            271,
+            293,
+            299
+          ]
+        },
+        "graph-rag": {
+          "count": 3,
+          "lineNumbers": [
+            258,
+            260,
+            314
+          ]
+        },
+        "permission-controls": {
+          "count": 1,
+          "lineNumbers": [
+            322
+          ]
+        },
+        "rag": {
+          "count": 14,
+          "lineNumbers": [
+            16,
+            18,
+            41,
+            51,
+            112,
+            115,
+            138,
+            147,
+            258,
+            266,
+            271,
+            278
+          ]
+        },
+        "reflection": {
+          "count": 4,
+          "lineNumbers": [
+            252,
+            258,
+            265,
+            293
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 9,
+          "lineNumbers": [
+            38,
+            56,
+            74,
+            103,
+            136,
+            152,
+            169,
+            198,
+            207
+          ]
+        },
+        "short-term-memory": {
+          "count": 8,
+          "lineNumbers": [
+            247,
+            259,
+            263,
+            265,
+            266,
+            271,
+            287,
+            293
+          ]
+        },
+        "source-citations": {
+          "count": 2,
+          "lineNumbers": [
+            207,
+            212
+          ]
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "spark",
+      "sourceId": "spark-news",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+      "checkedAt": "2026-12-31T22:48:19.921Z",
+      "visibleLines": 172,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          219
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            27,
+            126
+          ]
+        },
+        "agent-profiles": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "approval-gates": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "audit-trails": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "code-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-indexing": {
+          "count": 8,
+          "lineNumbers": [
+            14,
+            16,
+            39,
+            49,
+            110,
+            113,
+            136,
+            145
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 2,
+          "lineNumbers": [
+            86,
+            181
+          ]
+        },
+        "episodic-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "rag": {
+          "count": 8,
+          "lineNumbers": [
+            14,
+            16,
+            39,
+            49,
+            110,
+            113,
+            136,
+            145
+          ]
+        },
+        "reflection": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 9,
+          "lineNumbers": [
+            36,
+            54,
+            72,
+            101,
+            134,
+            150,
+            167,
+            196,
+            203
+          ]
+        },
+        "short-term-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "source-citations": {
+          "count": 2,
+          "lineNumbers": [
+            203,
+            208
+          ]
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "spark",
+      "sourceId": "spark-june",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/",
+      "checkedAt": "2026-12-31T22:48:20.247Z",
+      "visibleLines": 222,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          299
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            29,
+            128
+          ]
+        },
+        "agent-profiles": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "approval-gates": {
+          "count": 2,
+          "lineNumbers": [
+            264,
+            284
+          ]
+        },
+        "audit-trails": {
+          "count": 1,
+          "lineNumbers": [
+            276
+          ]
+        },
+        "code-execution": {
+          "count": 2,
+          "lineNumbers": [
+            265,
+            284
+          ]
+        },
+        "content-indexing": {
+          "count": 8,
+          "lineNumbers": [
+            16,
+            18,
+            41,
+            51,
+            112,
+            115,
+            138,
+            147
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 3,
+          "lineNumbers": [
+            88,
+            183,
+            288
+          ]
+        },
+        "episodic-memory": {
+          "count": 4,
+          "lineNumbers": [
+            259,
+            273,
+            275,
+            280
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 2,
+          "lineNumbers": [
+            264,
+            271
+          ]
+        },
+        "rag": {
+          "count": 14,
+          "lineNumbers": [
+            4,
+            16,
+            18,
+            41,
+            51,
+            112,
+            115,
+            138,
+            147,
+            203,
+            216,
+            271
+          ]
+        },
+        "reflection": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 9,
+          "lineNumbers": [
+            38,
+            56,
+            74,
+            103,
+            136,
+            152,
+            169,
+            198,
+            207
+          ]
+        },
+        "short-term-memory": {
+          "count": 3,
+          "lineNumbers": [
+            263,
+            271,
+            273
+          ]
+        },
+        "source-citations": {
+          "count": 2,
+          "lineNumbers": [
+            207,
+            212
+          ]
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "spark",
+      "sourceId": "spark-july",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+      "checkedAt": "2026-12-31T22:48:20.547Z",
+      "visibleLines": 206,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          281
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            29,
+            128
+          ]
+        },
+        "agent-profiles": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "approval-gates": {
+          "count": 2,
+          "lineNumbers": [
+            255,
+            266
+          ]
+        },
+        "audit-trails": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "code-execution": {
+          "count": 1,
+          "lineNumbers": [
+            266
+          ]
+        },
+        "content-indexing": {
+          "count": 9,
+          "lineNumbers": [
+            16,
+            18,
+            41,
+            51,
+            112,
+            115,
+            138,
+            147,
+            255
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 3,
+          "lineNumbers": [
+            88,
+            183,
+            270
+          ]
+        },
+        "episodic-memory": {
+          "count": 1,
+          "lineNumbers": [
+            262
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 4,
+          "lineNumbers": [
+            222,
+            255,
+            257,
+            259
+          ]
+        },
+        "rag": {
+          "count": 9,
+          "lineNumbers": [
+            16,
+            18,
+            41,
+            51,
+            112,
+            115,
+            138,
+            147,
+            255
+          ]
+        },
+        "reflection": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 9,
+          "lineNumbers": [
+            38,
+            56,
+            74,
+            103,
+            136,
+            152,
+            169,
+            198,
+            207
+          ]
+        },
+        "short-term-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "source-citations": {
+          "count": 2,
+          "lineNumbers": [
+            207,
+            212
+          ]
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "spark",
+      "sourceId": "spark-task-help",
+      "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en",
+      "checkedAt": "2026-12-31T22:48:21.531Z",
+      "visibleLines": 320,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          39,
+          484
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 1,
+          "lineNumbers": [
+            337
+          ]
+        },
+        "agent-profiles": {
+          "count": 15,
+          "lineNumbers": [
+            55,
+            89,
+            110,
+            223,
+            227,
+            235,
+            236,
+            258,
+            260,
+            262,
+            263,
+            287
+          ]
+        },
+        "approval-gates": {
+          "count": 20,
+          "lineNumbers": [
+            52,
+            57,
+            62,
+            63,
+            102,
+            119,
+            166,
+            169,
+            251,
+            252,
+            277,
+            304
+          ]
+        },
+        "audit-trails": {
+          "count": 6,
+          "lineNumbers": [
+            104,
+            188,
+            215,
+            217,
+            293,
+            311
+          ]
+        },
+        "code-execution": {
+          "count": 7,
+          "lineNumbers": [
+            193,
+            194,
+            198,
+            236,
+            256,
+            276,
+            293
+          ]
+        },
+        "content-indexing": {
+          "count": 11,
+          "lineNumbers": [
+            169,
+            248,
+            334,
+            365,
+            371,
+            380,
+            386,
+            449,
+            451,
+            453,
+            460
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 1,
+          "lineNumbers": [
+            355
+          ]
+        },
+        "decision-rules": {
+          "count": 13,
+          "lineNumbers": [
+            47,
+            89,
+            110,
+            223,
+            235,
+            236,
+            262,
+            287,
+            289,
+            308,
+            339,
+            340
+          ]
+        },
+        "episodic-memory": {
+          "count": 17,
+          "lineNumbers": [
+            50,
+            79,
+            215,
+            217,
+            225,
+            227,
+            235,
+            261,
+            280,
+            284,
+            293,
+            311
+          ]
+        },
+        "graph-rag": {
+          "count": 1,
+          "lineNumbers": [
+            158
+          ]
+        },
+        "permission-controls": {
+          "count": 12,
+          "lineNumbers": [
+            57,
+            62,
+            102,
+            129,
+            295,
+            297,
+            299,
+            304,
+            307,
+            311,
+            320,
+            441
+          ]
+        },
+        "rag": {
+          "count": 40,
+          "lineNumbers": [
+            55,
+            81,
+            82,
+            91,
+            104,
+            153,
+            161,
+            166,
+            230,
+            235,
+            238,
+            240
+          ]
+        },
+        "reflection": {
+          "count": 8,
+          "lineNumbers": [
+            119,
+            166,
+            252,
+            280,
+            304,
+            318,
+            370,
+            384
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 37,
+          "lineNumbers": [
+            50,
+            52,
+            57,
+            73,
+            79,
+            80,
+            81,
+            82,
+            83,
+            93,
+            95,
+            104
+          ]
+        },
+        "short-term-memory": {
+          "count": 42,
+          "lineNumbers": [
+            45,
+            47,
+            58,
+            64,
+            67,
+            71,
+            102,
+            104,
+            106,
+            109,
+            110,
+            111
+          ]
+        },
+        "source-citations": {
+          "count": 10,
+          "lineNumbers": [
+            55,
+            57,
+            132,
+            138,
+            198,
+            230,
+            295,
+            304,
+            355,
+            388
+          ]
+        },
+        "terminal-execution": {
+          "count": 26,
+          "lineNumbers": [
+            64,
+            67,
+            68,
+            77,
+            83,
+            84,
+            88,
+            109,
+            111,
+            119,
+            123,
+            124
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "grok-bot",
+      "sourceId": "grok-bot-changelog",
+      "url": "https://grok.com/product/bot/changelog",
+      "checkedAt": "2026-12-31T22:48:23.096Z",
+      "visibleLines": 594,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          645
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 24,
+          "lineNumbers": [
+            28,
+            30,
+            32,
+            38,
+            45,
+            71,
+            117,
+            120,
+            165,
+            173,
+            188,
+            206
+          ]
+        },
+        "agent-profiles": {
+          "count": 36,
+          "lineNumbers": [
+            39,
+            58,
+            62,
+            79,
+            94,
+            95,
+            96,
+            115,
+            151,
+            158,
+            170,
+            182
+          ]
+        },
+        "approval-gates": {
+          "count": 64,
+          "lineNumbers": [
+            59,
+            70,
+            71,
+            72,
+            80,
+            81,
+            98,
+            101,
+            102,
+            117,
+            146,
+            162
+          ]
+        },
+        "audit-trails": {
+          "count": 18,
+          "lineNumbers": [
+            66,
+            76,
+            138,
+            160,
+            166,
+            171,
+            247,
+            272,
+            291,
+            302,
+            352,
+            368
+          ]
+        },
+        "code-execution": {
+          "count": 13,
+          "lineNumbers": [
+            66,
+            81,
+            94,
+            115,
+            171,
+            194,
+            217,
+            297,
+            299,
+            302,
+            303,
+            340
+          ]
+        },
+        "content-indexing": {
+          "count": 50,
+          "lineNumbers": [
+            47,
+            56,
+            74,
+            81,
+            102,
+            107,
+            112,
+            140,
+            148,
+            152,
+            170,
+            178
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 7,
+          "lineNumbers": [
+            57,
+            138,
+            200,
+            282,
+            284,
+            556,
+            557
+          ]
+        },
+        "decision-rules": {
+          "count": 15,
+          "lineNumbers": [
+            74,
+            104,
+            142,
+            158,
+            289,
+            305,
+            315,
+            340,
+            351,
+            375,
+            395,
+            417
+          ]
+        },
+        "episodic-memory": {
+          "count": 9,
+          "lineNumbers": [
+            28,
+            110,
+            138,
+            194,
+            267,
+            334,
+            390,
+            412,
+            534
+          ]
+        },
+        "graph-rag": {
+          "count": 1,
+          "lineNumbers": [
+            332
+          ]
+        },
+        "permission-controls": {
+          "count": 27,
+          "lineNumbers": [
+            60,
+            70,
+            101,
+            104,
+            117,
+            168,
+            185,
+            187,
+            190,
+            213,
+            214,
+            229
+          ]
+        },
+        "rag": {
+          "count": 48,
+          "lineNumbers": [
+            28,
+            47,
+            54,
+            61,
+            74,
+            112,
+            145,
+            152,
+            184,
+            198,
+            223,
+            227
+          ]
+        },
+        "reflection": {
+          "count": 26,
+          "lineNumbers": [
+            36,
+            65,
+            70,
+            72,
+            111,
+            144,
+            146,
+            169,
+            191,
+            238,
+            261,
+            276
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 4,
+          "lineNumbers": [
+            182,
+            237,
+            291,
+            395
+          ]
+        },
+        "short-term-memory": {
+          "count": 93,
+          "lineNumbers": [
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            34,
+            37,
+            38,
+            39,
+            46,
+            57
+          ]
+        },
+        "source-citations": {
+          "count": 46,
+          "lineNumbers": [
+            54,
+            71,
+            92,
+            94,
+            109,
+            113,
+            136,
+            139,
+            140,
+            154,
+            168,
+            169
+          ]
+        },
+        "terminal-execution": {
+          "count": 18,
+          "lineNumbers": [
+            31,
+            53,
+            66,
+            76,
+            110,
+            126,
+            164,
+            234,
+            287,
+            297,
+            304,
+            305
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "url": "https://www.perplexity.ai/changelog",
+      "checkedAt": "2026-12-31T22:48:23.531Z",
+      "visibleLines": 69,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          80
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 5,
+          "lineNumbers": [
+            7,
+            9,
+            11,
+            13,
+            25
+          ]
+        },
+        "agent-profiles": {
+          "count": 2,
+          "lineNumbers": [
+            11,
+            15
+          ]
+        },
+        "approval-gates": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "audit-trails": {
+          "count": 1,
+          "lineNumbers": [
+            7
+          ]
+        },
+        "code-execution": {
+          "count": 1,
+          "lineNumbers": [
+            9
+          ]
+        },
+        "content-indexing": {
+          "count": 6,
+          "lineNumbers": [
+            7,
+            9,
+            27,
+            30,
+            65,
+            72
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 2,
+          "lineNumbers": [
+            73,
+            74
+          ]
+        },
+        "episodic-memory": {
+          "count": 1,
+          "lineNumbers": [
+            11
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 1,
+          "lineNumbers": [
+            15
+          ]
+        },
+        "rag": {
+          "count": 9,
+          "lineNumbers": [
+            7,
+            9,
+            11,
+            27,
+            30,
+            31,
+            55,
+            58,
+            65
+          ]
+        },
+        "reflection": {
+          "count": 1,
+          "lineNumbers": [
+            4
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "short-term-memory": {
+          "count": 3,
+          "lineNumbers": [
+            9,
+            11,
+            18
+          ]
+        },
+        "source-citations": {
+          "count": 3,
+          "lineNumbers": [
+            31,
+            55,
+            58
+          ]
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-announce",
+      "url": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council",
+      "checkedAt": "2026-12-31T22:48:23.928Z",
+      "visibleLines": 103,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          131
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 3,
+          "lineNumbers": [
+            8,
+            67,
+            76
+          ]
+        },
+        "agent-profiles": {
+          "count": 10,
+          "lineNumbers": [
+            2,
+            13,
+            18,
+            20,
+            22,
+            26,
+            51,
+            53,
+            58,
+            73
+          ]
+        },
+        "approval-gates": {
+          "count": 1,
+          "lineNumbers": [
+            36
+          ]
+        },
+        "audit-trails": {
+          "count": 2,
+          "lineNumbers": [
+            8,
+            13
+          ]
+        },
+        "code-execution": {
+          "count": 5,
+          "lineNumbers": [
+            20,
+            47,
+            61,
+            63,
+            66
+          ]
+        },
+        "content-indexing": {
+          "count": 15,
+          "lineNumbers": [
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            23,
+            24,
+            70,
+            78
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 3,
+          "lineNumbers": [
+            67,
+            124,
+            125
+          ]
+        },
+        "episodic-memory": {
+          "count": 11,
+          "lineNumbers": [
+            7,
+            8,
+            11,
+            12,
+            13,
+            14,
+            40,
+            42,
+            51,
+            53,
+            60
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 4,
+          "lineNumbers": [
+            8,
+            13,
+            67,
+            73
+          ]
+        },
+        "rag": {
+          "count": 22,
+          "lineNumbers": [
+            8,
+            11,
+            12,
+            14,
+            18,
+            20,
+            23,
+            24,
+            25,
+            31,
+            40,
+            42
+          ]
+        },
+        "reflection": {
+          "count": 3,
+          "lineNumbers": [
+            25,
+            36,
+            51
+          ]
+        },
+        "sandbox-controls": {
+          "count": 1,
+          "lineNumbers": [
+            67
+          ]
+        },
+        "semantic-memory": {
+          "count": 12,
+          "lineNumbers": [
+            7,
+            8,
+            12,
+            13,
+            15,
+            26,
+            37,
+            49,
+            51,
+            60,
+            68,
+            70
+          ]
+        },
+        "short-term-memory": {
+          "count": 13,
+          "lineNumbers": [
+            8,
+            11,
+            12,
+            14,
+            18,
+            20,
+            23,
+            31,
+            36,
+            40,
+            42,
+            53
+          ]
+        },
+        "source-citations": {
+          "count": 10,
+          "lineNumbers": [
+            8,
+            11,
+            14,
+            24,
+            31,
+            61,
+            63,
+            82,
+            106,
+            109
+          ]
+        },
+        "terminal-execution": {
+          "count": 2,
+          "lineNumbers": [
+            67,
+            70
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "manus-cue",
+      "sourceId": "manus-cue-announce",
+      "url": "https://manus.im/en/blog/introducing-manus-2-0",
+      "checkedAt": "2026-12-31T22:48:24.638Z",
+      "visibleLines": 107,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          183
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 2,
+          "lineNumbers": [
+            89,
+            114
+          ]
+        },
+        "agent-profiles": {
+          "count": 1,
+          "lineNumbers": [
+            107
+          ]
+        },
+        "approval-gates": {
+          "count": 3,
+          "lineNumbers": [
+            100,
+            123,
+            138
+          ]
+        },
+        "audit-trails": {
+          "count": 1,
+          "lineNumbers": [
+            70
+          ]
+        },
+        "code-execution": {
+          "count": 1,
+          "lineNumbers": [
+            85
+          ]
+        },
+        "content-indexing": {
+          "count": 9,
+          "lineNumbers": [
+            29,
+            31,
+            37,
+            39,
+            56,
+            89,
+            114,
+            138,
+            155
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 3,
+          "lineNumbers": [
+            20,
+            83,
+            91
+          ]
+        },
+        "decision-rules": {
+          "count": 1,
+          "lineNumbers": [
+            177
+          ]
+        },
+        "episodic-memory": {
+          "count": 5,
+          "lineNumbers": [
+            40,
+            48,
+            56,
+            70,
+            162
+          ]
+        },
+        "graph-rag": {
+          "count": 2,
+          "lineNumbers": [
+            65,
+            70
+          ]
+        },
+        "permission-controls": {
+          "count": 3,
+          "lineNumbers": [
+            100,
+            139,
+            144
+          ]
+        },
+        "rag": {
+          "count": 4,
+          "lineNumbers": [
+            56,
+            114,
+            155,
+            156
+          ]
+        },
+        "reflection": {
+          "count": 2,
+          "lineNumbers": [
+            76,
+            138
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 1,
+          "lineNumbers": [
+            89
+          ]
+        },
+        "short-term-memory": {
+          "count": 6,
+          "lineNumbers": [
+            48,
+            56,
+            85,
+            100,
+            111,
+            130
+          ]
+        },
+        "source-citations": {
+          "count": 6,
+          "lineNumbers": [
+            88,
+            136,
+            138,
+            146,
+            156,
+            170
+          ]
+        },
+        "terminal-execution": {
+          "count": 4,
+          "lineNumbers": [
+            65,
+            91,
+            92,
+            98
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "manus-cue",
+      "sourceId": "manus-cue-help",
+      "url": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0",
+      "checkedAt": "2026-12-31T22:48:25.247Z",
+      "visibleLines": 126,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          228
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 1,
+          "lineNumbers": [
+            190
+          ]
+        },
+        "agent-profiles": {
+          "count": 6,
+          "lineNumbers": [
+            42,
+            129,
+            130,
+            164,
+            169,
+            190
+          ]
+        },
+        "approval-gates": {
+          "count": 3,
+          "lineNumbers": [
+            79,
+            143,
+            148
+          ]
+        },
+        "audit-trails": {
+          "count": 3,
+          "lineNumbers": [
+            51,
+            95,
+            166
+          ]
+        },
+        "code-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-indexing": {
+          "count": 16,
+          "lineNumbers": [
+            10,
+            29,
+            36,
+            45,
+            47,
+            51,
+            62,
+            65,
+            84,
+            112,
+            114,
+            134
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 5,
+          "lineNumbers": [
+            0,
+            25,
+            56,
+            100,
+            130
+          ]
+        },
+        "decision-rules": {
+          "count": 3,
+          "lineNumbers": [
+            129,
+            130,
+            164
+          ]
+        },
+        "episodic-memory": {
+          "count": 1,
+          "lineNumbers": [
+            148
+          ]
+        },
+        "graph-rag": {
+          "count": 1,
+          "lineNumbers": [
+            92
+          ]
+        },
+        "permission-controls": {
+          "count": 3,
+          "lineNumbers": [
+            53,
+            143,
+            154
+          ]
+        },
+        "rag": {
+          "count": 4,
+          "lineNumbers": [
+            10,
+            184,
+            186,
+            190
+          ]
+        },
+        "reflection": {
+          "count": 1,
+          "lineNumbers": [
+            79
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 2,
+          "lineNumbers": [
+            21,
+            148
+          ]
+        },
+        "short-term-memory": {
+          "count": 4,
+          "lineNumbers": [
+            53,
+            100,
+            143,
+            186
+          ]
+        },
+        "source-citations": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "terminal-execution": {
+          "count": 7,
+          "lineNumbers": [
+            38,
+            121,
+            123,
+            127,
+            132,
+            162,
+            171
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "manus-cue",
+      "sourceId": "cue-help",
+      "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started",
+      "checkedAt": "2026-12-31T22:48:25.546Z",
+      "visibleLines": 53,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          92
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "agent-profiles": {
+          "count": 3,
+          "lineNumbers": [
+            35,
+            41,
+            56
+          ]
+        },
+        "approval-gates": {
+          "count": 3,
+          "lineNumbers": [
+            35,
+            59,
+            82
+          ]
+        },
+        "audit-trails": {
+          "count": 2,
+          "lineNumbers": [
+            44,
+            71
+          ]
+        },
+        "code-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-indexing": {
+          "count": 1,
+          "lineNumbers": [
+            10
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 1,
+          "lineNumbers": [
+            0
+          ]
+        },
+        "decision-rules": {
+          "count": 3,
+          "lineNumbers": [
+            35,
+            41,
+            56
+          ]
+        },
+        "episodic-memory": {
+          "count": 2,
+          "lineNumbers": [
+            44,
+            49
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 5,
+          "lineNumbers": [
+            35,
+            38,
+            54,
+            59,
+            82
+          ]
+        },
+        "rag": {
+          "count": 5,
+          "lineNumbers": [
+            10,
+            30,
+            35,
+            44,
+            49
+          ]
+        },
+        "reflection": {
+          "count": 1,
+          "lineNumbers": [
+            59
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 3,
+          "lineNumbers": [
+            19,
+            53,
+            78
+          ]
+        },
+        "short-term-memory": {
+          "count": 7,
+          "lineNumbers": [
+            26,
+            43,
+            44,
+            49,
+            59,
+            60,
+            77
+          ]
+        },
+        "source-citations": {
+          "count": 6,
+          "lineNumbers": [
+            26,
+            38,
+            53,
+            54,
+            77,
+            78
+          ]
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "siri",
+      "sourceId": "siri-news",
+      "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "checkedAt": "2026-12-31T22:48:25.829Z",
+      "visibleLines": 149,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          250
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "agent-profiles": {
+          "count": 15,
+          "lineNumbers": [
+            32,
+            40,
+            41,
+            42,
+            46,
+            47,
+            52,
+            118,
+            207,
+            226,
+            229,
+            230
+          ]
+        },
+        "approval-gates": {
+          "count": 2,
+          "lineNumbers": [
+            120,
+            154
+          ]
+        },
+        "audit-trails": {
+          "count": 6,
+          "lineNumbers": [
+            52,
+            71,
+            125,
+            195,
+            237,
+            243
+          ]
+        },
+        "code-execution": {
+          "count": 3,
+          "lineNumbers": [
+            117,
+            122,
+            125
+          ]
+        },
+        "content-indexing": {
+          "count": 15,
+          "lineNumbers": [
+            1,
+            23,
+            41,
+            52,
+            53,
+            54,
+            59,
+            125,
+            207,
+            208,
+            229,
+            237
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 6,
+          "lineNumbers": [
+            41,
+            46,
+            47,
+            229,
+            235,
+            236
+          ]
+        },
+        "decision-rules": {
+          "count": 3,
+          "lineNumbers": [
+            52,
+            218,
+            237
+          ]
+        },
+        "episodic-memory": {
+          "count": 27,
+          "lineNumbers": [
+            34,
+            40,
+            41,
+            42,
+            47,
+            60,
+            71,
+            74,
+            82,
+            88,
+            110,
+            117
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 7,
+          "lineNumbers": [
+            19,
+            43,
+            125,
+            149,
+            207,
+            218,
+            231
+          ]
+        },
+        "rag": {
+          "count": 24,
+          "lineNumbers": [
+            23,
+            41,
+            42,
+            47,
+            52,
+            53,
+            54,
+            59,
+            60,
+            115,
+            120,
+            125
+          ]
+        },
+        "reflection": {
+          "count": 10,
+          "lineNumbers": [
+            75,
+            77,
+            106,
+            113,
+            114,
+            115,
+            132,
+            154,
+            245,
+            247
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 10,
+          "lineNumbers": [
+            41,
+            47,
+            54,
+            149,
+            154,
+            218,
+            219,
+            229,
+            236,
+            239
+          ]
+        },
+        "short-term-memory": {
+          "count": 23,
+          "lineNumbers": [
+            41,
+            42,
+            46,
+            47,
+            52,
+            59,
+            60,
+            71,
+            74,
+            106,
+            118,
+            120
+          ]
+        },
+        "source-citations": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "terminal-execution": {
+          "count": 3,
+          "lineNumbers": [
+            60,
+            125,
+            242
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "url": "https://www.apple.com/newsroom/",
+      "checkedAt": "2026-12-31T22:48:26.163Z",
+      "visibleLines": 18,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          33
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "agent-profiles": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "approval-gates": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "audit-trails": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "code-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-indexing": {
+          "count": 2,
+          "lineNumbers": [
+            1,
+            23
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "episodic-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 1,
+          "lineNumbers": [
+            19
+          ]
+        },
+        "rag": {
+          "count": 1,
+          "lineNumbers": [
+            23
+          ]
+        },
+        "reflection": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "short-term-memory": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "source-citations": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "url": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode",
+      "releaseId": "perplexity:2026-11-06",
+      "checkedAt": "2026-12-31T22:48:26.772Z",
+      "visibleLines": 173,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          228
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 8,
+          "lineNumbers": [
+            2,
+            7,
+            9,
+            11,
+            15,
+            160,
+            165,
+            173
+          ]
+        },
+        "agent-profiles": {
+          "count": 14,
+          "lineNumbers": [
+            7,
+            18,
+            38,
+            43,
+            128,
+            131,
+            133,
+            147,
+            149,
+            151,
+            153,
+            154
+          ]
+        },
+        "approval-gates": {
+          "count": 14,
+          "lineNumbers": [
+            9,
+            18,
+            62,
+            66,
+            69,
+            74,
+            84,
+            103,
+            128,
+            131,
+            141,
+            149
+          ]
+        },
+        "audit-trails": {
+          "count": 4,
+          "lineNumbers": [
+            14,
+            58,
+            79,
+            82
+          ]
+        },
+        "code-execution": {
+          "count": 3,
+          "lineNumbers": [
+            22,
+            83,
+            123
+          ]
+        },
+        "content-indexing": {
+          "count": 36,
+          "lineNumbers": [
+            28,
+            31,
+            32,
+            61,
+            62,
+            72,
+            83,
+            86,
+            88,
+            92,
+            93,
+            96
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 2,
+          "lineNumbers": [
+            114,
+            119
+          ]
+        },
+        "decision-rules": {
+          "count": 6,
+          "lineNumbers": [
+            128,
+            131,
+            133,
+            149,
+            221,
+            222
+          ]
+        },
+        "episodic-memory": {
+          "count": 19,
+          "lineNumbers": [
+            9,
+            14,
+            18,
+            28,
+            58,
+            66,
+            86,
+            88,
+            90,
+            91,
+            96,
+            126
+          ]
+        },
+        "graph-rag": {
+          "count": 5,
+          "lineNumbers": [
+            51,
+            79,
+            82,
+            83,
+            85
+          ]
+        },
+        "permission-controls": {
+          "count": 12,
+          "lineNumbers": [
+            18,
+            38,
+            43,
+            79,
+            82,
+            84,
+            138,
+            142,
+            143,
+            149,
+            156,
+            157
+          ]
+        },
+        "rag": {
+          "count": 39,
+          "lineNumbers": [
+            42,
+            56,
+            58,
+            61,
+            66,
+            72,
+            83,
+            86,
+            88,
+            90,
+            91,
+            92
+          ]
+        },
+        "reflection": {
+          "count": 8,
+          "lineNumbers": [
+            9,
+            62,
+            84,
+            119,
+            125,
+            128,
+            131,
+            141
+          ]
+        },
+        "sandbox-controls": {
+          "count": 1,
+          "lineNumbers": [
+            123
+          ]
+        },
+        "semantic-memory": {
+          "count": 23,
+          "lineNumbers": [
+            9,
+            15,
+            18,
+            25,
+            35,
+            45,
+            55,
+            65,
+            76,
+            83,
+            85,
+            95
+          ]
+        },
+        "short-term-memory": {
+          "count": 33,
+          "lineNumbers": [
+            9,
+            28,
+            41,
+            56,
+            58,
+            60,
+            61,
+            62,
+            65,
+            66,
+            67,
+            69
+          ]
+        },
+        "source-citations": {
+          "count": 10,
+          "lineNumbers": [
+            42,
+            61,
+            122,
+            128,
+            132,
+            133,
+            168,
+            179,
+            203,
+            206
+          ]
+        },
+        "terminal-execution": {
+          "count": 3,
+          "lineNumbers": [
+            6,
+            84,
+            85
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "url": "https://www.perplexity.ai/changelog/personal-computer-for-all-users-on-mac",
+      "releaseId": "perplexity:2026-05-10",
+      "checkedAt": "2026-12-31T22:48:27.074Z",
+      "visibleLines": 84,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          108
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 1,
+          "lineNumbers": [
+            53
+          ]
+        },
+        "agent-profiles": {
+          "count": 9,
+          "lineNumbers": [
+            2,
+            7,
+            9,
+            11,
+            16,
+            24,
+            26,
+            28,
+            33
+          ]
+        },
+        "approval-gates": {
+          "count": 2,
+          "lineNumbers": [
+            23,
+            29
+          ]
+        },
+        "audit-trails": {
+          "count": 1,
+          "lineNumbers": [
+            42
+          ]
+        },
+        "code-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-indexing": {
+          "count": 8,
+          "lineNumbers": [
+            12,
+            13,
+            39,
+            42,
+            55,
+            58,
+            93,
+            100
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 1,
+          "lineNumbers": [
+            14
+          ]
+        },
+        "decision-rules": {
+          "count": 2,
+          "lineNumbers": [
+            101,
+            102
+          ]
+        },
+        "episodic-memory": {
+          "count": 6,
+          "lineNumbers": [
+            9,
+            12,
+            13,
+            26,
+            30,
+            42
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 2,
+          "lineNumbers": [
+            9,
+            23
+          ]
+        },
+        "rag": {
+          "count": 14,
+          "lineNumbers": [
+            9,
+            12,
+            13,
+            23,
+            26,
+            30,
+            39,
+            42,
+            55,
+            58,
+            59,
+            83
+          ]
+        },
+        "reflection": {
+          "count": 5,
+          "lineNumbers": [
+            19,
+            21,
+            24,
+            29,
+            50
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 5,
+          "lineNumbers": [
+            16,
+            33,
+            39,
+            43,
+            45
+          ]
+        },
+        "short-term-memory": {
+          "count": 5,
+          "lineNumbers": [
+            9,
+            12,
+            13,
+            26,
+            30
+          ]
+        },
+        "source-citations": {
+          "count": 3,
+          "lineNumbers": [
+            59,
+            83,
+            86
+          ]
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "url": "https://www.perplexity.ai/changelog/personal-computer-on-mac-launch-and-computer-updates---april-17-2026",
+      "releaseId": "perplexity:2026-04-16",
+      "checkedAt": "2026-12-31T22:48:27.411Z",
+      "visibleLines": 86,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          117
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 3,
+          "lineNumbers": [
+            33,
+            35,
+            62
+          ]
+        },
+        "agent-profiles": {
+          "count": 10,
+          "lineNumbers": [
+            2,
+            7,
+            9,
+            15,
+            21,
+            33,
+            43,
+            48,
+            52,
+            57
+          ]
+        },
+        "approval-gates": {
+          "count": 2,
+          "lineNumbers": [
+            21,
+            42
+          ]
+        },
+        "audit-trails": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "code-execution": {
+          "count": 2,
+          "lineNumbers": [
+            28,
+            33
+          ]
+        },
+        "content-indexing": {
+          "count": 6,
+          "lineNumbers": [
+            33,
+            42,
+            64,
+            67,
+            102,
+            109
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "decision-rules": {
+          "count": 3,
+          "lineNumbers": [
+            33,
+            110,
+            111
+          ]
+        },
+        "episodic-memory": {
+          "count": 3,
+          "lineNumbers": [
+            18,
+            40,
+            42
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 2,
+          "lineNumbers": [
+            21,
+            54
+          ]
+        },
+        "rag": {
+          "count": 10,
+          "lineNumbers": [
+            32,
+            33,
+            40,
+            42,
+            64,
+            67,
+            68,
+            92,
+            95,
+            102
+          ]
+        },
+        "reflection": {
+          "count": 3,
+          "lineNumbers": [
+            24,
+            28,
+            42
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 5,
+          "lineNumbers": [
+            23,
+            30,
+            42,
+            45,
+            57
+          ]
+        },
+        "short-term-memory": {
+          "count": 3,
+          "lineNumbers": [
+            33,
+            40,
+            42
+          ]
+        },
+        "source-citations": {
+          "count": 4,
+          "lineNumbers": [
+            54,
+            68,
+            92,
+            95
+          ]
+        },
+        "terminal-execution": {
+          "count": 1,
+          "lineNumbers": [
+            33
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "perplexity",
+      "sourceId": "perplexity-changelog",
+      "url": "https://www.perplexity.ai/changelog/what-we-shipped---march-13-2026",
+      "releaseId": "perplexity:2026-03-12",
+      "checkedAt": "2026-12-31T22:48:28.073Z",
+      "visibleLines": 128,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          153
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 4,
+          "lineNumbers": [
+            87,
+            90,
+            92,
+            98
+          ]
+        },
+        "agent-profiles": {
+          "count": 7,
+          "lineNumbers": [
+            2,
+            16,
+            32,
+            33,
+            36,
+            70,
+            89
+          ]
+        },
+        "approval-gates": {
+          "count": 6,
+          "lineNumbers": [
+            33,
+            36,
+            39,
+            85,
+            86,
+            87
+          ]
+        },
+        "audit-trails": {
+          "count": 7,
+          "lineNumbers": [
+            28,
+            33,
+            39,
+            71,
+            86,
+            87,
+            92
+          ]
+        },
+        "code-execution": {
+          "count": 6,
+          "lineNumbers": [
+            15,
+            22,
+            28,
+            33,
+            60,
+            77
+          ]
+        },
+        "content-indexing": {
+          "count": 21,
+          "lineNumbers": [
+            11,
+            14,
+            16,
+            22,
+            28,
+            38,
+            40,
+            57,
+            60,
+            63,
+            64,
+            65
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 1,
+          "lineNumbers": [
+            72
+          ]
+        },
+        "decision-rules": {
+          "count": 4,
+          "lineNumbers": [
+            33,
+            89,
+            146,
+            147
+          ]
+        },
+        "episodic-memory": {
+          "count": 1,
+          "lineNumbers": [
+            45
+          ]
+        },
+        "graph-rag": {
+          "count": 2,
+          "lineNumbers": [
+            53,
+            73
+          ]
+        },
+        "permission-controls": {
+          "count": 6,
+          "lineNumbers": [
+            9,
+            33,
+            39,
+            77,
+            87,
+            92
+          ]
+        },
+        "rag": {
+          "count": 26,
+          "lineNumbers": [
+            14,
+            22,
+            28,
+            38,
+            40,
+            45,
+            49,
+            54,
+            57,
+            60,
+            63,
+            64
+          ]
+        },
+        "reflection": {
+          "count": 4,
+          "lineNumbers": [
+            85,
+            86,
+            87,
+            89
+          ]
+        },
+        "sandbox-controls": {
+          "count": 1,
+          "lineNumbers": [
+            60
+          ]
+        },
+        "semantic-memory": {
+          "count": 12,
+          "lineNumbers": [
+            19,
+            31,
+            36,
+            43,
+            51,
+            53,
+            58,
+            66,
+            71,
+            84,
+            86,
+            89
+          ]
+        },
+        "short-term-memory": {
+          "count": 6,
+          "lineNumbers": [
+            9,
+            15,
+            22,
+            33,
+            45,
+            63
+          ]
+        },
+        "source-citations": {
+          "count": 14,
+          "lineNumbers": [
+            14,
+            42,
+            45,
+            49,
+            64,
+            71,
+            75,
+            77,
+            79,
+            84,
+            86,
+            104
+          ]
+        },
+        "terminal-execution": {
+          "count": 4,
+          "lineNumbers": [
+            42,
+            70,
+            81,
+            89
+          ]
+        }
+      }
+    },
+    {
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "releaseId": "siri:2026-12-14",
+      "checkedAt": "2026-12-31T22:48:28.400Z",
+      "visibleLines": 118,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          171
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "agent-profiles": {
+          "count": 14,
+          "lineNumbers": [
+            42,
+            43,
+            51,
+            56,
+            57,
+            65,
+            118,
+            119,
+            120,
+            153,
+            154,
+            156
+          ]
+        },
+        "approval-gates": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "audit-trails": {
+          "count": 2,
+          "lineNumbers": [
+            89,
+            168
+          ]
+        },
+        "code-execution": {
+          "count": 2,
+          "lineNumbers": [
+            118,
+            140
+          ]
+        },
+        "content-indexing": {
+          "count": 11,
+          "lineNumbers": [
+            1,
+            23,
+            43,
+            51,
+            52,
+            58,
+            68,
+            154,
+            156,
+            157,
+            163
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 1,
+          "lineNumbers": [
+            117
+          ]
+        },
+        "decision-rules": {
+          "count": 1,
+          "lineNumbers": [
+            130
+          ]
+        },
+        "episodic-memory": {
+          "count": 23,
+          "lineNumbers": [
+            47,
+            50,
+            51,
+            56,
+            65,
+            75,
+            76,
+            85,
+            89,
+            90,
+            92,
+            95
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 6,
+          "lineNumbers": [
+            19,
+            43,
+            47,
+            131,
+            154,
+            155
+          ]
+        },
+        "rag": {
+          "count": 6,
+          "lineNumbers": [
+            23,
+            51,
+            52,
+            130,
+            156,
+            157
+          ]
+        },
+        "reflection": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 8,
+          "lineNumbers": [
+            47,
+            51,
+            129,
+            130,
+            131,
+            132,
+            155,
+            156
+          ]
+        },
+        "short-term-memory": {
+          "count": 5,
+          "lineNumbers": [
+            42,
+            51,
+            135,
+            153,
+            156
+          ]
+        },
+        "source-citations": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "url": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/",
+      "releaseId": "siri:2026-10-26",
+      "checkedAt": "2026-12-31T22:48:28.814Z",
+      "visibleLines": 59,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          0,
+          95
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "agent-profiles": {
+          "count": 4,
+          "lineNumbers": [
+            38,
+            39,
+            59,
+            60
+          ]
+        },
+        "approval-gates": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "audit-trails": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "code-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-indexing": {
+          "count": 4,
+          "lineNumbers": [
+            1,
+            23,
+            40,
+            61
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 4,
+          "lineNumbers": [
+            38,
+            39,
+            59,
+            60
+          ]
+        },
+        "decision-rules": {
+          "count": 2,
+          "lineNumbers": [
+            49,
+            69
+          ]
+        },
+        "episodic-memory": {
+          "count": 2,
+          "lineNumbers": [
+            39,
+            60
+          ]
+        },
+        "graph-rag": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "permission-controls": {
+          "count": 3,
+          "lineNumbers": [
+            19,
+            49,
+            69
+          ]
+        },
+        "rag": {
+          "count": 7,
+          "lineNumbers": [
+            23,
+            39,
+            40,
+            49,
+            60,
+            61,
+            69
+          ]
+        },
+        "reflection": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 8,
+          "lineNumbers": [
+            39,
+            40,
+            49,
+            50,
+            60,
+            61,
+            69,
+            70
+          ]
+        },
+        "short-term-memory": {
+          "count": 4,
+          "lineNumbers": [
+            38,
+            39,
+            59,
+            60
+          ]
+        },
+        "source-citations": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "terminal-execution": {
+          "count": 0,
+          "lineNumbers": []
+        }
+      }
+    },
+    {
+      "agentId": "siri",
+      "sourceId": "siri-newsroom",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+      "releaseId": "siri:2026-06-08",
+      "checkedAt": "2026-12-31T22:48:29.079Z",
+      "visibleLines": 101,
+      "rewrittenOnly": false,
+      "rangePreview": [
+        [
+          32,
+          168
+        ]
+      ],
+      "scan": {
+        "agent-coordination": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "agent-profiles": {
+          "count": 15,
+          "lineNumbers": [
+            32,
+            41,
+            44,
+            53,
+            56,
+            59,
+            63,
+            64,
+            65,
+            92,
+            155,
+            156
+          ]
+        },
+        "approval-gates": {
+          "count": 2,
+          "lineNumbers": [
+            63,
+            163
+          ]
+        },
+        "audit-trails": {
+          "count": 2,
+          "lineNumbers": [
+            105,
+            106
+          ]
+        },
+        "code-execution": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "content-indexing": {
+          "count": 17,
+          "lineNumbers": [
+            41,
+            44,
+            53,
+            56,
+            59,
+            67,
+            70,
+            78,
+            92,
+            93,
+            113,
+            120
+          ]
+        },
+        "controlled-change-rollback": {
+          "count": 9,
+          "lineNumbers": [
+            40,
+            41,
+            47,
+            63,
+            70,
+            156,
+            162,
+            163,
+            167
+          ]
+        },
+        "decision-rules": {
+          "count": 2,
+          "lineNumbers": [
+            66,
+            165
+          ]
+        },
+        "episodic-memory": {
+          "count": 20,
+          "lineNumbers": [
+            41,
+            42,
+            44,
+            53,
+            56,
+            59,
+            63,
+            64,
+            65,
+            70,
+            81,
+            105
+          ]
+        },
+        "graph-rag": {
+          "count": 1,
+          "lineNumbers": [
+            96
+          ]
+        },
+        "permission-controls": {
+          "count": 4,
+          "lineNumbers": [
+            44,
+            92,
+            146,
+            159
+          ]
+        },
+        "rag": {
+          "count": 24,
+          "lineNumbers": [
+            41,
+            44,
+            53,
+            56,
+            59,
+            63,
+            64,
+            65,
+            67,
+            70,
+            78,
+            81
+          ]
+        },
+        "reflection": {
+          "count": 3,
+          "lineNumbers": [
+            101,
+            132,
+            135
+          ]
+        },
+        "sandbox-controls": {
+          "count": 0,
+          "lineNumbers": []
+        },
+        "semantic-memory": {
+          "count": 14,
+          "lineNumbers": [
+            41,
+            44,
+            53,
+            56,
+            59,
+            63,
+            64,
+            65,
+            67,
+            156,
+            159,
+            163
+          ]
+        },
+        "short-term-memory": {
+          "count": 32,
+          "lineNumbers": [
+            40,
+            41,
+            42,
+            44,
+            47,
+            50,
+            53,
+            56,
+            58,
+            59,
+            63,
+            64
+          ]
+        },
+        "source-citations": {
+          "count": 2,
+          "lineNumbers": [
+            44,
+            159
+          ]
+        },
+        "terminal-execution": {
+          "count": 5,
+          "lineNumbers": [
+            67,
+            70,
+            81,
+            166,
+            167
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1080 @@
+{
+  "waveId": "high-breadth",
+  "laneId": "emerging",
+  "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+  "packetSha256": "204b542fd11d65dec4d23c78844dfc083946c4c4b0f8b7981284b9fd68a5a3d3",
+  "reviewer": "cee03-review-dots",
+  "reviewedAt": "2026-12-31T22:53:08.025Z",
+  "outcome": "pass",
+  "reviewRef": "cee07-high-breadth-emerging-independent-review",
+  "dispositions": [
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-coordination",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "audit-trails",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "code-execution",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "content-indexing",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "controlled-change-rollback",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "decision-rules",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "episodic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "graph-rag",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "permission-controls",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "rag",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "reflection",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "sandbox-controls",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "short-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "source-citations",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "alien",
+      "targetKind": "v2-leaf",
+      "targetId": "terminal-execution",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-coordination",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "audit-trails",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "code-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "content-indexing",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "controlled-change-rollback",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "decision-rules",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "episodic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "graph-rag",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "permission-controls",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "rag",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "reflection",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "sandbox-controls",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "short-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "source-citations",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "fo",
+      "targetKind": "v2-leaf",
+      "targetId": "terminal-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-coordination",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "audit-trails",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "code-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "content-indexing",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "controlled-change-rollback",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "decision-rules",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "episodic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "graph-rag",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "permission-controls",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "rag",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "reflection",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "sandbox-controls",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "short-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "source-citations",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "instinct",
+      "targetKind": "v2-leaf",
+      "targetId": "terminal-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-coordination",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "audit-trails",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "code-execution",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "content-indexing",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "controlled-change-rollback",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "decision-rules",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "episodic-memory",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "graph-rag",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "permission-controls",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "rag",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "reflection",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "sandbox-controls",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-memory",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "short-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "source-citations",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "lindy",
+      "targetKind": "v2-leaf",
+      "targetId": "terminal-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-coordination",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "audit-trails",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "code-execution",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "content-indexing",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "controlled-change-rollback",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "decision-rules",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "episodic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "graph-rag",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "permission-controls",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "rag",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "reflection",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "sandbox-controls",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "poke",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-coordination",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "audit-trails",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "code-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "content-indexing",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "controlled-change-rollback",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "decision-rules",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "episodic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "graph-rag",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "permission-controls",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "rag",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "reflection",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "sandbox-controls",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "short-term-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "source-citations",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "tomo",
+      "targetKind": "v2-leaf",
+      "targetId": "terminal-execution",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-coordination",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "audit-trails",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "code-execution",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "content-indexing",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "controlled-change-rollback",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "decision-rules",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "episodic-memory",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "graph-rag",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "permission-controls",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "rag",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "reflection",
+      "outcome": "checked-no-qualifying-evidence",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "sandbox-controls",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-memory",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "short-term-memory",
+      "outcome": "documented",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "source-citations",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    },
+    {
+      "agentId": "town",
+      "targetKind": "v2-leaf",
+      "targetId": "terminal-execution",
+      "outcome": "partial",
+      "reviewRef": "cee07-high-breadth-emerging-independent-review"
+    }
+  ],
+  "materialPaths": [
+    {
+      "recordId": "cee-high-breadth-alien-approval-gates-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-alien-decision-rules-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-alien-permission-controls-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-alien-sandbox-controls-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-lindy-approval-gates-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-lindy-controlled-change-rollback-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-lindy-episodic-memory-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-lindy-permission-controls-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-lindy-rag-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-lindy-semantic-memory-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-lindy-source-citations-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-tomo-agent-coordination-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-tomo-approval-gates-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-town-agent-coordination-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-town-approval-gates-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-town-audit-trails-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-town-content-indexing-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-town-decision-rules-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-town-permission-controls-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-town-rag-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-town-semantic-memory-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    },
+    {
+      "recordId": "cee-high-breadth-town-short-term-memory-01",
+      "capabilityEntailment": true,
+      "mechanismEntailment": true
+    }
+  ],
+  "unresolvedKeys": [
+    "[\"alien\",\"v2-leaf\",\"agent-coordination\"]",
+    "[\"alien\",\"v2-leaf\",\"agent-profiles\"]",
+    "[\"alien\",\"v2-leaf\",\"audit-trails\"]",
+    "[\"alien\",\"v2-leaf\",\"code-execution\"]",
+    "[\"alien\",\"v2-leaf\",\"content-indexing\"]",
+    "[\"alien\",\"v2-leaf\",\"controlled-change-rollback\"]",
+    "[\"alien\",\"v2-leaf\",\"episodic-memory\"]",
+    "[\"alien\",\"v2-leaf\",\"graph-rag\"]",
+    "[\"alien\",\"v2-leaf\",\"rag\"]",
+    "[\"alien\",\"v2-leaf\",\"reflection\"]",
+    "[\"alien\",\"v2-leaf\",\"semantic-memory\"]",
+    "[\"alien\",\"v2-leaf\",\"short-term-memory\"]",
+    "[\"alien\",\"v2-leaf\",\"source-citations\"]",
+    "[\"alien\",\"v2-leaf\",\"terminal-execution\"]",
+    "[\"fo\",\"v2-leaf\",\"agent-coordination\"]",
+    "[\"fo\",\"v2-leaf\",\"agent-profiles\"]",
+    "[\"fo\",\"v2-leaf\",\"approval-gates\"]",
+    "[\"fo\",\"v2-leaf\",\"audit-trails\"]",
+    "[\"fo\",\"v2-leaf\",\"code-execution\"]",
+    "[\"fo\",\"v2-leaf\",\"content-indexing\"]",
+    "[\"fo\",\"v2-leaf\",\"controlled-change-rollback\"]",
+    "[\"fo\",\"v2-leaf\",\"decision-rules\"]",
+    "[\"fo\",\"v2-leaf\",\"episodic-memory\"]",
+    "[\"fo\",\"v2-leaf\",\"graph-rag\"]",
+    "[\"fo\",\"v2-leaf\",\"permission-controls\"]",
+    "[\"fo\",\"v2-leaf\",\"rag\"]",
+    "[\"fo\",\"v2-leaf\",\"reflection\"]",
+    "[\"fo\",\"v2-leaf\",\"sandbox-controls\"]",
+    "[\"fo\",\"v2-leaf\",\"semantic-memory\"]",
+    "[\"fo\",\"v2-leaf\",\"short-term-memory\"]",
+    "[\"fo\",\"v2-leaf\",\"source-citations\"]",
+    "[\"fo\",\"v2-leaf\",\"terminal-execution\"]",
+    "[\"instinct\",\"v2-leaf\",\"agent-coordination\"]",
+    "[\"instinct\",\"v2-leaf\",\"agent-profiles\"]",
+    "[\"instinct\",\"v2-leaf\",\"approval-gates\"]",
+    "[\"instinct\",\"v2-leaf\",\"audit-trails\"]",
+    "[\"instinct\",\"v2-leaf\",\"code-execution\"]",
+    "[\"instinct\",\"v2-leaf\",\"content-indexing\"]",
+    "[\"instinct\",\"v2-leaf\",\"controlled-change-rollback\"]",
+    "[\"instinct\",\"v2-leaf\",\"decision-rules\"]",
+    "[\"instinct\",\"v2-leaf\",\"episodic-memory\"]",
+    "[\"instinct\",\"v2-leaf\",\"graph-rag\"]",
+    "[\"instinct\",\"v2-leaf\",\"permission-controls\"]",
+    "[\"instinct\",\"v2-leaf\",\"rag\"]",
+    "[\"instinct\",\"v2-leaf\",\"reflection\"]",
+    "[\"instinct\",\"v2-leaf\",\"sandbox-controls\"]",
+    "[\"instinct\",\"v2-leaf\",\"semantic-memory\"]",
+    "[\"instinct\",\"v2-leaf\",\"short-term-memory\"]",
+    "[\"instinct\",\"v2-leaf\",\"source-citations\"]",
+    "[\"instinct\",\"v2-leaf\",\"terminal-execution\"]",
+    "[\"lindy\",\"v2-leaf\",\"agent-coordination\"]",
+    "[\"lindy\",\"v2-leaf\",\"agent-profiles\"]",
+    "[\"lindy\",\"v2-leaf\",\"audit-trails\"]",
+    "[\"lindy\",\"v2-leaf\",\"code-execution\"]",
+    "[\"lindy\",\"v2-leaf\",\"content-indexing\"]",
+    "[\"lindy\",\"v2-leaf\",\"decision-rules\"]",
+    "[\"lindy\",\"v2-leaf\",\"graph-rag\"]",
+    "[\"lindy\",\"v2-leaf\",\"reflection\"]",
+    "[\"lindy\",\"v2-leaf\",\"sandbox-controls\"]",
+    "[\"lindy\",\"v2-leaf\",\"short-term-memory\"]",
+    "[\"lindy\",\"v2-leaf\",\"terminal-execution\"]",
+    "[\"poke\",\"v2-leaf\",\"agent-coordination\"]",
+    "[\"poke\",\"v2-leaf\",\"agent-profiles\"]",
+    "[\"poke\",\"v2-leaf\",\"audit-trails\"]",
+    "[\"poke\",\"v2-leaf\",\"code-execution\"]",
+    "[\"poke\",\"v2-leaf\",\"content-indexing\"]",
+    "[\"poke\",\"v2-leaf\",\"controlled-change-rollback\"]",
+    "[\"poke\",\"v2-leaf\",\"decision-rules\"]",
+    "[\"poke\",\"v2-leaf\",\"episodic-memory\"]",
+    "[\"poke\",\"v2-leaf\",\"graph-rag\"]",
+    "[\"poke\",\"v2-leaf\",\"permission-controls\"]",
+    "[\"poke\",\"v2-leaf\",\"rag\"]",
+    "[\"poke\",\"v2-leaf\",\"reflection\"]",
+    "[\"poke\",\"v2-leaf\",\"sandbox-controls\"]",
+    "[\"poke\",\"v2-leaf\",\"semantic-memory\"]",
+    "[\"tomo\",\"v2-leaf\",\"agent-profiles\"]",
+    "[\"tomo\",\"v2-leaf\",\"audit-trails\"]",
+    "[\"tomo\",\"v2-leaf\",\"code-execution\"]",
+    "[\"tomo\",\"v2-leaf\",\"content-indexing\"]",
+    "[\"tomo\",\"v2-leaf\",\"controlled-change-rollback\"]",
+    "[\"tomo\",\"v2-leaf\",\"decision-rules\"]",
+    "[\"tomo\",\"v2-leaf\",\"episodic-memory\"]",
+    "[\"tomo\",\"v2-leaf\",\"graph-rag\"]",
+    "[\"tomo\",\"v2-leaf\",\"permission-controls\"]",
+    "[\"tomo\",\"v2-leaf\",\"rag\"]",
+    "[\"tomo\",\"v2-leaf\",\"reflection\"]",
+    "[\"tomo\",\"v2-leaf\",\"sandbox-controls\"]",
+    "[\"tomo\",\"v2-leaf\",\"semantic-memory\"]",
+    "[\"tomo\",\"v2-leaf\",\"short-term-memory\"]",
+    "[\"tomo\",\"v2-leaf\",\"source-citations\"]",
+    "[\"tomo\",\"v2-leaf\",\"terminal-execution\"]",
+    "[\"town\",\"v2-leaf\",\"agent-profiles\"]",
+    "[\"town\",\"v2-leaf\",\"code-execution\"]",
+    "[\"town\",\"v2-leaf\",\"controlled-change-rollback\"]",
+    "[\"town\",\"v2-leaf\",\"episodic-memory\"]",
+    "[\"town\",\"v2-leaf\",\"graph-rag\"]",
+    "[\"town\",\"v2-leaf\",\"reflection\"]",
+    "[\"town\",\"v2-leaf\",\"sandbox-controls\"]",
+    "[\"town\",\"v2-leaf\",\"source-citations\"]",
+    "[\"town\",\"v2-leaf\",\"terminal-execution\"]"
+  ]
+}
