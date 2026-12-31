@@ -11,7 +11,8 @@ const compile=(module,imports={})=>{
 };
 const contract=compile('capability-assessment-contract'),profile=compile('capability-profile'),assessment=compile('capability-assessment',{'capability-assessment-contract':contract,'capability-profile':profile});
 const {projectCanonicalProfiles,selectCapabilityAssessment}=await import(assessment);
-const {defaultAtlasFilters:f,canonicalTargets,domainTargets,visibleAgents,selectedComparisonAgents,presentAssessment,evaluateAtlasCell,displayModeCounts}=await import(compile('capability-atlas-view',{'capability-assessment-contract':contract,'capability-assessment':assessment}));
+const detail=compile('capability-evidence-detail',{'capability-assessment':assessment});
+const {defaultAtlasFilters:f,canonicalTargets,domainTargets,visibleAgents,selectedComparisonAgents,presentAssessment,evaluateAtlasCell,displayModeCounts,resolveAtlasPathRecords}=await import(compile('capability-atlas-view',{'capability-assessment-contract':contract,'capability-assessment':assessment,'capability-evidence-detail':detail}));
 const catalog=json('catalog'),legacy=json('capabilities'),taxonomy=json('capability-taxonomy-v2'),records=json('capability-assessments').records,coverage=json('capability-assessment-coverage').cells;
 const rows=canonicalTargets(legacy);
 test('C311 canonical agent-first profiles: all 21 identities, six ordered themes and all 18 ordered capabilities, default includes unknowns',()=>{
@@ -72,4 +73,28 @@ test('C311 contradictory scope, unsupported, withdrawal and scope mismatch retai
  const scoped=evaluateAtlasCell([base],[],'hermes',t,{...f,scopeValue:'cloud'});assert.equal(scoped.groups.find(g=>g.mode==='native').items.length,0);assert(scoped.groups.find(g=>g.mode==='unverified').items.some(i=>i.path.applicability==='outside-scope'));
  const stale=presentAssessment(selectCapabilityAssessment([base],[],target,{asOf:'2027-02-01',maxAgeDays:1}),f);
  assert(stale.groups.find(g=>g.mode==='unverified').items.some(i=>i.detail?.freshness==='stale'));
+});
+
+test('C311 rendered path source links use C307 exact reviewed source resolution; unsafe and foreign references never render',()=>{
+ const context={catalog,legacy,taxonomy,releases:json('releases'),changes:json('changes'),mappings:json('mappings'),market:json('market-coverage')};
+ const actual=records.find(r=>r.agentId==='hermes'&&r.targetKind==='legacy'&&r.targetId==='persistent-memory');
+ assert(actual);
+ const query={agentId:actual.agentId,targetKind:actual.targetKind,targetId:actual.targetId};
+ const resolve=r=>{
+  const selected=selectCapabilityAssessment([r],[],query);
+  const item=presentAssessment(selected,f).groups.find(g=>g.mode===r.mode).items[0];
+  return resolveAtlasPathRecords(context,selected,item);
+ };
+ const valid=resolve(actual);
+ assert.equal(valid.unresolved,false);
+ assert.equal(valid.records.get(actual.id).references[0].link.href,actual.evidenceRefs[0].url);
+ const invalid=[
+  ...['javascript:alert(1)','http://hermesagent.com/docs/user-guide/features/memory','https:/hermesagent.com/docs/user-guide/features/memory','https://user:pass@hermesagent.com/docs/user-guide/features/memory','https://hermesagent.com:8443/docs/user-guide/features/memory','https://hermesagent.com\\docs/user-guide/features/memory','https://hermesagent.com/docs/../bad','https://hermesagent.com/docs/%2e%2e/bad','https://hermesagent.com/docs/user-guide/features/memory\n','https://evil.invalid/docs'].map(url=>({...actual.evidenceRefs[0],url})),
+  {...actual.evidenceRefs[0],sourceId:'unknown-source'},
+  {...actual.evidenceRefs[0],sourceId:catalog.agents.find(a=>a.id==='dots').sources[0].id},
+ ];
+ for(const ref of invalid){
+  const result=resolve({...actual,evidenceRefs:[ref]});assert.equal(result.unresolved,true,JSON.stringify(ref));
+  const row=result.records.get(actual.id);assert(row===undefined||row.resolution==='unresolved');assert(!row?.references.some(r=>r.state==='resolved'),JSON.stringify(ref));
+ }
 });

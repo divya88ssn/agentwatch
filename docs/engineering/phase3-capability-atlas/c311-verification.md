@@ -17,3 +17,13 @@ Base: `cd0a424cfbc6d3d15b87bf3b5f8ec4b05aba2cec`, tree `7367ac872fb5dd6ccaf0783d
 ## Scope and findings
 
 The 87 reviewed scoped documentary records are sufficient to exercise concrete and partial paths; the UI must not infer evidence for the many unreached cells or crosswalk relationships. Review of path mode labels, counts, responsive layout and accessible interaction should focus on these constraints. This is a C311-only change, not completion of P3-03 or Phase 3.
+
+## Independent review correction — source link security
+
+The [initial independent review](https://github.com/divya88ssn/agentwatch/pull/44#issuecomment-8257533297) of exact head `8b73acb1110c051c6288432f554fd3736cfab617` found one blocking issue: the inline RecordCard constructed a clickable HTTP(S) link from raw source references rather than using reviewed C307 provenance resolution. It independently passed all 105 profile/viewport cases and filters.
+
+Correction: inline PathCard now calls `resolveAtlasPathRecords` with the exact C306 assessment/query, scoped path key and selected mode, backed by C307 `buildCapabilityEvidenceDetail` against canonical catalog, taxonomy, releases, changes, mappings and market context. RecordCard renders only the C307 resolved `reference.link.href`, preserving the original approved HTTPS URL rather than normalization; unresolved records display a reason and no link. A regression using actual reviewed Hermes evidence exercises the exact render helper against malformed absolute URL, HTTP, JS, userinfo, nondefault port, backslash, control character, unapproved/encoded descendant and unknown/cross-agent source IDs. Invalid resolution is qualified unverified, not support. No C312 routes added.
+
+Combined revision includes the accepted C314 integration head `93bf75e4bde40e29f1f276a87fd85019e2fb9217`, tree `54e59b77de305abf7571837b105d3af327d506d9`. C314 files and task ledger preserved. C311 candidate exact revised head awaits independent re-review; no author acceptance or canonical publication.
+
+Re-executed: 7/7 designated tests; full CI 167/167 tests, all six validators and build; C314 partition validator, strict task/phase status, diff check passed. Author browser smoke on rebuilt combined tree passed all 105 profile/viewport combinations, 13 domain/facet selectors at 320, comparison/filter intersection/reset/keyboard and no exceptions. C321 remains formal QA.

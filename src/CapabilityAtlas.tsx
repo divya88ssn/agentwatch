@@ -3,14 +3,16 @@ import type {Catalog,CapabilitiesDataset} from './types';
 import type {TaxonomyV2} from './capability-profile';
 import type {AssessmentRecord,CoverageCell,ImplementationMode} from './capability-assessment-contract';
 import {IMPLEMENTATION_MODES,EVIDENCE_STATES,LIFECYCLES} from './capability-assessment-contract';
+import type {EvidenceDetailContext,RecordEvidenceDetail} from './capability-evidence-detail';
+import type {CapabilityAssessment} from './capability-assessment';
 import {summarizeCanonicalProfileModes} from './capability-mode-distribution';
-import {canonicalProfile,canonicalTargets,domainTargets,defaultAtlasFilters,displayModeCounts,evaluateAtlasCell,presentAssessment,selectedComparisonAgents,visibleAgents,targetKey,modeLabel,evidenceLabel,lifecycleLabel,statusLabel} from './capability-atlas-view';
+import {canonicalProfile,canonicalTargets,domainTargets,defaultAtlasFilters,displayModeCounts,evaluateAtlasCell,presentAssessment,resolveAtlasPathRecords,selectedComparisonAgents,visibleAgents,targetKey,modeLabel,evidenceLabel,lifecycleLabel,statusLabel} from './capability-atlas-view';
 import type {AtlasCell,AtlasFilters,AtlasTarget,PathDisplay} from './capability-atlas-view';
 import './capability-atlas.css';
-type Props={catalog:Catalog;legacy:CapabilitiesDataset;taxonomy:TaxonomyV2;records:AssessmentRecord[];coverage:CoverageCell[];openHistorical:(id:string)=>void};
+type Props={catalog:Catalog;legacy:CapabilitiesDataset;taxonomy:TaxonomyV2;records:AssessmentRecord[];coverage:CoverageCell[];evidenceContext:EvidenceDetailContext;openHistorical:(id:string)=>void};
 type View='agents'|'domains'|'compare';
 
-function RecordCard({record}:{record:AssessmentRecord}){
+function RecordCard({record,resolved}:{record:AssessmentRecord;resolved?:RecordEvidenceDetail}){
  const scope=record.scope;
  const fields=([['Product',scope.product],['Version',scope.version],['Plan',scope.plan],['Platform',scope.platform],['Geography',scope.geography],['Deployment',scope.deployment]] as const);
  return <article className="atlas-v2-record">
@@ -20,24 +22,25 @@ function RecordCard({record}:{record:AssessmentRecord}){
   <p><b>Prerequisites:</b> {scope.prerequisites.length?scope.prerequisites.join('; '):'Not specified'}</p><p><b>Permissions:</b> {scope.permissions.length?scope.permissions.join('; '):'Not specified'}</p>
   {record.limitations.length>0&&<p><b>Limitations:</b> {record.limitations.join('; ')}</p>}
   <p className="small-note">Checked {record.checkedAt} · source date {record.sourcePublishedAt??'not specified'}</p>
-  {record.evidenceRefs.map((ref,i)=>{let href:string|undefined;try{const u=new URL(ref.url);if(u.protocol==='https:'||u.protocol==='http:')href=u.href}catch{/* unsafe/invalid link omitted */}return <p className="small-note" key={i}>{href?<a href={href} target="_blank" rel="noopener noreferrer">Official source ↗</a>:'Source link unavailable'} {ref.locator?<>· {ref.locator}</>:null}</p>})}
+  {!resolved||resolved.resolution!=='resolved'?<p className="small-note">Source evidence unresolved — no clickable link.</p>:resolved.references.map((ref,i)=><p className="small-note" key={i}>{ref.state==='resolved'?<><a href={ref.link.href} target="_blank" rel="noopener noreferrer">Official source ↗</a> {ref.locator?<>· {ref.locator}</>:null}</>:<>Source link unavailable: {ref.reason}</>}</p>)}
  </article>
 }
-function PathCard({item}:{item:PathDisplay}){
+function PathCard({item,assessment,context}:{item:PathDisplay;assessment:CapabilityAssessment;context:EvidenceDetailContext}){
  const {path,detail,records,reason}=item;
- const status=detail?.status??path.status;
+ const qualification=resolveAtlasPathRecords(context,assessment,item);
+ const status=qualification.unresolved?'unverified':detail?.status??path.status;
  return <div className="atlas-v2-path"><div className="atlas-v2-badges"><span className="atlas-v2-chip">{statusLabel[status]}</span><span className="atlas-v2-chip">{detail?.freshness??path.freshness}</span><span className="atlas-v2-chip">{path.applicability.replaceAll('-',' ')}</span></div>
-  <p className="small-note">{reason}</p>
-  {records.map(r=><RecordCard key={r.id} record={r}/>)}
+  <p className="small-note">{qualification.reason??reason}</p>
+  {records.map(r=><RecordCard key={r.id} record={r} resolved={qualification.records.get(r.id)}/>)}
   {!records.length&&<p className="small-note">No qualifying current record for these filters.</p>}
  </div>
 }
-function Cell({cell,compact=false}:{cell:AtlasCell;compact?:boolean}){
+function Cell({cell,context,compact=false}:{cell:AtlasCell;context:EvidenceDetailContext;compact?:boolean}){
  const groups=cell.groups.filter(g=>g.items.length||g.placeholder!==null);
  return <div className={'atlas-v2-cell'+(compact?' compact':'')}>
   <p className="atlas-v2-coverage"><b>{cell.coverageLabel}</b>{cell.assessment.coverage?.checkedAt?<> · checked {cell.assessment.coverage.checkedAt.slice(0,10)}</>:null}</p>
   {!groups.length?<p className="empty">No paths match these filters.</p>:groups.map(g=><section data-mode={g.mode} className={'atlas-v2-mode '+g.mode} key={g.mode}><h5>{modeLabel[g.mode]}</h5>{g.placeholder!==null&&<p className="small-note">{g.placeholder}</p>}
-   {g.items.map(item=><PathCard key={item.path.key+':'+g.mode+':'+(item.detail?.mode??'unresolved')} item={item}/>)}
+   {g.items.map(item=><PathCard key={item.path.key+':'+g.mode+':'+(item.detail?.mode??'unresolved')} item={item} context={context} assessment={cell.assessment}/>)}
   </section>)}
  </div>
 }
@@ -57,7 +60,7 @@ function FilterPanel({filters,setFilters,records}:{filters:AtlasFilters;setFilte
 function ModeCounts({counts}:{counts:Record<ImplementationMode,number>}){
  return <div className="atlas-v2-counts" aria-label="Distinct visible capability counts by mode">{IMPLEMENTATION_MODES.map(m=><div key={m}><b>{counts[m]}</b><span>{modeLabel[m]}</span></div>)}</div>
 }
-export function CapabilityAtlas({catalog,legacy,taxonomy,records,coverage,openHistorical}:Props){
+export function CapabilityAtlas({catalog,legacy,taxonomy,records,coverage,evidenceContext,openHistorical}:Props){
  const [view,setView]=useState<View>('agents'),[agentId,setAgentId]=useState(catalog.agents[0].id),[category,setCategory]=useState('all'),[query,setQuery]=useState('');
  const [filters,setFilters]=useState({...defaultAtlasFilters}),[theme,setTheme]=useState('all'),[domain,setDomain]=useState(taxonomy.domains[0].id),[comparisonKind,setComparisonKind]=useState<'canonical'|'granular'>('canonical'),[comparisonGroup,setComparisonGroup]=useState('all'),[comparisonTarget,setComparisonTarget]=useState('all');
  const [selected,setSelected]=useState<string[]>(catalog.agents.slice(0,2).map(a=>a.id));
@@ -93,18 +96,18 @@ export function CapabilityAtlas({catalog,legacy,taxonomy,records,coverage,openHi
    <header className="atlas-v2-heading"><div><h3>{agent.name}</h3><p>{agent.provider} · {catalog.categories.find(c=>c.id===agent.categoryId)?.name}</p><p>{reviewedCells.length} / 18 canonical research dispositions independently reviewed · {latestCheck?'latest check '+latestCheck.slice(0,10):'no reviewed check yet'}. Incomplete or not-attempted cells remain unknown.</p></div><label>Canonical theme<select aria-label="Canonical theme" value={theme} onChange={e=>setTheme(e.target.value)}><option value="all">All six themes</option>{legacy.themes.map(t=><option key={t.id} value={t.id}>{t.name}</option>)}</select></label></header>
    <p className="small-note" role="status">{visibleRows.length} / {fullSummary?.fullDenominator??18} canonical capabilities visible. Counts are nonexclusive, by distinct capability ID and visible mode group; plans and withdrawals are labeled separately on paths, not proof of current availability. Unknown and known can coexist.</p><ModeCounts counts={displayModeCounts(visibleRows)}/>
    {!visibleRows.length&&<p className="empty">No canonical capabilities match these filters.</p>}
-   {filteredRows.filter(g=>g.rows.length).map(g=><section className="atlas-v2-theme" data-theme={g.theme.id} key={g.theme.id}><h3>{g.theme.name}</h3><p className="small-note">{g.rows.length} / {legacy.capabilities.filter(c=>c.themeId===g.theme.id).length} rows visible · {g.theme.description}</p><ModeCounts counts={displayModeCounts(g.rows)}/>{g.rows.map(({target,cell})=><section data-capability={target.targetId} className="atlas-v2-row" key={target.targetId}><h4>{target.name}</h4><p>{target.description}</p><button className="text-button" onClick={()=>openHistorical(target.targetId)}>Historical release evidence →</button><Cell cell={cell}/></section>)}</section>)}
+   {filteredRows.filter(g=>g.rows.length).map(g=><section className="atlas-v2-theme" data-theme={g.theme.id} key={g.theme.id}><h3>{g.theme.name}</h3><p className="small-note">{g.rows.length} / {legacy.capabilities.filter(c=>c.themeId===g.theme.id).length} rows visible · {g.theme.description}</p><ModeCounts counts={displayModeCounts(g.rows)}/>{g.rows.map(({target,cell})=><section data-capability={target.targetId} className="atlas-v2-row" key={target.targetId}><h4>{target.name}</h4><p>{target.description}</p><button className="text-button" onClick={()=>openHistorical(target.targetId)}>Historical release evidence →</button><Cell cell={cell} context={evidenceContext}/></section>)}</section>)}
   </>)}
   {view==='domains'&&(!agent?<p className="empty">No matching agents.</p>:<>
     <h3>Domains — {agent.name}</h3><p className="small-note">12 domains · 56 granular leaves · one separate model/provider facet. No evidence transfers across related taxonomies.</p>
     <div className="atlas-v2-domain-select" aria-label="Browse domains">{domains.map(g=><button key={g.id} className="atlas-v2-btn" aria-pressed={group.id===g.id} onClick={()=>setDomain(g.id)}>{g.name} ({g.targets.length})</button>)}</div>
-    <section className="atlas-v2-theme"><h3>{group.name}</h3><p>{group.description}</p><p role="status" className="small-note">{domainRows.filter(r=>r.cell.hasMatch).length} / {group.targets.length} targets visible</p>{!domainRows.some(r=>r.cell.hasMatch)&&<p className="empty">No targets match these filters.</p>}{domainRows.filter(r=>r.cell.hasMatch).map(({target,cell})=><section data-capability={target.targetId} className="atlas-v2-row" key={targetKey(target)}><h4>{target.name}</h4><p>{target.description}</p>{target.excludes.length>0&&<p className="small-note">Excludes: {target.excludes.join('; ')}</p>}{taxonomy.legacyLinks.filter(l=>target.targetKind==='facet'?l.facetIds?.includes(target.targetId):l.leafIds.includes(target.targetId)).map(l=><p className="small-note" key={l.legacyCapabilityId}>Related canonical category: {legacy.capabilities.find(c=>c.id===l.legacyCapabilityId)?.name??l.legacyCapabilityId} ({l.relation}; discovery link only)</p>)}<Cell cell={cell}/></section>)}</section>
+    <section className="atlas-v2-theme"><h3>{group.name}</h3><p>{group.description}</p><p role="status" className="small-note">{domainRows.filter(r=>r.cell.hasMatch).length} / {group.targets.length} targets visible</p>{!domainRows.some(r=>r.cell.hasMatch)&&<p className="empty">No targets match these filters.</p>}{domainRows.filter(r=>r.cell.hasMatch).map(({target,cell})=><section data-capability={target.targetId} className="atlas-v2-row" key={targetKey(target)}><h4>{target.name}</h4><p>{target.description}</p>{target.excludes.length>0&&<p className="small-note">Excludes: {target.excludes.join('; ')}</p>}{taxonomy.legacyLinks.filter(l=>target.targetKind==='facet'?l.facetIds?.includes(target.targetId):l.leafIds.includes(target.targetId)).map(l=><p className="small-note" key={l.legacyCapabilityId}>Related canonical category: {legacy.capabilities.find(c=>c.id===l.legacyCapabilityId)?.name??l.legacyCapabilityId} ({l.relation}; discovery link only)</p>)}<Cell cell={cell} context={evidenceContext}/></section>)}</section>
   </>)}
   {view==='compare'&&<>
    <fieldset className="atlas-v2-filters"><legend>Comparison agents</legend><button className="atlas-v2-btn" onClick={()=>setSelected(catalog.agents.map(a=>a.id))}>Select all 21 agents</button><button className="atlas-v2-btn" onClick={()=>setSelected([])}>Clear selection</button><div className="atlas-v2-checks">{agents.map(a=><label key={a.id}><input type="checkbox" checked={selected.includes(a.id)} onChange={()=>toggle(a.id)}/>{a.name}</label>)}</div></fieldset>
    <fieldset className="atlas-v2-filters"><legend>Comparison targets</legend><label>Taxonomy<select aria-label="Taxonomy" value={comparisonKind} onChange={e=>{setComparisonKind(e.target.value as typeof comparisonKind);setComparisonGroup('all');setComparisonTarget('all')}}><option value="canonical">Canonical themes</option><option value="granular">Granular domains and facet</option></select></label><label>Theme or domain<select aria-label="Theme or domain" value={comparisonGroup} onChange={e=>{setComparisonGroup(e.target.value);setComparisonTarget('all')}}><option value="all">All groups</option>{matrixGroups.map(g=><option value={g.id} key={g.id}>{g.name}</option>)}</select></label><label>Capability<select aria-label="Capability" value={comparisonTarget} onChange={e=>setComparisonTarget(e.target.value)}><option value="all">All capabilities</option>{matrixGroups.filter(g=>comparisonGroup==='all'||g.id===comparisonGroup).flatMap(g=>g.targets).map(t=><option key={targetKey(t)} value={targetKey(t)}>{t.name}</option>)}</select></label></fieldset>
    <p className="small-note" role="status">{chosen.length} / {catalog.agents.length} selected agents in view · {matrix.length} / {comparisonKind==='canonical'?18:57} targets visible ({comparisonTargets.length} before path filtering). Cells are scoped observations, not global platform scores.</p>
-   {!chosen.length?<p className="empty">Select at least one matching agent to compare.</p>:!matrix.length?<p className="empty">No comparison targets match these filters.</p>:<div className="atlas-v2-table-wrap" tabIndex={0} role="region" aria-label="Scrollable side-by-side capability comparison"><table className="atlas-v2-table"><caption>Scoped capability comparison. Scroll horizontally for additional agent columns.</caption><thead><tr><th scope="col">Capability</th>{chosen.map(a=><th key={a.id} scope="col">{a.name}</th>)}</tr></thead><tbody>{matrix.map(row=><tr key={targetKey(row.target)}><th scope="row">{row.target.name}<p>{row.target.description}</p></th>{row.cells.map(({agent:a,cell})=><td key={a.id}><Cell cell={cell} compact/></td>)}</tr>)}</tbody></table></div>}
+   {!chosen.length?<p className="empty">Select at least one matching agent to compare.</p>:!matrix.length?<p className="empty">No comparison targets match these filters.</p>:<div className="atlas-v2-table-wrap" tabIndex={0} role="region" aria-label="Scrollable side-by-side capability comparison"><table className="atlas-v2-table"><caption>Scoped capability comparison. Scroll horizontally for additional agent columns.</caption><thead><tr><th scope="col">Capability</th>{chosen.map(a=><th key={a.id} scope="col">{a.name}</th>)}</tr></thead><tbody>{matrix.map(row=><tr key={targetKey(row.target)}><th scope="row">{row.target.name}<p>{row.target.description}</p></th>{row.cells.map(({agent:a,cell})=><td key={a.id}><Cell cell={cell} context={evidenceContext} compact/></td>)}</tr>)}</tbody></table></div>}
   </>}
  </div>
 }

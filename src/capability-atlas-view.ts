@@ -5,6 +5,8 @@ import { groupAssessmentModes, projectCanonicalProfiles, selectCapabilityAssessm
 import type { AssessedPath, CapabilityAssessment, ScopeSelection, ModeDetail } from './capability-assessment';
 import type { TaxonomyV2 } from './capability-profile';
 import type { Catalog, CapabilitiesDataset } from './types';
+import {buildCapabilityEvidenceDetail} from './capability-evidence-detail';
+import type {EvidenceDetailContext,RecordEvidenceDetail} from './capability-evidence-detail';
 
 export type AtlasFilters = {mode:'all'|ImplementationMode;evidence:'all'|EvidenceState;lifecycle:'all'|Lifecycle;scopeField:'deployment'|'platform'|'plan'|'version'|'geography';scopeValue:string};
 export const defaultAtlasFilters:AtlasFilters={mode:'all',evidence:'all',lifecycle:'all',scopeField:'deployment',scopeValue:''};
@@ -83,3 +85,16 @@ export function evaluateAtlasCell(records:AssessmentRecord[],coverage:CoverageCe
 /** Mode counts are distinct displayed target IDs; one row can qualify in multiple
  * groups, and a known scoped path may coexist with a partial/unknown remainder. */
 export const displayModeCounts=(rows:readonly {target:AtlasTarget;cell:AtlasCell}[])=>Object.fromEntries(IMPLEMENTATION_MODES.map(mode=>[mode,new Set(rows.filter(r=>r.cell.groups.some(g=>g.mode===mode&&(g.items.length||g.placeholder!==null))).map(r=>targetKey(r.target))).size])) as Record<ImplementationMode,number>;
+
+/** Resolve exactly the C306 path and mode selected for this card via C307.
+ * Never expose a raw evidence URL; only resolved same-agent source links. */
+export function resolveAtlasPathRecords(context:EvidenceDetailContext,assessment:CapabilityAssessment,item:PathDisplay){
+ const detail=buildCapabilityEvidenceDetail(context,assessment,assessment.query,{pathKey:item.path.key,...(item.detail?{mode:item.detail.mode}:{})});
+ const result=new Map<string,RecordEvidenceDetail>();
+ if(detail.state==='unresolved')return {records:result,unresolved:true,reason:detail.reason};
+ const path=detail.paths[0];
+ const resolved=[...path.modes.flatMap(m=>m.records),...path.plannedMetadata,...path.historicalEvidence,...path.unqualifiedMetadata];
+ for(const record of resolved)if(item.records.some(r=>r.id===record.record.id))result.set(record.record.id,record);
+ const unresolved=item.records.some(r=>result.get(r.id)?.resolution!=='resolved')||Boolean(item.detail&&path.modes.some(m=>m.resolution==='unresolved'));
+ return {records:result,unresolved,reason:unresolved?'One or more source references could not be resolved for this exact path; no support asserted.':null};
+}
