@@ -254,8 +254,8 @@
     ],
     "sourceScope": "Official canonical catalog source IDs and URLs frozen at the accepted baseline; exact registered pages, allowlisted product-specific descendants and exact linked release lineage only. Product-specific documentary entailment and independent review required. No use-case, community, commercial or private runtime evidence; new official sources require reviewed canonical addition and versioned scope approval.",
     "exclusionReason": "No agent excluded. Thirty-two other granular leaves remain outside the 24-leaf baseline; additional control actions and the provider facet outside the frozen model-provider control are not denominator cells. Subset modes exclude unassigned agents for candidate validation only; they never change the full baseline.",
-    "reviewStatus": "pending",
-    "reviewRef": null
+    "reviewStatus": "reviewed",
+    "reviewRef": "https://github.com/divya88ssn/agentwatch/pull/37#issuecomment-8256903136"
   },
   "cells": [
     {"agentId":"dots","targetKind":"legacy","targetId":"persistent-memory","status":"not-attempted","checkedAt":null,"lastSuccessAt":null,"sourceChecks":[],"searchScope":null,"limitations":["Bounded official-source research not started."],"nextAction":"Perform assigned bounded official-source check.","assessmentIds":[],"reviewRef":null},

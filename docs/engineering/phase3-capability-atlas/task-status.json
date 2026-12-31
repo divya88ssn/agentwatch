@@ -395,48 +395,52 @@
       "title": "Freeze three separate research matrices and pilot protocol",
       "specAcceptance": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21×18 canonical profile cells (378), separate 21×24 granular (504) and at least 21×7 control (147) with target-kind keys; Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims; Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c309-01",
           "criterion": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21×18 canonical profile cells (378), separate 21×24 granular (504) and at least 21×7 control (147) with target-kind keys",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c309-verification.md",
             "docs/engineering/phase3-capability-atlas/c309-research-protocol.md",
             "docs/engineering/phase3-capability-atlas/contracts/c309-coverage-freeze-v1.json",
             "scripts/validate-capability-coverage.mjs",
-            "tests/capability-coverage.test.mjs"
+            "tests/capability-coverage.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/37#issuecomment-8256903136",
+            "https://github.com/divya88ssn/agentwatch/commit/99f070b7914a464f4ddb7cf787563b1562575d06"
           ]
         },
         {
           "id": "c309-02",
           "criterion": "Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c309-verification.md",
             "docs/engineering/phase3-capability-atlas/c309-research-protocol.md",
             "docs/engineering/phase3-capability-atlas/contracts/c309-coverage-freeze-v1.json",
             "scripts/validate-capability-coverage.mjs",
-            "tests/capability-coverage.test.mjs"
+            "tests/capability-coverage.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/37#issuecomment-8256903136",
+            "https://github.com/divya88ssn/agentwatch/commit/99f070b7914a464f4ddb7cf787563b1562575d06"
           ]
         },
         {
           "id": "c309-03",
           "criterion": "Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "docs/engineering/phase3-capability-atlas/c309-verification.md",
             "docs/engineering/phase3-capability-atlas/c309-research-protocol.md",
             "docs/engineering/phase3-capability-atlas/contracts/c309-coverage-freeze-v1.json",
             "scripts/validate-capability-coverage.mjs",
-            "tests/capability-coverage.test.mjs"
+            "tests/capability-coverage.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/37#issuecomment-8256903136",
+            "https://github.com/divya88ssn/agentwatch/commit/99f070b7914a464f4ddb7cf787563b1562575d06"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head review of frozen manifest/source scope, bounded protocol and coverage validator; reconcile review and integrate before C310."
-      ]
+      "remaining": []
     },
     {
       "id": "C310",
