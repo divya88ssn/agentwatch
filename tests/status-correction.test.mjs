@@ -13,7 +13,7 @@ test('replay real previously reviewed Siri status correction without mutating ol
  assert.deepEqual(r.history.before,history.before);assert.deepEqual(r.history.after,history.after);
  assert.equal(r.history.state,'candidate-pending-review');assert.ok(r.history.requiresIndependentReview);assert.ok(r.history.requiresOwnerApproval);
  const again=applyStatusCorrection(catalog,r.candidate,proposal,history.priorAcceptedCommit);
- assert.equal(again.history.state,'already-applied-no-op');assert.deepEqual(again.candidate,r.candidate);
+ assert.equal(again.history.state,'already-applied-no-op-unverified-prior');assert.equal(again.history.priorMatchesAcceptedSnapshot,false);assert.equal(again.history.requiresIndependentReview,true);assert.equal(again.history.requiresOwnerApproval,false);assert.deepEqual(again.candidate,r.candidate);
 });
 test('reject stale base/prior fingerprint, source expansion and unsafe automatic approval',()=>{
  assert.throws(()=>applyStatusCorrection(catalog,prior,proposal,'a'.repeat(40)),/pending correction/);
@@ -23,4 +23,14 @@ test('reject stale base/prior fingerprint, source expansion and unsafe automatic
  assert.throws(()=>applyStatusCorrection(catalog,prior,{...proposal,after:{...proposal.after,url:'https://www.apple.com/newsroom/other'}},history.priorAcceptedCommit),/identity\/source correction/);
  const stale={...prior,entries:[{...history.before,title:'Different accepted title'}]};
  assert.throws(()=>applyStatusCorrection(catalog,stale,proposal,history.priorAcceptedCommit),/Accepted record changed/);
+});
+
+test('already-applied data no-op cannot certify caller-supplied historical before state',()=>{
+ const current={...prior,entries:[history.after]};
+ const fabricated={...history.before,title:'Synthetic alternative prior title'};
+ const r=applyStatusCorrection(catalog,current,{...proposal,before:fabricated,priorFingerprint:entryHash(fabricated)},history.priorAcceptedCommit);
+ assert.deepEqual(r.candidate,current);
+ assert.equal(r.history.priorMatchesAcceptedSnapshot,false);
+ assert.equal(r.history.requiresIndependentReview,true);
+ assert.equal(r.history.requiresOwnerApproval,false);
 });

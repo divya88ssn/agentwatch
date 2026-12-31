@@ -30,7 +30,7 @@ export function applyStatusCorrection(catalog,previous,proposal,baseSha){
  const alreadyApplied=current===next;
  const entries=alreadyApplied?previous.entries:previous.entries.map(e=>e.id===before.id?after:e).sort((a,b)=>b.date.localeCompare(a.date)||a.id.localeCompare(b.id));
  const candidate=validate(catalog,{...previous,entries});
- return {candidate,history:{schemaVersion:1,baseSha,entryId:before.id,priorFingerprint:proposal.priorFingerprint,afterFingerprint:next,before,after,sourceEvidence:proposal.sourceEvidence,rationale:proposal.rationale,state:alreadyApplied?'already-applied-no-op':'candidate-pending-review',requiresIndependentReview:!alreadyApplied,requiresOwnerApproval:!alreadyApplied}};
+ return {candidate,history:{schemaVersion:1,baseSha,entryId:before.id,priorFingerprint:proposal.priorFingerprint,afterFingerprint:next,before,after,sourceEvidence:proposal.sourceEvidence,rationale:proposal.rationale,state:alreadyApplied?'already-applied-no-op-unverified-prior':'candidate-pending-review',priorMatchesAcceptedSnapshot:!alreadyApplied,requiresIndependentReview:true,requiresOwnerApproval:!alreadyApplied}};
 }
 async function main(){
  const args=process.argv.slice(2);
