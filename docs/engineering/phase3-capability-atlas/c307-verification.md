@@ -17,3 +17,7 @@ Synthetic fixtures use fictional path titles/sections, not actual vendor asserti
 
 - Full `npm run ci` passed: 136/136 tests, five validators, production build.
 - Strict task and phase CLI text and JSON plus `git diff --check` exact base pass. C307 author implemented/partial; C301–306 remain passed (6/22, 18/66), 0/6 product requirements; no real reviewed coverage. Independent exact-head review before reconciliation.
+
+## Independent blocker correction (author revision)
+
+Initial review found that the platform URL parser accepts noncanonical HTTPS scheme forms without the required absolute authority delimiter (for example, `https:example.invalid/path` and `https:/example.invalid/path`), even though browser navigation can resolve these strings relative to the app. The revised browser rendering guard requires literal `https://` followed by a nonempty authority, rejects malformed single/no/triple slash forms, control characters, backslashes, insecure protocols and credentials before exposing any original href. Direct guard and end-to-end unresolved-mode regression cases cover the reported bypass. C305 uses the same parser assumption in its validator; that concern is handed off to the separate C308 validator lane, not silently changed here. C307 remains author-partial pending fresh exact-head review.

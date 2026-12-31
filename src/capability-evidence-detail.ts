@@ -57,6 +57,11 @@ const cmp=(a:string,b:string)=>a<b?-1:a>b?1:0;
  * Diagnostics never expose an unsafe URL as a clickable link.
  */
 export function safeEvidenceHref(value:string):string|null {
+  // URL() accepts noncanonical scheme forms (https:host/path, https:/host/path,
+  // https:///host/path), while a browser's href may resolve relative to the app.
+  // Require a literal absolute HTTPS authority before parsing; never return an
+  // original string that might navigate somewhere other than its validated URL.
+  if(typeof value!=='string'||!/^https:\/\/[^/?#\s\\]+(?:[/?#]|$)/i.test(value)||/[\x00-\x20\x7f]/.test(value))return null;
   try {
     const url=new URL(value);
     if(url.protocol!=='https:'||url.username||url.password||url.port||/[\s\\]/.test(value)||/%(?:2f|5c|2e)/i.test(url.pathname))return null;

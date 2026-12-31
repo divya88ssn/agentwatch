@@ -67,13 +67,14 @@ test('exact target kind/agent/control action and path scope; no cross-target or 
 });
 test('cross-agent, wrong official source, unsafe and generic provider descendant links fail closed',()=>{
  const ref=base.evidenceRefs[0];
- for(const patch of [{sourceId:'dots-help'},{sourceId:'absent'},{url:'https://hermesagent.com/docs-fake/fixture'},{url:'https://example.invalid/docs/fixture'},{url:'javascript:alert(1)'},{url:'https://user@hermesagent.com/docs'},{url:'https://hermesagent.com/docs/%2f..'},{url:'http://hermesagent.com/docs'}]){
+ for(const patch of [{sourceId:'dots-help'},{sourceId:'absent'},{url:'https://hermesagent.com/docs-fake/fixture'},{url:'https://example.invalid/docs/fixture'},{url:'javascript:alert(1)'},{url:'https://user@hermesagent.com/docs'},{url:'https://hermesagent.com/docs/%2f..'},{url:'http://hermesagent.com/docs'},{url:'https:hermesagent.com/docs/synthetic-fixture'},{url:'https:/hermesagent.com/docs/synthetic-fixture'},{url:'https:///hermesagent.com/docs/synthetic-fixture'},{url:'https://hermesagent.com/docs/synthetic-fixture\u0000'}]){
   const d=build([rec({evidenceRefs:[{...ref,...patch}]})]);assertResolved(d);const m=d.paths[0].modes[0];assert.equal(m.status,'unverified');assert.equal(m.documentedCurrent,false);assert.equal(m.records[0].references[0].state,'unresolved');assert.ok(!('link'in m.records[0].references[0]));
  }
  const siri={...target,agentId:'siri'},d=build([rec({...siri,scope:{...scope,product:'Siri AI'},evidenceRefs:[{sourceId:'siri-newsroom',url:'https://www.apple.com/newsroom/2026/12/unrelated-fixture',kind:'official-doc',locator:'Fixture'}]})],siri);
  assert.equal(d.paths[0].modes[0].status,'unverified');
- for(const u of ['javascript:alert(1)','https://user@x.invalid/','https://x.invalid:999/','http://x.invalid/','https://x.invalid/%2e%2f','https://x.invalid/ a'])assert.equal(safeEvidenceHref(u),null);
+ for(const u of ['javascript:alert(1)','https://user@x.invalid/','https://x.invalid:999/','http://x.invalid/','https://x.invalid/%2e%2f','https://x.invalid/ a','https:x.invalid/a','https:/x.invalid/a','https:///x.invalid/a','https:////x.invalid/a','https:\\x.invalid/a','https://x.invalid/a\u0000','https://x.invalid/a\u007f'])assert.equal(safeEvidenceHref(u),null);
  assert.equal(safeEvidenceHref('https://example.invalid/a#b'),'https://example.invalid/a#b');
+ assert.equal(safeEvidenceHref('HTTPS://example.invalid/a?b=c#d'),'HTTPS://example.invalid/a?b=c#d');
 });
 test('exact release/change/market-observation links and contextual legacy references cannot promote support',()=>{
  const q={agentId:'dots',targetKind:'legacy',targetId:'notifications'};
