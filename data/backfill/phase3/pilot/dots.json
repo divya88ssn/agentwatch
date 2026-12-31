@@ -29,7 +29,7 @@
       "assertion": "positive",
       "evidenceNote": "The help page distinguishes persistent dot memories from shared ChatGPT memory; dot context can influence later work.",
       "limitations": [
-        "Does not expose the stored dot-owned memory contents; reset deletes dot-owned memories."
+        "The checked docs do not establish an inspection mechanism for stored dot-owned memories; deleting the dot starts deleting those memories."
       ],
       "evidenceRefs": [
         {
@@ -280,7 +280,7 @@
       "assertion": "positive",
       "evidenceNote": "After desktop connection and explicit consent the dot can access files on that computer, including from its messaging channels.",
       "limitations": [
-        "Computer must remain online with app running; revocation stops access. No blanket cloud filesystem claim."
+        "Computer must remain online with app running; revocation stops access. This record is limited to access, not a specific manipulation operation or blanket cloud filesystem rights."
       ],
       "evidenceRefs": [
         {
@@ -343,7 +343,7 @@
       "targetId": "coding-delegation",
       "pathKey": "dots-coding-delegation",
       "pathTitle": "Codex cloud task handoff",
-      "pathSummary": "A dot can start Codex cloud tasks in an environment the user creates in Codex.",
+      "pathSummary": "A dot can start Codex cloud tasks in an environment the user creates in Codex. The help overview describes writing and testing an app change to produce work for review, and troubleshooting directs the user to files/results in the task that created them.",
       "scope": {
         "product": "ChatGPT dots",
         "version": null,
@@ -362,16 +362,16 @@
       "evidenceState": "documented-conditional",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "A dot can start Codex cloud tasks in an environment the user creates in Codex.",
+      "evidenceNote": "A dot can start Codex cloud tasks in an environment the user creates in Codex. The help overview describes writing and testing an app change to produce work for review, and troubleshooting directs the user to files/results in the task that created them.",
       "limitations": [
-        "Codex environment and allowance required; not cross-agent coordination."
+        "Coding-session handoff and task results only; Codex environment and allowance required. No general distinct-agent delegation or coordination asserted."
       ],
       "evidenceRefs": [
         {
           "sourceId": "dots-help",
           "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
           "kind": "official-doc",
-          "locator": "Can my dot use Codex cloud environments?; Can my dot use my own computer?"
+          "locator": "Can my dot use Codex cloud environments?; What can my dot help with?; I can\u2019t find my dot\u2019s work or files"
         }
       ],
       "checkedAt": "2026-12-31T14:40:14Z",
@@ -554,7 +554,7 @@
       "targetId": "long-term-memory",
       "pathKey": "dots-long-term-memory",
       "pathTitle": "Dot-owned memory persistence",
-      "pathSummary": "Dot-owned memories are maintained separately from ChatGPT memory settings and remain useful in ongoing work until reset.",
+      "pathSummary": "Dot-owned memories are maintained separately from ChatGPT memory settings and can inform ongoing work; deletion of the dot starts deletion of its saved memories.",
       "scope": {
         "product": "ChatGPT dots",
         "version": null,
@@ -571,9 +571,9 @@
       "evidenceState": "documented-conditional",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "Dot-owned memories are maintained separately from ChatGPT memory settings and remain useful in ongoing work until reset.",
+      "evidenceNote": "Dot-owned memories are maintained separately from ChatGPT memory settings and can inform ongoing work; deletion of the dot starts deletion of its saved memories.",
       "limitations": [
-        "Persistence is not inspection, export, edit or a documented memory subtype architecture."
+        "No specific retention period or guaranteed persistence until reset, inspection, export, edit, or memory subtype architecture is established."
       ],
       "evidenceRefs": [
         {
@@ -622,49 +622,6 @@
           "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
           "kind": "official-doc",
           "locator": "Working with your dot / How do I give my dot a task and follow its progress?"
-        }
-      ],
-      "checkedAt": "2026-12-31T14:40:14Z",
-      "sourcePublishedAt": null,
-      "observedEventDate": null,
-      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
-    },
-    {
-      "id": "dots-c310-v2-leaf-file-operations",
-      "agentId": "dots",
-      "targetKind": "v2-leaf",
-      "targetId": "file-operations",
-      "pathKey": "dots-file-operations",
-      "pathTitle": "Local file access only",
-      "pathSummary": "With an online authorized local computer, the dot can access files for local tasks.",
-      "scope": {
-        "product": "ChatGPT dots",
-        "version": null,
-        "plan": "ChatGPT Pro (eligible users)",
-        "platform": "Connected desktop",
-        "geography": "Supported regions",
-        "deployment": "Managed ChatGPT personal dot",
-        "prerequisites": [
-          "ChatGPT desktop app online and connected"
-        ],
-        "permissions": [
-          "Allow access"
-        ]
-      },
-      "mode": "configurable",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "With an online authorized local computer, the dot can access files for local tasks.",
-      "limitations": [
-        "The docs expressly support access; individual read/search/write/delete semantics and filesystem scope are not fully enumerated."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "dots-help",
-          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
-          "kind": "official-doc",
-          "locator": "Can my dot use my own computer?; My dot cannot use my computer or local tools"
         }
       ],
       "checkedAt": "2026-12-31T14:40:14Z",
@@ -993,7 +950,7 @@
       ],
       "searchScope": "Memory; What do Memory settings and Reset change?",
       "limitations": [
-        "Does not expose the stored dot-owned memory contents; reset deletes dot-owned memories."
+        "The checked docs do not establish an inspection mechanism for stored dot-owned memories; deleting the dot starts deleting those memories."
       ],
       "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
       "assessmentIds": [
@@ -1225,7 +1182,7 @@
       ],
       "searchScope": "Can my dot use my own computer?; My dot cannot use my computer or local tools",
       "limitations": [
-        "Computer must remain online with app running; revocation stops access. No blanket cloud filesystem claim."
+        "Computer must remain online with app running; revocation stops access. This record is limited to access, not a specific manipulation operation or blanket cloud filesystem rights."
       ],
       "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
       "assessmentIds": [
@@ -1272,12 +1229,12 @@
           "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:14Z",
-          "note": "Can my dot use Codex cloud environments?; Can my dot use my own computer?; A dot can start Codex cloud tasks in an environment the user creates in Codex."
+          "note": "Can my dot use Codex cloud environments?; What can my dot help with?; I can\u2019t find my dot\u2019s work or files; A dot can start Codex cloud tasks in an environment the user creates in Codex. The help overview describes writing and testing an app change to produce work for review, and troubleshooting directs the user to files/results in the task that created them."
         }
       ],
-      "searchScope": "Can my dot use Codex cloud environments?; Can my dot use my own computer?",
+      "searchScope": "Can my dot use Codex cloud environments?; What can my dot help with?; I can\u2019t find my dot\u2019s work or files",
       "limitations": [
-        "Codex environment and allowance required; not cross-agent coordination."
+        "Coding-session handoff and task results only; Codex environment and allowance required. No general distinct-agent delegation or coordination asserted."
       ],
       "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
       "assessmentIds": [
@@ -1592,12 +1549,12 @@
           "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:14Z",
-          "note": "Memory; What do Memory settings and Reset change?; Dot-owned memories are maintained separately from ChatGPT memory settings and remain useful in ongoing work until reset."
+          "note": "Memory; What do Memory settings and Reset change?; Dot-owned memories are maintained separately from ChatGPT memory settings and can inform ongoing work; deletion of the dot starts deletion of its saved memories."
         }
       ],
       "searchScope": "Memory; What do Memory settings and Reset change?",
       "limitations": [
-        "Persistence is not inspection, export, edit or a documented memory subtype architecture."
+        "No specific retention period or guaranteed persistence until reset, inspection, export, edit, or memory subtype architecture is established."
       ],
       "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
       "assessmentIds": [
@@ -1749,7 +1706,7 @@
       "agentId": "dots",
       "targetKind": "v2-leaf",
       "targetId": "file-operations",
-      "status": "documented",
+      "status": "checked-no-qualifying-evidence",
       "checkedAt": "2026-12-31T14:40:14Z",
       "lastSuccessAt": "2026-12-31T14:40:14Z",
       "sourceChecks": [
@@ -1758,17 +1715,29 @@
           "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
           "status": "checked",
           "checkedAt": "2026-12-31T14:40:14Z",
-          "note": "Can my dot use my own computer?; My dot cannot use my computer or local tools; With an online authorized local computer, the dot can access files for local tasks."
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Permissioned local file access is documented, but the checked sources do not specify a concrete manipulation operation or operation-specific scope."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Permissioned local file access is documented, but the checked sources do not specify a concrete manipulation operation or operation-specific scope."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
         }
       ],
-      "searchScope": "Can my dot use my own computer?; My dot cannot use my computer or local tools",
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: file-operations",
       "limitations": [
-        "The docs expressly support access; individual read/search/write/delete semantics and filesystem scope are not fully enumerated."
+        "Permissioned local file access is documented, but the checked sources do not specify a concrete manipulation operation or operation-specific scope."
       ],
-      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
-      "assessmentIds": [
-        "dots-c310-v2-leaf-file-operations"
-      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
       "reviewRef": "pending-c310-independent-review:dots-pilot-author"
     },
     {

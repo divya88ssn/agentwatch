@@ -18,7 +18,7 @@ The JSON candidate is the detailed reviewable evidence log, with exact source, s
 
 | Kind / target (probe if control) | Candidate disposition | Evidence rationale / gap |
 |---|---|---|
-| legacy / persistent-memory | documented | Does not expose the stored dot-owned memory contents; reset deletes dot-owned memories. |
+| legacy / persistent-memory | documented | The checked docs do not establish an inspection mechanism for stored dot-owned memories; deleting the dot starts deleting those memories. |
 | legacy / session-context | documented | Separate tasks do not automatically receive every prior dot conversation. |
 | legacy / state-recovery | checked-no-qualifying-evidence | Pausing/resuming dot or scheduled task does not prove recovered state or checkpoints after interruption. |
 | legacy / scheduled-tasks | documented | No exact minimum recurrence interval or scheduling SLA is specified. |
@@ -26,9 +26,9 @@ The JSON candidate is the detailed reviewable evidence log, with exact source, s
 | legacy / notifications | documented | The documentation does not guarantee notification latency or external channels. |
 | legacy / web-research | documented | Websites can block the cloud browser; access to paywalled or private material is not implied. |
 | legacy / external-connectors | documented | Available apps and granted actions vary; connection does not authorize all actions. |
-| legacy / file-access | documented | Computer must remain online with app running; revocation stops access. No blanket cloud filesystem claim. |
+| legacy / file-access | documented | Computer must remain online with app running; revocation stops access. This record is limited to access, not a specific manipulation operation or blanket cloud filesystem rights. |
 | legacy / tool-execution | documented | Only browser action execution is asserted; no universal tool permissions. |
-| legacy / coding-delegation | documented | Codex environment and allowance required; not cross-agent coordination. |
+| legacy / coding-delegation | documented | Coding-session handoff and task results only; Codex environment and allowance required. No general distinct-agent delegation or coordination asserted. |
 | legacy / multi-agent-coordination | checked-no-qualifying-evidence | Codex task creation and several concurrent projects do not prove coordination among distinct agents. |
 | legacy / evaluation-review | checked-no-qualifying-evidence | User review of output and example code testing are not dedicated agent-output evaluation mechanisms. |
 | legacy / human-approval | documented | User instructions do not grant app access or override built-in safety checks. |
@@ -38,12 +38,12 @@ The JSON candidate is the detailed reviewable evidence log, with exact source, s
 | legacy / interface-access | documented | Mobile web unsupported; eligibility varies by plan, region and workspace. |
 | v2-leaf / content-ingestion | checked-no-qualifying-evidence | Attachment and connected app access are described but not ingestion into a defined knowledge collection. |
 | v2-leaf / semantic-retrieval | checked-no-qualifying-evidence | Recall and ongoing context do not establish similarity-based retrieval. |
-| v2-leaf / long-term-memory | documented | Persistence is not inspection, export, edit or a documented memory subtype architecture. |
+| v2-leaf / long-term-memory | documented | No specific retention period or guaranteed persistence until reset, inspection, export, edit, or memory subtype architecture is established. |
 | v2-leaf / procedural-memory | checked-no-qualifying-evidence | Behavior learning from feedback does not establish persistent learned procedure retrieval. |
 | v2-leaf / task-planning | checked-no-qualifying-evidence | General task pursuit and deciding next steps are not a specifically documented structured planning mechanism. |
 | v2-leaf / task-decomposition | checked-no-qualifying-evidence | Complex projects and next steps do not establish explicit bounded subtask decomposition. |
 | v2-leaf / browser-execution | documented | Web access remains subject to site sign-in/blocking and safety gates. |
-| v2-leaf / file-operations | documented | The docs expressly support access; individual read/search/write/delete semantics and filesystem scope are not fully enumerated. |
+| v2-leaf / file-operations | checked-no-qualifying-evidence | Permissioned local file access is documented, but the checked sources do not specify a concrete manipulation operation or operation-specific scope. |
 | v2-leaf / mcp-client | checked-no-qualifying-evidence | Plugin connection is documented, not an MCP client and server protocol. |
 | v2-leaf / app-connectors | documented | Only supported connected apps and permitted actions; no generic MCP client implied. |
 | v2-leaf / recurring-execution | documented | No execution timing guarantee; separate scheduled work may continue after dot pause. |
@@ -75,6 +75,10 @@ The JSON candidate is the detailed reviewable evidence log, with exact source, s
 - Source announcement describes multi-model routing internally and specialist dots as a preview; this is not evidence of current user model-provider editing or multi-agent coordination.
 - Activity is a task progress timeline, not established recorded execution traces.
 - No source addition was accepted or scheduled. Out-of-scope linked articles on dot email and workplace management appear in the help article, but were not retrieved or used as evidence. A future reviewed registry change may consider these.
+
+## Candidate revision following independent review feedback
+
+The initial candidate drew four requested corrections: downgrade granular file operations to no qualifying evidence (permissioned access alone does not prove manipulation); retain legacy local file access in narrowly scoped terms; strengthen the coding-session handoff with documented code/test outcome and result lookup; qualify the memory inspection and retention statements to avoid negative or guaranteed retention claims. These changes refer to the original recorded page checks; no new source retrieval or altered check timestamp is claimed. The corrected candidate still needs independent re-review at its exact new head.
 
 ## Structural validation
 
