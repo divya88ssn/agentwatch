@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sha256": {
+    "src/capability-assessment-contract.ts": "ea1845892e63b2c29e13ee8ec7713415deb342057dd7a38fb66a6dd5c5d6378f",
+    "docs/engineering/phase3-capability-atlas/contracts/c304-v1.schema.json": "3fdba0282d49b1607701e4d98b27ea33967d6bf44e2ce06fc0f1dd40119c2623",
+    "tests/fixtures/c304-synthetic.ts": "f2f39b9b9acaaf4936e4ce581a096c412fc854fd6b5a5b2b746d4ab5f8fe39f2"
+  }
+}

@@ -130,30 +130,48 @@
       "id": "C304",
       "title": "Freeze scoped implementation-path and provenance contracts",
       "specAcceptance": "Implementation mode, evidence state, lifecycle, assertion, scope, dates, source and review references independently represented with explicit unknowns; stable agent, targetKind/targetId and scoped path key/title/summary; explicit legacy, granular, facet and control distinctions; Canonical IDs and multi-context/multi-mode/supersession semantics defined; release history and contextual legacy docs not rewritten; Independent contract review and exact schema fixture version pinned before UI, candidate pipeline or research.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "partial",
       "acceptance": [
         {
           "id": "c304-01",
           "criterion": "Implementation mode, evidence state, lifecycle, assertion, scope, dates, source and review references independently represented with explicit unknowns; stable agent, targetKind/targetId and scoped path key/title/summary; explicit legacy, granular, facet and control distinctions",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "src/capability-assessment-contract.ts",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-v1.schema.json",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-freeze.json",
+            "tests/capability-assessment-contract.test.mjs",
+            "docs/engineering/phase3-capability-atlas/c304-verification.md"
+          ]
         },
         {
           "id": "c304-02",
           "criterion": "Canonical IDs and multi-context/multi-mode/supersession semantics defined; release history and contextual legacy docs not rewritten",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "src/capability-assessment-contract.ts",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-v1.schema.json",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-freeze.json",
+            "tests/capability-assessment-contract.test.mjs",
+            "docs/engineering/phase3-capability-atlas/c304-verification.md"
+          ]
         },
         {
           "id": "c304-03",
           "criterion": "Independent contract review and exact schema fixture version pinned before UI, candidate pipeline or research",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "src/capability-assessment-contract.ts",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-v1.schema.json",
+            "docs/engineering/phase3-capability-atlas/contracts/c304-freeze.json",
+            "tests/capability-assessment-contract.test.mjs",
+            "docs/engineering/phase3-capability-atlas/c304-verification.md"
+          ]
         }
       ],
       "remaining": [
-        "Implement and independently verify C304 per F3-02; wait for verified C302 before execution."
+        "Independent exact-head contract and fixture review; reconcile C304 only after verified reviewer disposition. C305 validator and C309 manifest/coverage remain pending."
       ]
     },
     {

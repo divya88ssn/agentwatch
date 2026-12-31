@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "planned": {
+    "canonical": 378,
+    "granular": 504,
+    "controlsMinimum": 147
+  },
+  "manifest": null,
+  "cells": []
+}
