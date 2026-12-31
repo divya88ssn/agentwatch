@@ -602,30 +602,48 @@
       "id": "C313",
       "title": "Implement profile mode distribution and controllability comparison",
       "specAcceptance": "Reserved controls route and seven groups, filters by group/action/agent/evidence/scope; same canonical assessment data no duplicate support flags; link standalone controllability from agent profile and preserve comparison with multiple agents; canonical-profile mode counts per agent/theme with overlap and visible/full denominator, filters/reset; Control path detail shows explicit permissions/constraints/source and unknown or conditional states, no portability or quality score; UI and schema fixture tests validate target/action/probe references/filters, screen-reader labels, route/back and representative two-agent evidence comparison.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "partial",
+      "verification": "partial",
       "acceptance": [
         {
           "id": "c313-01",
           "criterion": "Reserved controls route and seven groups, filters by group/action/agent/evidence/scope; same canonical assessment data no duplicate support flags; link standalone controllability from agent profile and preserve comparison with multiple agents; canonical-profile mode counts per agent/theme with overlap and visible/full denominator, filters/reset",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c313-verification.md",
+            "src/capability-controls-view.ts",
+            "src/CapabilityAtlas.tsx",
+            "src/atlas-routing.ts",
+            "tests/capability-controls-ui.test.mjs"
+          ]
         },
         {
           "id": "c313-02",
           "criterion": "Control path detail shows explicit permissions/constraints/source and unknown or conditional states, no portability or quality score",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c313-verification.md",
+            "src/capability-controls-view.ts",
+            "src/CapabilityAtlas.tsx",
+            "src/atlas-routing.ts",
+            "tests/capability-controls-ui.test.mjs"
+          ]
         },
         {
           "id": "c313-03",
           "criterion": "UI and schema fixture tests validate target/action/probe references/filters, screen-reader labels, route/back and representative two-agent evidence comparison",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c313-verification.md",
+            "src/capability-controls-view.ts",
+            "src/CapabilityAtlas.tsx",
+            "src/atlas-routing.ts",
+            "tests/capability-controls-ui.test.mjs"
+          ]
         }
       ],
       "remaining": [
-        "Implement and independently verify C313 per F3-04; wait for C308,C310,C311,C312."
+        "Independent exact-head review and verified feature integration remain required. C321 formal end-to-end graphical QA and P3 product gates remain separate."
       ]
     },
     {

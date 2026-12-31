@@ -3,10 +3,11 @@ import type {EvidenceDetailContext,RecordEvidenceDetail,CapabilityPathEvidenceDe
 import type {ScopeSelection} from './capability-assessment';
 import type {AssessmentRecord,CoverageCell} from './capability-assessment-contract';
 import {atlasHash,returnAtlasRoute,evidenceForRoute} from './atlas-routing';
+import type {ControlLens} from './capability-controls-view';
 import type {AtlasDetailRoute,AtlasRoute} from './atlas-routing';
 import {modeLabel,evidenceLabel,lifecycleLabel,statusLabel} from './capability-atlas-view';
 
-type Props={route:AtlasDetailRoute;context:EvidenceDetailContext;records:AssessmentRecord[];coverage:CoverageCell[];scope?:ScopeSelection;onReturn?:(r:AtlasRoute)=>void};
+type Props={route:AtlasDetailRoute;context:EvidenceDetailContext;records:AssessmentRecord[];coverage:CoverageCell[];controlLens?:ControlLens;scope?:ScopeSelection;onReturn?:(r:AtlasRoute)=>void};
 function EvidenceRecord({detail}:{detail:RecordEvidenceDetail}){
  const {record:r}=detail;
  return <article className="atlas-v2-record"><h4>{r.pathTitle}</h4>
@@ -32,15 +33,16 @@ function PathDetail({path}:{path:CapabilityPathEvidenceDetail}){
   {([['Planned metadata — not released',path.plannedMetadata],['Historical evidence — not current',path.historicalEvidence],['Unqualified metadata — no support asserted',path.unqualifiedMetadata]] as const).map(([title,items])=>items.length>0&&<section className="atlas-v2-path-history" key={title}><h4>{title}</h4>{items.map(r=><EvidenceRecord key={r.record.id} detail={r}/>)}</section>)}
  </section>
 }
-export function CapabilityPathDetail({route,context,records,coverage,scope,onReturn}:Props){
+export function CapabilityPathDetail({route,context,records,coverage,controlLens,scope,onReturn}:Props){
  const model=evidenceForRoute(context,records,coverage,route,scope);
+ const probe=route.controlProbeId?controlLens?.probes.find(p=>p.id===route.controlProbeId&&p.action===route.controlAction&&p.targetKind===route.targetKind&&p.targetId===route.targetId):undefined;
  const back=returnAtlasRoute(route);const returnName=route.from==='compare'?'comparison':route.from==='domains'?'domain browser':route.from==='controls'?'controllability':'agent profile';
  const returnLink=<a className="back atlas-v2-detail-back" href={atlasHash(back)} onClick={e=>{if(onReturn&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&e.button===0){e.preventDefault();onReturn(back)}}}>← Back to {returnName}</a>;
  return <div className="atlas-v2 atlas-v2-detail">
   {returnLink}<div className="eyebrow">SCOPED CAPABILITY EVIDENCE / {route.targetKind}</div>
-  <h2 id="atlas-detail-heading" tabIndex={-1} className="detail-heading">{model.state==='resolved'?model.agentName+' · '+model.target.name:'Capability detail unavailable'}</h2>
+  <h2 id="atlas-detail-heading" tabIndex={-1} className="detail-heading">{model.state==='resolved'?model.agentName+' · '+(probe?probe.action+': ':'')+model.target.name:'Capability detail unavailable'}</h2>
   {model.state==='unresolved'?<p className="notice">{model.reason} Return to a valid profile, domain or comparison.</p>:<>
-   <p className="positioning">{model.target.description}</p>{model.target.exclusions.length>0&&<p className="small-note">Excludes: {model.target.exclusions.join('; ')}</p>}
+   {probe&&<section className="notice" aria-label="Exact control probe"><b>Control action: {probe.action} · {probe.id}</b><p>{probe.definition}</p><p><b>Required evidence:</b> {probe.evidenceRequired}</p><p><b>Exclusions:</b> {probe.exclusions}</p><p>{probe.rationale}</p></section>}<p className="positioning">{model.target.description}</p>{model.target.exclusions.length>0&&<p className="small-note">Excludes: {model.target.exclusions.join('; ')}</p>}
    <p className="small-note">Exact target: {route.targetKind} / {route.targetId} · agent {route.agentId}{route.mode?' · mode '+modeLabel[route.mode]:''}</p>
    <section className="notice"><b>Research coverage: </b>{model.coverage?model.coverage.status.replaceAll('-',' '):'Outside frozen research scope — unassessed'}{model.coverage?.checkedAt?' · Checked '+model.coverage.checkedAt:''}
     {model.coverage?.reviewRef?' · Independently reviewed disposition':model.coverage?' · No independent review recorded':''}
