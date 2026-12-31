@@ -248,42 +248,46 @@
       "title": "Derive scoped paths, mode grouping and conflict states",
       "specAcceptance": "Detect multiple modes, preview and inferred conditional, scope-specific removal, contradiction and explicit negative vs unknown; no global support flag; derive per-capability mode groups in canonical profile, distinct IDs per applicable mode with overlap and explicit unverified placeholders; Stable deterministic ordering regardless of input order; no positive from parent mapping, ordinary fixes/security, missing or stale evidence; Fixture tests cover all mode/evidence/lifecycle combinations, conflict and no-evidence cases, preserved legacy workflow outputs.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c306-01",
           "criterion": "Detect multiple modes, preview and inferred conditional, scope-specific removal, contradiction and explicit negative vs unknown; no global support flag; derive per-capability mode groups in canonical profile, distinct IDs per applicable mode with overlap and explicit unverified placeholders",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "src/capability-assessment.ts",
             "tests/capability-assessment-selectors.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c306-verification.md"
+            "docs/engineering/phase3-capability-atlas/c306-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/34#issuecomment-8256362944",
+            "https://github.com/divya88ssn/agentwatch/commit/1672e6ac303baf1fbc0e8223a5d929cc041c8af0"
           ]
         },
         {
           "id": "c306-02",
           "criterion": "Stable deterministic ordering regardless of input order; no positive from parent mapping, ordinary fixes/security, missing or stale evidence",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "src/capability-assessment.ts",
             "tests/capability-assessment-selectors.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c306-verification.md"
+            "docs/engineering/phase3-capability-atlas/c306-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/34#issuecomment-8256362944",
+            "https://github.com/divya88ssn/agentwatch/commit/1672e6ac303baf1fbc0e8223a5d929cc041c8af0"
           ]
         },
         {
           "id": "c306-03",
           "criterion": "Fixture tests cover all mode/evidence/lifecycle combinations, conflict and no-evidence cases, preserved legacy workflow outputs",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "src/capability-assessment.ts",
             "tests/capability-assessment-selectors.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c306-verification.md"
+            "docs/engineering/phase3-capability-atlas/c306-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/34#issuecomment-8256362944",
+            "https://github.com/divya88ssn/agentwatch/commit/1672e6ac303baf1fbc0e8223a5d929cc041c8af0"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head selector semantics/fixture review and ledger reconciliation. C307 source links, C308 control/distribution contract and C309 frozen coverage validation remain separate."
-      ]
+      "remaining": []
     },
     {
       "id": "C307",
