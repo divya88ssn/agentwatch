@@ -1,0 +1,3111 @@
+{
+  "schemaVersion": 1,
+  "agentId": "hermes",
+  "manifestId": "phase3-f3-05-v1",
+  "records": [
+    {
+      "id": "hermes-c310-legacy-persistent-memory",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "persistent-memory",
+      "pathKey": "official-legacy-persistent-memory",
+      "pathTitle": "How It Works",
+      "pathSummary": "Two bounded local stores hold facts and user preferences across sessions, introduced into the next session prompt.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Two bounded local stores hold facts and user preferences across sessions, introduced into the next session prompt.",
+      "limitations": [
+        "Memory capacity is bounded; disk writes must actually occur; stores can be disabled."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory",
+          "kind": "official-doc",
+          "locator": "How It Works"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.223Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-session-context",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "session-context",
+      "pathKey": "official-legacy-session-context",
+      "pathTitle": "How Sessions Work",
+      "pathSummary": "Conversation history, model configuration and system prompt snapshot are retained in local SQLite sessions.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Conversation history, model configuration and system prompt snapshot are retained in local SQLite sessions.",
+      "limitations": [
+        "Conversation compression may split session lineage; not unlimited model context."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/sessions",
+          "kind": "official-doc",
+          "locator": "How Sessions Work"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.541Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-state-recovery",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "state-recovery",
+      "pathKey": "official-legacy-state-recovery",
+      "pathTitle": "CLI Session Resume",
+      "pathSummary": "CLI continue/resume loads a saved conversation from SQLite; terminal-aware continuation selects a prior session.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": "CLI",
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Access to saved session"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "CLI continue/resume loads a saved conversation from SQLite; terminal-aware continuation selects a prior session.",
+      "limitations": [
+        "This restores conversation history, not guaranteed in-flight process or atomic task state."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/sessions",
+          "kind": "official-doc",
+          "locator": "CLI Session Resume"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.541Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-scheduled-tasks",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "scheduled-tasks",
+      "pathKey": "official-legacy-scheduled-tasks",
+      "pathTitle": "Creating scheduled tasks",
+      "pathSummary": "Create jobs at specified time offsets or repeating intervals using chat or CLI cron creation.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Configured Hermes scheduler"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Create jobs at specified time offsets or repeating intervals using chat or CLI cron creation.",
+      "limitations": [
+        "Scheduling relies on configured scheduler and delivery; no execution was observed."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "kind": "official-doc",
+          "locator": "Creating scheduled tasks"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-notifications",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "notifications",
+      "pathKey": "official-legacy-notifications",
+      "pathTitle": "Delivery options",
+      "pathSummary": "Cron delivers final results to an explicitly chosen connected messaging destination or local inbox.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Configured scheduler and destination channel"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Cron delivers final results to an explicitly chosen connected messaging destination or local inbox.",
+      "limitations": [
+        "Successful external delivery requires a configured route; local saving is not external notification."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "kind": "official-doc",
+          "locator": "Delivery options"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-web-research",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "web-research",
+      "pathKey": "official-legacy-web-research",
+      "pathTitle": "Available Tools",
+      "pathSummary": "Web toolset supports search and extraction of public pages as inputs to the agent.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Web toolset supports search and extraction of public pages as inputs to the agent.",
+      "limitations": [
+        "Tool access requires enabled toolset and provider configuration; no citation quality or successful searches tested."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/tools",
+          "kind": "official-doc",
+          "locator": "Available Tools"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:07.013Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-external-connectors",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "external-connectors",
+      "pathKey": "official-legacy-external-connectors",
+      "pathTitle": "Quick start",
+      "pathSummary": "Hermes configures external MCP servers as sources of callable tools.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Configured reachable MCP server and required credentials"
+        ],
+        "permissions": []
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Hermes configures external MCP servers as sources of callable tools.",
+      "limitations": [
+        "Server must be authorized and compatible; tool availability depends on server."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/mcp",
+          "kind": "official-doc",
+          "locator": "Quick start"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.504Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-file-access",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "file-access",
+      "pathKey": "official-legacy-file-access",
+      "pathTitle": "Available Tools",
+      "pathSummary": "Terminal and file tools include read_file and patch for reading and modifying accessible files.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Terminal and file tools include read_file and patch for reading and modifying accessible files.",
+      "limitations": [
+        "Authority depends on execution backend and filesystem permissions."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/tools",
+          "kind": "official-doc",
+          "locator": "Available Tools"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:07.013Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-tool-execution",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "tool-execution",
+      "pathKey": "official-legacy-tool-execution",
+      "pathTitle": "Using Toolsets",
+      "pathSummary": "Toolsets are selected per chat or platform; built-in tools include shell commands and file operations.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Toolsets are selected per chat or platform; built-in tools include shell commands and file operations.",
+      "limitations": [
+        "Availability depends on configured enabled toolsets and execution backend."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/tools",
+          "kind": "official-doc",
+          "locator": "Using Toolsets"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:07.013Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-coding-delegation",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "coding-delegation",
+      "pathKey": "official-legacy-coding-delegation",
+      "pathTitle": "Multi-File Refactoring",
+      "pathSummary": "Delegation examples assign code changes across files to child agents and consolidate results.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Delegation examples assign code changes across files to child agents and consolidate results.",
+      "limitations": [
+        "A delegated agent is a Hermes child; not proof of external coding-agent integration."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "kind": "official-doc",
+          "locator": "Multi-File Refactoring"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-multi-agent-coordination",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "multi-agent-coordination",
+      "pathKey": "official-legacy-multi-agent-coordination",
+      "pathTitle": "Parallel Batch",
+      "pathSummary": "Parent can dispatch a batch of scoped subagent tasks and receive their results.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Parent can dispatch a batch of scoped subagent tasks and receive their results.",
+      "limitations": [
+        "Parallel children and depth are bounded by configuration; no distributed coordination guarantee."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "kind": "official-doc",
+          "locator": "Parallel Batch"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-evaluation-review",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "evaluation-review",
+      "pathKey": "official-legacy-evaluation-review",
+      "pathTitle": "The /review Command",
+      "pathSummary": "A separate review subagent checks work such as PRs, diffs or designs and delivers findings to the parent conversation.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "A separate review subagent checks work such as PRs, diffs or designs and delivers findings to the parent conversation.",
+      "limitations": [
+        "Documentary review capability only, not validated evaluation metrics."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "kind": "official-doc",
+          "locator": "The /review Command"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-human-approval",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "human-approval",
+      "pathKey": "official-legacy-human-approval",
+      "pathTitle": "Controlling memory writes (write_approval)",
+      "pathSummary": "An opt-in memory tool write gate prompts interactively or stages writes for later review.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "An opt-in memory tool write gate prompts interactively or stages writes for later review.",
+      "limitations": [
+        "Default gate off; this is a memory write boundary, not a global prohibition on direct file edits."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory",
+          "kind": "official-doc",
+          "locator": "Controlling memory writes (write_approval)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.223Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-access-security",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "access-security",
+      "pathKey": "official-legacy-access-security",
+      "pathTitle": "Safety: token locks",
+      "pathSummary": "Named agents use separate bot tokens and lock duplicate token use, separating gateway identities.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Separate configured bot tokens"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Named agents use separate bot tokens and lock duplicate token use, separating gateway identities.",
+      "limitations": [
+        "Profile separation is not a hard sandbox; token locks are not general identity authorization."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "kind": "official-doc",
+          "locator": "Safety: token locks"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-observability",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "observability",
+      "pathKey": "official-legacy-observability",
+      "pathTitle": "Execution history",
+      "pathSummary": "Cron stores individual claimed execution attempts and terminal states in agent-local database.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Executed or attempted cron jobs"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Cron stores individual claimed execution attempts and terminal states in agent-local database.",
+      "limitations": [
+        "This is cron execution history, not generalized distributed traces."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "kind": "official-doc",
+          "locator": "Execution history"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-model-provider",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "model-provider",
+      "pathKey": "official-legacy-model-provider",
+      "pathTitle": "Configuring agents",
+      "pathSummary": "Each named agent has model/provider settings in its own config.yaml, editable via configuration and dashboard.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Named agent and provider access"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Each named agent has model/provider settings in its own config.yaml, editable via configuration and dashboard.",
+      "limitations": [
+        "Model eligibility and credentials depend on the chosen provider."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "kind": "official-doc",
+          "locator": "Configuring agents"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-legacy-interface-access",
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "interface-access",
+      "pathKey": "official-legacy-interface-access",
+      "pathTitle": "How Sessions Work",
+      "pathSummary": "CLI and supported messaging platforms save conversations as named sessions.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "CLI or configured messaging gateway"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "CLI and supported messaging platforms save conversations as named sessions.",
+      "limitations": [
+        "Gateway interfaces require channel configuration."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/sessions",
+          "kind": "official-doc",
+          "locator": "How Sessions Work"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.541Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-content-ingestion",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "pathKey": "official-v2-leaf-content-ingestion",
+      "pathTitle": "Large sources become knowledge-base skills",
+      "pathSummary": "The /learn flow distills supplied documents into a reusable skill, with per-topic reference files accessible later.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The /learn flow distills supplied documents into a reusable skill, with per-topic reference files accessible later.",
+      "limitations": [
+        "Agent-mediated distillation, not a general ingestion engine or verbatim archive."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "kind": "official-doc",
+          "locator": "Large sources become knowledge-base skills"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-long-term-memory",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "pathKey": "official-v2-leaf-long-term-memory",
+      "pathTitle": "Changes made while a chat is open",
+      "pathSummary": "Persisted memory survives sessions; external edits generate a model-only change notice on the next message in most open chats.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Persisted memory survives sessions; external edits generate a model-only change notice on the next message in most open chats.",
+      "limitations": [
+        "System prompt snapshot stays frozen until next session or compaction; Codex app-server chats get no incremental notice and pick changes up in new sessions; notice is not visible to users."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory",
+          "kind": "official-doc",
+          "locator": "Changes made while a chat is open"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.223Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-procedural-memory",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "pathKey": "official-v2-leaf-procedural-memory",
+      "pathTitle": "Long references that can never fit",
+      "pathSummary": "Reusable procedures can be stored in a skill then retrieved by skill_view; a compact memory pointer can reference the saved procedure.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Reusable procedures can be stored in a skill then retrieved by skill_view; a compact memory pointer can reference the saved procedure.",
+      "limitations": [
+        "Not every procedure is stored automatically; actual successful skill write is required."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory",
+          "kind": "official-doc",
+          "locator": "Long references that can never fit"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.223Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-task-planning",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "pathKey": "official-v2-leaf-task-planning",
+      "pathTitle": "Using Skills",
+      "pathSummary": "Built-in plan mode asks Hermes to inspect context and save a Markdown implementation plan rather than execute.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes CLI or supported chat interface"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Built-in plan mode asks Hermes to inspect context and save a Markdown implementation plan rather than execute.",
+      "limitations": [
+        "Plan creation does not execute the plan."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "kind": "official-doc",
+          "locator": "Using Skills"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-task-decomposition",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "pathKey": "official-v2-leaf-task-decomposition",
+      "pathTitle": "Parallel Batch",
+      "pathSummary": "Separate task goals can be passed in a batch to distinct subagents with task-specific context.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Separate task goals can be passed in a batch to distinct subagents with task-specific context.",
+      "limitations": [
+        "This documents explicit scoped decomposition, not autonomous success for arbitrary goals."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "kind": "official-doc",
+          "locator": "Parallel Batch"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-browser-execution",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "pathKey": "official-v2-leaf-browser-execution",
+      "pathTitle": "How browser_exec works",
+      "pathSummary": "Browser tool executes Python using browser helpers for persistent browser interaction, navigation, form and screenshot operations.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Browser tool executes Python using browser helpers for persistent browser interaction, navigation, form and screenshot operations.",
+      "limitations": [
+        "Requires configured browser backend and authorized page access; no live browser operation tested."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/browser",
+          "kind": "official-doc",
+          "locator": "How browser_exec works"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:18.397Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-file-operations",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "pathKey": "official-v2-leaf-file-operations",
+      "pathTitle": "Available Tools",
+      "pathSummary": "File operations include read_file and patch, covering reads and modifications.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "File operations include read_file and patch, covering reads and modifications.",
+      "limitations": [
+        "No unrestricted filesystem access; backend permissions apply."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/tools",
+          "kind": "official-doc",
+          "locator": "Available Tools"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:07.013Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-mcp-client",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "pathKey": "official-v2-leaf-mcp-client",
+      "pathTitle": "How Hermes registers MCP tools",
+      "pathSummary": "Hermes discovers tools from configured MCP servers and exposes them to the agent as callable tools.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Configured MCP server and authorization"
+        ],
+        "permissions": []
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Hermes discovers tools from configured MCP servers and exposes them to the agent as callable tools.",
+      "limitations": [
+        "Not an MCP server claim; server authentication, filters and availability apply."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/mcp",
+          "kind": "official-doc",
+          "locator": "How Hermes registers MCP tools"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.504Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-app-connectors",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "pathKey": "official-v2-leaf-app-connectors",
+      "pathTitle": "Phone access through Hermes Mobile",
+      "pathSummary": "Official mobile plugin provides calendar, reminders and contacts operations after pairing a device.",
+      "scope": {
+        "product": "hermes",
+        "version": "0.23.6+",
+        "plan": null,
+        "platform": "Mobile app plus Hermes host",
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes 0.23.6+; paired Hermes mobile app and grants"
+        ],
+        "permissions": []
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Official mobile plugin provides calendar, reminders and contacts operations after pairing a device.",
+      "limitations": [
+        "Per-agent phone permissions must be granted; device-side asynchronous execution and expiry; documented for 0.23.6 and newer."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/tools",
+          "kind": "official-doc",
+          "locator": "Phone access through Hermes Mobile"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:07.013Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-recurring-execution",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "pathKey": "official-v2-leaf-recurring-execution",
+      "pathTitle": "Creating scheduled tasks",
+      "pathSummary": "Repeating schedules such as every two hours create persistent repeating cron jobs.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Configured Hermes scheduler"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Repeating schedules such as every two hours create persistent repeating cron jobs.",
+      "limitations": [
+        "Requires running scheduler; missed runs and delivery are subject to configured job policy."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "kind": "official-doc",
+          "locator": "Creating scheduled tasks"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-agent-delegation",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "pathKey": "official-v2-leaf-agent-delegation",
+      "pathTitle": "Single Task",
+      "pathSummary": "delegate_task sends goals and context to distinct workers and returns summaries to the parent.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "delegate_task sends goals and context to distinct workers and returns summaries to the parent.",
+      "limitations": [
+        "Tool and execution privileges are constrained by the delegation settings."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "kind": "official-doc",
+          "locator": "Single Task"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-parallel-agents",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "pathKey": "official-v2-leaf-parallel-agents",
+      "pathTitle": "Parallel Batch",
+      "pathSummary": "The batch shape supports multiple tasks dispatched concurrently to child agents.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The batch shape supports multiple tasks dispatched concurrently to child agents.",
+      "limitations": [
+        "Concurrency limits and resource costs apply."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "kind": "official-doc",
+          "locator": "Parallel Batch"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-skill-authoring",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "pathKey": "official-v2-leaf-skill-authoring",
+      "pathTitle": "Agent-Managed Skills (skill_manage tool)",
+      "pathSummary": "Hermes creates reusable skill files through skill_manage, including a full SKILL.md.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Hermes creates reusable skill files through skill_manage, including a full SKILL.md.",
+      "limitations": [
+        "Approval and scanner settings can restrict creation; no claim of quality."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "kind": "official-doc",
+          "locator": "Agent-Managed Skills (skill_manage tool)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-feedback-refinement",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "pathKey": "official-v2-leaf-feedback-refinement",
+      "pathTitle": "When the background review runs",
+      "pathSummary": "A background reviewer uses observed corrections and tool failure/recovery signals to revise skills; cadence is configurable.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Background skill review enabled"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "A background reviewer uses observed corrections and tool failure/recovery signals to revise skills; cadence is configurable.",
+      "limitations": [
+        "Review may be disabled and observed corrections do not guarantee improvement."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "kind": "official-doc",
+          "locator": "When the background review runs"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-background-execution",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "pathKey": "official-v2-leaf-background-execution",
+      "pathTitle": "Completion delivery",
+      "pathSummary": "Background child tasks run independently and deliver a completion back to parent conversation.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Background child tasks run independently and deliver a completion back to parent conversation.",
+      "limitations": [
+        "Durability and lifetime depend on delegation settings and host state; not guaranteed across all failures."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "kind": "official-doc",
+          "locator": "Completion delivery"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-task-resumption",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "pathKey": "official-v2-leaf-task-resumption",
+      "pathTitle": "CLI Session Resume",
+      "pathSummary": "The CLI can load prior named conversation state on resumption.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": "CLI",
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Existing saved CLI session"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The CLI can load prior named conversation state on resumption.",
+      "limitations": [
+        "Conversation recovery only; no guarantee that interrupted tool work/side effects resume."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/sessions",
+          "kind": "official-doc",
+          "locator": "CLI Session Resume"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.541Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-trace-access",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "pathKey": "official-v2-leaf-trace-access",
+      "pathTitle": "Traces (HF Agent Trace Viewer)",
+      "pathSummary": "A session trace can be exported to JSONL on local disk for inspection.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": "CLI",
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Access to local session history"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "A session trace can be exported to JSONL on local disk for inspection.",
+      "limitations": [
+        "Export is not complete runtime observability; default redaction applies; do not upload."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/sessions",
+          "kind": "official-doc",
+          "locator": "Traces (HF Agent Trace Viewer)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.541Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-behavior-evaluation",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "pathKey": "official-v2-leaf-behavior-evaluation",
+      "pathTitle": "The /review Command",
+      "pathSummary": "An independent child inspects recent work with optional focus instructions and reports review findings.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Hermes installation; enabled applicable toolset"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "An independent child inspects recent work with optional focus instructions and reports review findings.",
+      "limitations": [
+        "Evaluation is qualitative review rather than scored controlled behavior testing."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "kind": "official-doc",
+          "locator": "The /review Command"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-v2-leaf-chat-interface",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "pathKey": "official-v2-leaf-chat-interface",
+      "pathTitle": "From the dashboard",
+      "pathSummary": "Dashboard Chat tab spawns conversation under selected named agent.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": "Dashboard",
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Configured Hermes dashboard"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Dashboard Chat tab spawns conversation under selected named agent.",
+      "limitations": [
+        "Requires the dashboard and local configured agent."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "kind": "official-doc",
+          "locator": "From the dashboard"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "id": "hermes-c310-profile-instruction-edit",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "pathKey": "official-profile-instruction-edit",
+      "pathTitle": "Configuring agents",
+      "pathSummary": "Probe profile-instruction-edit/edit: Named agent owner can modify its SOUL.md file independently of other agents; docs locate the per-agent persona and instructions.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": "Local CLI/filesystem",
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Named agent and write permission to its SOUL.md"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe profile-instruction-edit/edit: Named agent owner can modify its SOUL.md file independently of other agents; docs locate the per-agent persona and instructions.",
+      "limitations": [
+        "Requires writable local agent home; not an instruction versioning or remote API claim."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "kind": "official-doc",
+          "locator": "Configuring agents"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "controlProbeId": "profile-instruction-edit",
+      "controlAction": "edit"
+    },
+    {
+      "id": "hermes-c310-long-term-memory-inspect",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "pathKey": "official-long-term-memory-inspect",
+      "pathTitle": "Troubleshooting: \"I told it to remember, and the next session it forgot\"",
+      "pathSummary": "Probe long-term-memory-inspect/inspect: Inspect the stored MEMORY.md and USER.md files directly to verify entries; the memory tool itself has no read action.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": "Local filesystem",
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Read access to correct Hermes home"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe long-term-memory-inspect/inspect: Inspect the stored MEMORY.md and USER.md files directly to verify entries; the memory tool itself has no read action.",
+      "limitations": [
+        "Inspect only the correct agent home and authorized local files; raw files are not necessarily redacted."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory",
+          "kind": "official-doc",
+          "locator": "Troubleshooting: \"I told it to remember, and the next session it forgot\""
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.223Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "controlProbeId": "long-term-memory-inspect",
+      "controlAction": "inspect"
+    },
+    {
+      "id": "hermes-c310-skill-authoring-edit",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "pathKey": "official-skill-authoring-edit",
+      "pathTitle": "Actions",
+      "pathSummary": "Probe skill-authoring-edit/edit: skill_manage patch supports targeted changes to an existing named SKILL.md and whole-content rewrite.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Existing writable and unlocked skill; approval if enabled"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe skill-authoring-edit/edit: skill_manage patch supports targeted changes to an existing named SKILL.md and whole-content rewrite.",
+      "limitations": [
+        "Optional write approval stages tool-route edits; locked skills cannot be modified by agent; generic tools are not covered by write approval alone."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "kind": "official-doc",
+          "locator": "Actions"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "controlProbeId": "skill-authoring-edit",
+      "controlAction": "edit"
+    },
+    {
+      "id": "hermes-c310-model-provider-edit",
+      "agentId": "hermes",
+      "targetKind": "facet",
+      "targetId": "platform-model-provider",
+      "pathKey": "official-model-provider-edit",
+      "pathTitle": "Configuring agents",
+      "pathSummary": "Probe model-provider-edit/edit: The named agent configuration command changes model.default, while the dashboard agent switcher manages model settings per agent.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Named agent and provider access"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe model-provider-edit/edit: The named agent configuration command changes model.default, while the dashboard agent switcher manages model settings per agent.",
+      "limitations": [
+        "Provider/model access and credentials remain necessary; does not establish choice of every provider."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "kind": "official-doc",
+          "locator": "Configuring agents"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "controlProbeId": "model-provider-edit",
+      "controlAction": "edit"
+    },
+    {
+      "id": "hermes-c310-trace-access-inspect",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "pathKey": "official-trace-access-inspect",
+      "pathTitle": "Live Transcripts",
+      "pathSummary": "Probe trace-access-inspect/inspect: Each delegate dispatch exposes a human-readable transcript path, showing timestamps, child tool calls and results.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": "Local filesystem",
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Access to delegation logs"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe trace-access-inspect/inspect: Each delegate dispatch exposes a human-readable transcript path, showing timestamps, child tool calls and results.",
+      "limitations": [
+        "Scoped to subagent runs; long lines truncate, credentials are redacted and old logs pruned; host file permission required."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "kind": "official-doc",
+          "locator": "Live Transcripts"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "controlProbeId": "trace-access-inspect",
+      "controlAction": "inspect"
+    },
+    {
+      "id": "hermes-c310-approval-gates-approve",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "pathKey": "official-approval-gates-approve",
+      "pathTitle": "Gating agent skill writes (skills.write_approval)",
+      "pathSummary": "Probe approval-gates-approve/approve: Enable skills.write_approval to stage skill_manage changes, then approve or reject specific pending changes through documented commands.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": null,
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Enabled skills.write_approval; access to pending review surface"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe approval-gates-approve/approve: Enable skills.write_approval to stage skill_manage changes, then approve or reject specific pending changes through documented commands.",
+      "limitations": [
+        "Gate is off by default and excludes generic file and terminal edits; not a global change-control boundary."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "kind": "official-doc",
+          "locator": "Gating agent skill writes (skills.write_approval)"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "controlProbeId": "approval-gates-approve",
+      "controlAction": "approve"
+    },
+    {
+      "id": "hermes-c310-skill-export",
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "pathKey": "official-skill-export",
+      "pathTitle": "Sharing an agent",
+      "pathSummary": "Probe skill-export/export: Profile backup export creates a portable tar.gz containing skills; import recreates the profile on another Hermes machine.",
+      "scope": {
+        "product": "hermes",
+        "version": null,
+        "plan": null,
+        "platform": "CLI",
+        "geography": null,
+        "deployment": "Self-hosted Hermes Agent",
+        "prerequisites": [
+          "Local profile export permission"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-direct",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe skill-export/export: Profile backup export creates a portable tar.gz containing skills; import recreates the profile on another Hermes machine.",
+      "limitations": [
+        "Whole-agent archive, not standalone skill-only export; user review and authorization needed; machine-specific approvals and credentials excluded."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "kind": "official-doc",
+          "locator": "Sharing an agent"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only",
+      "controlProbeId": "skill-export",
+      "controlAction": "export"
+    }
+  ],
+  "cells": [
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "persistent-memory",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.223Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.223Z",
+          "note": "Examined section: How It Works. Two bounded local stores hold facts and user preferences across sessions, introduced into the next session prompt."
+        }
+      ],
+      "searchScope": "How It Works",
+      "limitations": [
+        "Memory capacity is bounded; disk writes must actually occur; stores can be disabled.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-persistent-memory"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "session-context",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.541Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/sessions",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.541Z",
+          "note": "Examined section: How Sessions Work. Conversation history, model configuration and system prompt snapshot are retained in local SQLite sessions."
+        }
+      ],
+      "searchScope": "How Sessions Work",
+      "limitations": [
+        "Conversation compression may split session lineage; not unlimited model context.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-session-context"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "state-recovery",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.541Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/sessions",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.541Z",
+          "note": "Examined section: CLI Session Resume. CLI continue/resume loads a saved conversation from SQLite; terminal-aware continuation selects a prior session."
+        }
+      ],
+      "searchScope": "CLI Session Resume",
+      "limitations": [
+        "This restores conversation history, not guaranteed in-flight process or atomic task state.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-state-recovery"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "scheduled-tasks",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.222Z",
+          "note": "Examined section: Creating scheduled tasks. Create jobs at specified time offsets or repeating intervals using chat or CLI cron creation."
+        }
+      ],
+      "searchScope": "Creating scheduled tasks",
+      "limitations": [
+        "Scheduling relies on configured scheduler and delivery; no execution was observed.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-scheduled-tasks"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "event-triggers",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.222Z",
+          "note": "No qualifying generic non-clock trigger checked; cron recurrence is clock-driven."
+        }
+      ],
+      "searchScope": "No qualifying generic non-clock trigger checked; cron recurrence is clock-driven.",
+      "limitations": [
+        "No qualifying generic non-clock trigger checked; cron recurrence is clock-driven.",
+        "Bounded search incomplete; independent review pending."
+      ],
+      "nextAction": "Further bounded source research and independent disposition review.",
+      "assessmentIds": [],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "notifications",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.222Z",
+          "note": "Examined section: Delivery options. Cron delivers final results to an explicitly chosen connected messaging destination or local inbox."
+        }
+      ],
+      "searchScope": "Delivery options",
+      "limitations": [
+        "Successful external delivery requires a configured route; local saving is not external notification.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-notifications"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "web-research",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:07.013Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/tools",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:07.013Z",
+          "note": "Examined section: Available Tools. Web toolset supports search and extraction of public pages as inputs to the agent."
+        }
+      ],
+      "searchScope": "Available Tools",
+      "limitations": [
+        "Tool access requires enabled toolset and provider configuration; no citation quality or successful searches tested.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-web-research"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "external-connectors",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.504Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/mcp",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.504Z",
+          "note": "Examined section: Quick start. Hermes configures external MCP servers as sources of callable tools."
+        }
+      ],
+      "searchScope": "Quick start",
+      "limitations": [
+        "Server must be authorized and compatible; tool availability depends on server.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-external-connectors"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "file-access",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:07.013Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/tools",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:07.013Z",
+          "note": "Examined section: Available Tools. Terminal and file tools include read_file and patch for reading and modifying accessible files."
+        }
+      ],
+      "searchScope": "Available Tools",
+      "limitations": [
+        "Authority depends on execution backend and filesystem permissions.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-file-access"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "tool-execution",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:07.013Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/tools",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:07.013Z",
+          "note": "Examined section: Using Toolsets. Toolsets are selected per chat or platform; built-in tools include shell commands and file operations."
+        }
+      ],
+      "searchScope": "Using Toolsets",
+      "limitations": [
+        "Availability depends on configured enabled toolsets and execution backend.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-tool-execution"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "coding-delegation",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.528Z",
+          "note": "Examined section: Multi-File Refactoring. Delegation examples assign code changes across files to child agents and consolidate results."
+        }
+      ],
+      "searchScope": "Multi-File Refactoring",
+      "limitations": [
+        "A delegated agent is a Hermes child; not proof of external coding-agent integration.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-coding-delegation"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "multi-agent-coordination",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.528Z",
+          "note": "Examined section: Parallel Batch. Parent can dispatch a batch of scoped subagent tasks and receive their results."
+        }
+      ],
+      "searchScope": "Parallel Batch",
+      "limitations": [
+        "Parallel children and depth are bounded by configuration; no distributed coordination guarantee.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-multi-agent-coordination"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "evaluation-review",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.528Z",
+          "note": "Examined section: The /review Command. A separate review subagent checks work such as PRs, diffs or designs and delivers findings to the parent conversation."
+        }
+      ],
+      "searchScope": "The /review Command",
+      "limitations": [
+        "Documentary review capability only, not validated evaluation metrics.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-evaluation-review"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "human-approval",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.223Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.223Z",
+          "note": "Examined section: Controlling memory writes (write_approval). An opt-in memory tool write gate prompts interactively or stages writes for later review."
+        }
+      ],
+      "searchScope": "Controlling memory writes (write_approval)",
+      "limitations": [
+        "Default gate off; this is a memory write boundary, not a global prohibition on direct file edits.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-human-approval"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "access-security",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.284Z",
+          "note": "Examined section: Safety: token locks. Named agents use separate bot tokens and lock duplicate token use, separating gateway identities."
+        }
+      ],
+      "searchScope": "Safety: token locks",
+      "limitations": [
+        "Profile separation is not a hard sandbox; token locks are not general identity authorization.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-access-security"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "observability",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.222Z",
+          "note": "Examined section: Execution history. Cron stores individual claimed execution attempts and terminal states in agent-local database."
+        }
+      ],
+      "searchScope": "Execution history",
+      "limitations": [
+        "This is cron execution history, not generalized distributed traces.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-observability"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "model-provider",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.284Z",
+          "note": "Examined section: Configuring agents. Each named agent has model/provider settings in its own config.yaml, editable via configuration and dashboard."
+        }
+      ],
+      "searchScope": "Configuring agents",
+      "limitations": [
+        "Model eligibility and credentials depend on the chosen provider.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-model-provider"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "legacy",
+      "targetId": "interface-access",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.541Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/sessions",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.541Z",
+          "note": "Examined section: How Sessions Work. CLI and supported messaging platforms save conversations as named sessions."
+        }
+      ],
+      "searchScope": "How Sessions Work",
+      "limitations": [
+        "Gateway interfaces require channel configuration.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-legacy-interface-access"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.510Z",
+          "note": "Examined section: Large sources become knowledge-base skills. The /learn flow distills supplied documents into a reusable skill, with per-topic reference files accessible later."
+        }
+      ],
+      "searchScope": "Large sources become knowledge-base skills",
+      "limitations": [
+        "Agent-mediated distillation, not a general ingestion engine or verbatim archive.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-content-ingestion"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:18.251Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory-providers",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:18.251Z",
+          "note": "Provider catalog describes external options, but exact semantic retrieval implementation path and provider-specific query scopes require further focused check."
+        }
+      ],
+      "searchScope": "Provider catalog describes external options, but exact semantic retrieval implementation path and provider-specific query scopes require further focused check.",
+      "limitations": [
+        "Provider catalog describes external options, but exact semantic retrieval implementation path and provider-specific query scopes require further focused check.",
+        "Bounded search incomplete; independent review pending."
+      ],
+      "nextAction": "Further bounded source research and independent disposition review.",
+      "assessmentIds": [],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.223Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.223Z",
+          "note": "Examined section: Changes made while a chat is open. Persisted memory survives sessions; external edits generate a model-only change notice on the next message in most open chats."
+        }
+      ],
+      "searchScope": "Changes made while a chat is open",
+      "limitations": [
+        "System prompt snapshot stays frozen until next session or compaction; Codex app-server chats get no incremental notice and pick changes up in new sessions; notice is not visible to users.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-long-term-memory"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.223Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.223Z",
+          "note": "Examined section: Long references that can never fit. Reusable procedures can be stored in a skill then retrieved by skill_view; a compact memory pointer can reference the saved procedure."
+        }
+      ],
+      "searchScope": "Long references that can never fit",
+      "limitations": [
+        "Not every procedure is stored automatically; actual successful skill write is required.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-procedural-memory"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.510Z",
+          "note": "Examined section: Using Skills. Built-in plan mode asks Hermes to inspect context and save a Markdown implementation plan rather than execute."
+        }
+      ],
+      "searchScope": "Using Skills",
+      "limitations": [
+        "Plan creation does not execute the plan.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-task-planning"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.528Z",
+          "note": "Examined section: Parallel Batch. Separate task goals can be passed in a batch to distinct subagents with task-specific context."
+        }
+      ],
+      "searchScope": "Parallel Batch",
+      "limitations": [
+        "This documents explicit scoped decomposition, not autonomous success for arbitrary goals.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-task-decomposition"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:18.397Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/browser",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:18.397Z",
+          "note": "Examined section: How browser_exec works. Browser tool executes Python using browser helpers for persistent browser interaction, navigation, form and screenshot operations."
+        }
+      ],
+      "searchScope": "How browser_exec works",
+      "limitations": [
+        "Requires configured browser backend and authorized page access; no live browser operation tested.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-browser-execution"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:07.013Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/tools",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:07.013Z",
+          "note": "Examined section: Available Tools. File operations include read_file and patch, covering reads and modifications."
+        }
+      ],
+      "searchScope": "Available Tools",
+      "limitations": [
+        "No unrestricted filesystem access; backend permissions apply.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-file-operations"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.504Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/mcp",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.504Z",
+          "note": "Examined section: How Hermes registers MCP tools. Hermes discovers tools from configured MCP servers and exposes them to the agent as callable tools."
+        }
+      ],
+      "searchScope": "How Hermes registers MCP tools",
+      "limitations": [
+        "Not an MCP server claim; server authentication, filters and availability apply.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-mcp-client"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:07.013Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/tools",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:07.013Z",
+          "note": "Examined section: Phone access through Hermes Mobile. Official mobile plugin provides calendar, reminders and contacts operations after pairing a device."
+        }
+      ],
+      "searchScope": "Phone access through Hermes Mobile",
+      "limitations": [
+        "Per-agent phone permissions must be granted; device-side asynchronous execution and expiry; documented for 0.23.6 and newer.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-app-connectors"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.222Z",
+          "note": "Examined section: Creating scheduled tasks. Repeating schedules such as every two hours create persistent repeating cron jobs."
+        }
+      ],
+      "searchScope": "Creating scheduled tasks",
+      "limitations": [
+        "Requires running scheduler; missed runs and delivery are subject to configured job policy.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-recurring-execution"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.222Z",
+          "note": "Clock-based scheduling is documented; generic non-clock event trigger was not established."
+        }
+      ],
+      "searchScope": "Clock-based scheduling is documented; generic non-clock event trigger was not established.",
+      "limitations": [
+        "Clock-based scheduling is documented; generic non-clock event trigger was not established.",
+        "Bounded search incomplete; independent review pending."
+      ],
+      "nextAction": "Further bounded source research and independent disposition review.",
+      "assessmentIds": [],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.528Z",
+          "note": "Examined section: Single Task. delegate_task sends goals and context to distinct workers and returns summaries to the parent."
+        }
+      ],
+      "searchScope": "Single Task",
+      "limitations": [
+        "Tool and execution privileges are constrained by the delegation settings.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-agent-delegation"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.528Z",
+          "note": "Examined section: Parallel Batch. The batch shape supports multiple tasks dispatched concurrently to child agents."
+        }
+      ],
+      "searchScope": "Parallel Batch",
+      "limitations": [
+        "Concurrency limits and resource costs apply.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-parallel-agents"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.510Z",
+          "note": "Examined section: Agent-Managed Skills (skill_manage tool). Hermes creates reusable skill files through skill_manage, including a full SKILL.md."
+        }
+      ],
+      "searchScope": "Agent-Managed Skills (skill_manage tool)",
+      "limitations": [
+        "Approval and scanner settings can restrict creation; no claim of quality.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-skill-authoring"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.510Z",
+          "note": "Examined section: When the background review runs. A background reviewer uses observed corrections and tool failure/recovery signals to revise skills; cadence is configurable."
+        }
+      ],
+      "searchScope": "When the background review runs",
+      "limitations": [
+        "Review may be disabled and observed corrections do not guarantee improvement.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-feedback-refinement"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.528Z",
+          "note": "Examined section: Completion delivery. Background child tasks run independently and deliver a completion back to parent conversation."
+        }
+      ],
+      "searchScope": "Completion delivery",
+      "limitations": [
+        "Durability and lifetime depend on delegation settings and host state; not guaranteed across all failures.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-background-execution"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.541Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/sessions",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.541Z",
+          "note": "Examined section: CLI Session Resume. The CLI can load prior named conversation state on resumption."
+        }
+      ],
+      "searchScope": "CLI Session Resume",
+      "limitations": [
+        "Conversation recovery only; no guarantee that interrupted tool work/side effects resume.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-task-resumption"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.528Z",
+          "note": "Coding examples do not establish working app artifact creation as a defined product capability."
+        }
+      ],
+      "searchScope": "Coding examples do not establish working app artifact creation as a defined product capability.",
+      "limitations": [
+        "Coding examples do not establish working app artifact creation as a defined product capability.",
+        "Bounded search incomplete; independent review pending."
+      ],
+      "nextAction": "Further bounded source research and independent disposition review.",
+      "assessmentIds": [],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.222Z",
+          "note": "Scheduled prompts and skill-backed jobs do not by themselves establish a runnable workflow artifact."
+        }
+      ],
+      "searchScope": "Scheduled prompts and skill-backed jobs do not by themselves establish a runnable workflow artifact.",
+      "limitations": [
+        "Scheduled prompts and skill-backed jobs do not by themselves establish a runnable workflow artifact.",
+        "Bounded search incomplete; independent review pending."
+      ],
+      "nextAction": "Further bounded source research and independent disposition review.",
+      "assessmentIds": [],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.541Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/sessions",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.541Z",
+          "note": "Examined section: Traces (HF Agent Trace Viewer). A session trace can be exported to JSONL on local disk for inspection."
+        }
+      ],
+      "searchScope": "Traces (HF Agent Trace Viewer)",
+      "limitations": [
+        "Export is not complete runtime observability; default redaction applies; do not upload.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-trace-access"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.528Z",
+          "note": "Examined section: The /review Command. An independent child inspects recent work with optional focus instructions and reports review findings."
+        }
+      ],
+      "searchScope": "The /review Command",
+      "limitations": [
+        "Evaluation is qualitative review rather than scored controlled behavior testing.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-behavior-evaluation"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.284Z",
+          "note": "Examined section: From the dashboard. Dashboard Chat tab spawns conversation under selected named agent."
+        }
+      ],
+      "searchScope": "From the dashboard",
+      "limitations": [
+        "Requires the dashboard and local configured agent.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-v2-leaf-chat-interface"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.222Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/cron",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.222Z",
+          "note": "Outbound scheduled e-mail delivery is documented but interactive email agent interface and inbound scope are not established."
+        }
+      ],
+      "searchScope": "Outbound scheduled e-mail delivery is documented but interactive email agent interface and inbound scope are not established.",
+      "limitations": [
+        "Outbound scheduled e-mail delivery is documented but interactive email agent interface and inbound scope are not established.",
+        "Bounded search incomplete; independent review pending."
+      ],
+      "nextAction": "Further bounded source research and independent disposition review.",
+      "assessmentIds": [],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "controlProbeId": "profile-instruction-edit",
+      "controlAction": "edit",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.284Z",
+          "note": "Examined section: Configuring agents. Probe profile-instruction-edit/edit: Named agent owner can modify its SOUL.md file independently of other agents; docs locate the per-agent persona and instructions."
+        }
+      ],
+      "searchScope": "Configuring agents",
+      "limitations": [
+        "Requires writable local agent home; not an instruction versioning or remote API claim.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-profile-instruction-edit"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "controlProbeId": "long-term-memory-inspect",
+      "controlAction": "inspect",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.223Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.223Z",
+          "note": "Examined section: Troubleshooting: \"I told it to remember, and the next session it forgot\". Probe long-term-memory-inspect/inspect: Inspect the stored MEMORY.md and USER.md files directly to verify entries; the memory tool itself has no read action."
+        }
+      ],
+      "searchScope": "Troubleshooting: \"I told it to remember, and the next session it forgot\"",
+      "limitations": [
+        "Inspect only the correct agent home and authorized local files; raw files are not necessarily redacted.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-long-term-memory-inspect"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "controlProbeId": "skill-authoring-edit",
+      "controlAction": "edit",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.510Z",
+          "note": "Examined section: Actions. Probe skill-authoring-edit/edit: skill_manage patch supports targeted changes to an existing named SKILL.md and whole-content rewrite."
+        }
+      ],
+      "searchScope": "Actions",
+      "limitations": [
+        "Optional write approval stages tool-route edits; locked skills cannot be modified by agent; generic tools are not covered by write approval alone.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-skill-authoring-edit"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "facet",
+      "targetId": "platform-model-provider",
+      "controlProbeId": "model-provider-edit",
+      "controlAction": "edit",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.284Z",
+          "note": "Examined section: Configuring agents. Probe model-provider-edit/edit: The named agent configuration command changes model.default, while the dashboard agent switcher manages model settings per agent."
+        }
+      ],
+      "searchScope": "Configuring agents",
+      "limitations": [
+        "Provider/model access and credentials remain necessary; does not establish choice of every provider.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-model-provider-edit"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "controlProbeId": "trace-access-inspect",
+      "controlAction": "inspect",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.528Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/delegation",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.528Z",
+          "note": "Examined section: Live Transcripts. Probe trace-access-inspect/inspect: Each delegate dispatch exposes a human-readable transcript path, showing timestamps, child tool calls and results."
+        }
+      ],
+      "searchScope": "Live Transcripts",
+      "limitations": [
+        "Scoped to subagent runs; long lines truncate, credentials are redacted and old logs pruned; host file permission required.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-trace-access-inspect"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "controlProbeId": "approval-gates-approve",
+      "controlAction": "approve",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.510Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/features/skills",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.510Z",
+          "note": "Examined section: Gating agent skill writes (skills.write_approval). Probe approval-gates-approve/approve: Enable skills.write_approval to stage skill_manage changes, then approve or reject specific pending changes through documented commands."
+        }
+      ],
+      "searchScope": "Gating agent skill writes (skills.write_approval)",
+      "limitations": [
+        "Gate is off by default and excludes generic file and terminal edits; not a global change-control boundary.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-approval-gates-approve"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    },
+    {
+      "agentId": "hermes",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "controlProbeId": "skill-export",
+      "controlAction": "export",
+      "status": "partial",
+      "checkedAt": "2026-12-31T14:40:04.284Z",
+      "lastSuccessAt": null,
+      "sourceChecks": [
+        {
+          "sourceId": "hermes-docs",
+          "url": "https://hermesagent.com/docs/user-guide/profiles",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:04.284Z",
+          "note": "Examined section: Sharing an agent. Probe skill-export/export: Profile backup export creates a portable tar.gz containing skills; import recreates the profile on another Hermes machine."
+        }
+      ],
+      "searchScope": "Sharing an agent",
+      "limitations": [
+        "Whole-agent archive, not standalone skill-only export; user review and authorization needed; machine-specific approvals and credentials excluded.",
+        "Candidate assertion awaits independent semantic review."
+      ],
+      "nextAction": "Independently check exact documented wording, scope, and lifecycle before acceptance.",
+      "assessmentIds": [
+        "hermes-c310-skill-export"
+      ],
+      "reviewRef": "PENDING independent semantic review \u2014 C310 Hermes candidate author only"
+    }
+  ]
+}
