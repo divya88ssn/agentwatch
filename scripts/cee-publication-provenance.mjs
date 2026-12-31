@@ -5,11 +5,12 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {timestamp} from './validate-capability-assessments.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const assert=(ok,msg)=>{if(!ok)throw Error('CEE publication: '+msg)};
 const hex=(v,n)=>typeof v==='string'&&new RegExp('^[0-9a-f]{'+n+'}$').test(v);
 const text=v=>typeof v==='string'&&v.trim()===v&&v.length>0;
-const date=v=>{assert(typeof v==='string'&&v.includes('T')&&Number.isFinite(Date.parse(v)),'invalid actual timestamp');return Date.parse(v)};
+const date=v=>{assert(typeof v==='string'&&v.includes('T'),'invalid actual timestamp');return timestamp(v,'CEE actual timestamp')};
 const fields=(obj,keys)=>assert(obj&&typeof obj==='object'&&!Array.isArray(obj)&&Object.keys(obj).length===keys.length&&keys.every(k=>Object.hasOwn(obj,k)),'unexpected or missing proof fields');
 const canon=v=>Array.isArray(v)?v.map(canon):v&&typeof v==='object'?Object.fromEntries(Object.keys(v).sort().map(k=>[k,canon(v[k])])):v;
 const sha=b=>createHash('sha256').update(b).digest('hex');
@@ -55,6 +56,7 @@ export function verifyPublicationGit(p,{reviews,repo=root,mainRef='refs/remotes/
  const eq=(a,b,msg)=>assert(same(a,b),msg);
  // Stage must already be on fetched authoritative main's first-parent chain.
  assert(git('rev-list','--first-parent',mainRef).split('\n').includes(s.stagedMerge),'stage merge not on main first-parent history');
+ try{git('merge-base','--is-ancestor',s.stagedMerge,'HEAD')}catch{throw Error('CEE publication: activation HEAD does not descend from staged merge')}
  assert(git('show','-s','--format=%T',s.stagedMerge)===s.stagedTree,'stage tree mismatch');
  assert(git('show','-s','--format=%P',s.stagedMerge)===s.stageBase+' '+s.stageHead,'stage parents mismatch');
  assert(git('rev-parse',s.stageHead+'^{tree}')===s.stagedTree,'stage merge differs from exact staged head tree');

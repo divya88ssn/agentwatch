@@ -82,6 +82,7 @@ test('synthetic receipt failure: no legacy publication, no prefilled or future p
   x=>x.receipts.waves[0].publication.stageProof.stagedMerge=x.receipts.waves[0].publication.proposal.reviewedHead,
   x=>x.receipts.waves[0].publication.activation.approvedAt='2027-01-01T04:30:00Z',
   x=>x.receipts.waves[0].publication.activation.approvedAt='2027-01-02T04:30:00Z',
+  x=>x.receipts.waves[0].publication.activation.approvedAt='2026-12-32T04:30:00Z',
   x=>x.receipts.waves[0].publication.activation.stageProofSha256='f'.repeat(64),
   x=>x.receipts.waves[0].publication.activation.activationOwner='another-fixture',
   x=>x.receipts.waves[0].publication.activation.activationDecisionRef=x.receipts.waves[0].publication.proposal.ownerDecisionRef
@@ -133,6 +134,8 @@ test('SYNTHETIC disposable Git stage and later activation: ancestry, exact blobs
   const wrongParent=clone(p);wrongParent.stageProof.stageBase=s.stageHead;assert.throws(()=>verifyPublicationGit(wrongParent,opts),/parents mismatch/);
   const wrongReviewed=clone(p);wrongReviewed.proposal.packetSha256s[0]='0'.repeat(64);assert.throws(()=>verifyPublicationGit(wrongReviewed,opts),/packet blob mismatch/);
   run(['update-ref','refs/remotes/origin/main',s.stageBase]);assert.throws(()=>verifyPublicationGit(p,opts),/first-parent/);
-  run(['update-ref','refs/remotes/origin/main',s.stagedMerge]);write(ciPath('pilot'),'altered');assert.throws(()=>verifyPublicationGit(p,opts),/missing or altered/);
+  run(['update-ref','refs/remotes/origin/main',s.stagedMerge]);
+  const activationHead=run(['rev-parse','HEAD']);run(['checkout','--detach',s.stageBase]);assert.throws(()=>verifyPublicationGit(p,opts),/activation HEAD does not descend/);run(['checkout','--detach',activationHead]);
+  write(ciPath('pilot'),'altered');assert.throws(()=>verifyPublicationGit(p,opts),/missing or altered/);
  }finally{rmSync(repo,{recursive:true,force:true})}
 });
