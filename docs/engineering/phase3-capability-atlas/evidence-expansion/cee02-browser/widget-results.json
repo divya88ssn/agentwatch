@@ -1,0 +1,294 @@
+{
+  "cases": [
+    {
+      "width": 1440,
+      "domain": 0,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 1,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 2,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 3,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 4,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 5,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 6,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 7,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 8,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 9,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 10,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 11,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "domain": 12,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 1440,
+      "canonical": 0,
+      "hover_click_escape": true
+    },
+    {
+      "width": 1440,
+      "canonical": 1,
+      "hover_click_escape": true
+    },
+    {
+      "width": 1440,
+      "canonical": 2,
+      "hover_click_escape": true
+    },
+    {
+      "width": 1440,
+      "canonical": 3,
+      "hover_click_escape": true
+    },
+    {
+      "width": 1440,
+      "canonical": 4,
+      "hover_click_escape": true
+    },
+    {
+      "width": 1440,
+      "canonical": 5,
+      "hover_click_escape": true
+    },
+    {
+      "width": 375,
+      "domain": 0,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 1,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 2,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 3,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 4,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 5,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 6,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 7,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 8,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 9,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 10,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 11,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "domain": 12,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 375,
+      "canonical": 0,
+      "hover_click_escape": true
+    },
+    {
+      "width": 375,
+      "canonical": 1,
+      "hover_click_escape": true
+    },
+    {
+      "width": 375,
+      "canonical": 2,
+      "hover_click_escape": true
+    },
+    {
+      "width": 375,
+      "canonical": 3,
+      "hover_click_escape": true
+    },
+    {
+      "width": 375,
+      "canonical": 4,
+      "hover_click_escape": true
+    },
+    {
+      "width": 375,
+      "canonical": 5,
+      "hover_click_escape": true
+    },
+    {
+      "width": 320,
+      "domain": 0,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 1,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 2,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 3,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 4,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 5,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 6,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 7,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 8,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 9,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 10,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 11,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "domain": 12,
+      "hover_focus_click_escape_outside": true
+    },
+    {
+      "width": 320,
+      "canonical": 0,
+      "hover_click_escape": true
+    },
+    {
+      "width": 320,
+      "canonical": 1,
+      "hover_click_escape": true
+    },
+    {
+      "width": 320,
+      "canonical": 2,
+      "hover_click_escape": true
+    },
+    {
+      "width": 320,
+      "canonical": 3,
+      "hover_click_escape": true
+    },
+    {
+      "width": 320,
+      "canonical": 4,
+      "hover_click_escape": true
+    },
+    {
+      "width": 320,
+      "canonical": 5,
+      "hover_click_escape": true
+    },
+    {
+      "touch": true,
+      "tap_toggle": true
+    }
+  ],
+  "errors": []
+}

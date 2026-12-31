@@ -1,0 +1,63 @@
+{
+  "classification": "actual accepted-empty overlay; no vendor retrieval",
+  "harnessSha256": {
+    "expected.json.gz": "b09cb0ead0bdb8591c96bbf131bfab0cc3c13e98e88c58f7a3ea3cae7368725d",
+    "projection": "29315e3f1a8cde74833115fd7a9f93c294e2fb84e86655414fa2a6cfc575626c",
+    "reset": "c245aa4956c7352a2a9932d6660c65ef7b198541ea4835e2c659d3eeea0da43d",
+    "drilldown": "214bdab7bb1ce2941137df8e520129a91c6da15ab4ba449ffdd7d91decdd2265",
+    "widgets": "2b074a5003c7ed4d4b81588bfbfc6d9ec2e12e8ba70950210cd3cb0503f3eef9"
+  },
+  "projection": {
+    "caseCount": 200,
+    "expectedCellObservations": 10920,
+    "actualCellObservations": 10920,
+    "discrepancies": [],
+    "pageErrors": [],
+    "blockedExternalRequests": []
+  },
+  "headings": 2600,
+  "resets": {
+    "passed": 3,
+    "total": 3
+  },
+  "records": {
+    "passed": 116,
+    "total": 116
+  },
+  "recordChecks": {
+    "passed": 3248,
+    "total": 3248
+  },
+  "walkthroughs": [
+    {
+      "name": "OSS Memory mode and detail/back/focus",
+      "passed": true
+    },
+    {
+      "name": "Managed Dots Integration positive and unverified",
+      "passed": true
+    },
+    {
+      "name": "Emerging unknown vs peer and actual empty modes",
+      "passed": true
+    },
+    {
+      "name": "Generic facet unknown and no control inference",
+      "passed": true
+    },
+    {
+      "name": "Dots reviewed no qualifying detail",
+      "passed": true
+    },
+    {
+      "name": "Historical navigation, compare, controllability, mobile direct details",
+      "passed": true
+    }
+  ],
+  "drilldownErrors": [],
+  "drilldownBlocked": [],
+  "widgets": {
+    "total": 58,
+    "errors": []
+  }
+}
