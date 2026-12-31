@@ -440,7 +440,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.203Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-11-17",
       "observedEventDate": null,
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
@@ -481,7 +481,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.203Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-11-17",
       "observedEventDate": null,
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
@@ -522,7 +522,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.203Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-11-17",
       "observedEventDate": null,
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
@@ -563,7 +563,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.203Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-11-17",
       "observedEventDate": null,
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
@@ -604,7 +604,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.203Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-11-17",
       "observedEventDate": null,
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
@@ -645,7 +645,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.203Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-11-17",
       "observedEventDate": null,
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
@@ -686,7 +686,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.203Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-11-17",
       "observedEventDate": null,
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
@@ -727,7 +727,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.203Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-11-17",
       "observedEventDate": null,
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
@@ -768,7 +768,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.203Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-11-17",
       "observedEventDate": null,
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author",
       "controlProbeId": "approval-gates-approve",
@@ -811,7 +811,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.203Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-11-17",
       "observedEventDate": null,
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
@@ -850,8 +850,8 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.770Z",
-      "sourcePublishedAt": null,
-      "observedEventDate": null,
+      "sourcePublishedAt": "2026-06-25",
+      "observedEventDate": "2026-06-25",
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
     {
@@ -889,8 +889,8 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.770Z",
-      "sourcePublishedAt": null,
-      "observedEventDate": null,
+      "sourcePublishedAt": "2026-06-25",
+      "observedEventDate": "2026-06-25",
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
     {
@@ -928,8 +928,8 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:33.770Z",
-      "sourcePublishedAt": null,
-      "observedEventDate": null,
+      "sourcePublishedAt": "2026-06-25",
+      "observedEventDate": "2026-06-25",
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
     {
@@ -2192,88 +2192,6 @@
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
     {
-      "id": "lindy-c317-legacy-event-triggers",
-      "agentId": "lindy",
-      "targetKind": "legacy",
-      "targetId": "event-triggers",
-      "pathKey": "official-legacy-event-triggers",
-      "pathTitle": "A configured webhook can update a Lindy app on a Stripe payment or Slack message",
-      "pathSummary": "A configured webhook can update a Lindy app on a Stripe payment or Slack message.",
-      "scope": {
-        "product": "lindy",
-        "version": null,
-        "plan": null,
-        "platform": null,
-        "geography": null,
-        "deployment": null,
-        "prerequisites": [
-          "Configure Lindy app and authorized Stripe or Slack webhook"
-        ],
-        "permissions": []
-      },
-      "mode": "integration-dependent",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "A configured webhook can update a Lindy app on a Stripe payment or Slack message.",
-      "limitations": [
-        "App-specific event-driven updates, not generic agent triggers; authorized source and configured webhook required."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "lindy-notes",
-          "url": "https://www.lindy.ai/changelog",
-          "kind": "official-doc",
-          "locator": "October 29 2026 — Webhooks for Lindy Apps; Apps that update themselves"
-        }
-      ],
-      "checkedAt": "2026-12-31T15:03:33.130Z",
-      "sourcePublishedAt": "2026-10-29",
-      "observedEventDate": "2026-10-29",
-      "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
-    },
-    {
-      "id": "lindy-c317-v2-leaf-event-execution",
-      "agentId": "lindy",
-      "targetKind": "v2-leaf",
-      "targetId": "event-execution",
-      "pathKey": "official-v2-leaf-event-execution",
-      "pathTitle": "A configured webhook can update a Lindy app on a Stripe payment or Slack message",
-      "pathSummary": "A configured webhook can update a Lindy app on a Stripe payment or Slack message.",
-      "scope": {
-        "product": "lindy",
-        "version": null,
-        "plan": null,
-        "platform": null,
-        "geography": null,
-        "deployment": null,
-        "prerequisites": [
-          "Configure Lindy app and authorized Stripe or Slack webhook"
-        ],
-        "permissions": []
-      },
-      "mode": "integration-dependent",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "A configured webhook can update a Lindy app on a Stripe payment or Slack message.",
-      "limitations": [
-        "App-specific event-driven updates, not generic agent triggers; authorized source and configured webhook required."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "lindy-notes",
-          "url": "https://www.lindy.ai/changelog",
-          "kind": "official-doc",
-          "locator": "October 29 2026 — Webhooks for Lindy Apps; Apps that update themselves"
-        }
-      ],
-      "checkedAt": "2026-12-31T15:03:33.130Z",
-      "sourcePublishedAt": "2026-10-29",
-      "observedEventDate": "2026-10-29",
-      "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
-    },
-    {
       "id": "lindy-c317-legacy-notifications",
       "agentId": "lindy",
       "targetKind": "legacy",
@@ -2312,45 +2230,6 @@
       "checkedAt": "2026-12-31T15:03:33.130Z",
       "sourcePublishedAt": "2026-12-22",
       "observedEventDate": "2026-12-22",
-      "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
-    },
-    {
-      "id": "lindy-c317-legacy-web-research",
-      "agentId": "lindy",
-      "targetKind": "legacy",
-      "targetId": "web-research",
-      "pathKey": "official-legacy-web-research",
-      "pathTitle": "Lindy Apps can use web search within the app",
-      "pathSummary": "Lindy Apps can use web search within the app.",
-      "scope": {
-        "product": "lindy",
-        "version": null,
-        "plan": null,
-        "platform": null,
-        "geography": null,
-        "deployment": null,
-        "prerequisites": [],
-        "permissions": []
-      },
-      "mode": "native",
-      "evidenceState": "documented-direct",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "Lindy Apps can use web search within the app.",
-      "limitations": [
-        "Specific app capability; no independent research quality claim."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "lindy-notes",
-          "url": "https://www.lindy.ai/changelog",
-          "kind": "official-doc",
-          "locator": "October 28 2026 — Lindy Apps; Built on the tools you already use"
-        }
-      ],
-      "checkedAt": "2026-12-31T15:03:33.130Z",
-      "sourcePublishedAt": "2026-10-28",
-      "observedEventDate": "2026-10-28",
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
     {
@@ -10802,18 +10681,16 @@
           "url": "https://www.lindy.ai/changelog",
           "status": "checked",
           "checkedAt": "2026-12-31T15:03:33.130Z",
-          "note": "Official source page retrieved; reviewed named section: October 29 2026 — Webhooks for Lindy Apps; Apps that update themselves"
+          "note": "Public official page received; compared its product-specific content against target. No qualifying scoped record from this bounded pass."
         }
       ],
-      "searchScope": "A configured webhook can update a Lindy app on a Stripe payment or Slack message.",
+      "searchScope": "Bounded official-source pass did not establish a qualifying exact path for legacy:event-triggers. October 29 webhook feature updates a built Lindy App when an external event occurs; it does not establish invoking a Lindy agent task.",
       "limitations": [
-        "App-specific event-driven updates, not generic agent triggers; authorized source and configured webhook required.",
-        "Independent semantic review pending; bounded source scope."
+        "Bounded official-source pass did not establish a qualifying exact path for legacy:event-triggers. October 29 webhook feature updates a built Lindy App when an external event occurs; it does not establish invoking a Lindy agent task.",
+        "Incomplete bounded research; independent disposition review pending."
       ],
-      "nextAction": "Independently verify exact scoped source claim and remaining gaps.",
-      "assessmentIds": [
-        "lindy-c317-legacy-event-triggers"
-      ],
+      "nextAction": "Independently review gap, then propose exact additional official source if needed; no automatic support inference.",
+      "assessmentIds": [],
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
     {
@@ -10856,18 +10733,16 @@
           "url": "https://www.lindy.ai/changelog",
           "status": "checked",
           "checkedAt": "2026-12-31T15:03:33.130Z",
-          "note": "Official source page retrieved; reviewed named section: October 28 2026 — Lindy Apps; Built on the tools you already use"
+          "note": "Public official page received; compared its product-specific content against target. No qualifying scoped record from this bounded pass."
         }
       ],
-      "searchScope": "Lindy Apps can use web search within the app.",
+      "searchScope": "Bounded official-source pass did not establish a qualifying exact path for legacy:web-research. October 28 Lindy Apps built artifact can use web search; this does not establish Lindy agent research itself.",
       "limitations": [
-        "Specific app capability; no independent research quality claim.",
-        "Independent semantic review pending; bounded source scope."
+        "Bounded official-source pass did not establish a qualifying exact path for legacy:web-research. October 28 Lindy Apps built artifact can use web search; this does not establish Lindy agent research itself.",
+        "Incomplete bounded research; independent disposition review pending."
       ],
-      "nextAction": "Independently verify exact scoped source claim and remaining gaps.",
-      "assessmentIds": [
-        "lindy-c317-legacy-web-research"
-      ],
+      "nextAction": "Independently review gap, then propose exact additional official source if needed; no automatic support inference.",
+      "assessmentIds": [],
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
     {
@@ -11465,18 +11340,16 @@
           "url": "https://www.lindy.ai/changelog",
           "status": "checked",
           "checkedAt": "2026-12-31T15:03:33.130Z",
-          "note": "Official source page retrieved; reviewed named section: October 29 2026 — Webhooks for Lindy Apps; Apps that update themselves"
+          "note": "Public official page received; compared its product-specific content against target. No qualifying scoped record from this bounded pass."
         }
       ],
-      "searchScope": "A configured webhook can update a Lindy app on a Stripe payment or Slack message.",
+      "searchScope": "Bounded official-source pass did not establish a qualifying exact path for v2-leaf:event-execution. October 29 webhook feature updates a built Lindy App when an external event occurs; it does not establish invoking a Lindy agent task.",
       "limitations": [
-        "App-specific event-driven updates, not generic agent triggers; authorized source and configured webhook required.",
-        "Independent semantic review pending; bounded source scope."
+        "Bounded official-source pass did not establish a qualifying exact path for v2-leaf:event-execution. October 29 webhook feature updates a built Lindy App when an external event occurs; it does not establish invoking a Lindy agent task.",
+        "Incomplete bounded research; independent disposition review pending."
       ],
-      "nextAction": "Independently verify exact scoped source claim and remaining gaps.",
-      "assessmentIds": [
-        "lindy-c317-v2-leaf-event-execution"
-      ],
+      "nextAction": "Independently review gap, then propose exact additional official source if needed; no automatic support inference.",
+      "assessmentIds": [],
       "reviewRef": "PENDING independent exact-head semantic review — C317 emerging candidate author"
     },
     {

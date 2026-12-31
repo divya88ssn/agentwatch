@@ -80,10 +80,7 @@ All source checks are author observations; no last-success timestamps claimed. P
 | lindy | legacy:session-context | integration-dependent | lindy-notes | Lindy in Slack — Mention it like a coworker | Lindy works within the Slack thread and can respond to follow-ups without another mention. | Connected Slack thread context only, not interrupted work recovery. |
 | lindy | legacy:scheduled-tasks | configurable | lindy-notes | October 12 2026 — Teach a task; Then it’s Lindy’s job | A taught task can be put on a schedule. | Specific taught task/routine scope; no arbitrary recurrence policy or actual delivery verified. |
 | lindy | v2-leaf:recurring-execution | integration-dependent | lindy-notes | December 22 2026 — Approvals and routines | A daily brief routine can deliver its recurring output through Microsoft Teams. | Specific taught task/routine scope; no arbitrary recurrence policy or actual delivery verified. |
-| lindy | legacy:event-triggers | integration-dependent | lindy-notes | October 29 2026 — Webhooks for Lindy Apps; Apps that update themselves | A configured webhook can update a Lindy app on a Stripe payment or Slack message. | App-specific event-driven updates, not generic agent triggers; authorized source and configured webhook required. |
-| lindy | v2-leaf:event-execution | integration-dependent | lindy-notes | October 29 2026 — Webhooks for Lindy Apps; Apps that update themselves | A configured webhook can update a Lindy app on a Stripe payment or Slack message. | App-specific event-driven updates, not generic agent triggers; authorized source and configured webhook required. |
 | lindy | legacy:notifications | integration-dependent | lindy-notes | December 22 2026 — Lindy now works in Microsoft Teams; Approvals and routines | Lindy routines such as daily briefs can send results to Microsoft Teams. | Configured Teams destination, no guarantee of delivery or arbitrary notification channels. |
-| lindy | legacy:web-research | native | lindy-notes | October 28 2026 — Lindy Apps; Built on the tools you already use | Lindy Apps can use web search within the app. | Specific app capability; no independent research quality claim. |
 | lindy | legacy:external-connectors | integration-dependent | lindy-notes | December 11 2026 — 500+ new integrations; Connect an app | The Composio integration exposes named apps including Microsoft Word; the user asks to connect the app and approves the connection. | Only documented named integration and approval mechanism, not guaranteed support for every advertised app action. |
 | lindy | v2-leaf:app-connectors | integration-dependent | lindy-notes | December 11 2026 — 500+ new integrations; Connect an app | The Composio integration exposes named apps including Microsoft Word; the user asks to connect the app and approves the connection. | Only documented named integration and approval mechanism, not guaranteed support for every advertised app action. |
 | lindy | legacy:file-access | native | lindy-notes | October 5 2026 — Better PDFs; Reads every PDF you send | Lindy can read PDF attachments and generate or modify form-oriented PDFs. | PDF artifact operations only; not unrestricted filesystem access. |
@@ -115,7 +112,7 @@ All source checks are author observations; no last-success timestamps claimed. P
 | alien | 5 | 4 | 1 | 39 |
 | fo | 0 | 0 | 0 | 49 |
 | town | 14 | 9 | 3 | 23 |
-| lindy | 14 | 13 | 3 | 19 |
+| lindy | 12 | 12 | 3 | 22 |
 | tomo | 2 | 1 | 0 | 46 |
 
 ## Review and research gaps
@@ -129,9 +126,14 @@ All source checks are author observations; no last-success timestamps claimed. P
 
 Any future product-specific help pages or linked documentation outside current source scope need separate, reviewed source registration; none activated. Each of the remaining cells retains a concrete target-specific gap and actual checked source outcome in the JSON. Independent reviewer must reopen exact original sections, adjudicate each positive and all bounded no-evidence dispositions, correct/downgrade and bind review references to exact head before acceptance. No broader capability inferred from absence.
 
+## Independent-review remediation (corrected author candidate)
+
+The initial [independent reviewer disposition](https://github.com/divya88ssn/agentwatch/pull/47#issuecomment-8257715456) on head `d5a5fcb7541243838e76ee967b8ecb0939318944` accepted 63 claims, requested date-only corrections on 13 (all 10 Alien records: source publication 2026-11-17, event date remains unknown; all three Tomo launch records: source and launch event 2026-06-25), and identified three scope defects. Removed Lindy legacy event-triggers, granular event-execution and legacy web-research positives. The cited webhook lets a built Lindy App update itself, not necessarily start an agent task; app web search is not evidence of the Lindy agent's own research capability. Those cells remain partial without material assertions. Author scope and source receipt times unchanged. No extra source fetch or fabricated last success.
+
+Programmatic exact initial/revised candidate comparison confirmed only those three record removals, 13 date-only changes, and the three associated partial-gap cell diffs; all other record and cell fields are unchanged. Ready for fresh independent exact-head semantic review. No ledger update or canonical publication.
 
 ## Author verification (actual)
 
-- Clean verified baseline: npm ci, npm run ci 160/160 tests, six validators and production build passed. All 13 registered official pages retrieved via bounded HTTPS reads; no focused retry or additional source needed for this pass.
-- Candidate: `node scripts/validate-phase3-partition.mjs --lane emerging` passed 343 exact assigned cells (126 canonical, 168 granular, 49 controls), all 343 partial; 79 provisional documentary positives (41 canonical, 31 granular, 7 controls), 264 explicit gaps, zero unsupported or reproducibly-tested. No pilot duplication and no actual last-success asserted. Validator counts accessible attempts structurally, not independently reviewed completions.
-- Full `npm run ci` 160/160 tests, six validators and build; strict task-status and phase-status text/JSON and diff check pass. Existing 11/22 verified tasks, 33/66 criteria and 0/6 product gates remain unchanged; coordinator owns ledger reconciliation after independent review. Only these two lane paths changed.
+- Clean verified baseline npm ci and full CI 160/160, six validators and production build. All 13 frozen official URLs retrieved, HTTP200.
+- Corrected `node scripts/validate-phase3-partition.mjs --lane emerging` validates 343 partial cells (126 canonical, 168 granular, 49 controls), 76 provisional documentary positives (39 canonical, 30 granular, 7 control), 267 incomplete/no qualifying material gaps, no negative/unsupported/tested or last-success claims. The count is structural, not independently reviewed completion.
+- Re-ran full npm CI 160/160, six validators and production build; strict task-status and phase-status text/JSON reports and exact-base diff check pass. C317 still pending fresh independent review; accepted corpus/ledger unchanged. Only the assigned two candidate paths changed.
