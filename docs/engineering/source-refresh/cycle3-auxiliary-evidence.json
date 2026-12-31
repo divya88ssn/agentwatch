@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "9ecfd22f0da4596d50fc9bc019097dd473477c6e",
+  "scope": "Two bounded manual development runs on four fixed verified auxiliary RSS surfaces. Exact registered page checks only; no feed-following, automatic enrollment, scheduled audit, source-wide freshness, product attribution, availability, or capability publication. Raw source data not committed.",
+  "reports": [
+    {
+      "id": "grok",
+      "feedUrl": "https://grok.com/product/bot/changelog/rss.xml",
+      "scope": "One bounded development check; no recurring activation or product status asserted",
+      "first": {
+        "attemptedAt": "2026-12-30T23:55:22.202Z",
+        "finishedAt": null,
+        "status": "partial",
+        "itemCount": 69,
+        "metadataDigest": "7179ba3e3fbac760bb55a69c6c0da5615da2511ac0eb64752f94f1edc4a708a9",
+        "pages": [
+          {
+            "sourceId": "grok-bot-changelog",
+            "originalUrl": "https://grok.com/product/bot/changelog",
+            "comparison": {
+              "totalItems": 69,
+              "valid": 69,
+              "invalid": 0,
+              "htmlCount": 12,
+              "overlapCount": 12,
+              "titleMatches": 12,
+              "overlap": [
+                {
+                  "date": "2026-12-20",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-18",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-16",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-15",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-14",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-13",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-12",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-11",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-10",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-09",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-08",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-04",
+                  "titleMatches": true
+                }
+              ]
+            },
+            "scope": "Feed/HTML date/anchor/title equivalence; no feed-body equivalence or rollout assertion",
+            "checkedAt": "2026-12-30T23:55:26.864Z",
+            "status": "partial"
+          }
+        ],
+        "recordingNote": "First run recorded event timestamps and source-check start times; exact run completion timestamp not retained before repeat."
+      },
+      "repeat": {
+        "attemptedAt": "2026-12-30T23:56:11.345Z",
+        "lastSuccessAt": "2026-12-30T23:56:17.395Z",
+        "status": "partial",
+        "totalFeedItems": 69,
+        "validFeedItems": 69,
+        "invalidFeedItems": 0,
+        "metadataDigest": "7179ba3e3fbac760bb55a69c6c0da5615da2511ac0eb64752f94f1edc4a708a9",
+        "robotsPolicy": [
+          {
+            "url": "https://grok.com/product/bot/changelog/rss.xml",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          },
+          {
+            "url": "https://grok.com/product/bot/changelog",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          }
+        ],
+        "pages": [
+          {
+            "sourceId": "grok-bot-changelog",
+            "originalUrl": "https://grok.com/product/bot/changelog",
+            "comparison": {
+              "totalItems": 69,
+              "valid": 69,
+              "invalid": 0,
+              "htmlCount": 12,
+              "overlapCount": 12,
+              "titleMatches": 12,
+              "overlap": [
+                {
+                  "date": "2026-12-20",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-18",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-16",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-15",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-14",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-13",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-12",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-11",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-10",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-09",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-08",
+                  "titleMatches": true
+                },
+                {
+                  "date": "2026-12-04",
+                  "titleMatches": true
+                }
+              ]
+            },
+            "scope": "Feed/HTML date/anchor/title equivalence; no feed-body equivalence or rollout assertion",
+            "checkedAt": "2026-12-30T23:56:17.100Z",
+            "status": "partial"
+          }
+        ],
+        "metadataChanges": 0,
+        "pageChanges": 0,
+        "outcome": "undetermined"
+      }
+    },
+    {
+      "id": "wajo",
+      "feedUrl": "https://wajo.ai/blog/rss.xml",
+      "scope": "One bounded development check; no recurring activation or product status asserted",
+      "first": {
+        "attemptedAt": "2026-12-30T23:55:27.182Z",
+        "finishedAt": null,
+        "status": "partial",
+        "itemCount": 3,
+        "metadataDigest": "cd67051a6e47253fe5ef699d1328900c5b44bbade0a87a8fceeb96c9091745c4",
+        "pages": [
+          {
+            "sourceId": "fo-wajo-blog",
+            "originalUrl": "https://wajo.ai/blog/unveiling-wajo/",
+            "canonicalUrl": "https://wajo.ai/blog/unveiling-wajo/",
+            "date": "2026-08-25",
+            "publishedAt": null,
+            "titleFingerprint": "e070b574c3c163fa5290edc6917baad5ac876e94f62f623a714a89de1139e7ea",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": {
+              "paragraphCount": 23,
+              "contentFingerprint": "c23fda88d9d54728a1641a3c71f44663d58a0f81511d09df134300887cabbaf4",
+              "scope": "Scoped primary article paragraphs excluding nested articles; not complete article/product availability or material-change determination"
+            },
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:55:30.808Z",
+            "status": "partial"
+          },
+          {
+            "sourceId": "fo-wajo-trust",
+            "originalUrl": "https://wajo.ai/blog/trust-and-task-completion/",
+            "canonicalUrl": "https://wajo.ai/blog/trust-and-task-completion/",
+            "date": "2026-09-26",
+            "publishedAt": null,
+            "titleFingerprint": "97702ccb78c9b0070b702f9a3e67f277085269b619763a79af225d2cf45aafc8",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": {
+              "paragraphCount": 35,
+              "contentFingerprint": "a205bb8ce0042a6fcdfc5f2f6e4ec33ef44cc786379b83984297ac723d1aa486",
+              "scope": "Scoped primary article paragraphs excluding nested articles; not complete article/product availability or material-change determination"
+            },
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:55:31.005Z",
+            "status": "partial"
+          }
+        ],
+        "recordingNote": "First run recorded event timestamps and source-check start times; exact run completion timestamp not retained before repeat."
+      },
+      "repeat": {
+        "attemptedAt": "2026-12-30T23:56:17.401Z",
+        "lastSuccessAt": "2026-12-30T23:56:19.692Z",
+        "status": "partial",
+        "totalFeedItems": 3,
+        "validFeedItems": 3,
+        "invalidFeedItems": 0,
+        "metadataDigest": "cd67051a6e47253fe5ef699d1328900c5b44bbade0a87a8fceeb96c9091745c4",
+        "robotsPolicy": [
+          {
+            "url": "https://wajo.ai/blog/rss.xml",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          },
+          {
+            "url": "https://wajo.ai/blog/unveiling-wajo/",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          },
+          {
+            "url": "https://wajo.ai/blog/trust-and-task-completion/",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          }
+        ],
+        "pages": [
+          {
+            "sourceId": "fo-wajo-blog",
+            "originalUrl": "https://wajo.ai/blog/unveiling-wajo/",
+            "canonicalUrl": "https://wajo.ai/blog/unveiling-wajo/",
+            "date": "2026-08-25",
+            "publishedAt": null,
+            "titleFingerprint": "e070b574c3c163fa5290edc6917baad5ac876e94f62f623a714a89de1139e7ea",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": {
+              "paragraphCount": 23,
+              "contentFingerprint": "c23fda88d9d54728a1641a3c71f44663d58a0f81511d09df134300887cabbaf4",
+              "scope": "Scoped primary article paragraphs excluding nested articles; not complete article/product availability or material-change determination"
+            },
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:56:19.357Z",
+            "status": "partial"
+          },
+          {
+            "sourceId": "fo-wajo-trust",
+            "originalUrl": "https://wajo.ai/blog/trust-and-task-completion/",
+            "canonicalUrl": "https://wajo.ai/blog/trust-and-task-completion/",
+            "date": "2026-09-26",
+            "publishedAt": null,
+            "titleFingerprint": "97702ccb78c9b0070b702f9a3e67f277085269b619763a79af225d2cf45aafc8",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": {
+              "paragraphCount": 35,
+              "contentFingerprint": "a205bb8ce0042a6fcdfc5f2f6e4ec33ef44cc786379b83984297ac723d1aa486",
+              "scope": "Scoped primary article paragraphs excluding nested articles; not complete article/product availability or material-change determination"
+            },
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:56:19.527Z",
+            "status": "partial"
+          }
+        ],
+        "metadataChanges": 0,
+        "pageChanges": 0,
+        "outcome": "undetermined"
+      }
+    },
+    {
+      "id": "tomo",
+      "feedUrl": "https://www.tomo.ai/blog/rss.xml",
+      "scope": "One bounded development check; no recurring activation or product status asserted",
+      "first": {
+        "attemptedAt": "2026-12-30T23:55:31.182Z",
+        "finishedAt": null,
+        "status": "partial",
+        "itemCount": 5,
+        "metadataDigest": "f5c48b55c2452cf63bd4a042e0c8c3a6ac3ea7c5873fea1f24e67b9c9d0dec67",
+        "pages": [
+          {
+            "sourceId": "tomo-announce",
+            "originalUrl": "https://www.tomo.ai/blog/introducing-tomo",
+            "canonicalUrl": "https://tomo.ai/blog/introducing-tomo",
+            "date": "2026-06-25",
+            "publishedAt": null,
+            "titleFingerprint": "69c0e491742f17811309296cf71030d6150deb9873c7d4ffd61d9eb0fdf63959",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": {
+              "paragraphCount": 14,
+              "contentFingerprint": "261a29b989f1a526ec872495842e4edf9307daf65bab5e686948c7cb0c316eea",
+              "scope": "Scoped primary article paragraphs excluding nested articles; not complete article/product availability or material-change determination"
+            },
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:55:35.474Z",
+            "status": "partial"
+          },
+          {
+            "sourceId": "tomo-link",
+            "originalUrl": "https://www.tomo.ai/blog/tomo-x-link",
+            "canonicalUrl": "https://tomo.ai/blog/tomo-x-link",
+            "date": "2026-09-09",
+            "publishedAt": null,
+            "titleFingerprint": "a883f545daeebe907c2ab60e86b45a825c07c9b63bb519e8b02d06f2e2086fc1",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": {
+              "paragraphCount": 4,
+              "contentFingerprint": "6809b1531ca545b1142f07e212e06c568801437d5b11048e57188c269cfab61c",
+              "scope": "Scoped primary article paragraphs excluding nested articles; not complete article/product availability or material-change determination"
+            },
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:55:35.777Z",
+            "status": "partial"
+          },
+          {
+            "sourceId": "tomo-dachi",
+            "originalUrl": "https://www.tomo.ai/blog/dachi-1-0",
+            "canonicalUrl": "https://tomo.ai/blog/dachi-1-0",
+            "date": "2026-11-06",
+            "publishedAt": null,
+            "titleFingerprint": "08e913a8b95733ef0ac828b6bf2f48c958ebc48769b2d77605d9593656c85ad2",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": null,
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:55:35.970Z",
+            "status": "partial"
+          }
+        ],
+        "recordingNote": "First run recorded event timestamps and source-check start times; exact run completion timestamp not retained before repeat."
+      },
+      "repeat": {
+        "attemptedAt": "2026-12-30T23:56:19.694Z",
+        "lastSuccessAt": "2026-12-30T23:56:25.091Z",
+        "status": "partial",
+        "totalFeedItems": 5,
+        "validFeedItems": 5,
+        "invalidFeedItems": 0,
+        "metadataDigest": "f5c48b55c2452cf63bd4a042e0c8c3a6ac3ea7c5873fea1f24e67b9c9d0dec67",
+        "robotsPolicy": [
+          {
+            "url": "https://www.tomo.ai/blog/rss.xml",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          },
+          {
+            "url": "https://www.tomo.ai/blog/introducing-tomo",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          },
+          {
+            "url": "https://www.tomo.ai/blog/tomo-x-link",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          },
+          {
+            "url": "https://www.tomo.ai/blog/dachi-1-0",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          }
+        ],
+        "pages": [
+          {
+            "sourceId": "tomo-announce",
+            "originalUrl": "https://www.tomo.ai/blog/introducing-tomo",
+            "canonicalUrl": "https://tomo.ai/blog/introducing-tomo",
+            "date": "2026-06-25",
+            "publishedAt": null,
+            "titleFingerprint": "69c0e491742f17811309296cf71030d6150deb9873c7d4ffd61d9eb0fdf63959",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": {
+              "paragraphCount": 14,
+              "contentFingerprint": "261a29b989f1a526ec872495842e4edf9307daf65bab5e686948c7cb0c316eea",
+              "scope": "Scoped primary article paragraphs excluding nested articles; not complete article/product availability or material-change determination"
+            },
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:56:24.338Z",
+            "status": "partial"
+          },
+          {
+            "sourceId": "tomo-link",
+            "originalUrl": "https://www.tomo.ai/blog/tomo-x-link",
+            "canonicalUrl": "https://tomo.ai/blog/tomo-x-link",
+            "date": "2026-09-09",
+            "publishedAt": null,
+            "titleFingerprint": "a883f545daeebe907c2ab60e86b45a825c07c9b63bb519e8b02d06f2e2086fc1",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": {
+              "paragraphCount": 4,
+              "contentFingerprint": "6809b1531ca545b1142f07e212e06c568801437d5b11048e57188c269cfab61c",
+              "scope": "Scoped primary article paragraphs excluding nested articles; not complete article/product availability or material-change determination"
+            },
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:56:24.581Z",
+            "status": "partial"
+          },
+          {
+            "sourceId": "tomo-dachi",
+            "originalUrl": "https://www.tomo.ai/blog/dachi-1-0",
+            "canonicalUrl": "https://tomo.ai/blog/dachi-1-0",
+            "date": "2026-11-06",
+            "publishedAt": null,
+            "titleFingerprint": "08e913a8b95733ef0ac828b6bf2f48c958ebc48769b2d77605d9593656c85ad2",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": null,
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:56:24.875Z",
+            "status": "partial"
+          }
+        ],
+        "metadataChanges": 0,
+        "pageChanges": 0,
+        "outcome": "undetermined"
+      }
+    },
+    {
+      "id": "meta",
+      "feedUrl": "https://about.fb.com/feed/",
+      "scope": "One bounded development check; no recurring activation or product status asserted",
+      "first": {
+        "attemptedAt": "2026-12-30T23:55:36.182Z",
+        "finishedAt": null,
+        "status": "partial",
+        "itemCount": 10,
+        "metadataDigest": "63ea666ea54de53426a010b82e4b5445b105723176b87d7c1880b755ea36c57f",
+        "pages": [
+          {
+            "sourceId": "muse-network",
+            "originalUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+            "canonicalUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+            "date": "2026-12-21",
+            "publishedAt": "2026-12-21T20:20:58.000Z",
+            "titleFingerprint": "50ca96bd6935400522f79a53bbf0cc35b3b7ffc9a5beee4dd749924346ffc0a0",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": {
+              "paragraphCount": 12,
+              "contentFingerprint": "4beae7f90af27e17b703496e5a39bdb4c9c249908d1bd2dbeddc761008580112",
+              "scope": "Scoped primary article paragraphs excluding nested articles; not complete article/product availability or material-change determination"
+            },
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:55:39.691Z",
+            "status": "partial"
+          }
+        ],
+        "recordingNote": "First run recorded event timestamps and source-check start times; exact run completion timestamp not retained before repeat."
+      },
+      "repeat": {
+        "attemptedAt": "2026-12-30T23:56:25.096Z",
+        "lastSuccessAt": "2026-12-30T23:56:29.209Z",
+        "status": "partial",
+        "totalFeedItems": 10,
+        "validFeedItems": 10,
+        "invalidFeedItems": 0,
+        "metadataDigest": "63ea666ea54de53426a010b82e4b5445b105723176b87d7c1880b755ea36c57f",
+        "robotsPolicy": [
+          {
+            "url": "https://about.fb.com/feed/",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          },
+          {
+            "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+            "allowed": true,
+            "reason": "No matching disallow in observed applicable group(s); not legal permission"
+          }
+        ],
+        "pages": [
+          {
+            "sourceId": "muse-network",
+            "originalUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+            "canonicalUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+            "date": "2026-12-21",
+            "publishedAt": "2026-12-21T20:20:58.000Z",
+            "titleFingerprint": "50ca96bd6935400522f79a53bbf0cc35b3b7ffc9a5beee4dd749924346ffc0a0",
+            "advertisesFeed": true,
+            "equivalentMetadata": true,
+            "body": {
+              "paragraphCount": 12,
+              "contentFingerprint": "4beae7f90af27e17b703496e5a39bdb4c9c249908d1bd2dbeddc761008580112",
+              "scope": "Scoped primary article paragraphs excluding nested articles; not complete article/product availability or material-change determination"
+            },
+            "scope": "Specific registered article metadata and scoped paragraph fingerprint only; no release/status or capability claim",
+            "checkedAt": "2026-12-30T23:56:27.963Z",
+            "status": "partial"
+          }
+        ],
+        "metadataChanges": 0,
+        "pageChanges": 0,
+        "outcome": "undetermined"
+      }
+    }
+  ],
+  "additionalFeasibility": [
+    {
+      "sourceId": "instinct-blog",
+      "url": "https://instinct.com/blog",
+      "attemptedAt": "2026-12-30T23:57:18.720Z",
+      "robotsHttpStatus": 200,
+      "robotsOutcome": "no applicable disallow observed",
+      "pageHttpStatus": 200,
+      "status": "partial",
+      "bodyBytes": 3762,
+      "observation": "Public HTML contains a module script and root/main shell; no RSS/Atom link, article or time tag in this bounded markup. Dynamic rendering or other source surface not established.",
+      "nextAction": "Manual source review; do not infer absence of blog items or guess a feed."
+    },
+    {
+      "sourceId": "siri-newsroom",
+      "url": "https://www.apple.com/newsroom/",
+      "attemptedAt": "2026-12-30T23:57:27.253Z",
+      "robotsHttpStatus": 200,
+      "robotsOutcome": "conservative parser found unsupported user-agent syntax",
+      "pageHttpStatus": null,
+      "status": "not-attempted",
+      "nextAction": "Manual policy review and source reading; no automatic request on uncertain policy."
+    },
+    {
+      "sourceId": "dots-release",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "attemptedAt": "2026-12-30T23:57:30.367Z",
+      "robotsHttpStatus": 200,
+      "robotsOutcome": "applicable crawl-delay requires separate review",
+      "pageHttpStatus": null,
+      "status": "not-attempted",
+      "nextAction": "Manual source review; honor applicable delay and scope before any automatic pilot."
+    }
+  ]
+}
