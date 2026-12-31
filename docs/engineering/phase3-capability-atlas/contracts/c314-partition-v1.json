@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "partitionId": "phase3-c314-v1",
+  "pilotBaseCommit": "cd0a424cfbc6d3d15b87bf3b5f8ec4b05aba2cec",
+  "manifestId": "phase3-f3-05-v1",
+  "coverageFreezeSha256": "98e585ba01c0ce6fc702d17e288dd518b29ee49cc0da4f83c5d0ebe501b560e1",
+  "targetCounts": {
+    "canonical": 18,
+    "granular": 24,
+    "controls": 7
+  },
+  "fullDenominators": {
+    "canonical": 378,
+    "granular": 504,
+    "controls": 147
+  },
+  "pilotDenominators": {
+    "canonical": 54,
+    "granular": 72,
+    "controls": 21
+  },
+  "pilotPackets": [
+    {
+      "agentId": "hermes",
+      "path": "data/backfill/phase3/pilot/hermes.json",
+      "sha256": "37ff564619d356c0009eea7120705558c7c564780a5fa457b0d01c61a83ef853"
+    },
+    {
+      "agentId": "openclaw",
+      "path": "data/backfill/phase3/pilot/openclaw.json",
+      "sha256": "64d86bce2cfdc1cbcd74b979c457e6de10e73ab9879522cb2748106120bc99b1"
+    },
+    {
+      "agentId": "dots",
+      "path": "data/backfill/phase3/pilot/dots.json",
+      "sha256": "eb5745ced29f21dd581a129f8f7008c57d46684d43bbc92626c10c692a7a04b5"
+    }
+  ],
+  "lanes": [
+    {
+      "category": "managed",
+      "agentIds": [
+        "dots",
+        "duet",
+        "muse",
+        "spark",
+        "grok-bot",
+        "perplexity",
+        "manus-cue",
+        "siri"
+      ],
+      "pilotAgentIds": [
+        "dots"
+      ],
+      "newAgentIds": [
+        "duet",
+        "muse",
+        "spark",
+        "grok-bot",
+        "perplexity",
+        "manus-cue",
+        "siri"
+      ],
+      "denominators": {
+        "canonical": 144,
+        "granular": 192,
+        "controls": 56
+      },
+      "newDenominators": {
+        "canonical": 126,
+        "granular": 168,
+        "controls": 49
+      },
+      "batchPath": "data/backfill/phase3/scale/managed.json",
+      "findingsPath": "docs/engineering/phase3-capability-atlas/scale/managed.md"
+    },
+    {
+      "category": "self-hosted",
+      "agentIds": [
+        "openclaw",
+        "hermes",
+        "nod",
+        "khoj",
+        "open-interpreter",
+        "nanoclaw"
+      ],
+      "pilotAgentIds": [
+        "openclaw",
+        "hermes"
+      ],
+      "newAgentIds": [
+        "nod",
+        "khoj",
+        "open-interpreter",
+        "nanoclaw"
+      ],
+      "denominators": {
+        "canonical": 108,
+        "granular": 144,
+        "controls": 42
+      },
+      "newDenominators": {
+        "canonical": 72,
+        "granular": 96,
+        "controls": 28
+      },
+      "batchPath": "data/backfill/phase3/scale/self-hosted.json",
+      "findingsPath": "docs/engineering/phase3-capability-atlas/scale/self-hosted.md"
+    },
+    {
+      "category": "emerging",
+      "agentIds": [
+        "instinct",
+        "poke",
+        "alien",
+        "fo",
+        "town",
+        "lindy",
+        "tomo"
+      ],
+      "pilotAgentIds": [],
+      "newAgentIds": [
+        "instinct",
+        "poke",
+        "alien",
+        "fo",
+        "town",
+        "lindy",
+        "tomo"
+      ],
+      "denominators": {
+        "canonical": 126,
+        "granular": 168,
+        "controls": 49
+      },
+      "newDenominators": {
+        "canonical": 126,
+        "granular": 168,
+        "controls": 49
+      },
+      "batchPath": "data/backfill/phase3/scale/emerging.json",
+      "findingsPath": "docs/engineering/phase3-capability-atlas/scale/emerging.md"
+    }
+  ]
+}

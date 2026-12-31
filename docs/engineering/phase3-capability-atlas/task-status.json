@@ -585,30 +585,48 @@
       "id": "C314",
       "title": "Partition and validate three full-roster research matrices",
       "specAcceptance": "Freeze approved pilot and data contract; all 21 agents partitioned exactly 8 managed, 6 OSS, 7 emerging including pinned pilot IDs; Each lane uses same 24 leaf probes and frozen control targets, explicit disposition/check scope and dedup keys; non-pilot scope intact; every lane also researches same 18 canonical IDs per agent for 144/108/126 cells, separate from granular/control targets; Cross-lane validation rejects overlaps, missing cells, invalid source attribution and denominator drift; pilot reuse counted once.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "partial",
       "acceptance": [
         {
           "id": "c314-01",
           "criterion": "Freeze approved pilot and data contract; all 21 agents partitioned exactly 8 managed, 6 OSS, 7 emerging including pinned pilot IDs",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c314-verification.md",
+            "docs/engineering/phase3-capability-atlas/contracts/c314-partition-v1.json",
+            "docs/engineering/phase3-capability-atlas/scale/README.md",
+            "scripts/validate-phase3-partition.mjs",
+            "tests/phase3-partition.test.mjs"
+          ]
         },
         {
           "id": "c314-02",
           "criterion": "Each lane uses same 24 leaf probes and frozen control targets, explicit disposition/check scope and dedup keys; non-pilot scope intact; every lane also researches same 18 canonical IDs per agent for 144/108/126 cells, separate from granular/control targets",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c314-verification.md",
+            "docs/engineering/phase3-capability-atlas/contracts/c314-partition-v1.json",
+            "docs/engineering/phase3-capability-atlas/scale/README.md",
+            "scripts/validate-phase3-partition.mjs",
+            "tests/phase3-partition.test.mjs"
+          ]
         },
         {
           "id": "c314-03",
           "criterion": "Cross-lane validation rejects overlaps, missing cells, invalid source attribution and denominator drift; pilot reuse counted once",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c314-verification.md",
+            "docs/engineering/phase3-capability-atlas/contracts/c314-partition-v1.json",
+            "docs/engineering/phase3-capability-atlas/scale/README.md",
+            "scripts/validate-phase3-partition.mjs",
+            "tests/phase3-partition.test.mjs"
+          ]
         }
       ],
       "remaining": [
-        "Implement and independently verify C314 per F3-05; wait for verified C310 before execution."
+        "Independent exact-head review of partition contract, QA and fixture evidence before verifying C314 and beginning C315–317."
       ]
     },
     {
