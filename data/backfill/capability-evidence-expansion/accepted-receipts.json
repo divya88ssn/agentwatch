@@ -4112,6 +4112,3594 @@
           "stageProofSha256": "f47fa5ed73834004ed6b71ffd0348cd24ef749534cfbcb032eda9183aa9ca86c"
         }
       }
+    },
+    {
+      "waveId": "high-breadth",
+      "reviews": [
+        {
+          "waveId": "high-breadth",
+          "laneId": "managed",
+          "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+          "packetSha256": "9eb5c2ed9875dbaf0117508ab1c4e10c30c88a8a99ac10a409cf1262846c165d",
+          "reviewer": "cee04-publication-gate-independent-managed",
+          "reviewedAt": "2026-12-31T22:54:01.029Z",
+          "outcome": "pass",
+          "reviewRef": "cee07-managed-independent-review",
+          "dispositions": [
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "dots",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "duet",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "grok-bot",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "manus-cue",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "muse",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "perplexity",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "siri",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            },
+            {
+              "agentId": "spark",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-managed-independent-review"
+            }
+          ],
+          "materialPaths": [
+            {
+              "recordId": "cee-high-dots-agent-profiles",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-dots-decision-rules",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-dots-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-dots-sandbox-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-dots-semantic-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-duet-approval-gates",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-duet-controlled-change-rollback",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-duet-decision-rules",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-duet-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-duet-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-duet-sandbox-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-duet-short-term-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-duet-source-citations",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-grok-bot-agent-coordination",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-grok-bot-agent-profiles",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-grok-bot-approval-gates",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-grok-bot-audit-trails",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-grok-bot-controlled-change-rollback",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-grok-bot-decision-rules",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-grok-bot-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-grok-bot-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-grok-bot-source-citations",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-manus-cue-agent-coordination",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-manus-cue-agent-profiles",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-manus-cue-code-execution",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-manus-cue-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-manus-cue-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-manus-cue-short-term-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-muse-agent-coordination",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-muse-approval-gates",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-muse-audit-trails",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-muse-decision-rules",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-muse-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-muse-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-muse-sandbox-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-muse-semantic-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-perplexity-agent-coordination",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-perplexity-agent-profiles",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-perplexity-approval-gates",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-perplexity-audit-trails",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-perplexity-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-perplexity-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-perplexity-semantic-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-perplexity-short-term-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-perplexity-source-citations",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-siri-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-siri-short-term-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-spark-approval-gates",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-spark-code-execution",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-spark-decision-rules",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-spark-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-spark-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-spark-sandbox-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-spark-semantic-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-spark-short-term-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            }
+          ],
+          "unresolvedKeys": [
+            "[\"dots\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"dots\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"dots\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"dots\",\"v2-leaf\",\"code-execution\"]",
+            "[\"dots\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"dots\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"dots\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"dots\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"dots\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"dots\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"dots\",\"v2-leaf\",\"rag\"]",
+            "[\"dots\",\"v2-leaf\",\"reflection\"]",
+            "[\"dots\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"dots\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"duet\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"duet\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"duet\",\"v2-leaf\",\"approval-gates\"]",
+            "[\"duet\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"duet\",\"v2-leaf\",\"code-execution\"]",
+            "[\"duet\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"duet\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"duet\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"duet\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"duet\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"duet\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"duet\",\"v2-leaf\",\"rag\"]",
+            "[\"duet\",\"v2-leaf\",\"reflection\"]",
+            "[\"duet\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"duet\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"duet\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"duet\",\"v2-leaf\",\"source-citations\"]",
+            "[\"duet\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"grok-bot\",\"v2-leaf\",\"code-execution\"]",
+            "[\"grok-bot\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"grok-bot\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"grok-bot\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"grok-bot\",\"v2-leaf\",\"reflection\"]",
+            "[\"grok-bot\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"grok-bot\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"grok-bot\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"grok-bot\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"approval-gates\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"reflection\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"source-citations\"]",
+            "[\"manus-cue\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"muse\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"muse\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"muse\",\"v2-leaf\",\"approval-gates\"]",
+            "[\"muse\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"muse\",\"v2-leaf\",\"code-execution\"]",
+            "[\"muse\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"muse\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"muse\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"muse\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"muse\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"muse\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"muse\",\"v2-leaf\",\"rag\"]",
+            "[\"muse\",\"v2-leaf\",\"reflection\"]",
+            "[\"muse\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"muse\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"muse\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"muse\",\"v2-leaf\",\"source-citations\"]",
+            "[\"muse\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"perplexity\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"perplexity\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"perplexity\",\"v2-leaf\",\"approval-gates\"]",
+            "[\"perplexity\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"perplexity\",\"v2-leaf\",\"code-execution\"]",
+            "[\"perplexity\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"perplexity\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"perplexity\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"perplexity\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"perplexity\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"perplexity\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"perplexity\",\"v2-leaf\",\"rag\"]",
+            "[\"perplexity\",\"v2-leaf\",\"reflection\"]",
+            "[\"perplexity\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"perplexity\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"perplexity\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"perplexity\",\"v2-leaf\",\"source-citations\"]",
+            "[\"perplexity\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"siri\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"siri\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"siri\",\"v2-leaf\",\"approval-gates\"]",
+            "[\"siri\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"siri\",\"v2-leaf\",\"code-execution\"]",
+            "[\"siri\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"siri\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"siri\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"siri\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"siri\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"siri\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"siri\",\"v2-leaf\",\"rag\"]",
+            "[\"siri\",\"v2-leaf\",\"reflection\"]",
+            "[\"siri\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"siri\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"siri\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"siri\",\"v2-leaf\",\"source-citations\"]",
+            "[\"siri\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"spark\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"spark\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"spark\",\"v2-leaf\",\"approval-gates\"]",
+            "[\"spark\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"spark\",\"v2-leaf\",\"code-execution\"]",
+            "[\"spark\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"spark\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"spark\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"spark\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"spark\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"spark\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"spark\",\"v2-leaf\",\"rag\"]",
+            "[\"spark\",\"v2-leaf\",\"reflection\"]",
+            "[\"spark\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"spark\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"spark\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"spark\",\"v2-leaf\",\"source-citations\"]",
+            "[\"spark\",\"v2-leaf\",\"terminal-execution\"]"
+          ],
+          "reviewedHead": "f2ab36b676b32d0c34b796d024bb3db34ef0cfe9",
+          "reviewedTree": "2014b3fe0b9d2e12457d36767d64085cf01b418e"
+        },
+        {
+          "waveId": "high-breadth",
+          "laneId": "self-hosted",
+          "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+          "packetSha256": "da421e08db4d6cdecfc4486a90db561a7826614694ad5ec6e324b016f2ef7d9a",
+          "reviewer": "cee04_gate_review",
+          "reviewedAt": "2026-12-31T22:53:13Z",
+          "outcome": "pass",
+          "reviewRef": "cee07-high-breadth-oss-independent-review",
+          "dispositions": [
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "hermes",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "khoj",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nanoclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "nod",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "open-interpreter",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            },
+            {
+              "agentId": "openclaw",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-oss-independent-review"
+            }
+          ],
+          "materialPaths": [
+            {
+              "recordId": "hermes-cee07-agent-coordination",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-agent-profiles",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-audit-trails",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-code-execution",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-content-indexing",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-controlled-change-rollback",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-episodic-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-graph-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-reflection",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-sandbox-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "hermes-cee07-semantic-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "khoj-cee07-content-indexing",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "khoj-cee07-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "khoj-cee07-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "khoj-cee07-source-citations",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nanoclaw-cee07-agent-coordination",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nanoclaw-cee07-agent-profiles",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nanoclaw-cee07-approval-gates",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nanoclaw-cee07-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nanoclaw-cee07-sandbox-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nanoclaw-cee07-short-term-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nanoclaw-cee07-terminal-execution",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nod-cee07-agent-coordination",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nod-cee07-agent-profiles",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nod-cee07-approval-gates",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nod-cee07-audit-trails",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nod-cee07-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nod-cee07-sandbox-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nod-cee07-semantic-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "nod-cee07-short-term-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "open-interpreter-cee07-sandbox-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "open-interpreter-cee07-terminal-execution",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-agent-coordination",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-agent-profiles",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-approval-gates",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-approval-gates-2",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-audit-trails",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-content-indexing",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-controlled-change-rollback",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-episodic-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-permission-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-rag",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-reflection",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-sandbox-controls",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-semantic-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-short-term-memory",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-source-citations",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-terminal-execution",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "openclaw-cee07-terminal-execution-2",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            }
+          ],
+          "unresolvedKeys": [
+            "[\"hermes\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"khoj\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"khoj\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"khoj\",\"v2-leaf\",\"approval-gates\"]",
+            "[\"khoj\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"khoj\",\"v2-leaf\",\"code-execution\"]",
+            "[\"khoj\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"khoj\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"khoj\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"khoj\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"khoj\",\"v2-leaf\",\"reflection\"]",
+            "[\"khoj\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"khoj\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"khoj\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"khoj\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"code-execution\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"rag\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"reflection\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"nanoclaw\",\"v2-leaf\",\"source-citations\"]",
+            "[\"nod\",\"v2-leaf\",\"code-execution\"]",
+            "[\"nod\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"nod\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"nod\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"nod\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"nod\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"nod\",\"v2-leaf\",\"rag\"]",
+            "[\"nod\",\"v2-leaf\",\"reflection\"]",
+            "[\"nod\",\"v2-leaf\",\"source-citations\"]",
+            "[\"nod\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"approval-gates\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"code-execution\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"rag\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"reflection\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"open-interpreter\",\"v2-leaf\",\"source-citations\"]",
+            "[\"openclaw\",\"v2-leaf\",\"code-execution\"]",
+            "[\"openclaw\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"openclaw\",\"v2-leaf\",\"graph-rag\"]"
+          ],
+          "reviewedHead": "f2ab36b676b32d0c34b796d024bb3db34ef0cfe9",
+          "reviewedTree": "2014b3fe0b9d2e12457d36767d64085cf01b418e"
+        },
+        {
+          "waveId": "high-breadth",
+          "laneId": "emerging",
+          "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+          "packetSha256": "204b542fd11d65dec4d23c78844dfc083946c4c4b0f8b7981284b9fd68a5a3d3",
+          "reviewer": "cee03-review-dots",
+          "reviewedAt": "2026-12-31T22:53:08.025Z",
+          "outcome": "pass",
+          "reviewRef": "cee07-high-breadth-emerging-independent-review",
+          "dispositions": [
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "alien",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "fo",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "instinct",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "lindy",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "poke",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "tomo",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-coordination",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "agent-profiles",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "approval-gates",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "audit-trails",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "code-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "content-indexing",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "controlled-change-rollback",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "decision-rules",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "episodic-memory",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "graph-rag",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "permission-controls",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "rag",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "reflection",
+              "outcome": "checked-no-qualifying-evidence",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "sandbox-controls",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "semantic-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "short-term-memory",
+              "outcome": "documented",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "source-citations",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            },
+            {
+              "agentId": "town",
+              "targetKind": "v2-leaf",
+              "targetId": "terminal-execution",
+              "outcome": "partial",
+              "reviewRef": "cee07-high-breadth-emerging-independent-review"
+            }
+          ],
+          "materialPaths": [
+            {
+              "recordId": "cee-high-breadth-alien-approval-gates-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-alien-decision-rules-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-alien-permission-controls-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-alien-sandbox-controls-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-lindy-approval-gates-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-lindy-controlled-change-rollback-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-lindy-episodic-memory-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-lindy-permission-controls-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-lindy-rag-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-lindy-semantic-memory-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-lindy-source-citations-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-tomo-agent-coordination-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-tomo-approval-gates-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-town-agent-coordination-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-town-approval-gates-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-town-audit-trails-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-town-content-indexing-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-town-decision-rules-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-town-permission-controls-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-town-rag-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-town-semantic-memory-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            },
+            {
+              "recordId": "cee-high-breadth-town-short-term-memory-01",
+              "capabilityEntailment": true,
+              "mechanismEntailment": true
+            }
+          ],
+          "unresolvedKeys": [
+            "[\"alien\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"alien\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"alien\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"alien\",\"v2-leaf\",\"code-execution\"]",
+            "[\"alien\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"alien\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"alien\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"alien\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"alien\",\"v2-leaf\",\"rag\"]",
+            "[\"alien\",\"v2-leaf\",\"reflection\"]",
+            "[\"alien\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"alien\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"alien\",\"v2-leaf\",\"source-citations\"]",
+            "[\"alien\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"fo\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"fo\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"fo\",\"v2-leaf\",\"approval-gates\"]",
+            "[\"fo\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"fo\",\"v2-leaf\",\"code-execution\"]",
+            "[\"fo\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"fo\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"fo\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"fo\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"fo\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"fo\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"fo\",\"v2-leaf\",\"rag\"]",
+            "[\"fo\",\"v2-leaf\",\"reflection\"]",
+            "[\"fo\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"fo\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"fo\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"fo\",\"v2-leaf\",\"source-citations\"]",
+            "[\"fo\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"instinct\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"instinct\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"instinct\",\"v2-leaf\",\"approval-gates\"]",
+            "[\"instinct\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"instinct\",\"v2-leaf\",\"code-execution\"]",
+            "[\"instinct\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"instinct\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"instinct\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"instinct\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"instinct\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"instinct\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"instinct\",\"v2-leaf\",\"rag\"]",
+            "[\"instinct\",\"v2-leaf\",\"reflection\"]",
+            "[\"instinct\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"instinct\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"instinct\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"instinct\",\"v2-leaf\",\"source-citations\"]",
+            "[\"instinct\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"lindy\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"lindy\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"lindy\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"lindy\",\"v2-leaf\",\"code-execution\"]",
+            "[\"lindy\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"lindy\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"lindy\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"lindy\",\"v2-leaf\",\"reflection\"]",
+            "[\"lindy\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"lindy\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"lindy\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"poke\",\"v2-leaf\",\"agent-coordination\"]",
+            "[\"poke\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"poke\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"poke\",\"v2-leaf\",\"code-execution\"]",
+            "[\"poke\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"poke\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"poke\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"poke\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"poke\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"poke\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"poke\",\"v2-leaf\",\"rag\"]",
+            "[\"poke\",\"v2-leaf\",\"reflection\"]",
+            "[\"poke\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"poke\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"tomo\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"tomo\",\"v2-leaf\",\"audit-trails\"]",
+            "[\"tomo\",\"v2-leaf\",\"code-execution\"]",
+            "[\"tomo\",\"v2-leaf\",\"content-indexing\"]",
+            "[\"tomo\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"tomo\",\"v2-leaf\",\"decision-rules\"]",
+            "[\"tomo\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"tomo\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"tomo\",\"v2-leaf\",\"permission-controls\"]",
+            "[\"tomo\",\"v2-leaf\",\"rag\"]",
+            "[\"tomo\",\"v2-leaf\",\"reflection\"]",
+            "[\"tomo\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"tomo\",\"v2-leaf\",\"semantic-memory\"]",
+            "[\"tomo\",\"v2-leaf\",\"short-term-memory\"]",
+            "[\"tomo\",\"v2-leaf\",\"source-citations\"]",
+            "[\"tomo\",\"v2-leaf\",\"terminal-execution\"]",
+            "[\"town\",\"v2-leaf\",\"agent-profiles\"]",
+            "[\"town\",\"v2-leaf\",\"code-execution\"]",
+            "[\"town\",\"v2-leaf\",\"controlled-change-rollback\"]",
+            "[\"town\",\"v2-leaf\",\"episodic-memory\"]",
+            "[\"town\",\"v2-leaf\",\"graph-rag\"]",
+            "[\"town\",\"v2-leaf\",\"reflection\"]",
+            "[\"town\",\"v2-leaf\",\"sandbox-controls\"]",
+            "[\"town\",\"v2-leaf\",\"source-citations\"]",
+            "[\"town\",\"v2-leaf\",\"terminal-execution\"]"
+          ],
+          "reviewedHead": "f2ab36b676b32d0c34b796d024bb3db34ef0cfe9",
+          "reviewedTree": "2014b3fe0b9d2e12457d36767d64085cf01b418e"
+        }
+      ],
+      "publication": {
+        "proposal": {
+          "schemaVersion": 2,
+          "stageApproved": true,
+          "owner": "divya88ssn",
+          "ownerDecisionRef": "https://github.com/divya88ssn/agentwatch/pull/77#issuecomment-8267585953",
+          "approvedAt": "2026-12-31T23:03:20Z",
+          "waveId": "high-breadth",
+          "manifestSha256": "96ad069caafae4187af105130f002b1f7e9b5a194678b58658045aa837a91daf",
+          "parentOverlaySha256": "8317b1d82890c0bac0eab93fac355c71e3bff757cc8cb34ddf1515765b395ee1",
+          "priorReceiptsSha256": "713cc22b473f34243918b7dfb822d3a441c5bba30a073bd97eb8fa5e5cd7411b",
+          "packetSha256s": [
+            "9eb5c2ed9875dbaf0117508ab1c4e10c30c88a8a99ac10a409cf1262846c165d",
+            "da421e08db4d6cdecfc4486a90db561a7826614694ad5ec6e324b016f2ef7d9a",
+            "204b542fd11d65dec4d23c78844dfc083946c4c4b0f8b7981284b9fd68a5a3d3"
+          ],
+          "reviewSha256s": [
+            "1d78a59bd2337d68d8b72894d2d5347fd75409040a98cf7638ca876eaab59e45",
+            "afef586f0e6ae7d0d0a1b272e63097dd3c06018eba090318d48005ba641ca252",
+            "496d30e503b92916d92d2628d23c0f04a850095ca92621f4bca583dadd4ee620"
+          ],
+          "reviewedHead": "f2ab36b676b32d0c34b796d024bb3db34ef0cfe9",
+          "reviewedTree": "2014b3fe0b9d2e12457d36767d64085cf01b418e",
+          "composedSha256": "d2a961bc698e631a13c55d2772382f16e11b3f9c075ff72ffebdb48347568728"
+        },
+        "stageProof": {
+          "proposalSha256": "407fa48a0af1eef2df019a1b9ad30f278dfc0b5eaf49a150150879e2e04865ec",
+          "stagedMerge": "0a221c2b6062358043694fbab7dd0625ad87c3c3",
+          "stagedTree": "c779b3889968ce8cee33dfa20584dcc0b658e89d",
+          "stageBase": "4a4626891c1244b1f797e3941dcd1abc68392b21",
+          "stageHead": "a29785189208c09379e4531c8c73f7a7fd3c2f87",
+          "mergedAt": "2026-12-31T23:05:38.000Z",
+          "ciCommand": "npm run ci",
+          "ciExitCode": 0,
+          "ciStartedAt": "2026-12-31T23:05:49.990Z",
+          "ciCompletedAt": "2026-12-31T23:06:04.619Z",
+          "ciLogSha256": "01a9887913543c680f9bf31c81312c8f219e78dc5bfd67d4ba86b3737012b3ae",
+          "ciRef": "data/backfill/capability-evidence-expansion/publication-ci/high-breadth.txt"
+        },
+        "activation": {
+          "approved": true,
+          "activationOwner": "divya88ssn",
+          "activationDecisionRef": "https://github.com/divya88ssn/agentwatch/pull/78#issuecomment-8267647224",
+          "approvedAt": "2026-12-31T23:07:04Z",
+          "stageProofSha256": "8941ad0287d41d267bb9c354bd01bad55806ed94ad09279877cd6707ee69bb9f"
+        }
+      }
     }
   ]
 }
