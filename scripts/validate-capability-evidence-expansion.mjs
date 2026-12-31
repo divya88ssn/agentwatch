@@ -64,10 +64,22 @@ function samePath(a,b){
  const scope=r=>({...r.scope,prerequisites:[...r.scope.prerequisites].sort(),permissions:[...r.scope.permissions].sort()});
  return key(a)===key(b)&&a.pathKey===b.pathKey&&same(scope(a),scope(b));
 }
+function hasComparableConflict(records,asOf){
+ const horizon=date(asOf,'conflict horizon');
+ const matching=records.filter(r=>r.assertion!=='unknown'&&r.lifecycle!=='planned'&&timestamp(r.checkedAt,r.id)<=horizon&&(r.observedEventDate===null||timestamp(r.observedEventDate,r.id)<=horizon));
+ const superseded=new Set(matching.flatMap(r=>(r.supersedes??[]).filter(id=>matching.some(old=>old.id===id&&samePath(old,r)))));
+ const current=matching.filter(r=>!superseded.has(r.id));
+ for(const a of current)for(const b of current){
+  if(a===b||!samePath(a,b)||a.lifecycle==='removed-withdrawn'&&a.assertion==='positive'||b.lifecycle==='removed-withdrawn'&&b.assertion==='positive')continue;
+  if(a.mode!==b.mode||a.assertion!==b.assertion||a.lifecycle!==b.lifecycle)return true;
+ }
+ return false;
+}
 function evidencePart(part,r,d,inputs){
  required(part,['sourceId','url','locator','paraphrase','sourcePublishedAt','observedEventDate','checkedAt'],'paired evidence');
  for(const k of ['sourceId','url','locator','paraphrase'])txt(part[k],k);
- sourceFor(inputs,r.agentId,part.sourceId,part.url);
+ const source=sourceFor(inputs,r.agentId,part.sourceId,part.url);
+ if(['muse-news','spark-news','siri-newsroom','instinct-blog'].includes(part.sourceId))check(urlKey(part.url)!==urlKey(source.url)&&r.evidenceRefs.some(ref=>ref.sourceId===part.sourceId&&ref.url===part.url&&ref.releaseId&&ref.kind==='official-release'),'Provider index alone cannot qualify material evidence');
  const checked=date(part.checkedAt,'evidence check');check(checked<=date(r.checkedAt,'record check'),'Evidence after record');
  for(const k of ['sourcePublishedAt','observedEventDate'])if(part[k]!==null)check(timestamp(part[k],k)<=checked||k==='observedEventDate'&&r.lifecycle==='planned','Evidence date after check');
  check(r.evidenceRefs.some(x=>x.sourceId===part.sourceId&&x.url===part.url&&x.locator===part.locator),'Receipt evidence is not linked to exact record locator');
@@ -98,7 +110,7 @@ function validatePacket(packet,inputs,parent,projected){
   const previous=priorCells.get(key(d)), priorSuccess=previous?.lastSuccessAt??null;
   const attempted=nullableDate(d.attemptedAt,'attempt');
   if(d.outcome==='not-attempted'){
-   check(attempted===null&&!d.accessed&&!d.sourceChecks.length&&!d.assessmentIds.length&&d.reviewRef===null&&d.searchScope===null&&d.nextAction===null&&d.limitations.length===0&&d.lastSuccessAt===priorSuccess,'Not attempted cannot claim checks/review/material');
+   check(attempted===null&&!d.accessed&&!d.sourceChecks.length&&!d.assessmentIds.length&&d.reviewRef===null&&d.searchScope===null&&d.lastSuccessAt===priorSuccess,'Not attempted cannot claim checks/review/material');
   }else{
    check(attempted!==null&&attempted<=created&&(!previous?.checkedAt||attempted>=timestamp(previous.checkedAt,'previous check')),'Stale/future attempt');
    txt(d.searchScope,'search scope');txt(d.reviewRef,'review reference');check(d.sourceChecks.length>0,'Missing attempted source checks');
@@ -108,6 +120,7 @@ function validatePacket(packet,inputs,parent,projected){
     txt(c.note,'source note');if(c.locator!==null)txt(c.locator,'locator');if(c.status!=='checked')txt(c.failureReason,'failure reason');else check(c.failureReason===null,'Successful check has failure reason');
     const k=JSON.stringify([c.sourceId,urlKey(c.url),c.checkedAt]);check(!seen.has(k),'Duplicate source check');seen.add(k);
    }
+   check(Math.max(...d.sourceChecks.map(c=>date(c.checkedAt,'source check')))===attempted,'Attempt must equal latest actual source check');
    check(d.accessed===d.sourceChecks.some(c=>c.status!=='unavailable'),'Access count differs from actual checks');
    check(d.outcome==='unavailable'?!d.accessed:d.accessed,'Unavailable/access status contradictory');
    if(d.outcome==='documented'||d.outcome==='checked-no-qualifying-evidence'){
@@ -119,9 +132,11 @@ function validatePacket(packet,inputs,parent,projected){
     const previousMaterial=(previous?.assessmentIds??[]).map(id=>priorRecords.get(id)).filter(r=>r&&r.assertion!=='unknown'&&['documented-direct','documented-conditional'].includes(r.evidenceState));
     check(previousMaterial.length>0&&previousMaterial.some(r=>r.evidenceRefs.every(ref=>d.sourceChecks.some(c=>c.status==='checked'&&c.sourceId===ref.sourceId&&c.url===ref.url&&c.locator===ref.locator))),'Documented no-change requires exact prior material source and locator recheck');
    }
-   if(d.outcome==='partial')check(d.sourceChecks.some(c=>c.status!=='checked')||d.limitations.length>0,'Partial requires incomplete source or explicit unresolved qualification');
-   if(d.outcome==='conflicting')check(d.limitations.length>0&&d.nextAction&&d.sourceChecks.some(c=>c.status==='checked'),'Conflict requires explicit unresolved qualification and successful source check');
+   const comparable=hasComparableConflict([...projected.assessments.records,...packet.records].filter(r=>!r.controlProbeId&&key(r)===key(d)),d.attemptedAt);
+   if(d.outcome==='documented')check(!comparable,'Comparable contradictory evidence must be conflicting');
+   if(d.outcome==='conflicting')check(comparable&&d.sourceChecks.every(c=>c.status==='checked'),'Conflict requires comparable contradictory documentary evidence and successful source checks');
   }
+  if(d.outcome!=='documented')check(d.limitations.length>0&&d.nextAction!==null,'Unresolved disposition requires limitation and next action');
   if(d.nextAction!==null)txt(d.nextAction,'next action');
  }
  check(packet.evidenceReceipts.length===packet.records.length&&new Set(packet.evidenceReceipts.map(x=>x.recordId)).size===packet.records.length,'Evidence receipt coverage mismatch');
