@@ -394,30 +394,48 @@
       "id": "C309",
       "title": "Freeze three separate research matrices and pilot protocol",
       "specAcceptance": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21×18 canonical profile cells (378), separate 21×24 granular (504) and at least 21×7 control (147) with target-kind keys; Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims; Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "partial",
       "acceptance": [
         {
           "id": "c309-01",
           "criterion": "Pin canonical 21-agent roster, 24 leaf targets and selected control probes from F3-04, separate denominators and actual coverage disposition enum; freeze additional 21×18 canonical profile cells (378), separate 21×24 granular (504) and at least 21×7 control (147) with target-kind keys",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c309-verification.md",
+            "docs/engineering/phase3-capability-atlas/c309-research-protocol.md",
+            "docs/engineering/phase3-capability-atlas/contracts/c309-coverage-freeze-v1.json",
+            "scripts/validate-capability-coverage.mjs",
+            "tests/capability-coverage.test.mjs"
+          ]
         },
         {
           "id": "c309-02",
           "criterion": "Pilot target Hermes/OpenClaw/Dots, exact official source IDs and bounded review protocol; no private runtime access or unsupported claims",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c309-verification.md",
+            "docs/engineering/phase3-capability-atlas/c309-research-protocol.md",
+            "docs/engineering/phase3-capability-atlas/contracts/c309-coverage-freeze-v1.json",
+            "scripts/validate-capability-coverage.mjs",
+            "tests/capability-coverage.test.mjs"
+          ]
         },
         {
           "id": "c309-03",
           "criterion": "Implement scripts/validate-capability-coverage.mjs and wire into CI before pilot; explicit frozen subset mode for pilot or assigned category rejects missing assigned or extra agent cells; strict combined all-21 mode rejects absent sibling; fixtures also reject fabricated reviewed state, duplicate cells, invalid source identity and unreviewed denominator changes",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c309-verification.md",
+            "docs/engineering/phase3-capability-atlas/c309-research-protocol.md",
+            "docs/engineering/phase3-capability-atlas/contracts/c309-coverage-freeze-v1.json",
+            "scripts/validate-capability-coverage.mjs",
+            "tests/capability-coverage.test.mjs"
+          ]
         }
       ],
       "remaining": [
-        "Implement and independently verify C309 per F3-05; wait for verified C305,C308 before execution."
+        "Independent exact-head review of frozen manifest/source scope, bounded protocol and coverage validator; reconcile review and integrate before C310."
       ]
     },
     {

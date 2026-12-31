@@ -44,7 +44,7 @@ function shape(value, schema, path) {
   } else if (schema.type==='null') check(value===null,'Invalid '+path);
 }
 function id(value, path) { check(idPattern.test(value),'Malformed ID '+path); }
-function timestamp(value, path) {
+export function timestamp(value, path) {
   if (value===null) return null;
   const parts=/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}):(\d{2})(?:\.\d{1,3})?(Z|[+-]\d{2}:\d{2}))?$/.exec(value);
   check(parts,'Invalid ISO date '+path);
@@ -71,7 +71,7 @@ function urlValue(value) {
     !/[\s\\]/.test(value) && !/%(?:2f|5c|2e)/i.test(url.pathname), 'Unsafe URL '+value);
   return url;
 }
-function urlKey(value) {
+export function urlKey(value) {
   const url=urlValue(value); url.hash='';
   url.pathname=url.pathname.replace(/\/$/,'')||'/';
   return url.href;
@@ -96,7 +96,7 @@ const productCollections = new Map([
   ['open-interpreter-github','https://github.com/openinterpreter/openinterpreter/releases'],
   ['nanoclaw-github','https://github.com/nanocoai/nanoclaw/releases']
 ]);
-function registeredPage(ref, source) {
+export function registeredPage(ref, source) {
   const page=urlValue(ref.url), registered=urlValue(source.url);
   if (urlKey(ref.url)===urlKey(source.url)) return true;
   // Official catalogue documentation / changelog collections may have child pages.

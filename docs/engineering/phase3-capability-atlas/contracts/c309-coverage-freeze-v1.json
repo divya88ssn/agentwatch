@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "planned": {
+    "canonical": 378,
+    "granular": 504,
+    "controlsMinimum": 147
+  },
+  "manifest": {
+    "manifestId": "phase3-f3-05-v1",
+    "baselineCommit": "d6f88d982b022c87d17376136b111e47fa5effe8",
+    "frozenAt": "2026-12-31",
+    "taxonomyVersion": 1,
+    "taxonomyHash": "e29fa28a60cdc93f45f2dd095f3110e2ee717357556ad0c056e949c25436cd56",
+    "controlsVersion": 1,
+    "controlsHash": "dbedc5ff3cf3c1d075cf9463de0ee1e584f96812dcc39647a3c817a21cf9e726",
+    "agentIds": [
+      "dots",
+      "duet",
+      "muse",
+      "spark",
+      "grok-bot",
+      "perplexity",
+      "manus-cue",
+      "siri",
+      "openclaw",
+      "hermes",
+      "nod",
+      "khoj",
+      "open-interpreter",
+      "nanoclaw",
+      "instinct",
+      "poke",
+      "alien",
+      "fo",
+      "town",
+      "lindy",
+      "tomo"
+    ],
+    "canonicalTargets": [
+      {
+        "targetKind": "legacy",
+        "targetId": "persistent-memory"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "session-context"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "state-recovery"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "scheduled-tasks"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "event-triggers"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "notifications"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "web-research"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "external-connectors"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "file-access"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "tool-execution"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "coding-delegation"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "multi-agent-coordination"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "evaluation-review"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "human-approval"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "access-security"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "observability"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "model-provider"
+      },
+      {
+        "targetKind": "legacy",
+        "targetId": "interface-access"
+      }
+    ],
+    "granularTargets": [
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "content-ingestion"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "semantic-retrieval"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "long-term-memory"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "procedural-memory"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "task-planning"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "task-decomposition"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "browser-execution"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "file-operations"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "mcp-client"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "app-connectors"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "recurring-execution"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "event-execution"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "agent-delegation"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "parallel-agents"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "skill-authoring"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "feedback-refinement"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "background-execution"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "task-resumption"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "app-creation"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "workflow-creation"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "trace-access"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "behavior-evaluation"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "chat-interface"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "email-interface"
+      }
+    ],
+    "controlTargets": [
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "agent-profiles",
+        "controlProbeId": "profile-instruction-edit",
+        "controlAction": "edit"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "long-term-memory",
+        "controlProbeId": "long-term-memory-inspect",
+        "controlAction": "inspect"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "skill-authoring",
+        "controlProbeId": "skill-authoring-edit",
+        "controlAction": "edit"
+      },
+      {
+        "targetKind": "facet",
+        "targetId": "platform-model-provider",
+        "controlProbeId": "model-provider-edit",
+        "controlAction": "edit"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "trace-access",
+        "controlProbeId": "trace-access-inspect",
+        "controlAction": "inspect"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "approval-gates",
+        "controlProbeId": "approval-gates-approve",
+        "controlAction": "approve"
+      },
+      {
+        "targetKind": "v2-leaf",
+        "targetId": "skill-reuse",
+        "controlProbeId": "skill-export",
+        "controlAction": "export"
+      }
+    ],
+    "sourceScope": "Official canonical catalog source IDs and URLs frozen at the accepted baseline; exact registered pages, allowlisted product-specific descendants and exact linked release lineage only. Product-specific documentary entailment and independent review required. No use-case, community, commercial or private runtime evidence; new official sources require reviewed canonical addition and versioned scope approval.",
+    "exclusionReason": "No agent excluded. Thirty-two other granular leaves remain outside the 24-leaf baseline; additional control actions and the provider facet outside the frozen model-provider control are not denominator cells. Subset modes exclude unassigned agents for candidate validation only; they never change the full baseline."
+  },
+  "pilot": [
+    "hermes",
+    "openclaw",
+    "dots"
+  ],
+  "categories": {
+    "managed": [
+      "dots",
+      "duet",
+      "muse",
+      "spark",
+      "grok-bot",
+      "perplexity",
+      "manus-cue",
+      "siri"
+    ],
+    "self-hosted": [
+      "openclaw",
+      "hermes",
+      "nod",
+      "khoj",
+      "open-interpreter",
+      "nanoclaw"
+    ],
+    "emerging": [
+      "instinct",
+      "poke",
+      "alien",
+      "fo",
+      "town",
+      "lindy",
+      "tomo"
+    ]
+  },
+  "sources": {
+    "dots": [
+      {
+        "id": "dots-release",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "id": "dots-announce",
+        "url": "https://openai.com/index/introducing-dots/"
+      },
+      {
+        "id": "dots-help",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+      }
+    ],
+    "duet": [
+      {
+        "id": "duet-changelog",
+        "url": "https://claude.com/changelog?product=claude-duet"
+      },
+      {
+        "id": "duet-announce",
+        "url": "https://claude.com/resources/articles/claude-duet"
+      },
+      {
+        "id": "duet-help",
+        "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      }
+    ],
+    "muse": [
+      {
+        "id": "muse-news",
+        "url": "https://about.fb.com/news/"
+      },
+      {
+        "id": "muse-network",
+        "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      },
+      {
+        "id": "muse-launch",
+        "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+      },
+      {
+        "id": "muse-control",
+        "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/"
+      },
+      {
+        "id": "muse-eu",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+      }
+    ],
+    "spark": [
+      {
+        "id": "spark-announce",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/"
+      },
+      {
+        "id": "spark-news",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/"
+      },
+      {
+        "id": "spark-june",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026/"
+      },
+      {
+        "id": "spark-july",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/"
+      },
+      {
+        "id": "spark-task-help",
+        "url": "https://support.google.com/gemini/answer/17094507?co=GENIE.PlatformAndroid&hl=en"
+      }
+    ],
+    "grok-bot": [
+      {
+        "id": "grok-bot-changelog",
+        "url": "https://grok.com/product/bot/changelog"
+      }
+    ],
+    "perplexity": [
+      {
+        "id": "perplexity-changelog",
+        "url": "https://www.perplexity.ai/changelog"
+      },
+      {
+        "id": "perplexity-announce",
+        "url": "https://www.perplexity.ai/changelog/shared-workspaces-personal-computer-for-windows-and-model-council"
+      }
+    ],
+    "manus-cue": [
+      {
+        "id": "manus-cue-announce",
+        "url": "https://manus.im/en/blog/introducing-manus-2-0"
+      },
+      {
+        "id": "manus-cue-help",
+        "url": "https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0"
+      },
+      {
+        "id": "cue-help",
+        "url": "https://help.cue.im/en/articles/17212554-what-is-cue-and-how-do-i-get-started"
+      }
+    ],
+    "siri": [
+      {
+        "id": "siri-news",
+        "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+      },
+      {
+        "id": "siri-newsroom",
+        "url": "https://www.apple.com/newsroom/"
+      }
+    ],
+    "openclaw": [
+      {
+        "id": "openclaw-github",
+        "url": "https://github.com/openclaw/openclaw/releases"
+      },
+      {
+        "id": "openclaw-notes",
+        "url": "https://docs.openclaw.ai/releases"
+      }
+    ],
+    "hermes": [
+      {
+        "id": "hermes-github",
+        "url": "https://github.com/NousResearch/hermes-agent/releases"
+      },
+      {
+        "id": "hermes-docs",
+        "url": "https://hermesagent.com/docs"
+      }
+    ],
+    "nod": [
+      {
+        "id": "nod-announce",
+        "url": "https://blog.n8n.io/meet-nod/"
+      },
+      {
+        "id": "nod-docs",
+        "url": "https://nod.n8n.io/docs/get-started/what-is-nod/"
+      },
+      {
+        "id": "nod-github",
+        "url": "https://github.com/n8n-io/nod/releases"
+      }
+    ],
+    "khoj": [
+      {
+        "id": "khoj-github",
+        "url": "https://github.com/khoj-ai/khoj/releases"
+      },
+      {
+        "id": "khoj-dev",
+        "url": "https://docs.khoj.dev/contributing/development/"
+      }
+    ],
+    "open-interpreter": [
+      {
+        "id": "open-interpreter-github",
+        "url": "https://github.com/openinterpreter/openinterpreter/releases"
+      },
+      {
+        "id": "open-interpreter-repo",
+        "url": "https://github.com/openinterpreter/openinterpreter"
+      }
+    ],
+    "nanoclaw": [
+      {
+        "id": "nanoclaw-notes",
+        "url": "https://github.com/nanocoai/nanoclaw/blob/main/CHANGELOG.md"
+      },
+      {
+        "id": "nanoclaw-repo",
+        "url": "https://github.com/nanocoai/nanoclaw"
+      },
+      {
+        "id": "nanoclaw-github",
+        "url": "https://github.com/nanocoai/nanoclaw/releases"
+      }
+    ],
+    "instinct": [
+      {
+        "id": "instinct-home",
+        "url": "https://instinct.com/"
+      },
+      {
+        "id": "instinct-blog",
+        "url": "https://instinct.com/blog"
+      }
+    ],
+    "poke": [
+      {
+        "id": "poke-notes",
+        "url": "https://poke.com/docs/release-notes"
+      }
+    ],
+    "alien": [
+      {
+        "id": "alien-privacy",
+        "url": "https://alien.org/blog/agent-privacy"
+      }
+    ],
+    "fo": [
+      {
+        "id": "fo-wajo-home",
+        "url": "https://wajo.ai/"
+      },
+      {
+        "id": "fo-wajo-blog",
+        "url": "https://wajo.ai/blog/unveiling-wajo/"
+      },
+      {
+        "id": "fo-wajo-trust",
+        "url": "https://wajo.ai/blog/trust-and-task-completion/"
+      }
+    ],
+    "town": [
+      {
+        "id": "town-docs",
+        "url": "https://www.town.com/docs/getting-started"
+      },
+      {
+        "id": "town-updates",
+        "url": "https://www.town.com/updates"
+      }
+    ],
+    "lindy": [
+      {
+        "id": "lindy-notes",
+        "url": "https://www.lindy.ai/changelog"
+      }
+    ],
+    "tomo": [
+      {
+        "id": "tomo-announce",
+        "url": "https://www.tomo.ai/blog/introducing-tomo"
+      },
+      {
+        "id": "tomo-link",
+        "url": "https://www.tomo.ai/blog/tomo-x-link"
+      },
+      {
+        "id": "tomo-dachi",
+        "url": "https://www.tomo.ai/blog/dachi-1-0"
+      }
+    ]
+  }
+}
