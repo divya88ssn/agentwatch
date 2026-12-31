@@ -547,31 +547,56 @@
       "id": "C312",
       "title": "Implement scoped path drilldown and compatible routes",
       "specAcceptance": "Stable new routes and original valid legacy hash/typed routes retained; invalid/malformed routes safe fallback; browser history and focus behavior; safe stable agent-profile and canonical capability routes, scoped path detail and return across profile/domain/comparison/controls, legacy historical comparison preserved; Cell detail shows exact scope, mode/evidence/lifecycle, source link, source/check dates, limitations, freshness and related history; back links work; Fixture tests validate source href, legacy agent/release/capability/workflow/use-case paths and no unsafe navigation.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c312-01",
           "criterion": "Stable new routes and original valid legacy hash/typed routes retained; invalid/malformed routes safe fallback; browser history and focus behavior; safe stable agent-profile and canonical capability routes, scoped path detail and return across profile/domain/comparison/controls, legacy historical comparison preserved",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c312-verification.md",
+            "src/atlas-routing.ts",
+            "src/CapabilityPathDetail.tsx",
+            "src/CapabilityAtlas.tsx",
+            "src/capability-atlas-view.ts",
+            "tests/capability-atlas-routing.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/48#issuecomment-8257937377",
+            "https://github.com/divya88ssn/agentwatch/commit/5fdbe16fb4140431cd8ae9bd9a88f0d455c7d003"
+          ]
         },
         {
           "id": "c312-02",
           "criterion": "Cell detail shows exact scope, mode/evidence/lifecycle, source link, source/check dates, limitations, freshness and related history; back links work",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c312-verification.md",
+            "src/atlas-routing.ts",
+            "src/CapabilityPathDetail.tsx",
+            "src/CapabilityAtlas.tsx",
+            "src/capability-atlas-view.ts",
+            "tests/capability-atlas-routing.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/48#issuecomment-8257937377",
+            "https://github.com/divya88ssn/agentwatch/commit/5fdbe16fb4140431cd8ae9bd9a88f0d455c7d003"
+          ]
         },
         {
           "id": "c312-03",
           "criterion": "Fixture tests validate source href, legacy agent/release/capability/workflow/use-case paths and no unsafe navigation",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c312-verification.md",
+            "src/atlas-routing.ts",
+            "src/CapabilityPathDetail.tsx",
+            "src/CapabilityAtlas.tsx",
+            "src/capability-atlas-view.ts",
+            "tests/capability-atlas-routing.test.mjs",
+            "https://github.com/divya88ssn/agentwatch/pull/48#issuecomment-8257937377",
+            "https://github.com/divya88ssn/agentwatch/commit/5fdbe16fb4140431cd8ae9bd9a88f0d455c7d003"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify C312 per F3-03; wait for verified C307,C311 before execution."
-      ]
+      "remaining": []
     },
     {
       "id": "C313",
