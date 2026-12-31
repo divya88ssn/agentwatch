@@ -49,7 +49,8 @@ test('C311 actual Hermes memory path remains qualified by mode/evidence/lifecycl
  assert(c.groups.find(g=>g.mode==='unverified').placeholder);
  assert.equal(evaluateAtlasCell(records,coverage,'hermes',t,{...f,mode:'native',lifecycle:'planned'}).hasMatch,false);
  const unknown=catalog.agents.find(a=>!['hermes','dots','openclaw'].includes(a.id));
- const u=evaluateAtlasCell(records,coverage,unknown.id,t,f);assert.match(u.coverageLabel,/not attempted/);assert.equal(u.groups.find(g=>g.mode==='unsupported').items.length,0);
+ const unknownCoverage=[{agentId:unknown.id,targetKind:t.targetKind,targetId:t.targetId,status:'not-attempted',checkedAt:null,lastSuccessAt:null,sourceChecks:[],searchScope:null,limitations:['Synthetic not-attempted fixture.'],nextAction:'Synthetic future check.',assessmentIds:[],reviewRef:null}];
+ const u=evaluateAtlasCell([],unknownCoverage,unknown.id,t,f);assert.match(u.coverageLabel,/not attempted/);assert.equal(u.groups.find(g=>g.mode==='unsupported').items.length,0);
 });
 const target={agentId:'hermes',targetKind:'legacy',targetId:'scheduled-tasks'};
 const t=rows.flatMap(g=>g.targets).find(t=>t.targetId===target.targetId);
