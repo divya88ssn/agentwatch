@@ -1,0 +1,2579 @@
+{
+  "schemaVersion": 1,
+  "agentId": "dots",
+  "manifestId": "phase3-f3-05-v1",
+  "records": [
+    {
+      "id": "dots-c310-legacy-persistent-memory",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "persistent-memory",
+      "pathKey": "dots-persistent-memory",
+      "pathTitle": "Dot-owned saved memories",
+      "pathSummary": "The help page distinguishes persistent dot memories from shared ChatGPT memory; dot context can influence later work.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The help page distinguishes persistent dot memories from shared ChatGPT memory; dot context can influence later work.",
+      "limitations": [
+        "Does not expose the stored dot-owned memory contents; reset deletes dot-owned memories."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Memory; What do Memory settings and Reset change?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-session-context",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "session-context",
+      "pathKey": "dots-session-context",
+      "pathTitle": "Continuing conversation context",
+      "pathSummary": "A user can reply in the same conversation to amend the task and supply context.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "A user can reply in the same conversation to amend the task and supply context.",
+      "limitations": [
+        "Separate tasks do not automatically receive every prior dot conversation."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Working with your dot / How do I give my dot a task and follow its progress?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-scheduled-tasks",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "scheduled-tasks",
+      "pathKey": "dots-scheduled-tasks",
+      "pathTitle": "Scheduled recurring checks",
+      "pathSummary": "The user can ask a dot for a reminder or recurring check, then edit schedule and completion notifications.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot",
+          "User-defined schedule"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The user can ask a dot for a reminder or recurring check, then edit schedule and completion notifications.",
+      "limitations": [
+        "No exact minimum recurrence interval or scheduling SLA is specified."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Scheduled tasks / How do I schedule tasks and receive updates?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-notifications",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "notifications",
+      "pathKey": "dots-notifications",
+      "pathTitle": "Scheduled run updates",
+      "pathSummary": "Scheduled runs produce conversation updates and users can modify completion notifications through Scheduled.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Scheduled task"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Scheduled runs produce conversation updates and users can modify completion notifications through Scheduled.",
+      "limitations": [
+        "The documentation does not guarantee notification latency or external channels."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Scheduled tasks / How do I schedule tasks and receive updates?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-web-research",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "web-research",
+      "pathKey": "dots-web-research",
+      "pathTitle": "Cloud browser research",
+      "pathSummary": "The help page describes asking a dot to research a topic and observing its cloud-browser work.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The help page describes asking a dot to research a topic and observing its cloud-browser work.",
+      "limitations": [
+        "Websites can block the cloud browser; access to paywalled or private material is not implied."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Working with your dot / How is my dot different from a regular ChatGPT conversation?; How do I give my dot a task and follow its progress?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-external-connectors",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "external-connectors",
+      "pathKey": "dots-external-connectors",
+      "pathTitle": "Connected Slack and apps",
+      "pathSummary": "The docs describe connecting Slack and supported plugins; users review permissions before connecting.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Supported plugin and connected account"
+        ],
+        "permissions": [
+          "User grants app access"
+        ]
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The docs describe connecting Slack and supported plugins; users review permissions before connecting.",
+      "limitations": [
+        "Available apps and granted actions vary; connection does not authorize all actions."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Connected apps / How do I connect and manage apps?; Can I connect my dot to Slack or email?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-file-access",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "file-access",
+      "pathKey": "dots-file-access",
+      "pathTitle": "Consent-gated local file access",
+      "pathSummary": "After desktop connection and explicit consent the dot can access files on that computer, including from its messaging channels.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": "Connected desktop",
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Connected online computer with ChatGPT desktop"
+        ],
+        "permissions": [
+          "Allow access"
+        ]
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "After desktop connection and explicit consent the dot can access files on that computer, including from its messaging channels.",
+      "limitations": [
+        "Computer must remain online with app running; revocation stops access. No blanket cloud filesystem claim."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Can my dot use my own computer?; My dot cannot use my computer or local tools"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-tool-execution",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "tool-execution",
+      "pathKey": "dots-tool-execution",
+      "pathTitle": "Cloud browser execution",
+      "pathSummary": "The dot uses a cloud browser and gives the user a live preview and the ability to take and return control.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The dot uses a cloud browser and gives the user a live preview and the ability to take and return control.",
+      "limitations": [
+        "Only browser action execution is asserted; no universal tool permissions."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Working with your dot / How do I give my dot a task and follow its progress?; Can my dot use my own computer?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-coding-delegation",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "coding-delegation",
+      "pathKey": "dots-coding-delegation",
+      "pathTitle": "Codex cloud task handoff",
+      "pathSummary": "A dot can start Codex cloud tasks in an environment the user creates in Codex.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Pre-created Codex cloud environment"
+        ],
+        "permissions": [
+          "Authorized Codex environment access"
+        ]
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "A dot can start Codex cloud tasks in an environment the user creates in Codex.",
+      "limitations": [
+        "Codex environment and allowance required; not cross-agent coordination."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Can my dot use Codex cloud environments?; Can my dot use my own computer?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-human-approval",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "human-approval",
+      "pathKey": "dots-human-approval",
+      "pathTitle": "Action approval boundary",
+      "pathSummary": "The dot requires authorization for email recipients and may surface an additional pending approval request for work to continue.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot"
+        ],
+        "permissions": [
+          "Explicit action and recipient approval when required"
+        ]
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The dot requires authorization for email recipients and may surface an additional pending approval request for work to continue.",
+      "limitations": [
+        "User instructions do not grant app access or override built-in safety checks."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Controls and approvals / I approved an action, but it is still blocked; Connected apps / Can I connect my dot to Slack or email?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-access-security",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "access-security",
+      "pathKey": "dots-access-security",
+      "pathTitle": "Managed access controls",
+      "pathSummary": "Local device access starts disabled; the user can explicitly grant and revoke it. Plugin permissions are individually reviewed.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Connected device or supported app"
+        ],
+        "permissions": [
+          "Explicit access grant"
+        ]
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Local device access starts disabled; the user can explicitly grant and revoke it. Plugin permissions are individually reviewed.",
+      "limitations": [
+        "Not a proof of sandbox escape prevention or organization-wide security enforcement."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Can my dot use my own computer?; Connected apps / How do I connect and manage apps?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-observability",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "observability",
+      "pathKey": "dots-observability",
+      "pathTitle": "Activity task timeline",
+      "pathSummary": "The Activity task timeline shows progress and outstanding user inputs.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The Activity task timeline shows progress and outstanding user inputs.",
+      "limitations": [
+        "Task status visibility only; does not demonstrate recorded trace access, replay or full tool logs."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Working with your dot / How do I give my dot a task and follow its progress?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-legacy-interface-access",
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "interface-access",
+      "pathKey": "dots-interface-access",
+      "pathTitle": "ChatGPT messaging",
+      "pathSummary": "The official help page describes ChatGPT desktop and mobile app setup and interaction.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active eligible dot"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The official help page describes ChatGPT desktop and mobile app setup and interaction.",
+      "limitations": [
+        "Mobile web unsupported; eligibility varies by plan, region and workspace."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Getting started / How do I set up my dot?; Working with your dot"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-v2-leaf-long-term-memory",
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "pathKey": "dots-long-term-memory",
+      "pathTitle": "Dot-owned memory persistence",
+      "pathSummary": "Dot-owned memories are maintained separately from ChatGPT memory settings and remain useful in ongoing work until reset.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Dot-owned memories are maintained separately from ChatGPT memory settings and remain useful in ongoing work until reset.",
+      "limitations": [
+        "Persistence is not inspection, export, edit or a documented memory subtype architecture."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Memory; What do Memory settings and Reset change?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-v2-leaf-browser-execution",
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "pathKey": "dots-browser-execution",
+      "pathTitle": "Cloud browser operation",
+      "pathSummary": "The agent operates a cloud browser; the user can view it, take control and return control.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The agent operates a cloud browser; the user can view it, take control and return control.",
+      "limitations": [
+        "Web access remains subject to site sign-in/blocking and safety gates."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Working with your dot / How do I give my dot a task and follow its progress?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-v2-leaf-file-operations",
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "pathKey": "dots-file-operations",
+      "pathTitle": "Local file access only",
+      "pathSummary": "With an online authorized local computer, the dot can access files for local tasks.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": "Connected desktop",
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "ChatGPT desktop app online and connected"
+        ],
+        "permissions": [
+          "Allow access"
+        ]
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "With an online authorized local computer, the dot can access files for local tasks.",
+      "limitations": [
+        "The docs expressly support access; individual read/search/write/delete semantics and filesystem scope are not fully enumerated."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Can my dot use my own computer?; My dot cannot use my computer or local tools"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-v2-leaf-app-connectors",
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "pathKey": "dots-app-connectors",
+      "pathTitle": "Slack plugin and connected apps",
+      "pathSummary": "The docs give a Slack connection option and describe the plugin permission review mechanism.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Slack connection or supported plugin"
+        ],
+        "permissions": [
+          "User-reviewed app permissions"
+        ]
+      },
+      "mode": "integration-dependent",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The docs give a Slack connection option and describe the plugin permission review mechanism.",
+      "limitations": [
+        "Only supported connected apps and permitted actions; no generic MCP client implied."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Connected apps / How do I connect and manage apps?; Can I connect my dot to Slack or email?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-v2-leaf-recurring-execution",
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "pathKey": "dots-recurring-execution",
+      "pathTitle": "Recurring schedule",
+      "pathSummary": "Users specify a repeated check, view its saved schedule and can pause or resume it in Activity.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active dot",
+          "User-defined recurrence"
+        ],
+        "permissions": []
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Users specify a repeated check, view its saved schedule and can pause or resume it in Activity.",
+      "limitations": [
+        "No execution timing guarantee; separate scheduled work may continue after dot pause."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Scheduled tasks / How do I schedule tasks and receive updates?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-v2-leaf-background-execution",
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "pathKey": "dots-background-execution",
+      "pathTitle": "Proactive research",
+      "pathSummary": "The help page describes background research and review of connected information without a new user message.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active dot"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "The help page describes background research and review of connected information without a new user message.",
+      "limitations": [
+        "Background research is not a claim of trigger registration, independent writes, or arbitrary automation."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Scheduled tasks / When can my dot start work without a new message from me?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-v2-leaf-chat-interface",
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "pathKey": "dots-chat-interface",
+      "pathTitle": "ChatGPT app chat",
+      "pathSummary": "Desktop app and supported mobile clients provide direct dot messaging and conversational follow-up.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active eligible dot"
+        ],
+        "permissions": []
+      },
+      "mode": "native",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Desktop app and supported mobile clients provide direct dot messaging and conversational follow-up.",
+      "limitations": [
+        "Not mobile web; usage and eligibility constraints apply."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Getting started / How do I set up my dot?; Working with your dot"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-v2-leaf-email-interface",
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "pathKey": "dots-email-interface",
+      "pathTitle": "Dedicated two-way email",
+      "pathSummary": "Pro users can configure a dot address without connecting inbox; owner sends tasks and the dot replies or starts authorized threads.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": "Email",
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Configure dedicated dot address"
+        ],
+        "permissions": [
+          "Owner-authorized instruction and recipients"
+        ]
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Pro users can configure a dot address without connecting inbox; owner sends tasks and the dot replies or starts authorized threads.",
+      "limitations": [
+        "Only owner can issue tasks; recipients and replies are permission scoped. Enterprise restrictions not asserted."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Connected apps / Can I connect my dot to Slack or email?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "id": "dots-c310-v2-leaf-profile-instruction-edit",
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "pathKey": "dots-profile-instruction-edit",
+      "pathTitle": "Personal dot behavioral instructions",
+      "pathSummary": "Probe profile-instruction-edit/edit: Custom instructions can be edited through Customize > Behavior in the mobile app; select the dot name if multiple tabs appear and save.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": "Mobile app",
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot",
+          "Mobile ChatGPT app"
+        ],
+        "permissions": [
+          "Owner modifies instructions"
+        ]
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe profile-instruction-edit/edit: Custom instructions can be edited through Customize > Behavior in the mobile app; select the dot name if multiple tabs appear and save.",
+      "limitations": [
+        "Personal dot-specific profile only; no versioning, rollback, export or general multi-profile creation claim."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Controls and approvals / How do I tell my dot when to ask for approval?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author",
+      "controlProbeId": "profile-instruction-edit",
+      "controlAction": "edit"
+    },
+    {
+      "id": "dots-c310-v2-leaf-approval-gates-approve",
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "pathKey": "dots-approval-gates-approve",
+      "pathTitle": "Email authorization and pending approvals",
+      "pathSummary": "Probe approval-gates-approve/approve: For an email reply to an additional recipient, the dot requires permission; pending approval requests are surfaced in the affected task.",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": null,
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active dot with email configured"
+        ],
+        "permissions": [
+          "Owner approval of action and recipient when required"
+        ]
+      },
+      "mode": "configurable",
+      "evidenceState": "documented-conditional",
+      "lifecycle": "released",
+      "assertion": "positive",
+      "evidenceNote": "Probe approval-gates-approve/approve: For an email reply to an additional recipient, the dot requires permission; pending approval requests are surfaced in the affected task.",
+      "limitations": [
+        "This is scoped to approval of external email actions, not universal enforcement; app access and safety rules may still block."
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "kind": "official-doc",
+          "locator": "Troubleshooting / I approved an action, but it is still blocked; Connected apps / Can I connect my dot to Slack or email?"
+        }
+      ],
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "sourcePublishedAt": null,
+      "observedEventDate": null,
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author",
+      "controlProbeId": "approval-gates-approve",
+      "controlAction": "approve"
+    }
+  ],
+  "cells": [
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "persistent-memory",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Memory; What do Memory settings and Reset change?; The help page distinguishes persistent dot memories from shared ChatGPT memory; dot context can influence later work."
+        }
+      ],
+      "searchScope": "Memory; What do Memory settings and Reset change?",
+      "limitations": [
+        "Does not expose the stored dot-owned memory contents; reset deletes dot-owned memories."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-persistent-memory"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "session-context",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Working with your dot / How do I give my dot a task and follow its progress?; A user can reply in the same conversation to amend the task and supply context."
+        }
+      ],
+      "searchScope": "Working with your dot / How do I give my dot a task and follow its progress?",
+      "limitations": [
+        "Separate tasks do not automatically receive every prior dot conversation."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-session-context"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "state-recovery",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Pausing/resuming dot or scheduled task does not prove recovered state or checkpoints after interruption."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Pausing/resuming dot or scheduled task does not prove recovered state or checkpoints after interruption."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: state-recovery",
+      "limitations": [
+        "Pausing/resuming dot or scheduled task does not prove recovered state or checkpoints after interruption."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "scheduled-tasks",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Scheduled tasks / How do I schedule tasks and receive updates?; The user can ask a dot for a reminder or recurring check, then edit schedule and completion notifications."
+        }
+      ],
+      "searchScope": "Scheduled tasks / How do I schedule tasks and receive updates?",
+      "limitations": [
+        "No exact minimum recurrence interval or scheduling SLA is specified."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-scheduled-tasks"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "event-triggers",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Proactive review of connected information is not evidence of a specified event subscription or trigger."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Proactive review of connected information is not evidence of a specified event subscription or trigger."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: event-triggers",
+      "limitations": [
+        "Proactive review of connected information is not evidence of a specified event subscription or trigger."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "notifications",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Scheduled tasks / How do I schedule tasks and receive updates?; Scheduled runs produce conversation updates and users can modify completion notifications through Scheduled."
+        }
+      ],
+      "searchScope": "Scheduled tasks / How do I schedule tasks and receive updates?",
+      "limitations": [
+        "The documentation does not guarantee notification latency or external channels."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-notifications"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "web-research",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Working with your dot / How is my dot different from a regular ChatGPT conversation?; How do I give my dot a task and follow its progress?; The help page describes asking a dot to research a topic and observing its cloud-browser work."
+        }
+      ],
+      "searchScope": "Working with your dot / How is my dot different from a regular ChatGPT conversation?; How do I give my dot a task and follow its progress?",
+      "limitations": [
+        "Websites can block the cloud browser; access to paywalled or private material is not implied."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-web-research"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "external-connectors",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Connected apps / How do I connect and manage apps?; Can I connect my dot to Slack or email?; The docs describe connecting Slack and supported plugins; users review permissions before connecting."
+        }
+      ],
+      "searchScope": "Connected apps / How do I connect and manage apps?; Can I connect my dot to Slack or email?",
+      "limitations": [
+        "Available apps and granted actions vary; connection does not authorize all actions."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-external-connectors"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "file-access",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Can my dot use my own computer?; My dot cannot use my computer or local tools; After desktop connection and explicit consent the dot can access files on that computer, including from its messaging channels."
+        }
+      ],
+      "searchScope": "Can my dot use my own computer?; My dot cannot use my computer or local tools",
+      "limitations": [
+        "Computer must remain online with app running; revocation stops access. No blanket cloud filesystem claim."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-file-access"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "tool-execution",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Working with your dot / How do I give my dot a task and follow its progress?; Can my dot use my own computer?; The dot uses a cloud browser and gives the user a live preview and the ability to take and return control."
+        }
+      ],
+      "searchScope": "Working with your dot / How do I give my dot a task and follow its progress?; Can my dot use my own computer?",
+      "limitations": [
+        "Only browser action execution is asserted; no universal tool permissions."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-tool-execution"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "coding-delegation",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Can my dot use Codex cloud environments?; Can my dot use my own computer?; A dot can start Codex cloud tasks in an environment the user creates in Codex."
+        }
+      ],
+      "searchScope": "Can my dot use Codex cloud environments?; Can my dot use my own computer?",
+      "limitations": [
+        "Codex environment and allowance required; not cross-agent coordination."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-coding-delegation"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "multi-agent-coordination",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Codex task creation and several concurrent projects do not prove coordination among distinct agents."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Codex task creation and several concurrent projects do not prove coordination among distinct agents."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: multi-agent-coordination",
+      "limitations": [
+        "Codex task creation and several concurrent projects do not prove coordination among distinct agents."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "evaluation-review",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; User review of output and example code testing are not dedicated agent-output evaluation mechanisms."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; User review of output and example code testing are not dedicated agent-output evaluation mechanisms."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: evaluation-review",
+      "limitations": [
+        "User review of output and example code testing are not dedicated agent-output evaluation mechanisms."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "human-approval",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Controls and approvals / I approved an action, but it is still blocked; Connected apps / Can I connect my dot to Slack or email?; The dot requires authorization for email recipients and may surface an additional pending approval request for work to continue."
+        }
+      ],
+      "searchScope": "Controls and approvals / I approved an action, but it is still blocked; Connected apps / Can I connect my dot to Slack or email?",
+      "limitations": [
+        "User instructions do not grant app access or override built-in safety checks."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-human-approval"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "access-security",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Can my dot use my own computer?; Connected apps / How do I connect and manage apps?; Local device access starts disabled; the user can explicitly grant and revoke it. Plugin permissions are individually reviewed."
+        }
+      ],
+      "searchScope": "Can my dot use my own computer?; Connected apps / How do I connect and manage apps?",
+      "limitations": [
+        "Not a proof of sandbox escape prevention or organization-wide security enforcement."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-access-security"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "observability",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Working with your dot / How do I give my dot a task and follow its progress?; The Activity task timeline shows progress and outstanding user inputs."
+        }
+      ],
+      "searchScope": "Working with your dot / How do I give my dot a task and follow its progress?",
+      "limitations": [
+        "Task status visibility only; does not demonstrate recorded trace access, replay or full tool logs."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-observability"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "model-provider",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Announcement identifies OpenAI models powering dots; does not expose model/provider selection by user."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Announcement identifies OpenAI models powering dots; does not expose model/provider selection by user."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: model-provider",
+      "limitations": [
+        "Announcement identifies OpenAI models powering dots; does not expose model/provider selection by user."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "legacy",
+      "targetId": "interface-access",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Getting started / How do I set up my dot?; Working with your dot; The official help page describes ChatGPT desktop and mobile app setup and interaction."
+        }
+      ],
+      "searchScope": "Getting started / How do I set up my dot?; Working with your dot",
+      "limitations": [
+        "Mobile web unsupported; eligibility varies by plan, region and workspace."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-legacy-interface-access"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "content-ingestion",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Attachment and connected app access are described but not ingestion into a defined knowledge collection."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Attachment and connected app access are described but not ingestion into a defined knowledge collection."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: content-ingestion",
+      "limitations": [
+        "Attachment and connected app access are described but not ingestion into a defined knowledge collection."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "semantic-retrieval",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Recall and ongoing context do not establish similarity-based retrieval."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Recall and ongoing context do not establish similarity-based retrieval."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: semantic-retrieval",
+      "limitations": [
+        "Recall and ongoing context do not establish similarity-based retrieval."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Memory; What do Memory settings and Reset change?; Dot-owned memories are maintained separately from ChatGPT memory settings and remain useful in ongoing work until reset."
+        }
+      ],
+      "searchScope": "Memory; What do Memory settings and Reset change?",
+      "limitations": [
+        "Persistence is not inspection, export, edit or a documented memory subtype architecture."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-v2-leaf-long-term-memory"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "procedural-memory",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Behavior learning from feedback does not establish persistent learned procedure retrieval."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Behavior learning from feedback does not establish persistent learned procedure retrieval."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: procedural-memory",
+      "limitations": [
+        "Behavior learning from feedback does not establish persistent learned procedure retrieval."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "task-planning",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; General task pursuit and deciding next steps are not a specifically documented structured planning mechanism."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; General task pursuit and deciding next steps are not a specifically documented structured planning mechanism."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: task-planning",
+      "limitations": [
+        "General task pursuit and deciding next steps are not a specifically documented structured planning mechanism."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "task-decomposition",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Complex projects and next steps do not establish explicit bounded subtask decomposition."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Complex projects and next steps do not establish explicit bounded subtask decomposition."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: task-decomposition",
+      "limitations": [
+        "Complex projects and next steps do not establish explicit bounded subtask decomposition."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "browser-execution",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Working with your dot / How do I give my dot a task and follow its progress?; The agent operates a cloud browser; the user can view it, take control and return control."
+        }
+      ],
+      "searchScope": "Working with your dot / How do I give my dot a task and follow its progress?",
+      "limitations": [
+        "Web access remains subject to site sign-in/blocking and safety gates."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-v2-leaf-browser-execution"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "file-operations",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Can my dot use my own computer?; My dot cannot use my computer or local tools; With an online authorized local computer, the dot can access files for local tasks."
+        }
+      ],
+      "searchScope": "Can my dot use my own computer?; My dot cannot use my computer or local tools",
+      "limitations": [
+        "The docs expressly support access; individual read/search/write/delete semantics and filesystem scope are not fully enumerated."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-v2-leaf-file-operations"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "mcp-client",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Plugin connection is documented, not an MCP client and server protocol."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Plugin connection is documented, not an MCP client and server protocol."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: mcp-client",
+      "limitations": [
+        "Plugin connection is documented, not an MCP client and server protocol."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "app-connectors",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Connected apps / How do I connect and manage apps?; Can I connect my dot to Slack or email?; The docs give a Slack connection option and describe the plugin permission review mechanism."
+        }
+      ],
+      "searchScope": "Connected apps / How do I connect and manage apps?; Can I connect my dot to Slack or email?",
+      "limitations": [
+        "Only supported connected apps and permitted actions; no generic MCP client implied."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-v2-leaf-app-connectors"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "recurring-execution",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Scheduled tasks / How do I schedule tasks and receive updates?; Users specify a repeated check, view its saved schedule and can pause or resume it in Activity."
+        }
+      ],
+      "searchScope": "Scheduled tasks / How do I schedule tasks and receive updates?",
+      "limitations": [
+        "No execution timing guarantee; separate scheduled work may continue after dot pause."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-v2-leaf-recurring-execution"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "event-execution",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; No specific non-clock event trigger configuration established by approved docs."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; No specific non-clock event trigger configuration established by approved docs."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: event-execution",
+      "limitations": [
+        "No specific non-clock event trigger configuration established by approved docs."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-delegation",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Codex cloud task handoff is documented; distinct agent result and agent target identity are not explicit."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Codex cloud task handoff is documented; distinct agent result and agent target identity are not explicit."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: agent-delegation",
+      "limitations": [
+        "Codex cloud task handoff is documented; distinct agent result and agent target identity are not explicit."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "parallel-agents",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Concurrent projects are not multiple distinct agents working in parallel."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Concurrent projects are not multiple distinct agents working in parallel."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: parallel-agents",
+      "limitations": [
+        "Concurrent projects are not multiple distinct agents working in parallel."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Local skills can be used when a computer is connected; no dot-specific skill authoring mechanism is given."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Local skills can be used when a computer is connected; no dot-specific skill authoring mechanism is given."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: skill-authoring",
+      "limitations": [
+        "Local skills can be used when a computer is connected; no dot-specific skill authoring mechanism is given."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "feedback-refinement",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; The announcement describes learning from feedback; no named reusable behavior artifact refinement procedure."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; The announcement describes learning from feedback; no named reusable behavior artifact refinement procedure."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: feedback-refinement",
+      "limitations": [
+        "The announcement describes learning from feedback; no named reusable behavior artifact refinement procedure."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "background-execution",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Scheduled tasks / When can my dot start work without a new message from me?; The help page describes background research and review of connected information without a new user message."
+        }
+      ],
+      "searchScope": "Scheduled tasks / When can my dot start work without a new message from me?",
+      "limitations": [
+        "Background research is not a claim of trigger registration, independent writes, or arbitrary automation."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-v2-leaf-background-execution"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "task-resumption",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Pause and resume controls do not explicitly guarantee recovered task state or checkpoints."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Pause and resume controls do not explicitly guarantee recovered task state or checkpoints."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: task-resumption",
+      "limitations": [
+        "Pause and resume controls do not explicitly guarantee recovered task state or checkpoints."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "app-creation",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Announcement example describes making a working app, but no sufficiently scoped documented path from goal to working application artifact beyond illustrative examples."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Announcement example describes making a working app, but no sufficiently scoped documented path from goal to working application artifact beyond illustrative examples."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: app-creation",
+      "limitations": [
+        "Announcement example describes making a working app, but no sufficiently scoped documented path from goal to working application artifact beyond illustrative examples."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "workflow-creation",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Recurring tasks are documented, not a runnable workflow artifact creation mechanism."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Recurring tasks are documented, not a runnable workflow artifact creation mechanism."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: workflow-creation",
+      "limitations": [
+        "Recurring tasks are documented, not a runnable workflow artifact creation mechanism."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Activity timeline and cloud browser preview show progress, not scoped recorded execution trace or diagnostic log access."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Activity timeline and cloud browser preview show progress, not scoped recorded execution trace or diagnostic log access."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: trace-access",
+      "limitations": [
+        "Activity timeline and cloud browser preview show progress, not scoped recorded execution trace or diagnostic log access."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "behavior-evaluation",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; No explicit agent behavior evaluation against criteria established."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; No explicit agent behavior evaluation against criteria established."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: behavior-evaluation",
+      "limitations": [
+        "No explicit agent behavior evaluation against criteria established."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "chat-interface",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Getting started / How do I set up my dot?; Working with your dot; Desktop app and supported mobile clients provide direct dot messaging and conversational follow-up."
+        }
+      ],
+      "searchScope": "Getting started / How do I set up my dot?; Working with your dot",
+      "limitations": [
+        "Not mobile web; usage and eligibility constraints apply."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-v2-leaf-chat-interface"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "email-interface",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Connected apps / Can I connect my dot to Slack or email?; Pro users can configure a dot address without connecting inbox; owner sends tasks and the dot replies or starts authorized threads."
+        }
+      ],
+      "searchScope": "Connected apps / Can I connect my dot to Slack or email?",
+      "limitations": [
+        "Only owner can issue tasks; recipients and replies are permission scoped. Enterprise restrictions not asserted."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-v2-leaf-email-interface"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "controlProbeId": "profile-instruction-edit",
+      "controlAction": "edit",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Controls and approvals / How do I tell my dot when to ask for approval?; Probe profile-instruction-edit/edit: Custom instructions can be edited through Customize > Behavior in the mobile app; select the dot name if multiple tabs appear and save."
+        }
+      ],
+      "searchScope": "Controls and approvals / How do I tell my dot when to ask for approval?",
+      "limitations": [
+        "Personal dot-specific profile only; no versioning, rollback, export or general multi-profile creation claim."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-v2-leaf-profile-instruction-edit"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "long-term-memory",
+      "controlProbeId": "long-term-memory-inspect",
+      "controlAction": "inspect",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Mobile Memory screen shows shared ChatGPT memory, not dot-owned saved memories."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Mobile Memory screen shows shared ChatGPT memory, not dot-owned saved memories."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: long-term-memory-inspect",
+      "limitations": [
+        "Mobile Memory screen shows shared ChatGPT memory, not dot-owned saved memories."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-authoring",
+      "controlProbeId": "skill-authoring-edit",
+      "controlAction": "edit",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Use of local skills is not explicit modification of existing reusable skills consumed by dots."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Use of local skills is not explicit modification of existing reusable skills consumed by dots."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: skill-authoring-edit",
+      "limitations": [
+        "Use of local skills is not explicit modification of existing reusable skills consumed by dots."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "facet",
+      "targetId": "platform-model-provider",
+      "controlProbeId": "model-provider-edit",
+      "controlAction": "edit",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; November 3 models announcement describes internal selection; no user-facing provider edit mechanism."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; November 3 models announcement describes internal selection; no user-facing provider edit mechanism."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: model-provider-edit",
+      "limitations": [
+        "November 3 models announcement describes internal selection; no user-facing provider edit mechanism."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "trace-access",
+      "controlProbeId": "trace-access-inspect",
+      "controlAction": "inspect",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; Activity and live browser preview do not specify recorded step/tool-call traces available for inspection."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; Activity and live browser preview do not specify recorded step/tool-call traces available for inspection."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: trace-access-inspect",
+      "limitations": [
+        "Activity and live browser preview do not specify recorded step/tool-call traces available for inspection."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "approval-gates",
+      "controlProbeId": "approval-gates-approve",
+      "controlAction": "approve",
+      "status": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Troubleshooting / I approved an action, but it is still blocked; Connected apps / Can I connect my dot to Slack or email?; Probe approval-gates-approve/approve: For an email reply to an additional recipient, the dot requires permission; pending approval requests are surfaced in the affected task."
+        }
+      ],
+      "searchScope": "Troubleshooting / I approved an action, but it is still blocked; Connected apps / Can I connect my dot to Slack or email?",
+      "limitations": [
+        "This is scoped to approval of external email actions, not universal enforcement; app access and safety rules may still block."
+      ],
+      "nextAction": "Independent semantic review of exact candidate scope, mode and locator before acceptance.",
+      "assessmentIds": [
+        "dots-c310-v2-leaf-approval-gates-approve"
+      ],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    },
+    {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "skill-reuse",
+      "controlProbeId": "skill-export",
+      "controlAction": "export",
+      "status": "checked-no-qualifying-evidence",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "sourceChecks": [
+        {
+          "sourceId": "dots-help",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:40:14Z",
+          "note": "Relevant sections of current Help page: task progress, connected apps, scheduling, memory, controls, troubleshooting; No skill export mechanism identified in approved surfaces."
+        },
+        {
+          "sourceId": "dots-announce",
+          "url": "https://openai.com/index/introducing-dots/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Launch announcement and dated updates; No skill export mechanism identified in approved surfaces."
+        },
+        {
+          "sourceId": "dots-release",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "status": "checked",
+          "checkedAt": "2026-12-31T14:39:52Z",
+          "note": "Provider-wide release notes; reviewed current dated dot-specific entries, not qualifying evidence for this target; no unrelated product attribution."
+        }
+      ],
+      "searchScope": "Bounded registered product-specific help and announcement; recent December dot-specific release entries. Target: skill-export",
+      "limitations": [
+        "No skill export mechanism identified in approved surfaces."
+      ],
+      "nextAction": "Independent review of documented gap; later consider separately approved product-specific sources, not unsupported inference.",
+      "assessmentIds": [],
+      "reviewRef": "pending-c310-independent-review:dots-pilot-author"
+    }
+  ]
+}
