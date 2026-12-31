@@ -1,11 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {loadExpansionContext,validateAcceptedExpansion,validateExpansionCandidate,fingerprint,MANIFEST_SHA,sourceScopeFingerprint} from '../scripts/validate-capability-evidence-expansion.mjs';
+import {mkdtempSync,mkdirSync,writeFileSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join,dirname} from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {verifyPublicationGit,stagePath,ciPath,ciResultPath,ciHeader,ciFooter} from '../scripts/cee-publication-provenance.mjs';
+import {loadExpansionContext,validateAcceptedExpansion as validateAccepted,validateExpansionCandidate,validateStageCandidate,fingerprint,MANIFEST_SHA,sourceScopeFingerprint} from '../scripts/validate-capability-evidence-expansion.mjs';
 import {composeEvidenceExpansion,expansionKey as key} from '../src/capability-evidence-expansion.mjs';
 
 // SYNTHETIC fixtures only; no vendor assertions, source access or actual approval.
 // The production overlay and trusted receipts remain empty.
 const base=loadExpansionContext(), at='2027-01-01T00:00:00Z', reviewAt='2027-01-01T01:00:00Z';
+const validateAcceptedExpansion=x=>validateAccepted(x,{asOf:Date.parse('2027-01-01T09:00:00Z')});
 const lanes=['managed','self-hosted','emerging'], clone=structuredClone;
 const pick=({agentId,targetKind,targetId})=>({agentId,targetKind,targetId});
 function packet(lane){
@@ -22,8 +29,10 @@ function material(mode='native',dependency='built-in',required=false){
 function publish(packets=[material(),packet('self-hosted'),packet('emerging')]){
  const overlay={...base.overlay,waves:[{waveId:'pilot',packets}]};
  const reviews=packets.map(p=>({waveId:p.waveId,laneId:p.laneId,manifestSha256:MANIFEST_SHA,packetSha256:fingerprint(p),reviewedHead:'a'.repeat(40),reviewedTree:'b'.repeat(40),reviewer:'independent-fixture',reviewedAt:reviewAt,outcome:'pass',reviewRef:'fixture-review-'+p.laneId,dispositions:p.dispositions.filter(d=>d.outcome!=='not-attempted').map(d=>({...pick(d),outcome:d.outcome,reviewRef:d.reviewRef})),materialPaths:p.records.map(r=>({recordId:r.id,capabilityEntailment:true,mechanismEntailment:true})),unresolvedKeys:p.dispositions.filter(d=>d.outcome!=='documented').map(key)}));
- const publication={approved:true,owner:'fixture-owner',ownerDecisionRef:'fixture-owner-decision',approvedAt:'2027-01-01T02:00:00Z',waveId:'pilot',manifestSha256:MANIFEST_SHA,parentOverlaySha256:fingerprint(base.overlay),packetSha256s:packets.map(fingerprint),reviewSha256s:reviews.map(fingerprint),reviewedHead:'a'.repeat(40),reviewedTree:'b'.repeat(40),composedSha256:fingerprint(composeEvidenceExpansion(base.assessments,base.coverage,overlay)),acceptedMerge:'c'.repeat(40),actualCiRef:'fixture-ci'};
- return {...base,overlay,receipts:{schemaVersion:1,waves:[{waveId:'pilot',reviews,publication}]}};
+ const proposal={schemaVersion:2,stageApproved:true,owner:'fixture-owner',ownerDecisionRef:'fixture-owner-decision',approvedAt:'2027-01-01T02:00:00Z',waveId:'pilot',manifestSha256:MANIFEST_SHA,parentOverlaySha256:fingerprint(base.overlay),priorReceiptsSha256:fingerprint(base.receipts),packetSha256s:packets.map(fingerprint),reviewSha256s:reviews.map(fingerprint),reviewedHead:'a'.repeat(40),reviewedTree:'b'.repeat(40),composedSha256:fingerprint(composeEvidenceExpansion(base.assessments,base.coverage,overlay))};
+ const stageProof={proposalSha256:fingerprint(proposal),stagedMerge:'c'.repeat(40),stagedTree:'d'.repeat(40),stageBase:'e'.repeat(40),stageHead:'f'.repeat(40),mergedAt:'2027-01-01T03:00:00Z',ciCommand:'npm run ci',ciExitCode:0,ciStartedAt:'2027-01-01T04:00:00Z',ciCompletedAt:'2027-01-01T05:00:00Z',ciLogSha256:'1'.repeat(64),ciRef:ciPath('pilot')};
+ const publication={proposal,stageProof,activation:{approved:true,activationOwner:'fixture-owner',activationDecisionRef:'fixture-activation',approvedAt:'2027-01-01T06:00:00Z',stageProofSha256:fingerprint(stageProof)}};
+ return {...base,overlay,receipts:{schemaVersion:2,waves:[{waveId:'pilot',reviews,publication}]}};
 }
 test('empty accepted overlay preserves exact historical objects and candidate does not publish',()=>{
  const result=validateAcceptedExpansion(base);assert.equal(result.assessments,base.assessments);assert.equal(result.coverage,base.coverage);assert.equal(result.summary.material,0);assert.equal(validateExpansionCandidate(material(),base).candidateOnly,true);assert.equal(base.overlay.waves.length,0);
@@ -39,7 +48,7 @@ test('synthetic candidate tampering and unsafe source rejection',()=>{
  for(const modify of [p=>p.assignedKeys.pop(),p=>p.dispositions.push(p.dispositions[0]),p=>p.records[0].targetId='not-in-cohort',p=>p.records[0].controlProbeId='bad',p=>p.records[0].evidenceRefs[0].url='https://unapproved.invalid/',p=>p.evidenceReceipts.pop(),p=>p.records[0].evidenceRefs.push({sourceId:'dots-release',url:base.manifest.sources.find(x=>x.sourceId==='dots-release').url,kind:'official-doc',locator:'SYNTHETIC unaccessed'}),p=>p.records[0].sourcePublishedAt='2026-01-01',p=>p.records[0].observedEventDate='2026-01-01',p=>p.evidenceReceipts[0].mechanismEvidence.locator='unlinked',p=>p.operations.pop(),p=>p.manifestSha256='bad',p=>p.dispositions.find(x=>x.assessmentIds.length).sourceChecks[0].checkedAt='2027-01-02T00:00:00Z',p=>p.dispositions.find(x=>x.assessmentIds.length).sourceChecks[0].checkedAt='2026-12-31T23:00:00Z',p=>{const d=p.dispositions.find(x=>x.assessmentIds.length);d.outcome='conflicting';d.lastSuccessAt=null},p=>p.dispositions[0].limitations=[],p=>{p.createdAt='2027-01-02T00:00:00Z';const d=p.dispositions.find(x=>x.assessmentIds.length);d.attemptedAt=p.createdAt;d.lastSuccessAt=p.createdAt}]){const p=material();modify(p);assert.throws(()=>validateExpansionCandidate(p,base));}
 });
 test('review, owner and accepted receipt cannot be replaced by candidate flag',()=>{
- for(const modify of [x=>x.receipts.waves.pop(),x=>x.overlay.waves[0].packets.pop(),x=>x.receipts.waves[0].reviews[0].reviewer=x.overlay.waves[0].packets[0].author,x=>x.receipts.waves[0].reviews[0].materialPaths[0].mechanismEntailment=false,x=>x.receipts.waves[0].publication.approved=false,x=>x.receipts.waves[0].publication.composedSha256='bad',x=>x.receipts.waves[0].publication.reviewedTree='d'.repeat(40)]) {const x=publish();modify(x);assert.throws(()=>validateAcceptedExpansion(x));}
+ for(const modify of [x=>x.receipts.waves.pop(),x=>x.overlay.waves[0].packets.pop(),x=>x.receipts.waves[0].reviews[0].reviewer=x.overlay.waves[0].packets[0].author,x=>x.receipts.waves[0].reviews[0].materialPaths[0].mechanismEntailment=false,x=>x.receipts.waves[0].publication.activation.approved=false,x=>x.receipts.waves[0].publication.proposal.composedSha256='bad',x=>x.receipts.waves[0].publication.proposal.reviewedTree='d'.repeat(40)]) {const x=publish();modify(x);assert.throws(()=>validateAcceptedExpansion(x));}
 });
 test('synthetic failed partial checks preserve previous material and last-success',()=>{
  const p=packet('self-hosted'),d=p.dispositions.find(x=>x.targetId==='agent-delegation'),old=base.coverage.cells.find(x=>!x.controlProbeId&&key(x)===key(d)),s=base.manifest.sources.find(x=>x.agentId==='hermes');
@@ -62,4 +71,68 @@ test('synthetic no-change and exact-scope correction/withdrawal preserve origina
  const cd=conflict.dispositions.find(x=>x.targetId==='agent-delegation');cd.outcome='conflicting';cd.lastSuccessAt=base.coverage.cells.find(x=>!x.controlProbeId&&key(x)===key(cd)).lastSuccessAt;assert.equal(validateExpansionCandidate(conflict,base).candidateOnly,true);
  const bad=clone(p);bad.records[0].scope.plan='SYNTHETIC other scope';assert.throws(()=>validateExpansionCandidate(bad,base),/scope/);
  correction.lifecycle='removed-withdrawn';p.operations.at(-1).kind='withdrawal';assert.equal(validateExpansionCandidate(p,base).candidateOnly,true);
+});
+test('synthetic receipt failure: no legacy publication, no prefilled or future proof, no missing owner activation',()=>{
+ const mods=[
+  x=>x.receipts.schemaVersion=1,
+  x=>x.receipts.waves[0].publication.proposal.stageApproved=false,
+  x=>delete x.receipts.waves[0].publication.stageProof,
+  x=>x.receipts.waves[0].publication.stageProof.ciExitCode=1,
+  x=>x.receipts.waves[0].publication.proposal.priorReceiptsSha256='f'.repeat(64),
+  x=>x.receipts.waves[0].publication.stageProof.stagedMerge=x.receipts.waves[0].publication.proposal.reviewedHead,
+  x=>x.receipts.waves[0].publication.activation.approvedAt='2027-01-01T04:30:00Z',
+  x=>x.receipts.waves[0].publication.activation.approvedAt='2027-01-02T04:30:00Z',
+  x=>x.receipts.waves[0].publication.activation.stageProofSha256='f'.repeat(64),
+  x=>x.receipts.waves[0].publication.activation.activationOwner='another-fixture',
+  x=>x.receipts.waves[0].publication.activation.activationDecisionRef=x.receipts.waves[0].publication.proposal.ownerDecisionRef
+ ];
+ for(const mod of mods){const x=publish();mod(x);assert.throws(()=>validateAcceptedExpansion(x));}
+});
+
+test('SYNTHETIC stage proposal validates prospective composition without accepting it',()=>{
+ const x=publish(),w=x.overlay.waves[0],r=x.receipts.waves[0],q=r.publication.proposal;
+ assert.equal(validateStageCandidate(q,w,r.reviews,base,{asOf:Date.parse('2027-01-01T09:00:00Z')}).candidateOnly,true);
+ assert.equal(base.overlay.waves.length,0);
+ for(const mutate of [p=>p.stageApproved=false,p=>p.reviewSha256s.pop(),p=>p.composedSha256='wrong',p=>p.approvedAt='2027-01-01T00:00:00Z']){
+  const bad=clone(q);mutate(bad);assert.throws(()=>validateStageCandidate(bad,w,r.reviews,base,{asOf:Date.parse('2027-01-01T09:00:00Z')}));
+ }
+});
+test('SYNTHETIC disposable Git stage and later activation: ancestry, exact blobs, CI artifact, pending invisibility',()=>{
+ const repo=mkdtempSync(join(tmpdir(),'cee04-git-fixture-'));
+ try{
+  const run=(args,at='2027-01-01T00:00:00Z')=>execFileSync('git',['-C',repo,...args],{env:{...process.env,GIT_AUTHOR_DATE:at,GIT_COMMITTER_DATE:at},encoding:'utf8',stdio:['ignore','pipe','pipe']}).trim();
+  const write=(path,v)=>{const f=join(repo,path);mkdirSync(dirname(f),{recursive:true});writeFileSync(f,typeof v==='string'?v:JSON.stringify(v,null,2)+'\n')};
+  run(['init','-b','main']);run(['config','user.email','fixture@example.invalid']);run(['config','user.name','SYNTHETIC Fixture']);
+  const x=publish(),w=x.overlay.waves[0],r=x.receipts.waves[0],p=r.publication,q=p.proposal,s=p.stageProof,a=p.activation;
+  write('data/capability-evidence-expansion.json',base.overlay);
+  write('data/backfill/capability-evidence-expansion/accepted-receipts.json',base.receipts);
+  for(let i=0;i<lanes.length;i++){
+   write('data/backfill/capability-evidence-expansion/pilot-candidate/'+lanes[i]+'.json',w.packets[i]);
+   const {reviewedHead,reviewedTree,...adjudication}=r.reviews[i];
+   write('docs/engineering/phase3-capability-atlas/evidence-expansion/pilot/reviews/'+['dots','hermes','poke'][i]+'-adjudication.json',adjudication);
+  }
+  run(['add','.']);run(['commit','-m','SYNTHETIC reviewed candidate'],'2027-01-01T01:10:00Z');
+  q.reviewedHead=run(['rev-parse','HEAD']);q.reviewedTree=run(['rev-parse','HEAD^{tree}']);
+  for(const review of r.reviews){review.reviewedHead=q.reviewedHead;review.reviewedTree=q.reviewedTree}
+  q.reviewSha256s=r.reviews.map(fingerprint);
+  run(['checkout','-b','stage']);write(stagePath('pilot'),q);run(['add','.']);run(['commit','-m','SYNTHETIC stage proposal'],'2027-01-01T02:30:00Z');
+  s.stageHead=run(['rev-parse','HEAD']);run(['checkout','main']);s.stageBase=run(['rev-parse','HEAD']);
+  run(['merge','--no-ff','stage','-m','SYNTHETIC stage merge'],'2027-01-01T03:00:00Z');
+  s.stagedMerge=run(['rev-parse','HEAD']);s.stagedTree=run(['rev-parse','HEAD^{tree}']);run(['update-ref','refs/remotes/origin/main',s.stagedMerge]);
+  s.proposalSha256=fingerprint(q);
+  const log=ciHeader(s)+'SYNTHETIC fixture, no real CI claim'+ciFooter(s);s.ciLogSha256=createHash('sha256').update(log).digest('hex');a.stageProofSha256=fingerprint(s);
+  // Pending proposal exists in real Git, but the consumer's accepted inputs are still empty.
+  assert.equal(validateAcceptedExpansion(base).summary.waves,0);
+  const opts={repo,reviews:r.reviews};
+  assert.throws(()=>verifyPublicationGit(p,opts)); // no CI capture yet
+  write(ciPath('pilot'),log);write(ciResultPath('pilot'),s);
+  run(['add','.']);run(['commit','-m','SYNTHETIC later CI evidence'],'2027-01-01T05:30:00Z');
+  assert.equal(validateAcceptedExpansion(x).summary.waves,1);
+  assert.equal(verifyPublicationGit(p,opts).stagedMerge,s.stagedMerge);
+  const wrong=clone(p);wrong.stageProof.stagedTree='0'.repeat(40);assert.throws(()=>verifyPublicationGit(wrong,opts),/tree mismatch/);
+  const wrongParent=clone(p);wrongParent.stageProof.stageBase=s.stageHead;assert.throws(()=>verifyPublicationGit(wrongParent,opts),/parents mismatch/);
+  const wrongReviewed=clone(p);wrongReviewed.proposal.packetSha256s[0]='0'.repeat(64);assert.throws(()=>verifyPublicationGit(wrongReviewed,opts),/packet blob mismatch/);
+  run(['update-ref','refs/remotes/origin/main',s.stageBase]);assert.throws(()=>verifyPublicationGit(p,opts),/first-parent/);
+  run(['update-ref','refs/remotes/origin/main',s.stagedMerge]);write(ciPath('pilot'),'altered');assert.throws(()=>verifyPublicationGit(p,opts),/missing or altered/);
+ }finally{rmSync(repo,{recursive:true,force:true})}
 });

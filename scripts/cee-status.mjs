@@ -1,10 +1,10 @@
 // Accepted CEE work-key reporting only; never replace historical Phase 3 status.
 // A planned but unattempted key is not blocked/reviewed, and a material evidence
 // disposition is not a product-support, release, or runtime-testing assertion.
-import {loadExpansionContext,validateAcceptedExpansion} from './validate-capability-evidence-expansion.mjs';
+import {loadExpansionContext,verifyAcceptedExpansion} from './validate-capability-evidence-expansion.mjs';
 
 const context=loadExpansionContext();
-const {summary}=validateAcceptedExpansion(context);
+const {summary}=verifyAcceptedExpansion(context);
 const byWave=Object.entries(context.manifest.waves).map(([waveId,w])=>{
  const accepted=context.overlay.waves.find(candidate=>candidate.waveId===waveId);
  const d=accepted?.packets.flatMap(p=>p.dispositions)??[];
