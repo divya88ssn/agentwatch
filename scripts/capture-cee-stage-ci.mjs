@@ -18,7 +18,8 @@ try{
  check(q.waveId===wave&&q.stageApproved===true&&git('diff','--name-status',stageBase,stagedMerge)==='A\t'+stagePath(wave)&&git('rev-parse',stageHead+'^{tree}')===stagedTree,'not an exact proposal-only stage merge');
  execFileSync(process.execPath,['scripts/validate-cee-stage.mjs',wave],{cwd:repo,stdio:'inherit'});
  const s={proposalSha256:fingerprint(q),stagedMerge,stagedTree,stageBase,stageHead,mergedAt,ciCommand:'npm run ci',ciExitCode:null,ciStartedAt:new Date().toISOString(),ciCompletedAt:null,ciLogSha256:null,ciRef:ciPath(wave)};
- const run=spawnSync('npm',['run','ci'],{cwd:repo,encoding:'utf8',maxBuffer:32*1024*1024});
+ const command=process.platform==='win32'?['cmd.exe',['/d','/s','/c','npm run ci']]:['npm',['run','ci']];
+ const run=spawnSync(command[0],command[1],{cwd:repo,encoding:'utf8',maxBuffer:32*1024*1024});
  s.ciExitCode=run.status??-1;s.ciCompletedAt=new Date().toISOString();
  const log=ciHeader(s)+(run.stdout??'')+(run.stderr??'')+ciFooter(s);s.ciLogSha256=createHash('sha256').update(log).digest('hex');
  check(git('rev-parse','HEAD')===stagedMerge&&!git('status','--porcelain'),'stage checkout changed during capture; proof discarded');

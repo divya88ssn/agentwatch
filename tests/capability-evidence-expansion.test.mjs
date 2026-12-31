@@ -113,6 +113,8 @@ test('SYNTHETIC disposable Git stage and later activation: ancestry, exact blobs
   const run=(args,at='2027-01-01T00:00:00Z')=>execFileSync('git',['-C',repo,...args],{env:{...process.env,GIT_AUTHOR_DATE:at,GIT_COMMITTER_DATE:at},encoding:'utf8',stdio:['ignore','pipe','pipe']}).trim();
   const write=(path,v)=>{const f=join(repo,path);mkdirSync(dirname(f),{recursive:true});writeFileSync(f,typeof v==='string'?v:JSON.stringify(v,null,2)+'\n')};
   run(['init','-b','main']);run(['config','user.email','fixture@example.invalid']);run(['config','user.name','SYNTHETIC Fixture']);
+  // Windows-style checkout must preserve frozen JSON and raw CI log bytes.
+  run(['config','core.autocrlf','true']);write('.gitattributes','*.json text eol=lf\ndata/backfill/capability-evidence-expansion/publication-ci/*.txt -text\n');
   const x=publish(),w=x.overlay.waves[0],r=x.receipts.waves[0],p=r.publication,q=p.proposal,s=p.stageProof,a=p.activation;
   write('data/capability-evidence-expansion.json',base.overlay);
   write('data/backfill/capability-evidence-expansion/accepted-receipts.json',base.receipts);
@@ -130,7 +132,7 @@ test('SYNTHETIC disposable Git stage and later activation: ancestry, exact blobs
   run(['merge','--no-ff','stage','-m','SYNTHETIC stage merge'],'2027-01-01T03:00:00Z');
   s.stagedMerge=run(['rev-parse','HEAD']);s.stagedTree=run(['rev-parse','HEAD^{tree}']);run(['update-ref','refs/remotes/origin/main',s.stagedMerge]);
   s.proposalSha256=fingerprint(q);
-  const log=ciHeader(s)+'SYNTHETIC fixture, no real CI claim'+ciFooter(s);s.ciLogSha256=createHash('sha256').update(log).digest('hex');a.stageProofSha256=fingerprint(s);
+  const log=ciHeader(s)+'SYNTHETIC fixture, no real CI claim\r\nWindows-style output\r\n'+ciFooter(s);s.ciLogSha256=createHash('sha256').update(log).digest('hex');a.stageProofSha256=fingerprint(s);
   // Pending proposal exists in real Git, but the consumer's accepted inputs are still empty.
   assert.equal(validateAcceptedExpansion(base).summary.waves,0);
   const opts={repo,reviews:r.reviews};
@@ -139,6 +141,7 @@ test('SYNTHETIC disposable Git stage and later activation: ancestry, exact blobs
   run(['add','.']);run(['commit','-m','SYNTHETIC later CI evidence'],'2027-01-01T05:30:00Z');
   assert.equal(validateAcceptedExpansion(x).summary.waves,1);
   assert.equal(verifyPublicationGit(p,opts).stagedMerge,s.stagedMerge);
+  assert.equal(execFileSync('git',['-C',repo,'show','HEAD:'+ciPath('pilot')],{encoding:'utf8'}),log);
   const wrong=clone(p);wrong.stageProof.stagedTree='0'.repeat(40);assert.throws(()=>verifyPublicationGit(wrong,opts),/tree mismatch/);
   const wrongParent=clone(p);wrongParent.stageProof.stageBase=s.stageHead;assert.throws(()=>verifyPublicationGit(wrongParent,opts),/parents mismatch/);
   const wrongReviewed=clone(p);wrongReviewed.proposal.packetSha256s[0]='0'.repeat(64);assert.throws(()=>verifyPublicationGit(wrongReviewed,opts),/packet blob mismatch/);

@@ -55,7 +55,7 @@ export function verifyPublicationGit(p,{reviews,repo=root,mainRef='refs/remotes/
  const json=(ref,path)=>JSON.parse(bytes(ref,path));
  const eq=(a,b,msg)=>assert(same(a,b),msg);
  // Stage must already be on fetched authoritative main's first-parent chain.
- assert(git('rev-list','--first-parent',mainRef).split('\n').includes(s.stagedMerge),'stage merge not on main first-parent history');
+ assert(git('rev-list','--first-parent',mainRef).split(/\r?\n/).includes(s.stagedMerge),'stage merge not on main first-parent history');
  try{git('merge-base','--is-ancestor',s.stagedMerge,'HEAD')}catch{throw Error('CEE publication: activation HEAD does not descend from staged merge')}
  assert(git('show','-s','--format=%T',s.stagedMerge)===s.stagedTree,'stage tree mismatch');
  assert(git('show','-s','--format=%P',s.stagedMerge)===s.stageBase+' '+s.stageHead,'stage parents mismatch');
