@@ -1,0 +1,101 @@
+{
+  "waves": 0,
+  "planned": 1109,
+  "attempted": 0,
+  "accessed": 0,
+  "reviewed": 0,
+  "material": 0,
+  "blocked": 0,
+  "acceptedDispositions": 0,
+  "plannedNotAttempted": 1109,
+  "outcomes": {
+    "not-attempted": 0,
+    "unavailable": 0,
+    "partial": 0,
+    "checked-no-qualifying-evidence": 0,
+    "documented": 0,
+    "conflicting": 0
+  },
+  "byWave": [
+    {
+      "waveId": "pilot",
+      "accepted": false,
+      "planned": 27,
+      "acceptedDispositions": 0,
+      "attempted": 0,
+      "accessed": 0,
+      "reviewed": 0,
+      "material": 0,
+      "blocked": 0,
+      "plannedNotAttempted": 27,
+      "outcomes": {
+        "not-attempted": 0,
+        "unavailable": 0,
+        "partial": 0,
+        "checked-no-qualifying-evidence": 0,
+        "documented": 0,
+        "conflicting": 0
+      }
+    },
+    {
+      "waveId": "depth",
+      "accepted": false,
+      "planned": 425,
+      "acceptedDispositions": 0,
+      "attempted": 0,
+      "accessed": 0,
+      "reviewed": 0,
+      "material": 0,
+      "blocked": 0,
+      "plannedNotAttempted": 425,
+      "outcomes": {
+        "not-attempted": 0,
+        "unavailable": 0,
+        "partial": 0,
+        "checked-no-qualifying-evidence": 0,
+        "documented": 0,
+        "conflicting": 0
+      }
+    },
+    {
+      "waveId": "high-breadth",
+      "accepted": false,
+      "planned": 366,
+      "acceptedDispositions": 0,
+      "attempted": 0,
+      "accessed": 0,
+      "reviewed": 0,
+      "material": 0,
+      "blocked": 0,
+      "plannedNotAttempted": 366,
+      "outcomes": {
+        "not-attempted": 0,
+        "unavailable": 0,
+        "partial": 0,
+        "checked-no-qualifying-evidence": 0,
+        "documented": 0,
+        "conflicting": 0
+      }
+    },
+    {
+      "waveId": "remaining-breadth",
+      "accepted": false,
+      "planned": 291,
+      "acceptedDispositions": 0,
+      "attempted": 0,
+      "accessed": 0,
+      "reviewed": 0,
+      "material": 0,
+      "blocked": 0,
+      "plannedNotAttempted": 291,
+      "outcomes": {
+        "not-attempted": 0,
+        "unavailable": 0,
+        "partial": 0,
+        "checked-no-qualifying-evidence": 0,
+        "documented": 0,
+        "conflicting": 0
+      }
+    }
+  ]
+}

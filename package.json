@@ -4,14 +4,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "tsc --noEmit && vite build",
+    "dev": "npm run validate-capability-evidence-expansion && vite --host 127.0.0.1",
+    "build": "npm run validate-capability-evidence-expansion && tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "test": "node --test tests/*.test.mjs",
     "validate": "node scripts/validate-data.mjs",
     "refresh": "node scripts/refresh.mjs",
     "apply-evidence": "node scripts/apply-evidence.mjs",
-    "ci": "npm run validate && npm run validate-intelligence && npm run validate-market && npm run validate-capability-taxonomy-v2 && npm run validate-capability-assessments && npm run validate-capability-coverage && npm test && npm run build",
+    "ci": "npm run validate && npm run validate-intelligence && npm run validate-market && npm run validate-capability-taxonomy-v2 && npm run validate-capability-assessments && npm run validate-capability-coverage && npm run validate-capability-evidence-expansion && npm test && npm run build",
     "collect-intelligence": "node scripts/collect-intelligence.mjs",
     "apply-intelligence": "node scripts/apply-intelligence.mjs",
     "validate-intelligence": "node scripts/validate-intelligence.mjs",
@@ -19,7 +19,9 @@
     "validate-market": "node scripts/market.mjs validate",
     "validate-capability-taxonomy-v2": "node scripts/validate-capability-taxonomy-v2.mjs",
     "validate-capability-assessments": "node scripts/validate-capability-assessments.mjs",
-    "validate-capability-coverage": "node scripts/validate-capability-coverage.mjs"
+    "validate-capability-coverage": "node scripts/validate-capability-coverage.mjs",
+    "validate-capability-evidence-expansion": "node scripts/validate-capability-evidence-expansion.mjs",
+    "cee-status": "node scripts/cee-status.mjs"
   },
   "dependencies": {
     "react": "19.2.0",
