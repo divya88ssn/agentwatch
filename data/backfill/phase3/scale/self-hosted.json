@@ -190,7 +190,7 @@
         "geography": null,
         "deployment": "self-hosted or local installation",
         "prerequisites": [
-          "Running local or self-hosted machine."
+          "For local installation, Nod is open AND host awake; or a continuously running self-hosted server."
         ],
         "permissions": []
       },
@@ -200,7 +200,8 @@
       "assertion": "positive",
       "evidenceNote": "Recurring prompts such as a weekly report can be scheduled.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Server-backed work may continue with clients closed; no host-off execution or durable restart recovery established."
       ],
       "evidenceRefs": [
         {
@@ -231,7 +232,7 @@
         "geography": null,
         "deployment": "self-hosted or local installation",
         "prerequisites": [
-          "Host running; local host awake."
+          "For local installation, Nod is open AND host awake; or a continuously running self-hosted server."
         ],
         "permissions": []
       },
@@ -241,7 +242,8 @@
       "assertion": "positive",
       "evidenceNote": "A recurring Friday report is a documented scheduled task example.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Server-backed work may continue with clients closed; no host-off execution or durable restart recovery established."
       ],
       "evidenceRefs": [
         {
@@ -263,7 +265,7 @@
       "targetId": "notifications",
       "pathKey": "c316-nod-legacy-notifications",
       "pathTitle": "Schedule result channel",
-      "pathSummary": "The Scheduled view reports the delivery channel, such as Telegram, for each run.",
+      "pathSummary": "A scheduled report is sent to its configured destination; the v0.11.3 Scheduled view shows delivery of each run to a destination such as Telegram (or explains failed delivery).",
       "scope": {
         "product": "Nod",
         "version": "0.11.3",
@@ -272,7 +274,9 @@
         "geography": null,
         "deployment": "self-hosted or local installation",
         "prerequisites": [
-          "Connected Telegram channel for Telegram delivery."
+          "Connected Telegram channel for Telegram delivery.",
+          "Configured scheduled report.",
+          "For local installation, Nod is open AND host awake; or a continuously running self-hosted server."
         ],
         "permissions": []
       },
@@ -280,9 +284,10 @@
       "evidenceState": "documented-conditional",
       "lifecycle": "beta-preview",
       "assertion": "positive",
-      "evidenceNote": "The Scheduled view reports the delivery channel, such as Telegram, for each run.",
+      "evidenceNote": "A scheduled report is sent to its configured destination; the v0.11.3 Scheduled view shows delivery of each run to a destination such as Telegram (or explains failed delivery).",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Specific scheduled output delivery, no guarantee of successful transport or universal alerting."
       ],
       "evidenceRefs": [
         {
@@ -290,6 +295,12 @@
           "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.3",
           "kind": "official-release",
           "locator": "Also in this release (lines 153–155)"
+        },
+        {
+          "sourceId": "nod-docs",
+          "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "kind": "official-doc",
+          "locator": "What Nod can do > Schedules example (line 150); What Nod isn’t (174)"
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
@@ -829,12 +840,12 @@
       "targetId": "interface-access",
       "pathKey": "c316-nod-legacy-interface-access",
       "pathTitle": "Personal chat across interfaces",
-      "pathSummary": "Use the same conversation in desktop app, browser or connected phone channels.",
+      "pathSummary": "Use the native desktop app or web browser to access the same conversation; Telegram and WhatsApp require separate channel setup.",
       "scope": {
         "product": "Nod",
         "version": null,
         "plan": null,
-        "platform": null,
+        "platform": "desktop app or web browser",
         "geography": null,
         "deployment": "self-hosted or local installation",
         "prerequisites": [],
@@ -844,9 +855,10 @@
       "evidenceState": "documented-direct",
       "lifecycle": "beta-preview",
       "assertion": "positive",
-      "evidenceNote": "Use the same conversation in desktop app, browser or connected phone channels.",
+      "evidenceNote": "Use the native desktop app or web browser to access the same conversation; Telegram and WhatsApp require separate channel setup.",
       "limitations": [
-        "External messaging channels require setup."
+        "External messaging channels require setup.",
+        "Phone messaging integrations are separate configurable channels, not included in native interface claim."
       ],
       "evidenceRefs": [
         {
@@ -1033,7 +1045,7 @@
         "geography": null,
         "deployment": "self-hosted or local installation",
         "prerequisites": [
-          "Host awake or running server."
+          "For local installation, Nod is open AND host awake; or a continuously running self-hosted server."
         ],
         "permissions": []
       },
@@ -1043,7 +1055,8 @@
       "assertion": "positive",
       "evidenceNote": "Multiple jobs run while the foreground conversation remains available.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Server-backed work may continue with clients closed; no host-off execution or durable restart recovery established."
       ],
       "evidenceRefs": [
         {
@@ -1055,47 +1068,6 @@
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
       "sourcePublishedAt": "2026-11-10",
-      "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nod"
-    },
-    {
-      "id": "nod-c316-v2-leaf-workflow-creation",
-      "agentId": "nod",
-      "targetKind": "v2-leaf",
-      "targetId": "workflow-creation",
-      "pathKey": "c316-nod-v2-leaf-workflow-creation",
-      "pathTitle": "n8n workflow building",
-      "pathSummary": "Documentation suggests building a workflow that posts form responses to Slack.",
-      "scope": {
-        "product": "Nod",
-        "version": null,
-        "plan": null,
-        "platform": null,
-        "geography": null,
-        "deployment": "self-hosted or local installation",
-        "prerequisites": [
-          "Connect an n8n instance."
-        ],
-        "permissions": []
-      },
-      "mode": "integration-dependent",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "beta-preview",
-      "assertion": "positive",
-      "evidenceNote": "Documentation suggests building a workflow that posts form responses to Slack.",
-      "limitations": [
-        "Documented request example; no deployment or real execution proof."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "nod-docs",
-          "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
-          "kind": "official-doc",
-          "locator": "What Nod can do > n8n (153)"
-        }
-      ],
-      "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-nod"
     },
@@ -1134,7 +1106,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1173,7 +1145,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1214,7 +1186,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1255,7 +1227,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1296,7 +1268,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1339,7 +1311,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1382,7 +1354,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1400,7 +1372,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": null,
+        "deployment": "self-hosted Khoj 2.0.0",
         "prerequisites": [
           "Configured OIDC/SMTP provider."
         ],
@@ -1423,7 +1395,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1466,7 +1438,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1511,7 +1483,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1522,12 +1494,12 @@
       "targetId": "interface-access",
       "pathKey": "c316-khoj-legacy-interface-access",
       "pathTitle": "Browser and client access",
-      "pathSummary": "2.0 accessible from browser, Obsidian or Emacs; old desktop application removed.",
+      "pathSummary": "Access Khoj 2.0 via its native browser/web interface. Obsidian and Emacs are separately configured supported clients, not part of native browser path.",
       "scope": {
         "product": "Khoj",
         "version": "2.0.0",
         "plan": null,
-        "platform": null,
+        "platform": "web browser",
         "geography": null,
         "deployment": null,
         "prerequisites": [],
@@ -1537,9 +1509,10 @@
       "evidenceState": "documented-direct",
       "lifecycle": "released",
       "assertion": "positive",
-      "evidenceNote": "2.0 accessible from browser, Obsidian or Emacs; old desktop application removed.",
+      "evidenceNote": "Access Khoj 2.0 via its native browser/web interface. Obsidian and Emacs are separately configured supported clients, not part of native browser path.",
       "limitations": [
-        "Do not claim desktop app support in 2.0."
+        "Do not claim desktop app support in 2.0.",
+        "Desktop application removed in 2.0; Obsidian/Emacs are separate client setups."
       ],
       "evidenceRefs": [
         {
@@ -1550,7 +1523,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1591,7 +1564,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1630,7 +1603,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1671,7 +1644,7 @@
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
+      "sourcePublishedAt": "2026-12-20",
       "observedEventDate": null,
       "reviewRef": "pending-author-review:C316-khoj"
     },
@@ -1689,17 +1662,18 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current upstream Rust-generation main checkout (local or self-hosted)",
         "prerequisites": [],
         "permissions": []
       },
       "mode": "native",
       "evidenceState": "documented-direct",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Runs commands within native sandbox on macOS, Linux or Windows.",
       "limitations": [
-        "README documents mechanism; no comprehensive permissions or security verification."
+        "README documents mechanism; no comprehensive permissions or security verification.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -1728,17 +1702,18 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current upstream Rust-generation main checkout (local or self-hosted)",
         "prerequisites": [],
         "permissions": []
       },
       "mode": "native",
       "evidenceState": "documented-direct",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Commands run inside native sandboxing across specified operating systems.",
       "limitations": [
-        "Exact sandbox policy and bypass conditions not documented here."
+        "Exact sandbox policy and bypass conditions not documented here.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -1767,7 +1742,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current upstream Rust-generation main checkout (local or self-hosted)",
         "prerequisites": [
           "Configured eligible provider."
         ],
@@ -1775,11 +1750,12 @@
       },
       "mode": "configurable",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Change providers and models with /model; OpenAI-compatible API available.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -1810,7 +1786,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current upstream Rust-generation main checkout (local or self-hosted)",
         "prerequisites": [
           "Configured provider credentials or compatible endpoint."
         ],
@@ -1818,11 +1794,12 @@
       },
       "mode": "configurable",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Probe model-provider-edit/edit: The operator switches provider and model from the TUI through /model.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -1844,24 +1821,26 @@
       "targetId": "interface-access",
       "pathKey": "c316-open-interpreter-legacy-interface-access",
       "pathTitle": "Terminal interface",
-      "pathSummary": "Start a session using the terminal command; ACP-compatible clients may launch the agent.",
+      "pathSummary": "Use the native interactive terminal session started by interpreter. ACP-compatible editors are separate configurable clients.",
       "scope": {
         "product": "Open Interpreter",
         "version": null,
         "plan": null,
-        "platform": null,
+        "platform": "terminal",
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current upstream Rust-generation main checkout (local or self-hosted)",
         "prerequisites": [],
         "permissions": []
       },
       "mode": "native",
       "evidenceState": "documented-direct",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
-      "evidenceNote": "Start a session using the terminal command; ACP-compatible clients may launch the agent.",
+      "evidenceNote": "Use the native interactive terminal session started by interpreter. ACP-compatible editors are separate configurable clients.",
       "limitations": [
-        "Separate Workstation client and browser setup not part of core claim."
+        "Separate Workstation client and browser setup not part of core claim.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established.",
+        "ACP editor connection is separate and must be configured."
       ],
       "evidenceRefs": [
         {
@@ -1890,17 +1869,18 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current upstream Rust-generation main checkout (local or self-hosted)",
         "prerequisites": [],
         "permissions": []
       },
       "mode": "native",
       "evidenceState": "documented-direct",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Start terminal session with interpreter; slash commands operate within it.",
       "limitations": [
-        "Terminal interaction; browser and desktop clients separate."
+        "Terminal interaction; browser and desktop clients separate.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -1929,7 +1909,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current upstream Rust-generation main checkout (local or self-hosted)",
         "prerequisites": [
           "agent-browser available."
         ],
@@ -1937,11 +1917,12 @@
       },
       "mode": "integration-dependent",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Built-in QA skill drives web applications through agent-browser.",
       "limitations": [
-        "Specific QA skill; no broad interactive browser permissions established."
+        "Specific QA skill; no broad interactive browser permissions established.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -1970,7 +1951,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [
           "Configure channel/session wiring."
         ],
@@ -1978,11 +1959,12 @@
       },
       "mode": "configurable",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Channels may be wired into one session to retain common conversation context; select via manage-channels.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -2011,7 +1993,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [
           "Host continuously available."
         ],
@@ -2019,11 +2001,12 @@
       },
       "mode": "native",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Ask the agent to schedule recurring or one-off work; list and pause tasks from chat.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -2052,7 +2035,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [
           "Running self-hosted installation."
         ],
@@ -2060,11 +2043,12 @@
       },
       "mode": "native",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Agent executes recurring work requested through chat; weekly/daily reporting examples.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -2093,7 +2077,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [
           "Connected channel adapter."
         ],
@@ -2101,11 +2085,13 @@
       },
       "mode": "integration-dependent",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Agent sends its weekly brief via connected messaging channel, outbound mailbox and host delivery adapter.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established.",
+        "Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access."
       ],
       "evidenceRefs": [
         {
@@ -2134,7 +2120,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [
           "Channel adapter and wiring."
         ],
@@ -2142,11 +2128,13 @@
       },
       "mode": "integration-dependent",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Host routes incoming messages to the relevant session and wakes its agent when it should answer.",
       "limitations": [
-        "Message-driven wake only, not arbitrary event automation."
+        "Message-driven wake only, not arbitrary event automation.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established.",
+        "Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access."
       ],
       "evidenceRefs": [
         {
@@ -2175,7 +2163,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [
           "Connected configured channel."
         ],
@@ -2183,11 +2171,13 @@
       },
       "mode": "integration-dependent",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "An incoming message reaches the session mailbox and starts an agent run when engagement rules permit an answer.",
       "limitations": [
-        "Message-triggered task execution only."
+        "Message-triggered task execution only.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established.",
+        "Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access."
       ],
       "evidenceRefs": [
         {
@@ -2216,17 +2206,18 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [],
         "permissions": []
       },
       "mode": "native",
       "evidenceState": "documented-direct",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Agent can search and fetch content and is documented to compile news briefings.",
       "limitations": [
-        "No evidence of quality or citation accuracy."
+        "No evidence of quality or citation accuracy.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -2255,7 +2246,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [
           "Docker and configured credential gateway."
         ],
@@ -2263,11 +2254,12 @@
       },
       "mode": "configurable",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Only configured mounts are visible; proxy-injected credentials depend on installed gateway. Network lockdown is optional.",
       "limitations": [
-        "Not a universal security guarantee; some secrets supplied to MCP servers can be read by agent."
+        "Not a universal security guarantee; some secrets supplied to MCP servers can be read by agent.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -2296,7 +2288,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [
           "Docker runtime."
         ],
@@ -2304,11 +2296,12 @@
       },
       "mode": "native",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Agent Bash commands operate within its container rather than directly on host.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -2468,17 +2461,18 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [],
         "permissions": []
       },
       "mode": "native",
       "evidenceState": "documented-direct",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Setup provides a terminal channel to message the named assistant; other channels require installed adapters.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -2507,7 +2501,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [
           "Install and pair channel adapter."
         ],
@@ -2515,11 +2509,13 @@
       },
       "mode": "integration-dependent",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "After pairing Slack or another supported messaging app, message or mention the assistant in chat.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established.",
+        "Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access."
       ],
       "evidenceRefs": [
         {
@@ -2548,7 +2544,7 @@
         "plan": null,
         "platform": null,
         "geography": null,
-        "deployment": "self-hosted or local installation",
+        "deployment": "current NanoClaw v2 main checkout, self-hosted",
         "prerequisites": [
           "Running host and configured session."
         ],
@@ -2556,11 +2552,12 @@
       },
       "mode": "native",
       "evidenceState": "documented-conditional",
-      "lifecycle": "released",
+      "lifecycle": "unknown",
       "assertion": "positive",
       "evidenceNote": "Host wakes per-session containers for due jobs and delivers results without needing foreground chat.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "evidenceRefs": [
         {
@@ -2568,47 +2565,6 @@
           "url": "https://github.com/nanocoai/nanoclaw",
           "kind": "official-doc",
           "locator": "Architecture (378–383); What It Supports (309)"
-        }
-      ],
-      "checkedAt": "2026-12-31T15:03:34Z",
-      "sourcePublishedAt": null,
-      "observedEventDate": null,
-      "reviewRef": "pending-author-review:C316-nanoclaw"
-    },
-    {
-      "id": "nanoclaw-c316-v2-leaf-skill-authoring",
-      "agentId": "nanoclaw",
-      "targetKind": "v2-leaf",
-      "targetId": "skill-authoring",
-      "pathKey": "c316-nanoclaw-v2-leaf-skill-authoring",
-      "pathTitle": "Provider or channel skill artifacts",
-      "pathSummary": "Build bespoke reusable channel/provider skills with payload modules and dependency pins installed into a fork.",
-      "scope": {
-        "product": "NanoClaw",
-        "version": null,
-        "plan": null,
-        "platform": null,
-        "geography": null,
-        "deployment": "self-hosted or local installation",
-        "prerequisites": [
-          "Coding agent or developer, maintained fork."
-        ],
-        "permissions": []
-      },
-      "mode": "custom-build-required",
-      "evidenceState": "documented-conditional",
-      "lifecycle": "released",
-      "assertion": "positive",
-      "evidenceNote": "Build bespoke reusable channel/provider skills with payload modules and dependency pins installed into a fork.",
-      "limitations": [
-        "Explicit custom module skill authoring; not automated learning or skill editing UX."
-      ],
-      "evidenceRefs": [
-        {
-          "sourceId": "nanoclaw-repo",
-          "url": "https://github.com/nanocoai/nanoclaw",
-          "kind": "official-doc",
-          "locator": "Contributing (361–366); Philosophy (299–303)"
         }
       ],
       "checkedAt": "2026-12-31T15:03:34Z",
@@ -2713,7 +2669,8 @@
       ],
       "searchScope": "What Nod can do > Schedules; Where Nod runs (lines 150,160–174); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Server-backed work may continue with clients closed; no host-off execution or durable restart recovery established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -2760,11 +2717,19 @@
           "status": "checked",
           "checkedAt": "2026-12-31T15:03:34Z",
           "note": "Also in this release (lines 153–155)"
+        },
+        {
+          "sourceId": "nod-docs",
+          "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
+          "status": "checked",
+          "checkedAt": "2026-12-31T15:03:34Z",
+          "note": "What Nod can do > Schedules example (line 150); What Nod isn’t (174)"
         }
       ],
-      "searchScope": "Also in this release (lines 153–155); product-specific scope, independent review pending.",
+      "searchScope": "Current What Nod can do > Schedules example (150) and v0.11.3 Also in this release (153–155); scheduled output delivery to configured Telegram, not universal notification.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Specific scheduled output delivery, no guarantee of successful transport or universal alerting."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -3074,7 +3039,8 @@
       ],
       "searchScope": "How Nod fits together (127); product-specific scope, independent review pending.",
       "limitations": [
-        "External messaging channels require setup."
+        "External messaging channels require setup.",
+        "Phone messaging integrations are separate configurable channels, not included in native interface claim."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -3355,7 +3321,8 @@
       ],
       "searchScope": "What Nod can do > Schedules (lines 144–150); What Nod isn’t (174); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Server-backed work may continue with clients closed; no host-off execution or durable restart recovery established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -3507,7 +3474,8 @@
       ],
       "searchScope": "What Nod does (49); What it doesn’t do (88); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Server-backed work may continue with clients closed; no host-off execution or durable restart recovery established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -3569,26 +3537,25 @@
       "agentId": "nod",
       "targetKind": "v2-leaf",
       "targetId": "workflow-creation",
-      "status": "documented",
+      "status": "partial",
       "checkedAt": "2026-12-31T15:03:34Z",
-      "lastSuccessAt": "2026-12-31T15:03:34Z",
+      "lastSuccessAt": null,
       "sourceChecks": [
         {
           "sourceId": "nod-docs",
           "url": "https://nod.n8n.io/docs/get-started/what-is-nod/",
-          "status": "checked",
+          "status": "partial",
           "checkedAt": "2026-12-31T15:03:34Z",
-          "note": "What Nod can do > n8n (153)"
+          "note": "What Nod can do > n8n (153); independent review found this section insufficient for target entailment."
         }
       ],
       "searchScope": "What Nod can do > n8n (153); product-specific scope, independent review pending.",
       "limitations": [
-        "Documented request example; no deployment or real execution proof."
+        "Suggested request to build an n8n workflow does not document actual runnable artifact creation or its mechanism.",
+        "Frozen source scope and bounded documentary check are incomplete; this is not an unsupported assertion."
       ],
-      "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
-      "assessmentIds": [
-        "nod-c316-v2-leaf-workflow-creation"
-      ],
+      "nextAction": "Seek exact product-specific agent feature documentation in separately approved source scope; no assumption of support.",
+      "assessmentIds": [],
       "reviewRef": "pending-author-review:C316-nod"
     },
     {
@@ -4334,7 +4301,8 @@
       ],
       "searchScope": "Improved > Web App and Obsidian & Emacs (150–153); Before You Upgrade (155–160); product-specific scope, independent review pending.",
       "limitations": [
-        "Do not claim desktop app support in 2.0."
+        "Do not claim desktop app support in 2.0.",
+        "Desktop application removed in 2.0; Obsidian/Emacs are separate client setups."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -5380,7 +5348,8 @@
       ],
       "searchScope": "Features (296–305); product-specific scope, independent review pending.",
       "limitations": [
-        "README documents mechanism; no comprehensive permissions or security verification."
+        "README documents mechanism; no comprehensive permissions or security verification.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -5506,7 +5475,8 @@
       ],
       "searchScope": "Features (296–305); product-specific scope, independent review pending.",
       "limitations": [
-        "Exact sandbox policy and bypass conditions not documented here."
+        "Exact sandbox policy and bypass conditions not documented here.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -5557,7 +5527,8 @@
       ],
       "searchScope": "Features (296–305); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -5583,7 +5554,9 @@
       ],
       "searchScope": "Installation (244–254); ACP compatible (276–284); product-specific scope, independent review pending.",
       "limitations": [
-        "Separate Workstation client and browser setup not part of core claim."
+        "Separate Workstation client and browser setup not part of core claim.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established.",
+        "ACP editor connection is separate and must be configured."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -5759,7 +5732,8 @@
       ],
       "searchScope": "Computer Use (293–295); product-specific scope, independent review pending.",
       "limitations": [
-        "Specific QA skill; no broad interactive browser permissions established."
+        "Specific QA skill; no broad interactive browser permissions established.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -6160,7 +6134,8 @@
       ],
       "searchScope": "Installation (244–254); Harness Emulation (255–275); product-specific scope, independent review pending.",
       "limitations": [
-        "Terminal interaction; browser and desktop clients separate."
+        "Terminal interaction; browser and desktop clients separate.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -6294,7 +6269,8 @@
       ],
       "searchScope": "Features (296–305); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -6426,7 +6402,8 @@
       ],
       "searchScope": "What It Supports (lines 305–313); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -6477,7 +6454,8 @@
       ],
       "searchScope": "Usage (336–348); What It Supports (lines 305–313); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -6503,7 +6481,9 @@
       ],
       "searchScope": "Architecture (378–383); product-specific scope, independent review pending.",
       "limitations": [
-        "Message-driven wake only, not arbitrary event automation."
+        "Message-driven wake only, not arbitrary event automation.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established.",
+        "Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -6529,7 +6509,9 @@
       ],
       "searchScope": "Usage (336–348); Architecture (378–383); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established.",
+        "Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -6555,7 +6537,8 @@
       ],
       "searchScope": "What It Supports > Web access (310); Usage (342); product-specific scope, independent review pending.",
       "limitations": [
-        "No evidence of quality or citation accuracy."
+        "No evidence of quality or citation accuracy.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -6631,7 +6614,8 @@
       ],
       "searchScope": "Philosophy > Secure by isolation (296); What It Supports (311); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -6757,7 +6741,8 @@
       ],
       "searchScope": "What It Supports (308,311–312); FAQ > Is this secure? (409–411); product-specific scope, independent review pending.",
       "limitations": [
-        "Not a universal security guarantee; some secrets supplied to MCP servers can be read by agent."
+        "Not a universal security guarantee; some secrets supplied to MCP servers can be read by agent.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -6834,7 +6819,8 @@
       ],
       "searchScope": "Quick Start (271–275); What It Supports (306); Usage (336–338); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -7110,7 +7096,8 @@
       ],
       "searchScope": "Usage (336–348); What It Supports (lines 305–313); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -7136,7 +7123,9 @@
       ],
       "searchScope": "Architecture (378–383); product-specific scope, independent review pending.",
       "limitations": [
-        "Message-triggered task execution only."
+        "Message-triggered task execution only.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established.",
+        "Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -7198,26 +7187,25 @@
       "agentId": "nanoclaw",
       "targetKind": "v2-leaf",
       "targetId": "skill-authoring",
-      "status": "documented",
+      "status": "partial",
       "checkedAt": "2026-12-31T15:03:34Z",
-      "lastSuccessAt": "2026-12-31T15:03:34Z",
+      "lastSuccessAt": null,
       "sourceChecks": [
         {
           "sourceId": "nanoclaw-repo",
           "url": "https://github.com/nanocoai/nanoclaw",
-          "status": "checked",
+          "status": "partial",
           "checkedAt": "2026-12-31T15:03:34Z",
-          "note": "Contributing (361–366); Philosophy (299–303)"
+          "note": "Contributing (361–366); Philosophy (299–303); independent review found this section insufficient for target entailment."
         }
       ],
       "searchScope": "Contributing (361–366); Philosophy (299–303); product-specific scope, independent review pending.",
       "limitations": [
-        "Explicit custom module skill authoring; not automated learning or skill editing UX."
+        "Contributor-developed provider/channel installer modules are not evidence of agent-authored reusable procedural skills.",
+        "Frozen source scope and bounded documentary check are incomplete; this is not an unsupported assertion."
       ],
-      "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
-      "assessmentIds": [
-        "nanoclaw-c316-v2-leaf-skill-authoring"
-      ],
+      "nextAction": "Seek exact product-specific agent feature documentation in separately approved source scope; no assumption of support.",
+      "assessmentIds": [],
       "reviewRef": "pending-author-review:C316-nanoclaw"
     },
     {
@@ -7263,7 +7251,8 @@
       ],
       "searchScope": "Architecture (378–383); What It Supports (309); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [
@@ -7414,7 +7403,9 @@
       ],
       "searchScope": "Quick Start (271–275); Usage (336–338); product-specific scope, independent review pending.",
       "limitations": [
-        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee."
+        "Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.",
+        "Versionless v2/main README mechanism; exact stable tagged-release availability is not established.",
+        "Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access."
       ],
       "nextAction": "Independent reviewer check exact mechanism, restrictions and lifecycle before acceptance.",
       "assessmentIds": [

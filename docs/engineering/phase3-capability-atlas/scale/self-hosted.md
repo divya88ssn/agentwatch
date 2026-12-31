@@ -1,6 +1,6 @@
 # C316 self-hosted candidate source research
 
-Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b105d3af327d506d9`; author C316 self-hosted research lane. Four new agents, 196 frozen cells (72 canonical, 96 granular, 28 controls); two prior pilot packets referenced by immutable hashes. No canonical, source registry, schedule or runtime changes. Candidate only, independent semantic review pending. All dates in source checks are actual public retrieval batch completion UTC, not inferred publication dates; missing dates or versions remain null. Bounded page/section checks, no downloads executed. Exact released scope distinct from Nod's available research preview; no beta is represented as GA. Main README statements are product-specific operational documentation, not inference from code presence; absent exact release version remains unknown.
+Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b105d3af327d506d9`; author C316 self-hosted research lane. Four new agents, 196 frozen cells (72 canonical, 96 granular, 28 controls); two prior pilot packets referenced by immutable hashes. No canonical, source registry, schedule or runtime changes. Candidate only, independent semantic review pending. All dates in source checks are actual public retrieval batch completion UTC, not inferred publication dates; missing dates or versions remain null. Bounded page/section checks, no downloads executed. Exact released scope distinct from Nod's available research preview; no beta is represented as GA. Main README statements are product-specific operational documentation, not inference from code presence; after independent review, README-only paths are explicitly lifecycle unknown (not asserted stable/released).
 
 ## Source receipts
 
@@ -28,16 +28,16 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 
 ### Nod
 
-{'documented': 27, 'partial': 22}; all 49 attempted within scoped material.
+{'documented': 26, 'partial': 23}; all 49 attempted within scoped material.
 
 | Target | Candidate status | Review rationale / gap |
 |---|---|---|
 | legacy/persistent-memory | documented | Cross-session retained context — Preview; retention and accuracy are vendor described, not tested. |
 | legacy/session-context | documented | Shared ongoing conversation — No claim about exact context window or recovery. |
 | legacy/state-recovery | partial | Observed automation or session descriptions do not independently establish this task trigger, recovery or workflow mechanism. |
-| legacy/scheduled-tasks | documented | Scheduled task delivery — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
+| legacy/scheduled-tasks | documented | Scheduled task delivery — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Server-backed work may continue with clients closed; no host-off execution or durable restart recovery established. |
 | legacy/event-triggers | partial | Observed automation or session descriptions do not independently establish this task trigger, recovery or workflow mechanism. |
-| legacy/notifications | documented | Schedule result channel — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
+| legacy/notifications | documented | Schedule result channel — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Specific scheduled output delivery, no guarantee of successful transport or universal alerting. |
 | legacy/web-research | documented | Web research — Product documentation example, not a verified completed report. |
 | legacy/external-connectors | documented | Authorized app connections — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
 | legacy/file-access | documented | Desktop file operations — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
@@ -49,7 +49,7 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 | legacy/access-security | documented | Private workspace and vault — Provider receives task-required information; no security test or absolute guarantee. |
 | legacy/observability | documented | Action log and usage receipt — No documented inspection of exact tool-call traces here. |
 | legacy/model-provider | documented | Model picker — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
-| legacy/interface-access | documented | Personal chat across interfaces — External messaging channels require setup. |
+| legacy/interface-access | documented | Personal chat across interfaces — External messaging channels require setup.; Phone messaging integrations are separate configurable channels, not included in native interface claim. |
 | v2-leaf/content-ingestion | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
 | v2-leaf/semantic-retrieval | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
 | v2-leaf/long-term-memory | documented | Long-term conversation memory — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
@@ -60,16 +60,16 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 | v2-leaf/file-operations | documented | Rename desktop files — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
 | v2-leaf/mcp-client | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
 | v2-leaf/app-connectors | documented | Gmail and Slack connection — Named examples only; not universal app coverage. |
-| v2-leaf/recurring-execution | documented | Weekly report recurrence — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
+| v2-leaf/recurring-execution | documented | Weekly report recurrence — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Server-backed work may continue with clients closed; no host-off execution or durable restart recovery established. |
 | v2-leaf/event-execution | partial | Observed automation or session descriptions do not independently establish this task trigger, recovery or workflow mechanism. |
 | v2-leaf/agent-delegation | partial | Named Nod handoff and questions documented, not explicit result return path. |
 | v2-leaf/parallel-agents | documented | Parallel named Nod tasks — No guarantee of separate execution process or concurrency limits. |
 | v2-leaf/skill-authoring | partial | Procedure notes are not an explicit reusable skill-authoring format. |
 | v2-leaf/feedback-refinement | partial | Site changes prompt procedure repair; no explicit user-feedback mechanism evidenced. |
-| v2-leaf/background-execution | documented | Background jobs — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
+| v2-leaf/background-execution | documented | Background jobs — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Server-backed work may continue with clients closed; no host-off execution or durable restart recovery established. |
 | v2-leaf/task-resumption | partial | Observed automation or session descriptions do not independently establish this task trigger, recovery or workflow mechanism. |
 | v2-leaf/app-creation | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
-| v2-leaf/workflow-creation | documented | n8n workflow building — Documented request example; no deployment or real execution proof. |
+| v2-leaf/workflow-creation | partial | Suggested request to build an n8n workflow does not document actual runnable artifact creation or its mechanism. |
 | v2-leaf/trace-access | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | v2-leaf/behavior-evaluation | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | v2-leaf/chat-interface | documented | Web and app chat — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
@@ -81,6 +81,7 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 | trace-access-inspect | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | approval-gates-approve | documented | Owner approval before unrequested actions — Model-based trust check; only named action categories, not deterministic or universal. |
 | skill-export | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
+
 ### Khoj
 
 {'documented': 14, 'partial': 35}; all 49 attempted within scoped material.
@@ -104,7 +105,7 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 | legacy/access-security | documented | Multiple-user self-hosted sign-in — Authentication boundary only; not a claim of full tenant isolation. |
 | legacy/observability | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | legacy/model-provider | documented | Admin model slots — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
-| legacy/interface-access | documented | Browser and client access — Do not claim desktop app support in 2.0. |
+| legacy/interface-access | documented | Browser and client access — Do not claim desktop app support in 2.0.; Desktop application removed in 2.0; Obsidian/Emacs are separate client setups. |
 | v2-leaf/content-ingestion | documented | Client document sync — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
 | v2-leaf/semantic-retrieval | partial | Embeddings in the development note and retrieval improvements do not independently specify current meaning-based query mechanism after 2.0 changes. |
 | v2-leaf/long-term-memory | documented | Long-term memory — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
@@ -136,6 +137,7 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 | trace-access-inspect | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | approval-gates-approve | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | skill-export | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
+
 ### Open Interpreter
 
 {'partial': 42, 'documented': 7}; all 49 attempted within scoped material.
@@ -151,22 +153,22 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 | legacy/web-research | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
 | legacy/external-connectors | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
 | legacy/file-access | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
-| legacy/tool-execution | documented | Native sandbox command execution — README documents mechanism; no comprehensive permissions or security verification. |
+| legacy/tool-execution | documented | Native sandbox command execution — README documents mechanism; no comprehensive permissions or security verification.; Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established. |
 | legacy/coding-delegation | partial | Profile creation, coding or task execution description does not establish this exact coordination, structured planning or profile edit operation. |
 | legacy/multi-agent-coordination | partial | Profile creation, coding or task execution description does not establish this exact coordination, structured planning or profile edit operation. |
 | legacy/evaluation-review | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | legacy/human-approval | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
-| legacy/access-security | documented | Native OS sandbox — Exact sandbox policy and bypass conditions not documented here. |
+| legacy/access-security | documented | Native OS sandbox — Exact sandbox policy and bypass conditions not documented here.; Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established. |
 | legacy/observability | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
-| legacy/model-provider | documented | TUI model picker — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
-| legacy/interface-access | documented | Terminal interface — Separate Workstation client and browser setup not part of core claim. |
+| legacy/model-provider | documented | TUI model picker — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established. |
+| legacy/interface-access | documented | Terminal interface — Separate Workstation client and browser setup not part of core claim.; Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established.; ACP editor connection is separate and must be configured. |
 | v2-leaf/content-ingestion | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
 | v2-leaf/semantic-retrieval | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
 | v2-leaf/long-term-memory | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
 | v2-leaf/procedural-memory | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
 | v2-leaf/task-planning | partial | Profile creation, coding or task execution description does not establish this exact coordination, structured planning or profile edit operation. |
 | v2-leaf/task-decomposition | partial | Profile creation, coding or task execution description does not establish this exact coordination, structured planning or profile edit operation. |
-| v2-leaf/browser-execution | documented | QA web browser skill — Specific QA skill; no broad interactive browser permissions established. |
+| v2-leaf/browser-execution | documented | QA web browser skill — Specific QA skill; no broad interactive browser permissions established.; Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established. |
 | v2-leaf/file-operations | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
 | v2-leaf/mcp-client | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
 | v2-leaf/app-connectors | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
@@ -182,39 +184,40 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 | v2-leaf/workflow-creation | partial | Observed automation or session descriptions do not independently establish this task trigger, recovery or workflow mechanism. |
 | v2-leaf/trace-access | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | v2-leaf/behavior-evaluation | partial | QA skill tests application interfaces, not agent outputs or behavior against evaluation criteria. |
-| v2-leaf/chat-interface | documented | Interactive terminal session — Terminal interaction; browser and desktop clients separate. |
+| v2-leaf/chat-interface | documented | Interactive terminal session — Terminal interaction; browser and desktop clients separate.; Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established. |
 | v2-leaf/email-interface | partial | The inspected interface/model/session descriptions do not independently establish the exact target’s operation and scope. |
 | profile-instruction-edit | partial | Profile creation, coding or task execution description does not establish this exact coordination, structured planning or profile edit operation. |
 | long-term-memory-inspect | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
 | skill-authoring-edit | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
-| model-provider-edit | documented | TUI /model selection — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
+| model-provider-edit | documented | TUI /model selection — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Unversioned current Rust main README documents this mechanism; exact stable tagged-release availability is not established. |
 | trace-access-inspect | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | approval-gates-approve | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | skill-export | partial | Shared readable skill directories are not a documented export/extraction route with constraints. |
+
 ### NanoClaw
 
-{'partial': 33, 'documented': 16}; all 49 attempted within scoped material.
+{'partial': 34, 'documented': 15}; all 49 attempted within scoped material.
 
 | Target | Candidate status | Review rationale / gap |
 |---|---|---|
 | legacy/persistent-memory | partial | Per-group memory storage and sharing described without explicit cross-session recall. |
-| legacy/session-context | documented | Shared session wiring — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
+| legacy/session-context | documented | Shared session wiring — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established. |
 | legacy/state-recovery | partial | Observed automation or session descriptions do not independently establish this task trigger, recovery or workflow mechanism. |
-| legacy/scheduled-tasks | documented | Scheduled tasks in chat — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
-| legacy/event-triggers | documented | Inbound message event wake — Message-driven wake only, not arbitrary event automation. |
-| legacy/notifications | documented | Scheduled briefing delivery — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
-| legacy/web-research | documented | Web research briefing — No evidence of quality or citation accuracy. |
+| legacy/scheduled-tasks | documented | Scheduled tasks in chat — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established. |
+| legacy/event-triggers | documented | Inbound message event wake — Message-driven wake only, not arbitrary event automation.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established.; Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access. |
+| legacy/notifications | documented | Scheduled briefing delivery — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established.; Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access. |
+| legacy/web-research | documented | Web research briefing — No evidence of quality or citation accuracy.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established. |
 | legacy/external-connectors | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
 | legacy/file-access | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
-| legacy/tool-execution | documented | Container command execution — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
+| legacy/tool-execution | documented | Container command execution — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established. |
 | legacy/coding-delegation | partial | Profile creation, coding or task execution description does not establish this exact coordination, structured planning or profile edit operation. |
 | legacy/multi-agent-coordination | partial | Profile creation, coding or task execution description does not establish this exact coordination, structured planning or profile edit operation. |
 | legacy/evaluation-review | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | legacy/human-approval | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
-| legacy/access-security | documented | Container isolation and gateway — Not a universal security guarantee; some secrets supplied to MCP servers can be read by agent. |
+| legacy/access-security | documented | Container isolation and gateway — Not a universal security guarantee; some secrets supplied to MCP servers can be read by agent.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established. |
 | legacy/observability | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | legacy/model-provider | documented | Per-group model selection — Existing conversation retains its model; alternative provider setup differs. |
-| legacy/interface-access | documented | Terminal assistant chat — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
+| legacy/interface-access | documented | Terminal assistant chat — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established. |
 | v2-leaf/content-ingestion | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
 | v2-leaf/semantic-retrieval | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
 | v2-leaf/long-term-memory | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
@@ -225,19 +228,19 @@ Base `93bf75e4bde40e29f1f276a87fd85019e2fb9217` / tree `54e59b77de305abf7571837b
 | v2-leaf/file-operations | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
 | v2-leaf/mcp-client | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
 | v2-leaf/app-connectors | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
-| v2-leaf/recurring-execution | documented | Recurring jobs — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
-| v2-leaf/event-execution | documented | Message-triggered agent execution — Message-triggered task execution only. |
+| v2-leaf/recurring-execution | documented | Recurring jobs — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established. |
+| v2-leaf/event-execution | documented | Message-triggered agent execution — Message-triggered task execution only.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established.; Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access. |
 | v2-leaf/agent-delegation | partial | Creating agents from templates alone does not show handing off a scoped task and receiving its result. |
 | v2-leaf/parallel-agents | partial | Profile creation, coding or task execution description does not establish this exact coordination, structured planning or profile edit operation. |
-| v2-leaf/skill-authoring | documented | Provider or channel skill artifacts — Explicit custom module skill authoring; not automated learning or skill editing UX. |
+| v2-leaf/skill-authoring | partial | Contributor-developed provider/channel installer modules are not evidence of agent-authored reusable procedural skills. |
 | v2-leaf/feedback-refinement | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
-| v2-leaf/background-execution | documented | Host-managed agent jobs — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
+| v2-leaf/background-execution | documented | Host-managed agent jobs — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established. |
 | v2-leaf/task-resumption | partial | Observed automation or session descriptions do not independently establish this task trigger, recovery or workflow mechanism. |
 | v2-leaf/app-creation | partial | The reviewed integration/execution description does not identify an agent-operated path for this exact target and necessary permissions. |
 | v2-leaf/workflow-creation | partial | Observed automation or session descriptions do not independently establish this task trigger, recovery or workflow mechanism. |
 | v2-leaf/trace-access | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
 | v2-leaf/behavior-evaluation | partial | Reviewed security, logs or testing descriptions do not establish the exact evaluation/trace/approval or enforcement scope. |
-| v2-leaf/chat-interface | documented | Connected chat channel — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee. |
+| v2-leaf/chat-interface | documented | Connected chat channel — Scope limited to the exact documented mechanism. No runtime verification or broader deployment guarantee.; Versionless v2/main README mechanism; exact stable tagged-release availability is not established.; Channel adapters are installed via the specified channel skill into the fork and require configuration; not bundled universal access. |
 | v2-leaf/email-interface | partial | Resend channel listed; the README does not explicitly specify inbound/outbound direction. Stable notes mention replies via a fix, not a new documented path. |
 | profile-instruction-edit | documented | Per-group standing instructions file — CLAUDE.md regenerated each start; no approval, versioning or rollback claim. |
 | long-term-memory-inspect | partial | Memory or reusable-procedure evidence does not establish this target’s exact storage/retrieval, artifact or control mechanism. |
@@ -260,6 +263,10 @@ These are product-specific documentation/navigation leads identified from checke
 | NanoClaw | nanoclaw-product-doc-collection | https://docs.nanoclaw.dev/ | Product configuration, approval policy, task recurrence/events, templates and skills; distinguish stable v2 and beta/main, adapter-specific scope. |
 
 Suggested method: public manual scoped retrieval, exact section/anchor and source feasibility review, no schedule expansion. Existing release sources remain authoritative for explicit changes; these prospective guides would fill mechanism-level evidence gaps. No actual retrieval of the proposed pages as accepted evidence.
+
+## Independent review correction
+
+[Changes-required review](https://github.com/divya88ssn/agentwatch/pull/45#issuecomment-8257739030) reopened all 17 registered pages and evaluated all 64 original material candidates and 196 new dispositions. Two assertions removed (Nod workflow creation, NanoClaw skill authoring), retaining partial checks and null last-success; no new negative or unsupported assertions. Remaining candidate has 62 material positives (26 Nod preview, 14 Khoj stable, 7 Open Interpreter main Rust unknown lifecycle, 15 NanoClaw including 3 stable and 12 unknown lifecycle main v2), 134 partial. Nod interface, running-host/local-client distinction, and scheduled Telegram delivery clarified. Khoj 2.0 source publication date confirmed by reviewer as 2026-12-20; native browser and self-hosted authentication limited accordingly. Rust Open Interpreter and NanoClaw unversioned main README paths not asserted stable. Exact stable tagged NanoClaw model choice and instruction editing preserved. No fresh evidence beyond original checked sources. All review references remain author provisional pending fresh exact-head review of changed claims.
 
 ## Verification
 
