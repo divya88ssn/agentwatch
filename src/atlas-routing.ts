@@ -6,6 +6,7 @@ import {selectCapabilityAssessment} from './capability-assessment';
 import {buildCapabilityEvidenceDetail} from './capability-evidence-detail';
 import type {ScopeSelection,AssessmentQuery} from './capability-assessment';
 import type {EvidenceDetailContext} from './capability-evidence-detail';
+import type {EvidenceAgePolicy} from './capability-atlas-view';
 import type {ControlLens,ControlProbe} from './capability-controls-view';
 import type {Catalog,CapabilitiesDataset,Dataset,WorkflowsDataset} from './types';
 export type AtlasOrigin='agents'|'domains'|'compare'|'controls';
@@ -123,10 +124,10 @@ export function returnAtlasRoute(route:AtlasDetailRoute):AtlasRoute{
  return route.targetKind==='facet'?{kind:'domains',facetId:route.targetId}:{kind:'domains',leafId:route.targetId};
 }
 
-export function evidenceForRoute(context:EvidenceDetailContext,records:AssessmentRecord[],coverage:CoverageCell[],route:AtlasDetailRoute,scope?:ScopeSelection){
+export function evidenceForRoute(context:EvidenceDetailContext,records:AssessmentRecord[],coverage:CoverageCell[],route:AtlasDetailRoute,scope?:ScopeSelection,agePolicy?:EvidenceAgePolicy){
  const target={agentId:route.agentId,targetKind:route.targetKind,targetId:route.targetId};
  if(Boolean(route.controlProbeId)!==Boolean(route.controlAction)||route.from==='controls'&&!route.controlProbeId||route.controlProbeId&&route.from!=='controls')return {state:'unresolved' as const,query:target,reason:'Incomplete or incompatible control route context.'};
  const query:AssessmentQuery=route.controlProbeId&&route.controlAction?{...target,controlProbeId:route.controlProbeId,controlAction:route.controlAction}:target;
- const assessment=selectCapabilityAssessment(records,coverage,query,{scope});
+ const assessment=selectCapabilityAssessment(records,coverage,query,{scope,...(agePolicy??{})});
  return buildCapabilityEvidenceDetail(context,assessment,query,route.pathKey?{pathKey:route.pathKey,mode:route.mode}:undefined);
 }

@@ -4,7 +4,7 @@ import type {CapabilityTargetKind} from './capability-profile';
 import type {AssessmentRecord,CoverageCell,ControlAction,ImplementationMode} from './capability-assessment-contract';
 import {IMPLEMENTATION_MODES} from './capability-assessment-contract';
 import {selectCapabilityAssessment,projectCanonicalProfiles} from './capability-assessment';
-import {presentAssessment,scopeSelection} from './capability-atlas-view';
+import {presentAssessment,atlasSelectionOptions} from './capability-atlas-view';
 import type {AtlasFilters,AtlasCell} from './capability-atlas-view';
 import {summarizeCanonicalProfileModes} from './capability-mode-distribution';
 export type ControlProbe={id:string;groupId:string;targetKind:CapabilityTargetKind;targetId:string;action:ControlAction;definition:string;evidenceRequired:string;exclusions:string;rationale:string};
@@ -15,7 +15,7 @@ export function visibleControlProbes(lens:ControlLens,group:string,action:string
 }
 export function controlCell(records:AssessmentRecord[],coverage:CoverageCell[],agentId:string,probe:ControlProbe,filters:AtlasFilters):AtlasCell {
  const query={agentId,targetKind:probe.targetKind,targetId:probe.targetId,controlProbeId:probe.id,controlAction:probe.action};
- return presentAssessment(selectCapabilityAssessment(records,coverage,query,{scope:scopeSelection(filters)}),filters);
+ return presentAssessment(selectCapabilityAssessment(records,coverage,query,atlasSelectionOptions(filters)),filters);
 }
 type Profile=ReturnType<typeof projectCanonicalProfiles> extends Map<string,infer P>?P:never;
 /** Project only the visible, per-mode C306 record IDs used by C311 display.
