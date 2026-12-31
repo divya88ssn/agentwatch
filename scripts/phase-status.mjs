@@ -1,17 +1,27 @@
 import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
-import {loadStatus} from './task-status.mjs';
+import {loadStatus,readPhase3Baseline,phase3Stream} from './task-status.mjs';
 
 // Counts are unweighted acceptance gates, not effort estimates or market coverage.
 export const ratio=(passed,total)=>({passed,total,percent:total?Math.round(passed*1000/total)/10:null});
 const read=(root,path)=>JSON.parse(readFileSync(resolve(root,path),'utf8'));
 const phaseSpecs={phase1:'docs/product/phase1.md',phase2:'docs/product/phase2.md'};
+const phase3Spec='docs/product/phase3/README.md';
+// P3 gates correspond to independently verified tasks, including final QA/publication where specified.
+const phase3Prerequisites={
+  'P3-01':['C302','C303','C321'],
+  'P3-02':['C304','C305','C306','C307','C321'],
+  'P3-03':['C311','C312','C313','C321'],
+  'P3-04':['C308','C313','C321'],
+  'P3-05':['C309','C310','C314','C315','C316','C317','C318'],
+  'P3-06':['C301','C319','C320','C321','C322']
+};
 const states=new Set(['passed','partial','pending','blocked','failed']);
 export function validateProductPhase(phase,spec){
   const expected=new Map();
   for(const line of spec.split(/\r?\n/)){
-    const m=line.match(/^\s*\|\s*(P[12]-\d+)\s*\|/);
+    const m=line.match(/^\s*\|\s*(P[123]-\d+)\s*\|/);
     if(m){
       const cells=line.trim().split(/(?<!\\)\|/).slice(1,-1).map(x=>x.trim());
       if(expected.has(m[1])||!cells.at(-1))throw Error('Invalid product requirement '+m[1]);
@@ -45,7 +55,26 @@ export function phaseStatus(root){
     seen.add(p.id);
     return {id:p.id,requirements:validateProductPhase(p,readFileSync(resolve(root,p.spec),'utf8')),open:p.requirements.filter(r=>r.status!=='passed').map(r=>({id:r.id,status:r.status,remaining:r.remaining}))};
   });
-  const [source,usecase]=loadStatus(root);
+  const [source,usecase,phase3]=loadStatus(root);
+  const phase3Baseline=readPhase3Baseline(root);
+  const p3Review=read(root,'docs/engineering/'+phase3Stream+'/product-phase-status.json');
+  if(p3Review.schemaVersion!==1||p3Review.baselineCommit!==phase3Baseline.baselineCommit||!/^\d{4}-\d{2}-\d{2}$/.test(p3Review.asOf)||!/^([a-f0-9]{40})$/.test(p3Review.evidenceCommit)||!Array.isArray(p3Review.phases)||p3Review.phases.length!==1||p3Review.phases[0]?.id!=='phase3'||p3Review.phases[0]?.spec!==phase3Spec)throw Error('Invalid Phase 3 product evidence header');
+  const p3=p3Review.phases[0];
+  const p3Requirements=validateProductPhase(p3,readFileSync(resolve(root,phase3Spec),'utf8'));
+  const verifiedTasks=new Set(phase3.tasks.filter(t=>t.implementation==='implemented'&&t.verification==='passed'&&t.passed===t.total).map(t=>t.id));
+  for(const r of p3.requirements){
+    if(!Object.hasOwn(phase3Prerequisites,r.id))throw Error('Unregistered Phase 3 requirement '+r.id);
+    if(r.status==='passed'&&!phase3Prerequisites[r.id].every(id=>verifiedTasks.has(id)))throw Error('Phase 3 requirement passed before verified task prerequisites: '+r.id);
+  }
+  const phase3Track={baselineCommit:phase3Baseline.baselineCommit,asOf:p3Review.asOf,evidenceCommit:p3Review.evidenceCommit,
+    product:{id:'phase3',requirements:p3Requirements,open:p3.requirements.filter(r=>r.status!=='passed').map(r=>({id:r.id,status:r.status,remaining:r.remaining}))},
+    workstream:{id:phase3Stream,tasks:ratio(phase3.verifiedComplete,phase3.totalTasks),criteria:ratio(phase3.passedCriteria,phase3.totalCriteria),phases:[
+      group(phase3,'Shared foundation',['C301','C302','C303','C304','C305','C306','C307','C308']),
+      group(phase3,'Verified pilot',['C309','C310']),
+      group(phase3,'Parallel implementation and research',['C311','C312','C313','C314','C315','C316','C317','C318','C319']),
+      group(phase3,'Integration and release',['C320','C321','C322'])]},
+    researchTargets:{canonical:{planned:378,actualReviewed:null},granular:{planned:504,actualReviewed:null},control:{plannedMinimum:147,actualReviewed:null},note:'Approved planning denominators only; no assessed coverage computed by C301. Actual evidence requires C309/C310 and later reviewed data. Separate axes; do not sum.'}};
+  const expandedBacklog={tasks:ratio(source.verifiedComplete+usecase.verifiedComplete+phase3.verifiedComplete,source.totalTasks+usecase.totalTasks+phase3.totalTasks),criteria:ratio(source.passedCriteria+usecase.passedCriteria+phase3.passedCriteria,source.totalCriteria+usecase.totalCriteria+phase3.totalCriteria)};
   const groups=[group(source,'Weekly audit delivery',['S1','S2','S3','S4','S5','S6','S7']),
     group(source,'P0 adapter feasibility and pilots',['A1','A2']),
     group(source,'P1 normalization, expansion and operations',['A3','A4','A5']),
@@ -64,7 +93,7 @@ export function phaseStatus(root){
   const partial=new Set(changes.releaseAnalyses.filter(a=>a.status==='partial').map(a=>a.releaseId));
   const knownSteps=new Set(workflow.steps.map(s=>s.workflowId+":"+s.id));
   const proof=new Set(coverage.agents.flatMap(a=>a.workflowEvidence.map(e=>e.workflowId+":"+e.stepId)).filter(id=>knownSteps.has(id)));
-  return {asOf:review.asOf,evidenceCommit:review.evidenceCommit,product,workstreams,
+  return {asOf:review.asOf,evidenceCommit:review.evidenceCommit,product,workstreams,phase3:phase3Track,expandedBacklog,
     overallBacklog:{tasks:ratio(source.verifiedComplete+usecase.verifiedComplete,source.totalTasks+usecase.totalTasks),criteria:ratio(source.passedCriteria+usecase.passedCriteria,source.totalCriteria+usecase.totalCriteria)},
     coverage:{identities:ratio(coverage.agents.filter(a=>a.identityStatus==='verified').length,catalog.agents.length),datedAgents:ratio(new Set(releases.entries.map(e=>e.agentId)).size,catalog.agents.length),fullyAnalyzedReleases:ratio(full.size,releases.entries.length),partiallyAnalyzedReleases:ratio(partial.size,releases.entries.length),stableReviewedAny:ratio([...stableIds].filter(id=>full.has(id)||partial.has(id)).length,stableIds.size),workflowStepsWithEvidence:ratio(proof.size,workflow.steps.length),agentsWithUseCases:ratio(new Set(cases.entries.map(e=>e.agentId)).size,catalog.agents.length),agentsWithRecurringUseCaseSources:ratio(new Set(sources.sources.filter(s=>s.scope==="recurring-discovery-surface"&&s.access==="public").map(s=>s.agentId)).size,catalog.agents.length),officialSources:catalog.agents.reduce((n,a)=>n+a.sources.length,0),useCaseDiscoverySources:sources.sources.length,useCaseRecords:cases.entries.length}};
 }
@@ -80,7 +109,14 @@ if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.u
       for(const p of s.product){console.log(p.id+': '+fmt(p.requirements));for(const o of p.open)console.log('  '+o.id+' '+o.status+': '+o.remaining);}
       console.log('\nCurrent task ledger — verified tasks / passed criteria');
       for(const w of s.workstreams){console.log(w.id+': '+fmt(w.tasks)+' tasks; '+fmt(w.criteria)+' criteria');for(const p of w.phases)console.log('  '+p.label+': '+fmt(p.tasks)+' tasks; '+fmt(p.criteria)+' criteria');}
-      console.log('Combined backlog: '+fmt(s.overallBacklog.tasks)+' tasks; '+fmt(s.overallBacklog.criteria)+' criteria');
+      console.log('Combined backlog (legacy Phase 1/2 workstreams): '+fmt(s.overallBacklog.tasks)+' tasks; '+fmt(s.overallBacklog.criteria)+' criteria');
+      console.log('\nPhase 3 (separate registration, baseline '+s.phase3.baselineCommit.slice(0,7)+', evidence '+s.phase3.evidenceCommit.slice(0,7)+')');
+      console.log('  Product requirements: '+fmt(s.phase3.product.requirements));
+      for(const o of s.phase3.product.open)console.log('  '+o.id+' '+o.status+': '+o.remaining);
+      const w=s.phase3.workstream;console.log('  Tasks: '+fmt(w.tasks)+'; criteria: '+fmt(w.criteria));
+      for(const p of w.phases)console.log('  '+p.label+': '+fmt(p.tasks)+' tasks; '+fmt(p.criteria)+' criteria');
+      console.log('Expanded backlog (legacy + Phase 3): '+fmt(s.expandedBacklog.tasks)+' tasks; '+fmt(s.expandedBacklog.criteria)+' criteria');
+      console.log('Phase 3 planned research scope (not evidence coverage): canonical 378; granular 504; controls at least 147. Actual reviewed: not computed by C301.');
       console.log('\nMarket evidence coverage (NOT implementation or adoption)');
       for(const [k,v] of Object.entries(s.coverage))console.log('  '+k+': '+(typeof v==='number'?v:fmt(v)));
     }
