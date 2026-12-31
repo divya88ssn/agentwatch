@@ -31,3 +31,5 @@ Additive taxonomy with 12 domains, 56 specified leaves, one explicit model-provi
 
 ## C303 author candidate
 Frozen taxonomy validator enforces reviewed hashes and structural negative cases; canonical skeleton exposes all 378 rows without asserting support. Typed discovery relations never project evidence. C303 partial until independent exact-head review; C304 remains isolated. See [C303 verification](c303-verification.md).
+
+- C303-F01: independent exact-head review PASS of `edacb4b44f72ae1654b130bd03f1296460881bad` ([disposition](https://github.com/divya88ssn/agentwatch/pull/31#issuecomment-8255815319)); C303 alone reconciled to 3/3 acceptance criteria passed. The exact frozen taxonomy and canonical profile skeleton remain unchanged; no new support evidence or P3 product gate. Next: check reconciliation CI, integrate with the independent C304 lane and execute downstream evidence projection.

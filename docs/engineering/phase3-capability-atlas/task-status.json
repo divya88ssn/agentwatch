@@ -101,45 +101,49 @@
       "title": "Implement taxonomy validator and canonical agent profile skeleton",
       "specAcceptance": "Validator rejects duplicate/orphan/invalid references, missing old IDs, enum/rationale errors and conflicts with legacy IDs; Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21×18 canonical profile skeleton rows with exact theme ordering and explicit unknowns; New taxonomy validator integrated into full CI; existing tests and strict ledgers pass.",
       "implementation": "implemented",
-      "verification": "partial",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "c303-01",
           "criterion": "Validator rejects duplicate/orphan/invalid references, missing old IDs, enum/rationale errors and conflicts with legacy IDs",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "scripts/validate-capability-taxonomy-v2.mjs",
             "src/capability-profile.ts",
             "tests/agent-capability-profile.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c303-verification.md"
+            "docs/engineering/phase3-capability-atlas/c303-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/31#issuecomment-8255815319",
+            "https://github.com/divya88ssn/agentwatch/commit/edacb4b44f72ae1654b130bd03f1296460881bad"
           ]
         },
         {
           "id": "c303-02",
           "criterion": "Original accepted release, mapping, workflow and capability IDs and legacy assessment behavior retained with regression checks; build 21×18 canonical profile skeleton rows with exact theme ordering and explicit unknowns",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "scripts/validate-capability-taxonomy-v2.mjs",
             "src/capability-profile.ts",
             "tests/agent-capability-profile.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c303-verification.md"
+            "docs/engineering/phase3-capability-atlas/c303-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/31#issuecomment-8255815319",
+            "https://github.com/divya88ssn/agentwatch/commit/edacb4b44f72ae1654b130bd03f1296460881bad"
           ]
         },
         {
           "id": "c303-03",
           "criterion": "New taxonomy validator integrated into full CI; existing tests and strict ledgers pass",
-          "status": "partial",
+          "status": "passed",
           "evidence": [
             "scripts/validate-capability-taxonomy-v2.mjs",
             "src/capability-profile.ts",
             "tests/agent-capability-profile.test.mjs",
-            "docs/engineering/phase3-capability-atlas/c303-verification.md"
+            "docs/engineering/phase3-capability-atlas/c303-verification.md",
+            "https://github.com/divya88ssn/agentwatch/pull/31#issuecomment-8255815319",
+            "https://github.com/divya88ssn/agentwatch/commit/edacb4b44f72ae1654b130bd03f1296460881bad"
           ]
         }
       ],
-      "remaining": [
-        "Independent exact-head review and integration required."
-      ]
+      "remaining": []
     },
     {
       "id": "C304",
