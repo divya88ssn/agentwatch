@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "e38775f03345ebc0925ac19183bd9779c537a33e",
+  "baseFingerprint": "8d2647f7aec1658b39d0e455d8a81d9b7e7f3dc9ea7e41f549a2a27273faa9f1",
+  "target": {
+    "agentId": "dots",
+    "targetKind": "v2-leaf",
+    "targetId": "agent-profiles",
+    "pathKey": "dots-profile-instruction-edit",
+    "scope": {
+      "product": "ChatGPT dots",
+      "version": null,
+      "plan": "ChatGPT Pro (eligible users)",
+      "platform": "Mobile app",
+      "geography": "Supported regions",
+      "deployment": "Managed ChatGPT personal dot",
+      "prerequisites": [
+        "Active personal dot",
+        "Mobile ChatGPT app"
+      ],
+      "permissions": [
+        "Owner modifies instructions"
+      ]
+    },
+    "controlProbeId": "profile-instruction-edit",
+    "controlAction": "edit"
+  },
+  "searchScope": "Controls and approvals / How do I tell my dot when to ask for approval?; Which plans include dots?; troubleshooting permission boundary. Exact Dots personal profile instruction-edit/edit path only.",
+  "limitations": [
+    "Scoped to eligible personal ChatGPT Pro user in a supported region using mobile ChatGPT app; user edits instructions.",
+    "No versioning, rollback, export, general multi-profile creation or access/safety override established."
+  ],
+  "nextAction": "Independent semantic review of actual recheck and receipt; no promotion.",
+  "observation": null,
+  "classification": "no-change",
+  "inputKind": "actual-source-check",
+  "sourceChecks": [
+    {
+      "sourceId": "dots-help",
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "status": "checked",
+      "checkedAt": "2026-12-31T15:33:51Z",
+      "note": "HTTP 200 exact registered Help Center URL, no redirect, text/html; same documented mobile Customize > Behavior > dot name when needed > save and eligible Pro scope. Custom instructions do not grant app/device access or override safety rules. Relative update only; no new exact publication date. No material scoped change."
+    }
+  ]
+}

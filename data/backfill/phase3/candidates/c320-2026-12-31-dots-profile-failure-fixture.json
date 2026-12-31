@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "e38775f03345ebc0925ac19183bd9779c537a33e",
+  "baseFingerprint": "8d2647f7aec1658b39d0e455d8a81d9b7e7f3dc9ea7e41f549a2a27273faa9f1",
+  "target": {
+    "agentId": "dots",
+    "targetKind": "v2-leaf",
+    "targetId": "agent-profiles",
+    "pathKey": "dots-profile-instruction-edit",
+    "scope": {
+      "product": "ChatGPT dots",
+      "version": null,
+      "plan": "ChatGPT Pro (eligible users)",
+      "platform": "Mobile app",
+      "geography": "Supported regions",
+      "deployment": "Managed ChatGPT personal dot",
+      "prerequisites": [
+        "Active personal dot",
+        "Mobile ChatGPT app"
+      ],
+      "permissions": [
+        "Owner modifies instructions"
+      ]
+    },
+    "controlProbeId": "profile-instruction-edit",
+    "controlAction": "edit"
+  },
+  "searchScope": "Controls and approvals / How do I tell my dot when to ask for approval?; Which plans include dots?; troubleshooting permission boundary. Exact Dots personal profile instruction-edit/edit path only.",
+  "limitations": [
+    "SYNTHETIC fixture only; no actual source access failure occurred. Prior path records and last-success retained."
+  ],
+  "nextAction": "Synthetic recovery rehearsal: retry against unchanged accepted base; no material record, no action or publication.",
+  "observation": null,
+  "classification": "failure",
+  "inputKind": "reviewed-fixture",
+  "sourceChecks": [
+    {
+      "sourceId": "dots-help",
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "status": "unavailable",
+      "checkedAt": "2026-12-31T14:42:14Z",
+      "note": "SYNTHETIC fixture only, modeled on independently reviewed C319 inaccessible path test; simulate unavailable source. Not an actual HTTP failure; UTC value is synthetic."
+    }
+  ]
+}

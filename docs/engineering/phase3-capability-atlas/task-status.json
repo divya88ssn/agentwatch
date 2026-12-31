@@ -977,30 +977,51 @@
       "id": "C320",
       "title": "Run bounded actual source/candidate rehearsal and handoff",
       "specAcceptance": "Actual bounded official-source attempt and candidate comparison at pinned accepted input; repeat and reproduce no-change or material diff; source/current checks have actual date/time; verify affected canonical/granular/control path and derived mode grouping against exact candidate evidence; Failure/partial recovery replay uses legitimate fixture or observed error labeled correctly, retains prior data and last-success; no scheduled-run claim; Independent semantic review and report of exact scopes, limitations and approved/nonapproved sources; Monday audit and use-case boundary unchanged.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "partial",
       "acceptance": [
         {
           "id": "c320-01",
           "criterion": "Actual bounded official-source attempt and candidate comparison at pinned accepted input; repeat and reproduce no-change or material diff; source/current checks have actual date/time; verify affected canonical/granular/control path and derived mode grouping against exact candidate evidence",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c320-verification.md",
+            "docs/engineering/phase3-capability-atlas/c320-rehearsal-2026-12-31.json",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-actual.json",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-partial-fixture.json",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-failure-fixture.json",
+            "docs/engineering/source-refresh/README.md"
+          ]
         },
         {
           "id": "c320-02",
           "criterion": "Failure/partial recovery replay uses legitimate fixture or observed error labeled correctly, retains prior data and last-success; no scheduled-run claim",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c320-verification.md",
+            "docs/engineering/phase3-capability-atlas/c320-rehearsal-2026-12-31.json",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-actual.json",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-partial-fixture.json",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-failure-fixture.json",
+            "docs/engineering/source-refresh/README.md"
+          ]
         },
         {
           "id": "c320-03",
           "criterion": "Independent semantic review and report of exact scopes, limitations and approved/nonapproved sources; Monday audit and use-case boundary unchanged",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "docs/engineering/phase3-capability-atlas/c320-verification.md",
+            "docs/engineering/phase3-capability-atlas/c320-rehearsal-2026-12-31.json",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-actual.json",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-partial-fixture.json",
+            "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-failure-fixture.json",
+            "docs/engineering/source-refresh/README.md"
+          ]
         }
       ],
       "remaining": [
-        "Implement and independently verify C320 per F3-06; wait for verified C318,C319 before execution."
+        "Independent exact-head review of actual source entailment, deterministic receipt and synthetic recovery labels, exact scope/mode projections, data invariants and existing Monday/use-case boundary; reconcile C320 only after review."
       ]
     },
     {

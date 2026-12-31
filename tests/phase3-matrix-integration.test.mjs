@@ -50,6 +50,13 @@ test('C318 rejects changed receipt, missing/extra sibling, altered review bindin
 test('C318 phase-report gate retains C301 null baseline until verified, refuses tampered accepted data after verification',()=>{
  fixture(dir=>{
   const p=join(dir,paths.l),ledger=JSON.parse(readFileSync(p));const task=ledger.tasks.find(t=>t.id==='C318');
+  // Exercise the pre-C318 acceptance gate against a coherent synthetic baseline.
+  // Later dependent tasks may be started in the real ledger, but cannot be
+  // started in a fixture where C318 is deliberately set to unverified.
+  for(const dependent of ledger.tasks.filter(t=>['C320','C321','C322'].includes(t.id))){
+   dependent.implementation='not-started';dependent.verification='not-run';dependent.remaining=['Synthetic baseline pending verified prerequisite'];
+   for(const c of dependent.acceptance){c.status='pending';c.evidence=[];}
+  }
   const apply=(passed)=>{task.implementation='implemented';task.verification=passed?'passed':'partial';task.remaining=passed?[]:['Independent review pending'];for(const c of task.acceptance){c.status=passed?'passed':'partial';c.evidence=['synthetic fixture review'];}writeFileSync(p,JSON.stringify(ledger,null,2));};
   apply(false);const before=phaseStatus(dir);assert.equal(before.phase3.researchTargets.canonical.actualReviewed,null);
   apply(true);const after=phaseStatus(dir);assert.equal(after.phase3.researchTargets.canonical.actualReviewed,378);assert.deepEqual(after.phase3.researchCoverage.currentMaterialCells,{canonical:166,granular:116,controls:35});

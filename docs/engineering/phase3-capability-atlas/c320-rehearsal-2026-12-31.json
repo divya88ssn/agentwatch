@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "e38775f03345ebc0925ac19183bd9779c537a33e",
+  "baseTree": "5a49b9be174c08b7c836f65f3113db56951cd422",
+  "baseFingerprint": "8d2647f7aec1658b39d0e455d8a81d9b7e7f3dc9ea7e41f549a2a27273faa9f1",
+  "actualSourceRetrieval": {
+    "sourceId": "dots-help",
+    "requestedUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+    "finalUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+    "httpStatus": 200,
+    "mimeType": "text/html; charset=utf-8",
+    "checkedAt": "2026-12-31T15:33:51Z",
+    "pageSha256": "788ad4e2ec8704ab76d293225c11e2fda4a32684d06b85b5f4f92fae99b6c04f",
+    "locator": "Controls and approvals / How do I tell my dot when to ask for approval?; Which plans include dots?; I approved an action, but it’s still blocked",
+    "sourcePublishedAt": null,
+    "observedEventDate": null,
+    "disposition": "No material scoped change in exact mobile profile instruction-edit mechanism for eligible personal ChatGPT Pro users. Relative page update does not establish publication date. No other source was checked.",
+    "rawPageStored": false,
+    "runtimeTested": false
+  },
+  "inputs": {
+    "actual": {
+      "path": "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-actual.json",
+      "sha256": "27df90d40c0a148905932e515fa3b1ec0644d0ea113fcda3853f417eb524f9a3"
+    },
+    "partial-fixture": {
+      "path": "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-partial-fixture.json",
+      "sha256": "1a6e7fc89bf9aa1a41a8fbae6ea72381162353b3b06e866488c5de4515d8b2c1"
+    },
+    "failure-fixture": {
+      "path": "data/backfill/phase3/candidates/c320-2026-12-31-dots-profile-failure-fixture.json",
+      "sha256": "8568ce6823c94bc448d012a5435ebde9bfffc99d4c0a44f4c4d432609c67b069"
+    }
+  },
+  "actualNoChangeReceipt": {
+    "schemaVersion": 1,
+    "baseCommit": "e38775f03345ebc0925ac19183bd9779c537a33e",
+    "baseFingerprint": "8d2647f7aec1658b39d0e455d8a81d9b7e7f3dc9ea7e41f549a2a27273faa9f1",
+    "classification": "no-change",
+    "inputKind": "actual-source-check",
+    "target": {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "pathKey": "dots-profile-instruction-edit",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": "Mobile app",
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot",
+          "Mobile ChatGPT app"
+        ],
+        "permissions": [
+          "Owner modifies instructions"
+        ]
+      },
+      "controlProbeId": "profile-instruction-edit",
+      "controlAction": "edit"
+    },
+    "checkedAt": "2026-12-31T15:33:51Z",
+    "sourceChecks": [
+      {
+        "sourceId": "dots-help",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+        "status": "checked",
+        "checkedAt": "2026-12-31T15:33:51Z",
+        "note": "HTTP 200 exact registered Help Center URL, no redirect, text/html; same documented mobile Customize > Behavior > dot name when needed > save and eligible Pro scope. Custom instructions do not grant app/device access or override safety rules. Relative update only; no new exact publication date. No material scoped change."
+      }
+    ],
+    "retainedRecordIds": [
+      "dots-c310-v2-leaf-profile-instruction-edit"
+    ],
+    "retainedCellLastSuccessAt": "2026-12-31T14:40:14Z",
+    "pathCheckSuccessful": true,
+    "proposedObservation": null,
+    "limitations": [
+      "Scoped to eligible personal ChatGPT Pro user in a supported region using mobile ChatGPT app; user edits instructions.",
+      "No versioning, rollback, export, general multi-profile creation or access/safety override established."
+    ],
+    "nextAction": "Independent semantic review of actual recheck and receipt; no promotion.",
+    "promotionAllowed": false,
+    "reviewStatus": "pending-independent-review"
+  },
+  "actualReceiptSha256": {
+    "a": "f62d6c629408cd57316a0cdddaa3574f6dc38f359a1548442353a5c8e08eee2b",
+    "b": "f62d6c629408cd57316a0cdddaa3574f6dc38f359a1548442353a5c8e08eee2b",
+    "retry": "f62d6c629408cd57316a0cdddaa3574f6dc38f359a1548442353a5c8e08eee2b"
+  },
+  "replayOrder": [
+    "actual no-change validation",
+    "identical actual validation",
+    "synthetic partial fixture",
+    "synthetic unavailable/failure fixture",
+    "identical actual receipt replay against unchanged trusted accepted input (not an additional network check)"
+  ],
+  "syntheticPartialReceipt": {
+    "schemaVersion": 1,
+    "baseCommit": "e38775f03345ebc0925ac19183bd9779c537a33e",
+    "baseFingerprint": "8d2647f7aec1658b39d0e455d8a81d9b7e7f3dc9ea7e41f549a2a27273faa9f1",
+    "classification": "partial",
+    "inputKind": "reviewed-fixture",
+    "target": {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "pathKey": "dots-profile-instruction-edit",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": "Mobile app",
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot",
+          "Mobile ChatGPT app"
+        ],
+        "permissions": [
+          "Owner modifies instructions"
+        ]
+      },
+      "controlProbeId": "profile-instruction-edit",
+      "controlAction": "edit"
+    },
+    "checkedAt": "2026-12-31T14:41:14Z",
+    "sourceChecks": [
+      {
+        "sourceId": "dots-help",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+        "status": "partial",
+        "checkedAt": "2026-12-31T14:41:14Z",
+        "note": "SYNTHETIC fixture only, modeled on independently reviewed C319 partial path test; simulate incomplete accessible source content. Not an actual fetch, UTC value is a synthetic test timestamp."
+      }
+    ],
+    "retainedRecordIds": [
+      "dots-c310-v2-leaf-profile-instruction-edit"
+    ],
+    "retainedCellLastSuccessAt": "2026-12-31T14:40:14Z",
+    "pathCheckSuccessful": false,
+    "proposedObservation": null,
+    "limitations": [
+      "SYNTHETIC fixture only; source section incomplete, no actual outage or retrieval. Prior reviewed scope and last-success retained."
+    ],
+    "nextAction": "Synthetic recovery rehearsal: retry against unchanged accepted base; no material record, no action or publication.",
+    "promotionAllowed": false,
+    "reviewStatus": "pending-independent-review"
+  },
+  "syntheticFailureReceipt": {
+    "schemaVersion": 1,
+    "baseCommit": "e38775f03345ebc0925ac19183bd9779c537a33e",
+    "baseFingerprint": "8d2647f7aec1658b39d0e455d8a81d9b7e7f3dc9ea7e41f549a2a27273faa9f1",
+    "classification": "failure",
+    "inputKind": "reviewed-fixture",
+    "target": {
+      "agentId": "dots",
+      "targetKind": "v2-leaf",
+      "targetId": "agent-profiles",
+      "pathKey": "dots-profile-instruction-edit",
+      "scope": {
+        "product": "ChatGPT dots",
+        "version": null,
+        "plan": "ChatGPT Pro (eligible users)",
+        "platform": "Mobile app",
+        "geography": "Supported regions",
+        "deployment": "Managed ChatGPT personal dot",
+        "prerequisites": [
+          "Active personal dot",
+          "Mobile ChatGPT app"
+        ],
+        "permissions": [
+          "Owner modifies instructions"
+        ]
+      },
+      "controlProbeId": "profile-instruction-edit",
+      "controlAction": "edit"
+    },
+    "checkedAt": "2026-12-31T14:42:14Z",
+    "sourceChecks": [
+      {
+        "sourceId": "dots-help",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+        "status": "unavailable",
+        "checkedAt": "2026-12-31T14:42:14Z",
+        "note": "SYNTHETIC fixture only, modeled on independently reviewed C319 inaccessible path test; simulate unavailable source. Not an actual HTTP failure; UTC value is synthetic."
+      }
+    ],
+    "retainedRecordIds": [
+      "dots-c310-v2-leaf-profile-instruction-edit"
+    ],
+    "retainedCellLastSuccessAt": "2026-12-31T14:40:14Z",
+    "pathCheckSuccessful": false,
+    "proposedObservation": null,
+    "limitations": [
+      "SYNTHETIC fixture only; no actual source access failure occurred. Prior path records and last-success retained."
+    ],
+    "nextAction": "Synthetic recovery rehearsal: retry against unchanged accepted base; no material record, no action or publication.",
+    "promotionAllowed": false,
+    "reviewStatus": "pending-independent-review"
+  },
+  "syntheticReceiptSha256": {
+    "partial": "a8b2ba2d2ff1c609346e6a119a71188e7d8b65180fdafaf84d1a7a5d6cb70204",
+    "failure": "df2b3286e04adf17c6df82815b80d5dfb4d5875141d6a91500172cc68dc939b3"
+  },
+  "exactProjectionVerification": {
+    "scopeQualification": {
+      "product": "ChatGPT dots",
+      "plan": "ChatGPT Pro (eligible users)",
+      "platform": "Mobile app",
+      "geography": "Supported regions",
+      "deployment": "Managed ChatGPT personal dot",
+      "availablePrerequisites": [
+        "Active personal dot",
+        "Mobile ChatGPT app"
+      ],
+      "grantedPermissions": [
+        "Owner modifies instructions"
+      ]
+    },
+    "control": {
+      "query": {
+        "agentId": "dots",
+        "targetKind": "v2-leaf",
+        "targetId": "agent-profiles",
+        "controlProbeId": "profile-instruction-edit",
+        "controlAction": "edit"
+      },
+      "coverageStatus": "documented",
+      "checkedAt": "2026-12-31T14:40:14Z",
+      "lastSuccessAt": "2026-12-31T14:40:14Z",
+      "paths": [
+        {
+          "pathKey": "dots-profile-instruction-edit",
+          "status": "conditional",
+          "modes": [
+            "configurable"
+          ],
+          "applicability": "matched",
+          "documentedCurrent": false,
+          "evidenceStates": [
+            "documented-conditional"
+          ],
+          "lifecycles": [
+            "released"
+          ],
+          "freshness": "recorded",
+          "activeRecordIds": [
+            "dots-c310-v2-leaf-profile-instruction-edit"
+          ],
+          "historyRecordIds": [],
+          "lastEvidenceCheck": "2026-12-31T14:40:14Z"
+        }
+      ],
+      "groups": [
+        {
+          "mode": "native",
+          "pathCount": 0,
+          "placeholder": null
+        },
+        {
+          "mode": "configurable",
+          "pathCount": 1,
+          "placeholder": null
+        },
+        {
+          "mode": "integration-dependent",
+          "pathCount": 0,
+          "placeholder": null
+        },
+        {
+          "mode": "custom-build-required",
+          "pathCount": 0,
+          "placeholder": null
+        },
+        {
+          "mode": "unsupported",
+          "pathCount": 0,
+          "placeholder": null
+        },
+        {
+          "mode": "unverified",
+          "pathCount": 0,
+          "placeholder": null
+        }
+      ]
+    },
+    "unrelatedSiblingProjections": [
+      {
+        "query": {
+          "agentId": "dots",
+          "targetKind": "legacy",
+          "targetId": "scheduled-tasks"
+        },
+        "coverageStatus": "documented",
+        "checkedAt": "2026-12-31T14:40:14Z",
+        "lastSuccessAt": "2026-12-31T14:40:14Z",
+        "paths": [
+          {
+            "pathKey": "dots-scheduled-tasks",
+            "status": "conditional",
+            "modes": [
+              "configurable"
+            ],
+            "applicability": "not-filtered",
+            "documentedCurrent": false,
+            "evidenceStates": [
+              "documented-conditional"
+            ],
+            "lifecycles": [
+              "released"
+            ],
+            "freshness": "recorded",
+            "activeRecordIds": [
+              "dots-c310-legacy-scheduled-tasks"
+            ],
+            "historyRecordIds": [],
+            "lastEvidenceCheck": "2026-12-31T14:40:14Z"
+          }
+        ],
+        "groups": [
+          {
+            "mode": "native",
+            "pathCount": 0,
+            "placeholder": null
+          },
+          {
+            "mode": "configurable",
+            "pathCount": 1,
+            "placeholder": null
+          },
+          {
+            "mode": "integration-dependent",
+            "pathCount": 0,
+            "placeholder": null
+          },
+          {
+            "mode": "custom-build-required",
+            "pathCount": 0,
+            "placeholder": null
+          },
+          {
+            "mode": "unsupported",
+            "pathCount": 0,
+            "placeholder": null
+          },
+          {
+            "mode": "unverified",
+            "pathCount": 0,
+            "placeholder": null
+          }
+        ]
+      },
+      {
+        "query": {
+          "agentId": "dots",
+          "targetKind": "v2-leaf",
+          "targetId": "recurring-execution"
+        },
+        "coverageStatus": "documented",
+        "checkedAt": "2026-12-31T14:40:14Z",
+        "lastSuccessAt": "2026-12-31T14:40:14Z",
+        "paths": [
+          {
+            "pathKey": "dots-recurring-execution",
+            "status": "conditional",
+            "modes": [
+              "configurable"
+            ],
+            "applicability": "not-filtered",
+            "documentedCurrent": false,
+            "evidenceStates": [
+              "documented-conditional"
+            ],
+            "lifecycles": [
+              "released"
+            ],
+            "freshness": "recorded",
+            "activeRecordIds": [
+              "dots-c310-v2-leaf-recurring-execution"
+            ],
+            "historyRecordIds": [],
+            "lastEvidenceCheck": "2026-12-31T14:40:14Z"
+          }
+        ],
+        "groups": [
+          {
+            "mode": "native",
+            "pathCount": 0,
+            "placeholder": null
+          },
+          {
+            "mode": "configurable",
+            "pathCount": 1,
+            "placeholder": null
+          },
+          {
+            "mode": "integration-dependent",
+            "pathCount": 0,
+            "placeholder": null
+          },
+          {
+            "mode": "custom-build-required",
+            "pathCount": 0,
+            "placeholder": null
+          },
+          {
+            "mode": "unsupported",
+            "pathCount": 0,
+            "placeholder": null
+          },
+          {
+            "mode": "unverified",
+            "pathCount": 0,
+            "placeholder": null
+          }
+        ]
+      }
+    ],
+    "acceptedBaseDeepEqualAfterReceipts": true,
+    "exactControlAndSiblingProjectionsDeepEqual": true,
+    "actualReceiptRepeatAndRetryDeepEqual": true,
+    "syntheticPartialFailurePreserveLastSuccess": true
+  },
+  "acceptedCanonicalFileHashesBeforeAndAfter": {
+    "data/capability-assessments.json": "98ab174b8508e8e47a3c36e6131d44c897df6f0d71c76dcc25ae76f6e4728f20",
+    "data/capability-assessment-coverage.json": "e8de1aed9c57a894e955dcc0abfe85de01012942f73cadfb416dfe63719c708a"
+  },
+  "canonicalCorpusUnchanged": true,
+  "newSourceApproval": false,
+  "scheduledAuditExecuted": false,
+  "sourceScopeExpanded": false,
+  "reviewStatus": "pending-independent-exact-head-review"
+}
