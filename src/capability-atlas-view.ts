@@ -129,3 +129,20 @@ export function resolveAtlasPathRecords(context:EvidenceDetailContext,assessment
  const unresolved=item.records.some(r=>result.get(r.id)?.resolution!=='resolved')||Boolean(item.detail&&path.modes.some(m=>m.resolution==='unresolved'));
  return {records:result,unresolved,reason:unresolved?'One or more source references could not be resolved for this exact path; no support asserted.':null};
 }
+
+/** Main-panel mode overlay: qualify exact scoped evidence before presenting a compact badge.
+ * The selected mode filters badges within their domain; no taxonomy or support inference. */
+export function summarizeDomainCell(records:AssessmentRecord[],coverage:CoverageCell[],agentId:string,target:AtlasTarget,filters:AtlasFilters,context:EvidenceDetailContext){
+  const cell=evaluateAtlasCell(records,coverage,agentId,target,{...filters,mode:'all'});
+  const marks=new Map<string,{mode:ImplementationMode;label:string}>();
+  for(const g of cell.groups){
+   if(g.placeholder!==null)marks.set(g.mode+':'+modeLabel[g.mode],{mode:g.mode,label:modeLabel[g.mode]});
+   for(const item of g.items){
+    const qualification=resolveAtlasPathRecords(context,cell.assessment,item);
+    const status=qualification.unresolved||item.detail?.freshness==='stale'||item.path.freshness==='stale'?'unverified':item.detail?.status??item.path.status;
+    const mode=qualification.unresolved||status==='unverified'||status==='conflicting'?'unverified':g.mode;
+    const label=mode==='unverified'?modeLabel.unverified:modeLabel[mode]+' · '+statusLabel[status];marks.set(mode+':'+label,{mode,label});
+   }
+  }
+  return [...marks.values()].filter(m=>filters.mode==='all'||m.mode===filters.mode);
+}
