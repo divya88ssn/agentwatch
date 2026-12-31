@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "domains": [
+    {
+      "id": "knowledge-management",
+      "name": "Knowledge management",
+      "description": "Ingest, organize, retrieve and attribute external knowledge."
+    },
+    {
+      "id": "memory",
+      "name": "Memory",
+      "description": "Retain and retrieve information with distinct persistence and content semantics."
+    },
+    {
+      "id": "reasoning",
+      "name": "Reasoning",
+      "description": "Explicit planning, decomposition, decision policies and review of reasoning or outputs."
+    },
+    {
+      "id": "execution",
+      "name": "Execution",
+      "description": "Invoke actions in concrete execution environments or file systems."
+    },
+    {
+      "id": "integration",
+      "name": "Integration",
+      "description": "Connect to protocols, APIs, applications and event exchange surfaces."
+    },
+    {
+      "id": "automation",
+      "name": "Automation",
+      "description": "Trigger or re-run work under time, event or condition constraints."
+    },
+    {
+      "id": "orchestration",
+      "name": "Orchestration",
+      "description": "Configure agent roles and coordinate distinct agents or task assignments."
+    },
+    {
+      "id": "learning",
+      "name": "Learning",
+      "description": "Create, reuse or refine reusable skills from specified inputs or experience."
+    },
+    {
+      "id": "persistence",
+      "name": "Persistence",
+      "description": "Continue work or recover durable task state beyond transient execution."
+    },
+    {
+      "id": "system-creation",
+      "name": "System creation",
+      "description": "Produce working software or executable system artifacts with scope explicitly stated."
+    },
+    {
+      "id": "governance",
+      "name": "Governance",
+      "description": "Control, inspect, evaluate and review agent behavior and changes."
+    },
+    {
+      "id": "interaction",
+      "name": "Interaction",
+      "description": "Interact with agents or deliver results through documented user-facing channels."
+    }
+  ],
+  "leaves": [
+    {
+      "id": "content-ingestion",
+      "domainId": "knowledge-management",
+      "name": "Content ingestion",
+      "definition": "Bring external material into an accessible knowledge collection.",
+      "excludes": [
+        "Opening a file without ingestion"
+      ]
+    },
+    {
+      "id": "content-indexing",
+      "domainId": "knowledge-management",
+      "name": "Content indexing",
+      "definition": "Maintain a durable searchable index of knowledge items.",
+      "excludes": [
+        "Transient prompt context"
+      ]
+    },
+    {
+      "id": "semantic-retrieval",
+      "domainId": "knowledge-management",
+      "name": "Semantic retrieval",
+      "definition": "Retrieve knowledge using meaning-based similarity or semantic queries.",
+      "excludes": [
+        "Keyword-only lookup"
+      ]
+    },
+    {
+      "id": "rag",
+      "domainId": "knowledge-management",
+      "name": "Rag",
+      "definition": "Retrieve relevant external knowledge as input to generation.",
+      "excludes": [
+        "Unconnected search and generation"
+      ]
+    },
+    {
+      "id": "graph-rag",
+      "domainId": "knowledge-management",
+      "name": "Graph rag",
+      "definition": "Use graph relationships to retrieve evidence for generation.",
+      "excludes": [
+        "Graph visualization or ordinary vector RAG"
+      ]
+    },
+    {
+      "id": "source-citations",
+      "domainId": "knowledge-management",
+      "name": "Source citations",
+      "definition": "Attach specific source references to claims or generated content.",
+      "excludes": [
+        "Unattributed search results"
+      ]
+    },
+    {
+      "id": "short-term-memory",
+      "domainId": "memory",
+      "name": "Short term memory",
+      "definition": "Retain relevant information across turns within a bounded session.",
+      "excludes": [
+        "Context window capacity alone"
+      ]
+    },
+    {
+      "id": "long-term-memory",
+      "domainId": "memory",
+      "name": "Long term memory",
+      "definition": "Preserve and retrieve information across separate sessions.",
+      "excludes": [
+        "Saving documents without retrieval"
+      ]
+    },
+    {
+      "id": "episodic-memory",
+      "domainId": "memory",
+      "name": "Episodic memory",
+      "definition": "Retain and retrieve prior experiences or events with contextual identity.",
+      "excludes": [
+        "Undifferentiated conversation archive"
+      ]
+    },
+    {
+      "id": "semantic-memory",
+      "domainId": "memory",
+      "name": "Semantic memory",
+      "definition": "Retain and retrieve facts or preferences as reusable knowledge.",
+      "excludes": [
+        "Generic external document search"
+      ]
+    },
+    {
+      "id": "procedural-memory",
+      "domainId": "memory",
+      "name": "Procedural memory",
+      "definition": "Retain and retrieve learned procedures for subsequent action.",
+      "excludes": [
+        "Static instructions supplied at each run"
+      ]
+    },
+    {
+      "id": "task-planning",
+      "domainId": "reasoning",
+      "name": "Task planning",
+      "definition": "Create a structured plan for pursuing a task goal.",
+      "excludes": [
+        "A final answer without a plan"
+      ]
+    },
+    {
+      "id": "task-decomposition",
+      "domainId": "reasoning",
+      "name": "Task decomposition",
+      "definition": "Split a task into actionable subtasks with defined boundaries.",
+      "excludes": [
+        "Merely listing related topics"
+      ]
+    },
+    {
+      "id": "decision-rules",
+      "domainId": "reasoning",
+      "name": "Decision rules",
+      "definition": "Apply explicit decision criteria or rules to select a next action.",
+      "excludes": [
+        "Implicit model judgment without a rule"
+      ]
+    },
+    {
+      "id": "reflection",
+      "domainId": "reasoning",
+      "name": "Reflection",
+      "definition": "Explicitly review an agent output or process and assess potential improvement.",
+      "excludes": [
+        "A generic generated response"
+      ]
+    },
+    {
+      "id": "terminal-execution",
+      "domainId": "execution",
+      "name": "Terminal execution",
+      "definition": "Run commands through a terminal or command shell.",
+      "excludes": [
+        "Listing a shell integration"
+      ]
+    },
+    {
+      "id": "browser-execution",
+      "domainId": "execution",
+      "name": "Browser execution",
+      "definition": "Operate a browser to inspect or interact with web pages.",
+      "excludes": [
+        "Search result retrieval alone"
+      ]
+    },
+    {
+      "id": "code-execution",
+      "domainId": "execution",
+      "name": "Code execution",
+      "definition": "Execute code in a specified runtime and capture results.",
+      "excludes": [
+        "Generating code text only"
+      ]
+    },
+    {
+      "id": "file-operations",
+      "domainId": "execution",
+      "name": "File operations",
+      "definition": "Read, write, search or manipulate files with documented operation-specific scope.",
+      "excludes": [
+        "A file attachment listing"
+      ]
+    },
+    {
+      "id": "mcp-client",
+      "domainId": "integration",
+      "name": "Mcp client",
+      "definition": "Connect as an MCP client and invoke authorized server resources or tools.",
+      "excludes": [
+        "Hosting an MCP server"
+      ]
+    },
+    {
+      "id": "mcp-server",
+      "domainId": "integration",
+      "name": "Mcp server",
+      "definition": "Expose MCP server resources or tools for authorized clients.",
+      "excludes": [
+        "Consuming MCP tools"
+      ]
+    },
+    {
+      "id": "api-integration",
+      "domainId": "integration",
+      "name": "Api integration",
+      "definition": "Invoke or expose a documented API integration with explicit direction.",
+      "excludes": [
+        "API documentation alone"
+      ]
+    },
+    {
+      "id": "app-connectors",
+      "domainId": "integration",
+      "name": "App connectors",
+      "definition": "Connect to a named application via an authorized connector.",
+      "excludes": [
+        "Generic browser access"
+      ]
+    },
+    {
+      "id": "webhook-integration",
+      "domainId": "integration",
+      "name": "Webhook integration",
+      "definition": "Receive or send webhook events with specified direction and permissions.",
+      "excludes": [
+        "Polling without webhook delivery"
+      ]
+    },
+    {
+      "id": "schedule-execution",
+      "domainId": "automation",
+      "name": "Schedule execution",
+      "definition": "Start a task at a specified time.",
+      "excludes": [
+        "A saved plan with no execution semantics"
+      ]
+    },
+    {
+      "id": "recurring-execution",
+      "domainId": "automation",
+      "name": "Recurring execution",
+      "definition": "Repeatedly start a defined task according to a recurrence policy.",
+      "excludes": [
+        "One-time scheduling"
+      ]
+    },
+    {
+      "id": "event-execution",
+      "domainId": "automation",
+      "name": "Event execution",
+      "definition": "Start a task upon a specified non-clock event.",
+      "excludes": [
+        "A notification without task invocation"
+      ]
+    },
+    {
+      "id": "conditional-execution",
+      "domainId": "automation",
+      "name": "Conditional execution",
+      "definition": "Execute a task when a defined predicate or condition is satisfied.",
+      "excludes": [
+        "Unconditional event delivery"
+      ]
+    },
+    {
+      "id": "agent-profiles",
+      "domainId": "orchestration",
+      "name": "Agent profiles",
+      "definition": "Define selectable agent roles or configurations with distinct scope.",
+      "excludes": [
+        "Proof that separate workers ran"
+      ]
+    },
+    {
+      "id": "agent-delegation",
+      "domainId": "orchestration",
+      "name": "Agent delegation",
+      "definition": "Delegate a scoped task to a distinct agent and receive its result.",
+      "excludes": [
+        "Calling a tool without agent identity"
+      ]
+    },
+    {
+      "id": "parallel-agents",
+      "domainId": "orchestration",
+      "name": "Parallel agents",
+      "definition": "Run multiple distinct agents concurrently with scoped work.",
+      "excludes": [
+        "Sequential subtasks or profiles alone"
+      ]
+    },
+    {
+      "id": "agent-coordination",
+      "domainId": "orchestration",
+      "name": "Agent coordination",
+      "definition": "Coordinate state, handoffs or assignments among distinct agents.",
+      "excludes": [
+        "A single agent's internal plan"
+      ]
+    },
+    {
+      "id": "skill-authoring",
+      "domainId": "learning",
+      "name": "Skill authoring",
+      "definition": "Explicitly create reusable skills or procedural artifacts.",
+      "excludes": [
+        "A single completion or model retraining"
+      ]
+    },
+    {
+      "id": "skill-reuse",
+      "domainId": "learning",
+      "name": "Skill reuse",
+      "definition": "Load and reuse a previously defined skill in a new applicable task.",
+      "excludes": [
+        "Repeating a prompt manually"
+      ]
+    },
+    {
+      "id": "experience-accumulation",
+      "domainId": "learning",
+      "name": "Experience accumulation",
+      "definition": "Record experience-derived learning for future task improvement.",
+      "excludes": [
+        "Retention of raw conversation alone"
+      ]
+    },
+    {
+      "id": "feedback-refinement",
+      "domainId": "learning",
+      "name": "Feedback refinement",
+      "definition": "Apply feedback to refine a reusable skill or behavior artifact.",
+      "excludes": [
+        "Receiving feedback without a change"
+      ]
+    },
+    {
+      "id": "background-execution",
+      "domainId": "persistence",
+      "name": "Background execution",
+      "definition": "Continue executing work independently of the foreground interaction.",
+      "excludes": [
+        "A planned task that has not started"
+      ]
+    },
+    {
+      "id": "durable-checkpoints",
+      "domainId": "persistence",
+      "name": "Durable checkpoints",
+      "definition": "Persist task progress or state in durable checkpoints.",
+      "excludes": [
+        "Retaining general facts only"
+      ]
+    },
+    {
+      "id": "task-resumption",
+      "domainId": "persistence",
+      "name": "Task resumption",
+      "definition": "Resume an interrupted task from recovered state or checkpoint.",
+      "excludes": [
+        "Restarting the task from scratch"
+      ]
+    },
+    {
+      "id": "app-creation",
+      "domainId": "system-creation",
+      "name": "App creation",
+      "definition": "Create a working application artifact.",
+      "excludes": [
+        "A design description or proof of deployment"
+      ]
+    },
+    {
+      "id": "database-creation",
+      "domainId": "system-creation",
+      "name": "Database creation",
+      "definition": "Create a functioning database or schema artifact.",
+      "excludes": [
+        "A proposed schema only"
+      ]
+    },
+    {
+      "id": "api-creation",
+      "domainId": "system-creation",
+      "name": "Api creation",
+      "definition": "Create a functioning API implementation or runnable endpoint artifact.",
+      "excludes": [
+        "An API specification alone"
+      ]
+    },
+    {
+      "id": "workflow-creation",
+      "domainId": "system-creation",
+      "name": "Workflow creation",
+      "definition": "Create a runnable automation or workflow artifact.",
+      "excludes": [
+        "A textual workflow proposal"
+      ]
+    },
+    {
+      "id": "permission-controls",
+      "domainId": "governance",
+      "name": "Permission controls",
+      "definition": "Set or enforce access and authorization boundaries.",
+      "excludes": [
+        "A policy statement without documented controls"
+      ]
+    },
+    {
+      "id": "approval-gates",
+      "domainId": "governance",
+      "name": "Approval gates",
+      "definition": "Require approval at a specified action or change boundary.",
+      "excludes": [
+        "A post-action notification"
+      ]
+    },
+    {
+      "id": "sandbox-controls",
+      "domainId": "governance",
+      "name": "Sandbox controls",
+      "definition": "Restrict execution environment access using defined sandbox boundaries.",
+      "excludes": [
+        "Generic permissions without execution isolation"
+      ]
+    },
+    {
+      "id": "audit-trails",
+      "domainId": "governance",
+      "name": "Audit trails",
+      "definition": "Maintain reviewable records of actions or changes for audit.",
+      "excludes": [
+        "A single nonpersistent status message"
+      ]
+    },
+    {
+      "id": "trace-access",
+      "domainId": "governance",
+      "name": "Trace access",
+      "definition": "Access execution traces or scoped diagnostic logs.",
+      "excludes": [
+        "A summary without underlying trace evidence"
+      ]
+    },
+    {
+      "id": "behavior-evaluation",
+      "domainId": "governance",
+      "name": "Behavior evaluation",
+      "definition": "Evaluate agent behavior or outputs against explicit criteria.",
+      "excludes": [
+        "A generic software build test"
+      ]
+    },
+    {
+      "id": "controlled-change-rollback",
+      "domainId": "governance",
+      "name": "Controlled change rollback",
+      "definition": "Roll back a specific controlled change to a prior reviewed state.",
+      "excludes": [
+        "Version history without rollback capability"
+      ]
+    },
+    {
+      "id": "chat-interface",
+      "domainId": "interaction",
+      "name": "Chat interface",
+      "definition": "Interact with an agent through a chat surface.",
+      "excludes": [
+        "Delivery-only alert"
+      ]
+    },
+    {
+      "id": "voice-interface",
+      "domainId": "interaction",
+      "name": "Voice interface",
+      "definition": "Interact with an agent through a voice surface.",
+      "excludes": [
+        "Audio playback alone"
+      ]
+    },
+    {
+      "id": "email-interface",
+      "domainId": "interaction",
+      "name": "Email interface",
+      "definition": "Interact with an agent through email with direction stated.",
+      "excludes": [
+        "A result sent by email without inbound interaction"
+      ]
+    },
+    {
+      "id": "messaging-interface",
+      "domainId": "interaction",
+      "name": "Messaging interface",
+      "definition": "Interact with an agent through a messaging channel with direction stated.",
+      "excludes": [
+        "A one-way messaging notification"
+      ]
+    },
+    {
+      "id": "dashboard-interface",
+      "domainId": "interaction",
+      "name": "Dashboard interface",
+      "definition": "Interact with agent functions or status through a dashboard.",
+      "excludes": [
+        "Static marketing page"
+      ]
+    },
+    {
+      "id": "result-delivery",
+      "domainId": "interaction",
+      "name": "Result delivery",
+      "definition": "Deliver agent outputs, alerts or status through specified channels.",
+      "excludes": [
+        "Proof of a trigger or inbound interaction"
+      ]
+    }
+  ],
+  "legacyLinks": [
+    {
+      "legacyCapabilityId": "persistent-memory",
+      "leafIds": [
+        "long-term-memory",
+        "episodic-memory",
+        "semantic-memory",
+        "procedural-memory"
+      ],
+      "relation": "related",
+      "rationale": "Cross-session retained facts overlap long-term and specialized memory; no specific memory form follows. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "session-context",
+      "leafIds": [
+        "short-term-memory"
+      ],
+      "relation": "related",
+      "rationale": "Session context may relate to short-term retention, but neither implies specific memory machinery. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "state-recovery",
+      "leafIds": [
+        "durable-checkpoints",
+        "task-resumption"
+      ],
+      "relation": "related",
+      "rationale": "Recovery may use checkpoints or resumption; each mechanism needs its own scope. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "scheduled-tasks",
+      "leafIds": [
+        "schedule-execution",
+        "recurring-execution"
+      ],
+      "relation": "broader",
+      "rationale": "One-time and recurring starts are narrower scheduling paths; old evidence does not establish either exact path. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "event-triggers",
+      "leafIds": [
+        "event-execution",
+        "conditional-execution"
+      ],
+      "relation": "related",
+      "rationale": "Non-clock trigger semantics overlap event and conditional execution without proving either condition or invocation. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "notifications",
+      "leafIds": [
+        "result-delivery"
+      ],
+      "relation": "related",
+      "rationale": "Delivery/status overlap but exact output and channel need independent evidence. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "web-research",
+      "leafIds": [],
+      "relation": "retained",
+      "rationale": "Public web research is retained without an equivalent leaf; web search does not prove browser operation, indexing, retrieval or citation. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "external-connectors",
+      "leafIds": [
+        "mcp-client",
+        "api-integration",
+        "app-connectors",
+        "webhook-integration"
+      ],
+      "relation": "related",
+      "rationale": "Authorized integrations may use these interfaces; no protocol, direction or scope follows from the original. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "file-access",
+      "leafIds": [
+        "file-operations"
+      ],
+      "relation": "related",
+      "rationale": "File access overlaps scoped operations; no write or broader manipulation implied. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "tool-execution",
+      "leafIds": [
+        "terminal-execution",
+        "browser-execution",
+        "code-execution",
+        "file-operations"
+      ],
+      "relation": "broader",
+      "rationale": "Tools may execute varied actions; listing or invoking one tool does not prove any specific execution environment. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "coding-delegation",
+      "leafIds": [
+        "agent-delegation"
+      ],
+      "relation": "related",
+      "rationale": "Coding delegation is task-specific agent delegation; generic delegation or coding competence is not proved either way. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "multi-agent-coordination",
+      "leafIds": [
+        "agent-delegation",
+        "parallel-agents",
+        "agent-coordination"
+      ],
+      "relation": "related",
+      "rationale": "Coordination may include assignment and concurrency, each requiring separate proof. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "evaluation-review",
+      "leafIds": [
+        "behavior-evaluation",
+        "reflection"
+      ],
+      "relation": "related",
+      "rationale": "Evaluation or review can overlap explicit behavior tests or reflection; routine QA is not proof. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "human-approval",
+      "leafIds": [
+        "approval-gates"
+      ],
+      "relation": "related",
+      "rationale": "Both relate to confirmation boundaries, but gate type and enforcement need independent scope. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "access-security",
+      "leafIds": [
+        "permission-controls",
+        "sandbox-controls"
+      ],
+      "relation": "related",
+      "rationale": "Access and security may involve these specific controls; no enforcement or sandbox follows. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "observability",
+      "leafIds": [
+        "audit-trails",
+        "trace-access"
+      ],
+      "relation": "related",
+      "rationale": "Logs, metrics and traces can enable oversight; audit persistence and trace access require separate proof. No evidence or support transfers by crosswalk association."
+    },
+    {
+      "legacyCapabilityId": "model-provider",
+      "leafIds": [],
+      "relation": "facet",
+      "rationale": "Retain model/provider choice in a distinct cross-cutting facet; exact routing/selection scope needs independent review. No evidence or support transfers by crosswalk association.",
+      "facetIds": [
+        "platform-model-provider"
+      ]
+    },
+    {
+      "legacyCapabilityId": "interface-access",
+      "leafIds": [
+        "chat-interface",
+        "voice-interface",
+        "email-interface",
+        "messaging-interface",
+        "dashboard-interface"
+      ],
+      "relation": "broader",
+      "rationale": "Documented access may use several interfaces; exact channel and direction are narrower paths. No evidence or support transfers by crosswalk association."
+    }
+  ],
+  "facets": [
+    {
+      "id": "platform-model-provider",
+      "name": "Platform model/provider flexibility",
+      "description": "Model selection or routing and provider configuration with explicit product, version, permissions and deployment scope; not a domain or a claim about any agent."
+    }
+  ]
+}

@@ -54,30 +54,42 @@
       "id": "C302",
       "title": "Freeze two-level taxonomy and canonical agent grouping",
       "specAcceptance": "All 12 named domains, agreed 56 minimum leaf definitions or reviewed documented amendments, one owning domain per leaf and retained model-provider facet; use the six existing theme groups and 18 canonical IDs/order as default agent profile categories, retaining 12-domain and 56-leaf companion taxonomy; All 18 existing legacy IDs mapped exactly once with relation/rationale; no automatic child support or changed legacy data; Independent definition/collision review and versioned contract hash frozen prior to downstream implementation.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "partial",
       "acceptance": [
         {
           "id": "c302-01",
           "criterion": "All 12 named domains, agreed 56 minimum leaf definitions or reviewed documented amendments, one owning domain per leaf and retained model-provider facet; use the six existing theme groups and 18 canonical IDs/order as default agent profile categories, retaining 12-domain and 56-leaf companion taxonomy",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "data/capability-taxonomy-v2.json",
+            "tests/capability-taxonomy-v2.test.mjs",
+            "docs/engineering/phase3-capability-atlas/c302-verification.md"
+          ]
         },
         {
           "id": "c302-02",
           "criterion": "All 18 existing legacy IDs mapped exactly once with relation/rationale; no automatic child support or changed legacy data",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "data/capability-taxonomy-v2.json",
+            "tests/capability-taxonomy-v2.test.mjs",
+            "docs/engineering/phase3-capability-atlas/c302-verification.md"
+          ]
         },
         {
           "id": "c302-03",
           "criterion": "Independent definition/collision review and versioned contract hash frozen prior to downstream implementation",
-          "status": "pending",
-          "evidence": []
+          "status": "partial",
+          "evidence": [
+            "data/capability-taxonomy-v2.json",
+            "tests/capability-taxonomy-v2.test.mjs",
+            "docs/engineering/phase3-capability-atlas/c302-verification.md"
+          ]
         }
       ],
       "remaining": [
-        "Implement and independently verify C302 per F3-01; wait for verified C301 before execution."
+        "Independent semantic definition, crosswalk, collision and exact contract hash review; reconcile independently verified criteria and integrate before C303/C304."
       ]
     },
     {
