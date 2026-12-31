@@ -11,7 +11,6 @@ const normalized = text => text.trim().normalize('NFC');
 const idPattern = /^[a-zA-Z0-9][a-zA-Z0-9._:-]{0,199}$/;
 const scopeFields = ['product','version','plan','platform','geography','deployment'];
 const uniqueSorted = values => [...new Set(values)].sort();
-const eq = (a,b) => stable(a) === stable(b);
 const substantive = r => r.assertion !== 'unknown';
 
 // Only the constructs used by the frozen assessment shape are interpreted here.
@@ -76,15 +75,29 @@ const pathIdentity = r=>stable([r.agentId,r.targetKind,r.targetId,r.pathKey,scop
 const refKey = ref=>stable([ref.sourceId,urlKey(ref.url),ref.kind,ref.releaseId??null,ref.changeId??null,ref.observationId??null,ref.testArtifact??null,ref.locator?normalized(ref.locator):null,new URL(ref.url).hash]);
 const assertionKey = r=>stable([pathIdentity(r),r.mode,r.assertion,r.evidenceState,uniqueSorted(r.evidenceRefs.map(refKey))]);
 const bareSource = source => new URL(source.url).pathname==='/' || /(?:\bresearch\b|customer story|case study)/i.test(source.label);
+// Explicitly product-scoped collection roots, pinned to registered URL and ID.
+// Generic provider collections do NOT grant access to descendant articles.
+const productCollections = new Map([
+  ['hermes-docs','https://hermesagent.com/docs'],
+  ['openclaw-notes','https://docs.openclaw.ai/releases'],
+  ['grok-bot-changelog','https://grok.com/product/bot/changelog'],
+  ['poke-notes','https://poke.com/docs/release-notes'],
+  ['lindy-notes','https://www.lindy.ai/changelog'],
+  ['hermes-github','https://github.com/NousResearch/hermes-agent/releases'],
+  ['openclaw-github','https://github.com/openclaw/openclaw/releases'],
+  ['nod-github','https://github.com/n8n-io/nod/releases'],
+  ['khoj-github','https://github.com/khoj-ai/khoj/releases'],
+  ['open-interpreter-github','https://github.com/openinterpreter/openinterpreter/releases'],
+  ['nanoclaw-github','https://github.com/nanocoai/nanoclaw/releases']
+]);
 function registeredPage(ref, source) {
   const page=urlValue(ref.url), registered=urlValue(source.url);
   if (urlKey(ref.url)===urlKey(source.url)) return true;
   // Official catalogue documentation / changelog collections may have child pages.
   // A generic homepage or blog index does not silently authorize arbitrary site content.
   const prefix=registered.pathname.replace(/\/$/,'')+'/';
-  return page.origin===registered.origin && registered.pathname!=='/' &&
-    !registered.search && page.pathname.startsWith(prefix) && !page.search &&
-    /(?:\/docs(?:\/|$)|\/releases(?:\/|$)|\/changelog(?:\/|$)|\/newsroom(?:\/|$)|\/news(?:\/|$))/.test(registered.pathname);
+  return productCollections.get(source.id)===source.url && page.origin===registered.origin &&
+    !registered.search && page.pathname.startsWith(prefix) && !page.search;
 }
 export function loadAssessmentContext() {
   return {catalog:json('data/catalog.json'),legacy:json('data/capabilities.json'),taxonomy:json('data/capability-taxonomy-v2.json'),
@@ -160,12 +173,26 @@ export function validateAssessments(dataset, context=loadAssessmentContext()) {
       r.supersedes.forEach(x=>id(x,p+' supersedes'));
     }
   }
+  // Scope and check date alone are insufficient: a copied positive record must
+  // not be relabelled into a withdrawal or another mode. Require new documentary
+  // provenance or a changed evidence rationale and distinct review disposition.
+  // Semantic verification of that evidence remains mandatory.
+  const normalizedNote = note => normalized(note).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const newer = (a,b) => a!==null && b!==null && timestamp(a,'correction date')>timestamp(b,'prior date');
+  const independentKeys = r => r.evidenceRefs.filter(ref=>ref.locator&&!ref.changeId&&!ref.observationId&&!bareSource(agents.get(r.agentId).sources.find(source=>source.id===ref.sourceId))).map(refKey);
   for(const r of dataset.records) for(const oldId of r.supersedes??[]) {
     const old=byId.get(oldId);
     check(old&&old!==r,'Dangling/self supersession '+r.id);
     check(pathIdentity(old)===pathIdentity(r),'Cross-target/path/scope supersession '+r.id);
     check(timestamp(r.checkedAt,r.id)>=timestamp(old.checkedAt,old.id),'Stale supersession '+r.id);
-    check(substantive(r)&&r.evidenceRefs.length>0,'Supersession requires material source evidence '+r.id);
+    check(substantive(r)&&['documented-direct','documented-conditional'].includes(r.evidenceState)&&r.evidenceRefs.length>0,'Supersession requires authoritative documentary evidence '+r.id);
+    const oldKeys=new Set(independentKeys(old));
+    const changedSource=independentKeys(r).some(key=>!oldKeys.has(key));
+    const newerEvidence=newer(r.sourcePublishedAt,old.sourcePublishedAt)||newer(r.observedEventDate,old.observedEventDate);
+    const changedNote=normalizedNote(r.evidenceNote)!==normalizedNote(old.evidenceNote);
+    const changedReview=normalized(r.reviewRef)!==normalized(old.reviewRef);
+    check(changedNote&&(changedSource||newerEvidence||changedReview),
+      'Supersession requires new applicable evidence or explicitly reviewed correction provenance '+r.id);
   }
   // Iterative topological traversal bounds stack use on hostile long chains.
   const incoming=new Map(dataset.records.map(r=>[r.id,0]));

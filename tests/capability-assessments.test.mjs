@@ -110,7 +110,7 @@ test('normalized uniqueness, scoped supersession, and stale or cyclic correction
  invalid(/Duplicate scoped assertion/,record({scope}),record({id:'synthetic-b',scope:{...scope,permissions:['read','write']}}));
  invalid(/Duplicate scope/,record({scope:{...scope,permissions:['read','read']}}));
  invalid(/Duplicate evidence/,record({evidenceRefs:[fixture.evidenceRefs[0],fixture.evidenceRefs[0]]}));
- const next=record({id:'synthetic-b',mode:'configurable',supersedes:[fixture.id]});
+ const next=record({id:'synthetic-b',mode:'configurable',supersedes:[fixture.id],evidenceNote:'Synthetic correction: documented configuration is required.',reviewRef:'synthetic-reviewed-correction'});
  valid(fixture,next);valid(next,fixture);
  invalid(/Dangling/,next);
  invalid(/self/,record({supersedes:[fixture.id]}));
@@ -120,4 +120,26 @@ test('normalized uniqueness, scoped supersession, and stale or cyclic correction
  invalid(/Cross-target\/path\/scope/,fixture,{...next,pathKey:'different-path'});
  invalid(/Stale supersession/,fixture,{...next,checkedAt:'2026-12-30'});
  invalid(/Cyclic/,{...fixture,supersedes:[next.id]},next);
+});
+
+test('supersession cannot merely relabel cloned evidence, even with a later check',()=>{
+ const clone=record({id:'synthetic-b',assertion:'negative',mode:'unsupported',lifecycle:'removed-withdrawn',supersedes:[fixture.id]});
+ invalid(/new applicable evidence/,fixture,clone);
+ invalid(/new applicable evidence/,fixture,{...clone,checkedAt:'2027-01-01'});
+ invalid(/new applicable evidence/,fixture,{...clone,reviewRef:'synthetic-review-2'});
+ invalid(/new applicable evidence/,fixture,{...clone,evidenceNote:fixture.evidenceNote.toUpperCase()+'!',reviewRef:'synthetic-review-2'});
+ invalid(/new applicable evidence/,fixture,{...clone,evidenceNote:'Synthetic changed rationale without new review.'});
+ invalid(/new applicable evidence/,fixture,record({id:'synthetic-b',mode:'configurable',supersedes:[fixture.id]}));
+ valid(fixture,{...clone,evidenceNote:'Synthetic correction: previously misread this section; configuration is now withdrawn in this scope.',reviewRef:'synthetic-correction-review'});
+ valid(fixture,{...clone,evidenceNote:'Synthetic authoritative withdrawal announcement for the same scope.',evidenceRefs:[ref({url:'https://hermesagent.com/docs/synthetic-withdrawal',locator:'Synthetic withdrawal section'})]});
+});
+test('generic multi-product collections cannot authorize arbitrary descendant pages',()=>{
+ const siri=record({agentId:'siri',scope:{...fixture.scope,product:'Siri AI'},evidenceRefs:[{sourceId:'siri-newsroom',url:'https://www.apple.com/newsroom/2026/12/fake-iphone-release/',kind:'official-doc',locator:'Synthetic unrelated iPhone feature'}]});
+ invalid(/Unregistered source URL/,siri);
+ const muse=record({agentId:'muse',scope:{...fixture.scope,product:'Muse'},evidenceRefs:[{sourceId:'muse-news',url:'https://about.fb.com/news/2026/12/fake-unrelated-product/',kind:'official-doc',locator:'Synthetic unrelated product'}]});
+ invalid(/Unregistered source URL/,muse);
+ // Exact approved agent-specific page stays valid; no source content claim.
+ valid({...siri,evidenceRefs:[{sourceId:'siri-news',url:'https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/',kind:'official-doc',locator:'Synthetic fixture section'}]});
+ const release=context.releases.entries.find(e=>e.agentId==='siri'&&e.sourceId==='siri-newsroom');
+ assert.ok(release); valid({...siri,evidenceRefs:[{sourceId:release.sourceId,url:release.url,kind:'official-release',releaseId:release.id,locator:'Synthetic fixture section'}]});
 });
