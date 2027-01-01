@@ -1,6 +1,6 @@
-# Technology Landscape: working implementation for owner UX review
+# Technology Landscape: published implementation and verification
 
-**December 31, 2026 (Eastern), actual working candidate; owner UX accepted at 10:42:08 PM Eastern; publication pending.** Phase 3B.1 is the only active feature. Competitive Intelligence and Technology Evolution remain held. Main publication is separately tracked in TL14; the owner already authorized exact independently reviewed Landscape merge following UX acceptance, with no additional merge-approval prompt.
+**December 31, 2026 (Eastern): owner UX accepted at 10:42:08 PM Eastern; merged and actual-main verified.** Phase 3B.1 is the only active feature. Competitive Intelligence and Technology Evolution remain held. Main publication completed under TL14; the owner explicitly authorized the reviewed Landscape merge following UX acceptance, without a separate merge-approval prompt.
 
 ## What you can see
 
@@ -18,4 +18,4 @@ A new **Technology Landscape** entry leads with four human-readable, bounded cat
 
 From the working Technology Landscape view, inspect the overview and expand a domain. In the featured scheduling comparison, can you tell which example illustrates a morning calendar review, and what setup allows a scheduled Hermes run to skip invocation of the model based on a supplied predicate, without opening the underlying capability matrix? Town's example establishes chosen start time only; it does not rule out recurrence. Check whether the takeaway wording and comparison cards help answer **how managed, self-hosted and emerging agents differ in what they enable**. Provide adjustments or accept the experience. Keep other Phase 3B features blocked until explicitly authorized.
 
-**Status:** TL01–TL13 verified for the reviewed candidate; [owner UX acceptance](owner-acceptance.md) recorded. TL14 publication/post-main verification outstanding. [Detailed backlog](tasks.md) and [ledger](task-status.json). Exact candidate publication to main is not yet performed. No source or scheduling changes, no Phase 4 implementation.
+**Status:** TL01–TL14 verified (14/14 tasks; 42/42 criteria). [Owner UX acceptance](owner-acceptance.md) and [actual-main publication verification](publication-verification.md) recorded. [Detailed backlog](tasks.md) and [ledger](task-status.json). No source or scheduling changes, no Phase 4 implementation.
