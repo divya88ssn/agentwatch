@@ -1,0 +1,329 @@
+{
+  "baselineCommit": "15909636d4f954f647f4c9d6f75ed5474c0fdfc7",
+  "sidebar": {
+    "320": {
+      "asideSHA256": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+      "links": 18
+    },
+    "375": {
+      "asideSHA256": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+      "links": 18
+    },
+    "768": {
+      "asideSHA256": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+      "links": 18
+    },
+    "1024": {
+      "asideSHA256": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+      "links": 18
+    },
+    "1440": {
+      "asideSHA256": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+      "links": 18
+    }
+  },
+  "competitiveCounts": [
+    {
+      "id": "content-ingestion",
+      "released": 7,
+      "preview": 0
+    },
+    {
+      "id": "content-indexing",
+      "released": 4,
+      "preview": 0
+    },
+    {
+      "id": "semantic-retrieval",
+      "released": 2,
+      "preview": 0
+    },
+    {
+      "id": "rag",
+      "released": 10,
+      "preview": 2
+    },
+    {
+      "id": "graph-rag",
+      "released": 1,
+      "preview": 0
+    },
+    {
+      "id": "source-citations",
+      "released": 6,
+      "preview": 0
+    },
+    {
+      "id": "short-term-memory",
+      "released": 6,
+      "preview": 4
+    },
+    {
+      "id": "long-term-memory",
+      "released": 9,
+      "preview": 1
+    },
+    {
+      "id": "episodic-memory",
+      "released": 3,
+      "preview": 0
+    },
+    {
+      "id": "semantic-memory",
+      "released": 7,
+      "preview": 2
+    },
+    {
+      "id": "procedural-memory",
+      "released": 4,
+      "preview": 1
+    },
+    {
+      "id": "task-planning",
+      "released": 3,
+      "preview": 1
+    },
+    {
+      "id": "task-decomposition",
+      "released": 1,
+      "preview": 2
+    },
+    {
+      "id": "decision-rules",
+      "released": 6,
+      "preview": 1
+    },
+    {
+      "id": "reflection",
+      "released": 1,
+      "preview": 1
+    },
+    {
+      "id": "terminal-execution",
+      "released": 4,
+      "preview": 0
+    },
+    {
+      "id": "browser-execution",
+      "released": 12,
+      "preview": 2
+    },
+    {
+      "id": "code-execution",
+      "released": 2,
+      "preview": 1
+    },
+    {
+      "id": "file-operations",
+      "released": 12,
+      "preview": 1
+    },
+    {
+      "id": "mcp-client",
+      "released": 7,
+      "preview": 0
+    },
+    {
+      "id": "mcp-server",
+      "released": 4,
+      "preview": 0
+    },
+    {
+      "id": "api-integration",
+      "released": 9,
+      "preview": 0
+    },
+    {
+      "id": "app-connectors",
+      "released": 12,
+      "preview": 2
+    },
+    {
+      "id": "webhook-integration",
+      "released": 3,
+      "preview": 1
+    },
+    {
+      "id": "schedule-execution",
+      "released": 10,
+      "preview": 2
+    },
+    {
+      "id": "recurring-execution",
+      "released": 8,
+      "preview": 1
+    },
+    {
+      "id": "event-execution",
+      "released": 7,
+      "preview": 0
+    },
+    {
+      "id": "conditional-execution",
+      "released": 6,
+      "preview": 1
+    },
+    {
+      "id": "agent-profiles",
+      "released": 5,
+      "preview": 3
+    },
+    {
+      "id": "agent-delegation",
+      "released": 3,
+      "preview": 1
+    },
+    {
+      "id": "parallel-agents",
+      "released": 1,
+      "preview": 1
+    },
+    {
+      "id": "agent-coordination",
+      "released": 7,
+      "preview": 3
+    },
+    {
+      "id": "skill-authoring",
+      "released": 6,
+      "preview": 2
+    },
+    {
+      "id": "skill-reuse",
+      "released": 7,
+      "preview": 2
+    },
+    {
+      "id": "experience-accumulation",
+      "released": 5,
+      "preview": 1
+    },
+    {
+      "id": "feedback-refinement",
+      "released": 2,
+      "preview": 1
+    },
+    {
+      "id": "background-execution",
+      "released": 12,
+      "preview": 1
+    },
+    {
+      "id": "durable-checkpoints",
+      "released": 3,
+      "preview": 0
+    },
+    {
+      "id": "task-resumption",
+      "released": 6,
+      "preview": 1
+    },
+    {
+      "id": "app-creation",
+      "released": 6,
+      "preview": 0
+    },
+    {
+      "id": "database-creation",
+      "released": 1,
+      "preview": 0
+    },
+    {
+      "id": "api-creation",
+      "released": 0,
+      "preview": 0
+    },
+    {
+      "id": "workflow-creation",
+      "released": 8,
+      "preview": 1
+    },
+    {
+      "id": "permission-controls",
+      "released": 13,
+      "preview": 2
+    },
+    {
+      "id": "approval-gates",
+      "released": 11,
+      "preview": 2
+    },
+    {
+      "id": "sandbox-controls",
+      "released": 8,
+      "preview": 2
+    },
+    {
+      "id": "audit-trails",
+      "released": 5,
+      "preview": 1
+    },
+    {
+      "id": "trace-access",
+      "released": 3,
+      "preview": 0
+    },
+    {
+      "id": "behavior-evaluation",
+      "released": 1,
+      "preview": 1
+    },
+    {
+      "id": "controlled-change-rollback",
+      "released": 4,
+      "preview": 1
+    },
+    {
+      "id": "chat-interface",
+      "released": 14,
+      "preview": 3
+    },
+    {
+      "id": "voice-interface",
+      "released": 9,
+      "preview": 1
+    },
+    {
+      "id": "email-interface",
+      "released": 5,
+      "preview": 2
+    },
+    {
+      "id": "messaging-interface",
+      "released": 12,
+      "preview": 4
+    },
+    {
+      "id": "dashboard-interface",
+      "released": 9,
+      "preview": 3
+    },
+    {
+      "id": "result-delivery",
+      "released": 12,
+      "preview": 4
+    }
+  ],
+  "authoritySha256": {
+    "data/capabilities.json": "35fc4b0c07f2962c148ed3171ef8a45e66a9e55ff83885baf5e71c8557e88edb",
+    "data/capability-assessment-coverage.json": "e8de1aed9c57a894e955dcc0abfe85de01012942f73cadfb416dfe63719c708a",
+    "data/capability-assessments.json": "98ab174b8508e8e47a3c36e6131d44c897df6f0d71c76dcc25ae76f6e4728f20",
+    "data/capability-evidence-expansion.json": "72430030fea1a71cd1fab316cc4369ac1b911e2c0200b7804075d989b5ab6c9a",
+    "data/capability-taxonomy-v2.json": "e29fa28a60cdc93f45f2dd095f3110e2ee717357556ad0c056e949c25436cd56",
+    "data/catalog.json": "8b6c779f6a4a0ab38ae149cbf74ab76fe44303b1eb78816eef3c48bc4f79941b",
+    "data/changes.json": "a96c374c735976032b9e243f49ce2f9f59ec9bdbdea5b4bf19aa893a8fbbb391",
+    "data/controllability-lens.json": "dbedc5ff3cf3c1d075cf9463de0ee1e584f96812dcc39647a3c817a21cf9e726",
+    "data/mappings.json": "39e8ca4912013589ceb33794343a62d36d35fe5e432d49e7eea9cf32c657ff6a",
+    "data/market-coverage.json": "f76f5929692b791c530c92a5f07547584f7566825f56ecc945d20376cad7a32e",
+    "data/releases.json": "b7578d84571f8589b0305f1c67b7562fb2a0fa8c4bdb5c5df6dafce2d666f029",
+    "data/technology-landscape.json": "2118e20de0cc3f7bfca5303a773a8ae3757416e9b1690b013291a01a3af7b4ac",
+    "data/use-case-candidates.json": "ef18dfec899ed1743fe823f6278063414ad73b7135d7204efa45bb58d9653d35",
+    "data/use-case-collection-runs.json": "695f099276b77fd18130de5e435c5363f5592090dabe33bc94b1ffad8fd34de5",
+    "data/use-case-curation-audit.json": "8a04ce330141bb289087b759a7a1d82cd83017fca0d1ecc6cae25339999286a1",
+    "data/use-case-curation-reviews.json": "dcd20dfc1e3ec53ec09dd0a6b1659ec834a644da71fa0fc7e36198b44a04127d",
+    "data/use-case-sources.json": "68c018f952e349ae3e13c61062f662f661eaa15b721fd93bc5d6585d282af9c0",
+    "data/use-cases.json": "1a6571a4d382d0f09b7f9dc184793dd3a1aa25ac9942232c0d68c9ed1bd24dc3",
+    "data/workflow-steps.json": "6c4d4ce0e08cfd0af2b65f51d56e927da35e69f441f29cf1177a8ae5e927422a",
+    "data/workflows.json": "5fca58692fefcaaec6db376ff5a887866ec7ea990d59926af9f91317da1b1d4c"
+  }
+}

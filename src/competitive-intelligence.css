@@ -1,0 +1,56 @@
+/* Scoped Competitive Intelligence styles. No shared Atlas selector changes. */
+.competitive,.competitive *{min-width:0;overflow-wrap:anywhere}
+.competitive{color:var(--ink)}
+.ci-intro{font-size:15px;color:var(--muted);line-height:1.65;max-width:70ch;margin:10px 0 20px}
+.ci-controls{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:end;gap:10px;background:#f6faf9;border:1px solid #d7e7e4;border-radius:11px;padding:13px;margin:15px 0}
+.ci-picker{display:grid;gap:6px;font-weight:750;font-size:12px;color:#365567}
+.ci-picker select{width:100%;font:inherit;font-size:13px;background:white;border:1px solid #bccbd1;padding:8px 10px;border-radius:7px;color:var(--ink)}
+.ci-agent-picker{grid-column:1/-1;border:1px solid #d1e0e0;border-radius:8px;background:white}
+.ci-agent-picker summary,.ci-evidence summary,.ci-domain summary{padding:10px 12px;font-size:12px;color:#146459;cursor:pointer;font-weight:750}
+.ci-agent-picker summary span,.ci-evidence summary span{float:right;color:var(--muted);font-weight:500;margin-left:8px}
+.ci-agent-picker fieldset{border:0;margin:0;padding:8px 12px 13px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.ci-agent-picker fieldset label{display:flex;align-items:flex-start;gap:7px;font-size:12px;line-height:1.4}
+.ci-agent-picker input{margin:2px 0 0;flex:none}
+.ci-actions{display:flex;flex-wrap:wrap;gap:8px;padding:5px 12px}
+.ci-actions button,.ci-reset{font:inherit;font-size:12px;font-weight:650;cursor:pointer;background:white;border:1px solid #c7dad8;color:#146459;border-radius:7px;padding:7px 10px}
+.ci-reset{justify-self:start}
+.ci-outcome{border:1px solid #d9e5e7;border-top:4px solid #16756d;border-radius:13px;padding:clamp(14px,2.8vw,24px);background:white}
+.ci-kicker{color:#16756d;font-size:10px;text-transform:uppercase;letter-spacing:.65px;font-weight:750;margin:0 0 6px}
+.competitive h3{font-size:clamp(20px,2.6vw,27px);margin:6px 0 12px;line-height:1.2;letter-spacing:-.45px}
+.competitive h4{font-size:14px;margin:14px 0 6px}
+.ci-outcome>p:not(.ci-kicker),.ci-current>p,.ci-trend p{font-size:13px;line-height:1.6;color:#496173;margin:6px 0 12px}
+.ci-outcome>.ci-enabled{font-size:16px!important;color:#294456!important;line-height:1.55}
+.ci-example-grid,.ci-top-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.ci-example,.ci-top{border:1px solid #dce5e9;border-radius:10px;padding:13px;background:#f8fbfc}
+.ci-example h4,.ci-top h4{font-size:16px;margin:7px 0 8px}
+.ci-mechanism,.ci-top p{font-size:13px;line-height:1.55;color:#314d61;margin:6px 0}
+.ci-limits{font-size:12px;color:#536b7a;line-height:1.5}
+.ci-boundary{padding:10px 12px;border-radius:8px;background:#f0f5f7;font-size:12px!important;color:#516a7d}
+.ci-evidence,.ci-domain,.ci-leaf{border:1px solid #dce5e9;border-radius:9px;background:#fff;margin:9px 0}
+.ci-evidence>p,.ci-evidence>a{margin:8px 12px;font-size:12px;line-height:1.5;display:block}
+.ci-path{margin:8px;padding:10px;border:1px solid #e1e9ed;border-radius:7px;background:#fafcfc;font-size:12px;line-height:1.5}
+.ci-path h5{font-size:14px;margin:5px 0 8px}
+.ci-path ul{padding-left:16px}
+.ci-tags{display:flex;flex-wrap:wrap;gap:5px}
+.ci-tags span{background:#e8eff3;border-radius:14px;font-size:10px;padding:3px 7px;font-weight:650}
+.ci-path dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0}
+.ci-path dl div{background:#edf3f4;border-radius:5px;padding:6px}
+.ci-path dt{font-size:10px;color:#52697b;font-weight:700}
+.ci-path dd{margin:3px 0 0;font-size:11px}
+.ci-current,.ci-trend{margin:27px 0}
+.ci-top .ci-breadth{font-size:12px;color:#146459;font-weight:650}
+.ci-domain{margin:10px;padding:5px;background:#f6faf9}
+.ci-leaf{margin:7px 8px}
+.ci-leaf summary{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px;cursor:pointer;font-size:12px;color:#27475b}
+.ci-leaf summary small{display:block;color:var(--muted);font-size:11px;margin:4px 0 0;line-height:1.4;font-weight:400}
+.ci-count{flex:none;max-width:30%;font-size:11px;color:#146459;text-align:right}
+.ci-leaf-content{padding:8px 12px;border-top:1px solid #e1e9ed;font-size:12px;color:#486073;line-height:1.5}
+.ci-trend{border:1px solid #d6e4e2;border-radius:11px;padding:15px;background:#f6faf9}
+.ci-trend a{font-size:13px;font-weight:700}
+.competitive :focus-visible{outline:3px solid #00a99b;outline-offset:2px;border-radius:5px}
+.competitive-sidebar a.sidebar-link{display:block;text-decoration:none}
+@media(max-width:1150px){.ci-example-grid,.ci-top-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.ci-controls,.ci-agent-picker fieldset{grid-template-columns:1fr}.ci-count{flex:none;max-width:none;text-align:left}.ci-leaf summary{flex-direction:column;align-items:start;gap:5px}.ci-agent-picker summary span,.ci-evidence summary span{float:none;display:block;margin:4px 0 0}.ci-path dl{grid-template-columns:1fr}}
+
+/* Keep narrow example disclosure counts inside their own summary line. */
+.ci-example .ci-evidence summary span{display:block;float:none;margin:4px 0 0}

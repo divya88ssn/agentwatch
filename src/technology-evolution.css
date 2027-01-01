@@ -1,0 +1,52 @@
+/* Scoped to the new Evolution main panel; never change earlier views. */
+.te-view{min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:24px;max-width:1200px;overflow-wrap:anywhere}
+.te-view>*{min-width:0;max-width:100%}
+.te-view h1,.te-view h2,.te-view h3{margin:0;line-height:1.25}
+.te-view p{margin:8px 0;line-height:1.55}
+.te-hero{border:1px solid var(--line,#ccd6e1);border-radius:14px;padding:20px;background:var(--surface,transparent)}
+.te-overline{font-weight:800;font-size:.74rem;letter-spacing:.09em;opacity:.75}
+.te-view h1{font-size:clamp(1.7rem,4vw,2.4rem)}
+.te-view h2{font-size:1.2rem}
+.te-limit,.te-muted{font-size:.88rem;opacity:.86}
+.te-choose{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.te-outcome-buttons{display:flex;flex-wrap:wrap;gap:8px}
+.te-view button{cursor:pointer;border:1px solid #c3dad7;border-radius:8px;background:#fff;color:#12675d;padding:8px 11px;font-size:.82rem;font-weight:650;max-width:100%;overflow-wrap:anywhere}
+.te-view button:not(:disabled):hover{background:#f0f7f5;border-color:#7fb9aa}
+.te-view button[aria-pressed=true]{background:#d8f1ea;border-color:#7fb9aa;color:#145f55;font-weight:750}
+.te-view button:focus-visible{outline:3px solid #00a99b;outline-offset:3px}
+.te-view button:disabled{cursor:default;opacity:.55}
+.te-featured{border:1px solid var(--line,#ccd6e1);padding:12px;border-radius:10px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.te-featured p{margin:3px 0}
+.te-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:10px}
+.te-filters label{display:flex;flex-direction:column;gap:5px;font-size:.85rem;font-weight:600;min-width:0}
+.te-filters input,.te-filters select{min-width:0;max-width:100%;width:100%}
+.te-filters .te-checkbox{grid-column:1/-1;flex-direction:row;align-items:center;font-weight:normal}
+.te-checkbox input{width:auto}
+.te-advanced-title{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.te-advanced{flex:1 1 280px}
+.te-advanced .te-filters{margin:12px 0}
+.te-section-title{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.te-section-title span{font-size:.82rem}
+.te-timeline{border-left:2px solid var(--line,#ccd6e1);padding-left:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:16px}
+.te-card{position:relative;border:1px solid var(--line,#ccd6e1);border-radius:12px;padding:17px;overflow-wrap:anywhere}
+.te-card:before{content:'';width:9px;height:9px;border-radius:50%;background:currentColor;position:absolute;left:-22px;top:22px}
+.te-card-kicker{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.78rem;font-weight:700;margin-bottom:9px}
+.te-pill{border:1px solid var(--line,#ccd6e1);border-radius:999px;padding:3px 7px;white-space:normal}
+.te-behavior{font-size:1.05rem}
+.te-view details summary{cursor:pointer;line-height:1.5}
+.te-evidence-body{padding:12px 2px 4px;overflow-wrap:anywhere}
+.te-links{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0}
+.te-mapping{padding-left:20px}
+.te-mapping li{margin-bottom:6px}
+.te-inventory{border-top:1px solid var(--line,#ccd6e1);padding-top:18px}
+.te-release-row{padding:11px 8px;border-bottom:1px solid var(--line,#ccd6e1)}
+.te-release-row>summary span{overflow-wrap:anywhere}
+.te-release-meta{display:block;font-size:.78rem;margin-left:16px;opacity:.8}
+.te-inventory-change{padding:10px;border:1px solid var(--line,#ccd6e1);margin:8px 0;border-radius:8px}
+.te-pager{display:flex;justify-content:center;align-items:center;gap:10px;margin:14px 0;flex-wrap:wrap}
+.te-empty{border:1px dashed var(--line,#ccd6e1);border-radius:8px;padding:12px}
+.te-coverage{min-width:0;max-width:100%;border:1px solid var(--line,#ccd6e1);border-radius:10px;padding:14px}
+.te-table-scroll{min-width:0;width:100%;max-width:100%;overflow-x:auto}
+.te-coverage table{border-collapse:collapse;min-width:650px;width:100%;font-size:.82rem}
+.te-coverage th,.te-coverage td{padding:8px;text-align:left;border-bottom:1px solid var(--line,#ccd6e1)}
+@media(max-width:480px){.te-hero,.te-card{padding:12px}.te-timeline{padding-left:12px}.te-card:before{left:-18px}.te-view{gap:18px}}

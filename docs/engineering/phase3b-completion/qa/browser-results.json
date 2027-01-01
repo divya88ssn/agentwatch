@@ -1,0 +1,316 @@
+{
+  "head": "5ac64afff23ec2dbea788f89285905ee4c6b637d",
+  "tree": "c0853af84059fb76524a35690dc982d8c614b1ad",
+  "checks": [
+    {
+      "name": "Competitive overview 320",
+      "pass": true,
+      "observed": {
+        "outcomes": 24,
+        "namedExamples": [
+          "grok-bot",
+          "hermes",
+          "lindy"
+        ],
+        "domains": 12,
+        "leaves": 56,
+        "navigation": 7
+      }
+    },
+    {
+      "name": "Evolution overview and Hermes example 320",
+      "pass": true,
+      "observed": {
+        "inventoryReleases": 746,
+        "distinctChanges": 268,
+        "coverageAgents": 21,
+        "milestonesDates": [
+          "2026-06-19",
+          "2026-08-31",
+          "2026-12-23"
+        ],
+        "allCanonicalCapabilities": 18
+      }
+    },
+    {
+      "name": "Historical Atlas sidebar 320",
+      "pass": true,
+      "observed": {
+        "sidebarMatchesExactBaseline": true,
+        "links": 18
+      }
+    },
+    {
+      "name": "Competitive overview 375",
+      "pass": true,
+      "observed": {
+        "outcomes": 24,
+        "namedExamples": [
+          "grok-bot",
+          "hermes",
+          "lindy"
+        ],
+        "domains": 12,
+        "leaves": 56,
+        "navigation": 7
+      }
+    },
+    {
+      "name": "Competitive interactions 375",
+      "pass": true,
+      "observed": {
+        "category": "emerging",
+        "clear": true,
+        "individualSelection": true,
+        "reset": true,
+        "all56OracleCounts": true,
+        "keyboardEvidence": true,
+        "internalRoute": "#atlas-v2/skill-authoring/hermes/path/%5B%22%5B%5C%22hermes%5C%22%2C%5C%22v2-leaf%5C%22%2C%5C%22skill-authoring%5C%22%2Cnull%2Cnull%5D%22%2C%22official-v2-leaf-skill-authoring%22%2C%5B%22hermes%22%2Cnull%2Cnull%2Cnull%2Cnull%2C%22Self-hosted%20Hermes%20Agent%22%2C%5B%22Hermes%20installation%3B%20enabled%20applicable%20toolset%22%5D%2C%5B%5D%5D%5D/mode/native",
+        "historyBack": true
+      }
+    },
+    {
+      "name": "Evolution overview and Hermes example 375",
+      "pass": true,
+      "observed": {
+        "inventoryReleases": 746,
+        "distinctChanges": 268,
+        "coverageAgents": 21,
+        "milestonesDates": [
+          "2026-06-19",
+          "2026-08-31",
+          "2026-12-23"
+        ],
+        "allCanonicalCapabilities": 18
+      }
+    },
+    {
+      "name": "Evolution interactions 375",
+      "pass": true,
+      "observed": {
+        "latestFirst": true,
+        "dateRange": true,
+        "invalidRange": true,
+        "categoryAndAgent": true,
+        "canonicalCapabilityFilter": true,
+        "prereleaseNoPositiveNarrative": true,
+        "fixOnly": true,
+        "keyboardEvidence": true,
+        "releaseRoute": "#agent/hermes/release/hermes%3Agithub-342102548",
+        "historyBack": true
+      }
+    },
+    {
+      "name": "Historical Atlas sidebar 375",
+      "pass": true,
+      "observed": {
+        "sidebarMatchesExactBaseline": true,
+        "links": 18
+      }
+    },
+    {
+      "name": "Existing feature routes and navigation 375",
+      "pass": true,
+      "observed": {
+        "landscape": true,
+        "twoNewNavEntries": true,
+        "useCases": true,
+        "workflow": true
+      }
+    },
+    {
+      "name": "Competitive overview 768",
+      "pass": true,
+      "observed": {
+        "outcomes": 24,
+        "namedExamples": [
+          "grok-bot",
+          "hermes",
+          "lindy"
+        ],
+        "domains": 12,
+        "leaves": 56,
+        "navigation": 7
+      }
+    },
+    {
+      "name": "Evolution overview and Hermes example 768",
+      "pass": true,
+      "observed": {
+        "inventoryReleases": 746,
+        "distinctChanges": 268,
+        "coverageAgents": 21,
+        "milestonesDates": [
+          "2026-06-19",
+          "2026-08-31",
+          "2026-12-23"
+        ],
+        "allCanonicalCapabilities": 18
+      }
+    },
+    {
+      "name": "Historical Atlas sidebar 768",
+      "pass": true,
+      "observed": {
+        "sidebarMatchesExactBaseline": true,
+        "links": 18
+      }
+    },
+    {
+      "name": "Competitive overview 1024",
+      "pass": true,
+      "observed": {
+        "outcomes": 24,
+        "namedExamples": [
+          "grok-bot",
+          "hermes",
+          "lindy"
+        ],
+        "domains": 12,
+        "leaves": 56,
+        "navigation": 7
+      }
+    },
+    {
+      "name": "Evolution overview and Hermes example 1024",
+      "pass": true,
+      "observed": {
+        "inventoryReleases": 746,
+        "distinctChanges": 268,
+        "coverageAgents": 21,
+        "milestonesDates": [
+          "2026-06-19",
+          "2026-08-31",
+          "2026-12-23"
+        ],
+        "allCanonicalCapabilities": 18
+      }
+    },
+    {
+      "name": "Historical Atlas sidebar 1024",
+      "pass": true,
+      "observed": {
+        "sidebarMatchesExactBaseline": true,
+        "links": 18
+      }
+    },
+    {
+      "name": "Competitive overview 1440",
+      "pass": true,
+      "observed": {
+        "outcomes": 24,
+        "namedExamples": [
+          "grok-bot",
+          "hermes",
+          "lindy"
+        ],
+        "domains": 12,
+        "leaves": 56,
+        "navigation": 7
+      }
+    },
+    {
+      "name": "Competitive interactions 1440",
+      "pass": true,
+      "observed": {
+        "category": "emerging",
+        "clear": true,
+        "individualSelection": true,
+        "reset": true,
+        "all56OracleCounts": true,
+        "keyboardEvidence": true,
+        "internalRoute": "#atlas-v2/skill-authoring/hermes/path/%5B%22%5B%5C%22hermes%5C%22%2C%5C%22v2-leaf%5C%22%2C%5C%22skill-authoring%5C%22%2Cnull%2Cnull%5D%22%2C%22official-v2-leaf-skill-authoring%22%2C%5B%22hermes%22%2Cnull%2Cnull%2Cnull%2Cnull%2C%22Self-hosted%20Hermes%20Agent%22%2C%5B%22Hermes%20installation%3B%20enabled%20applicable%20toolset%22%5D%2C%5B%5D%5D%5D/mode/native",
+        "historyBack": true
+      }
+    },
+    {
+      "name": "Evolution overview and Hermes example 1440",
+      "pass": true,
+      "observed": {
+        "inventoryReleases": 746,
+        "distinctChanges": 268,
+        "coverageAgents": 21,
+        "milestonesDates": [
+          "2026-06-19",
+          "2026-08-31",
+          "2026-12-23"
+        ],
+        "allCanonicalCapabilities": 18
+      }
+    },
+    {
+      "name": "Evolution interactions 1440",
+      "pass": true,
+      "observed": {
+        "latestFirst": true,
+        "dateRange": true,
+        "invalidRange": true,
+        "categoryAndAgent": true,
+        "canonicalCapabilityFilter": true,
+        "prereleaseNoPositiveNarrative": true,
+        "fixOnly": true,
+        "keyboardEvidence": true,
+        "releaseRoute": "#agent/hermes/release/hermes%3Agithub-342102548",
+        "historyBack": true
+      }
+    },
+    {
+      "name": "Historical Atlas sidebar 1440",
+      "pass": true,
+      "observed": {
+        "sidebarMatchesExactBaseline": true,
+        "links": 18
+      }
+    },
+    {
+      "name": "Existing feature routes and navigation 1440",
+      "pass": true,
+      "observed": {
+        "landscape": true,
+        "twoNewNavEntries": true,
+        "useCases": true,
+        "workflow": true
+      }
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "name": "competitive-default-375.png",
+      "sha256": "22bce026518bb4c5dd126cd15144ddb75f5ced76457c425839fc3f99bdeb0f5e"
+    },
+    {
+      "name": "evolution-hermes-375.png",
+      "sha256": "1d6e5bd40a74a2183b7b64721af4d1901d206b29bae59b2eea6da5848a913cc5"
+    },
+    {
+      "name": "competitive-default-1440.png",
+      "sha256": "8f0007bee3d10b38f082ccc70840c4adafa9ab01eb4dada40cd0c512ba92494d"
+    },
+    {
+      "name": "competitive-hermes-evidence.png",
+      "sha256": "3305264c385c774bf912e8f22152cc2139f5195b6947704a37082e6a68e72f41"
+    },
+    {
+      "name": "evolution-hermes-1440.png",
+      "sha256": "e136e45099f9620c98c628c68e3325c38af0f6f8e05a18844adf388f715489e2"
+    },
+    {
+      "name": "evolution-release-evidence.png",
+      "sha256": "2d9d975e761ff06e0df6d1dfcdc3f957f0e0f1904c5ec138dcecf77b02539e4f"
+    }
+  ],
+  "assets": {
+    "assets/index-R4CH87EU.css": "3b02d70abcc9ba8ac6f9bfa95877d6b3c22662a9799e1d76c3064f31d1f2e32c",
+    "assets/index-YOi3GAWe.js": "3eabbc52d72d82f0ea9991129988c57996f0b50720665e504e69f2e4f959aa53",
+    "index.html": "6e55a4070fc133820f692d200f5d472a6a345359c4296699041252d62e059b36"
+  },
+  "browserVersion": "158.0.8127.0",
+  "summary": {
+    "passed": 21,
+    "failed": 0,
+    "pageErrors": 0,
+    "externalRequests": 0
+  }
+}

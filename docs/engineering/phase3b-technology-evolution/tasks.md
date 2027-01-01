@@ -1,0 +1,14 @@
+# Technology Evolution task backlog
+
+Owner authorized continuous execution and verified publication of remaining Phase 3B features on December 31, 2026. Separate task denominator; do not alter prior workstream ledgers. Authors cannot certify independent review.
+
+| ID | Layer | Task | Dependencies | Acceptance |
+|---|---|---|---|---|
+| TE01 | tracking | Freeze baseline and scope | – | Baseline SHA and prior CI preserved; Detailed product scope and immutable input contract committed before implementation; Register isolated task ledger and CI requirements. |
+| TE02 | data/domain | Build canonical historical join | TE01 | Every release and analyzed change reconciles to exact identities and 21 roster agents; Direct and inferred mappings separated; multiple mappings never duplicate change counts or infer leaf coverage; Invalid or unsafe identity/date/status/source inputs fail closed. |
+| TE03 | data/domain | Design semantic milestone schema | TE02 | Stable event references bind exact release/change/canonical target and date; Practical enabled behavior, mechanism and limitations represented without unsupported launch or adoption claims; Runtime and strict validation distinguish input changes from invalid curated metadata. |
+| TE04 | data/semantic | Curate dated historical stories | TE03 | Named Hermes three-event scheduling example accurately grounded; Broaden across agent categories and canonical capabilities wherever reviewed evidence permits; Every curated phrase independently reviewed against release/change evidence and scope. |
+| TE05 | UI | Build time and capability navigation | TE02, TE03 | Actual all-agent/category/capability/date/kind and release lifecycle filters work on common selection; Outcome-first chronological milestone display with concise meaningful changes and caveats; No fabricated claims for empty or missing evidence; 21 agent inventory remains inspectable. |
+| TE06 | UI/domain | Build full historical evidence inventory | TE02, TE05 | Inventory retains analyzed and unanalyzed releases and all distinct mapped/unmapped changes; Direct, inferred, lifecycle and kind identified separately; nonpositive events do not present as new capabilities; Evidence disclosure links exact parent release and independent official source safely. |
+| TE07 | CI | Validate features and regressions | TE04, TE05, TE06 | Unit/adversarial fixtures cover joins, filters, lifecycle, dedup, stale and honest gaps; Strict feature gate and app-safe stale behavior; full baseline CI and preserved previous routes; Independent browser review desktop/mobile with all-agent and Hermes comprehension sample. |
+| TE08 | delivery | Publish and verify actual main | TE07 | Independent semantic and exact-head code review completed and findings resolved; Exact reviewed feature merged to main under current owner authorization; actual main CI passes; Dated completion and task ledger record real review, scope, publication and verification evidence. |
