@@ -22,6 +22,16 @@ Add a Landscape entry to the existing interface without modifying the original C
 
 The 12 existing domains provide an organizing input and drilldown structure rather than a raw default table. Do not introduce an unrelated taxonomy. All 21 agents must be in scope; all 12 domains must be represented or explicitly described as having insufficient material for a differentiation claim. No blanket group-wide assertion from a single agent. Do not make missing evidence the main experience; do not hide uncertainty if it materially affects a finding. Maintain mobile and keyboard access. No additional foreground filter wall. Proposed layout and wording remain subject to review of the working UI.
 
+## Candidate comprehension example (existing accepted evidence only)
+
+**Have work start when it is useful, without asking again.** Lead with three named product examples, not mode labels, demonstrating different user choices in the Automation domain. Resolve these exact accepted paths against the baseline [evidence expansion](https://github.com/divya88ssn/agentwatch/blob/15aacf7d12e4ec1517ef293be7be66ad362c2a7f/data/capability-evidence-expansion.json) during implementation.
+
+- **Managed — Dots:** Get a recurring check in the conversation; the [official getting-started guide](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) illustrates a morning calendar review. Path `cee-pilot-dots-schedule-execution-scheduled-tasks`.
+- **Self-hosted — Hermes:** Schedule work on the running gateway; a user-supplied pre-check can skip invoking the model when the input state does not justify a run. The scheduler and the bespoke pre-check are distinct. Paths `hermes-cee03-schedule-execution` and `hermes-cee09-conditional-execution`; [official cron documentation](https://hermesagent.com/docs/user-guide/features/cron#skipping-the-agent-entirely-wakeagent).
+- **Emerging — Town:** Queue a task for a chosen start time. Path `cee-remaining-breadth-town-schedule-execution-01`; [official updates](https://www.town.com/updates). This evidence alone does not establish a recurrence restriction or a particular delivery mechanism.
+
+The comparison is between named, scoped examples, not category-wide defaults, mutually exclusive alternatives, evaluated performance or observed end-to-end workflows. During the owner review, ask whether the reader can identify (a) which example demonstrates a recurring check and (b) what setup is required to skip a model run when inputs have not changed, without opening the capability matrix. Fail the sample if the reader infers Town cannot recur or generalizes one example to an entire category. This is one optional comprehension fixture within the existing checkpoint, not an expanded source or feature scope.
+
 ## Semantic data layer (proposed contract, not current implementation)
 
 Use the accepted catalog, taxonomy, assessments, accepted evidence expansion and coverage. Existing records remain the source of truth. The new semantic metadata is a reviewed interpretation layer, not another capability assessment, use-case claim or source registry. For a concise immutable finding store:
