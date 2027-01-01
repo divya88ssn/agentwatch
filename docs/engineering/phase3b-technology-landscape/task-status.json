@@ -573,31 +573,50 @@
       "id": "TL14",
       "title": "Independent final review and authorized main publication",
       "specAcceptance": "Final candidate passes exact-head independent review, full CI and scope diff with previous accepted data, routes, ledgers and schedules preserved; publication limited to Landscape; Merge exact owner-reviewed candidate to main under December 31 explicit standing authorization; no separate merge approval request unless material scope or risk changes; verify real merge tree and actual main with full CI and browser evidence appropriate to changed bytes; Update dated README/findings and criterion ledger with actual acceptance and publication evidence; report complete verified tasks and blockers; keep other two Phase 3B implementations on hold pending owner authorization.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl14-01",
           "criterion": "Final candidate passes exact-head independent review, full CI and scope diff with previous accepted data, routes, ledgers and schedules preserved; publication limited to Landscape",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/publication-verification.md",
+            "docs/engineering/phase3b-technology-landscape/owner-acceptance.md",
+            "docs/engineering/phase3b-technology-landscape/qa/actual-main-ci.txt",
+            "docs/engineering/phase3b-technology-landscape/qa/actual-main-strict.json",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-build-assets.sha256",
+            "https://github.com/divya88ssn/agentwatch/pull/84"
+          ]
         },
         {
           "id": "tl14-02",
           "criterion": "Merge exact owner-reviewed candidate to main under December 31 explicit standing authorization; no separate merge approval request unless material scope or risk changes; verify real merge tree and actual main with full CI and browser evidence appropriate to changed bytes",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/publication-verification.md",
+            "docs/engineering/phase3b-technology-landscape/owner-acceptance.md",
+            "docs/engineering/phase3b-technology-landscape/qa/actual-main-ci.txt",
+            "docs/engineering/phase3b-technology-landscape/qa/actual-main-strict.json",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-build-assets.sha256",
+            "https://github.com/divya88ssn/agentwatch/pull/84"
+          ]
         },
         {
           "id": "tl14-03",
           "criterion": "Update dated README/findings and criterion ledger with actual acceptance and publication evidence; report complete verified tasks and blockers; keep other two Phase 3B implementations on hold pending owner authorization",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/publication-verification.md",
+            "docs/engineering/phase3b-technology-landscape/owner-acceptance.md",
+            "docs/engineering/phase3b-technology-landscape/qa/actual-main-ci.txt",
+            "docs/engineering/phase3b-technology-landscape/qa/actual-main-strict.json",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-build-assets.sha256",
+            "https://github.com/divya88ssn/agentwatch/pull/84"
+          ]
         }
       ],
-      "remaining": [
-        "Owner UX accepted; final exact-head review, authorized merge and actual-main verification pending."
-      ]
+      "remaining": []
     }
   ]
 }

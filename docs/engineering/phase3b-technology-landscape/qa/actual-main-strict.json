@@ -1,0 +1,51 @@
+
+> agentwatch@0.1.0 validate-technology-landscape
+> node scripts/validate-technology-landscape.mjs
+
+{
+  "candidateOnly": false,
+  "publishedFindingCount": 24,
+  "findings": 24,
+  "examples": 72,
+  "referencedRecords": 76,
+  "domainsRepresented": [
+    "automation",
+    "execution",
+    "governance",
+    "integration",
+    "interaction",
+    "knowledge-management",
+    "learning",
+    "memory",
+    "orchestration",
+    "persistence",
+    "reasoning",
+    "system-creation"
+  ],
+  "categoriesRepresented": [
+    "emerging",
+    "managed",
+    "self-hosted"
+  ],
+  "composedFingerprint": "46daf63209f7ad8aab4f1dfcbfeb1023ec40be37c9c6fd1a0a1d50002a26642a",
+  "runtimeFingerprint": "c12912d2d3c9973d28d13cbf9676ba1c54ba04ef876e680059dd8f82604db70e",
+  "coverage": {
+    "total": 1176,
+    "reviewed": 1176,
+    "material": 422,
+    "currentOrPreview": 413,
+    "noMaterial": 754,
+    "agentDomainRows": 252,
+    "categoryCounts": {
+      "managed": 8,
+      "self-hosted": 6,
+      "emerging": 7
+    },
+    "canonicalCoverage": 378,
+    "controlCoverage": 147,
+    "facetCoverage": 0,
+    "facetOutsideScope": 21
+  },
+  "staleOrInvalidFindings": 0,
+  "scope": "Documentary evidence and editorial structural checks only; independent semantic review remains required."
+}
