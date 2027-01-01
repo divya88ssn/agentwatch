@@ -1,0 +1,634 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 ci
+> npm run validate && npm run validate-intelligence && npm run validate-market && npm run validate-capability-taxonomy-v2 && npm run validate-capability-assessments && npm run validate-capability-coverage && npm run validate-capability-evidence-expansion && npm test && npm run build
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate
+> node scripts/validate-data.mjs
+
+Validated 21 agents and 746 entries
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-intelligence
+> node scripts/validate-intelligence.mjs
+
+Validated intelligence: 106 release analyses, 268 feature changes, 358 mappings.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-market
+> node scripts/market.mjs validate
+
+Validated market coverage: 21 agents.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-capability-taxonomy-v2
+> node scripts/validate-capability-taxonomy-v2.mjs
+
+Validated frozen Phase 3 taxonomy: {"domains":12,"leaves":56,"legacy":18,"facets":1}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-capability-assessments
+> node scripts/validate-capability-assessments.mjs
+
+Capability assessment validation passed: { records: 317 }
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-capability-coverage
+> node scripts/validate-capability-coverage.mjs
+
+{
+  "mode": "full",
+  "fullBaseline": true,
+  "agentIds": [
+    "dots",
+    "duet",
+    "muse",
+    "spark",
+    "grok-bot",
+    "perplexity",
+    "manus-cue",
+    "siri",
+    "openclaw",
+    "hermes",
+    "nod",
+    "khoj",
+    "open-interpreter",
+    "nanoclaw",
+    "instinct",
+    "poke",
+    "alien",
+    "fo",
+    "town",
+    "lindy",
+    "tomo"
+  ],
+  "manifestReviewStatus": "reviewed",
+  "expected": {
+    "canonical": 378,
+    "granular": 504,
+    "controls": 147
+  },
+  "counts": {
+    "canonical": 378,
+    "granular": 504,
+    "controls": 147
+  },
+  "reviewed": {
+    "canonical": 378,
+    "granular": 504,
+    "controls": 147
+  },
+  "reviewedDispositions": {
+    "canonical": 378,
+    "granular": 504,
+    "controls": 147
+  },
+  "currentMaterialCells": {
+    "canonical": 166,
+    "granular": 116,
+    "controls": 35
+  },
+  "freshAssertions": {
+    "positive": 317,
+    "negative": 0
+  },
+  "states": {
+    "canonical": {
+      "documented": 111,
+      "checked-no-qualifying-evidence": 5,
+      "partial": 262
+    },
+    "granular": {
+      "checked-no-qualifying-evidence": 17,
+      "documented": 67,
+      "partial": 420
+    },
+    "controls": {
+      "documented": 21,
+      "checked-no-qualifying-evidence": 5,
+      "partial": 121
+    }
+  },
+  "fullDenominators": {
+    "canonical": 378,
+    "granular": 504,
+    "controls": 147
+  }
+}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-capability-evidence-expansion
+> node scripts/validate-capability-evidence-expansion.mjs
+
+CEE accepted overlay validation passed {
+  waves: 4,
+  planned: 1109,
+  attempted: 1109,
+  accessed: 1109,
+  reviewed: 1109,
+  material: 306,
+  blocked: 0,
+  acceptedDispositions: 1109,
+  plannedNotAttempted: 0,
+  outcomes: {
+    'not-attempted': 0,
+    unavailable: 0,
+    partial: 699,
+    'checked-no-qualifying-evidence': 147,
+    documented: 263,
+    conflicting: 0
+  }
+} Git proofs [
+  {
+    waveId: 'pilot',
+    stagedMerge: '6897e6586602ae9d02f9fa0e83eca0694a5a307d',
+    stagedTree: '79bf6ad37a270d586b8690c930cb5557080e8a28',
+    ciLogSha256: '6771b45414a11d536ee3141cb6e02150bdc2377446ff3ce7bac8ea7c9ec21bf8'
+  },
+  {
+    waveId: 'depth',
+    stagedMerge: '0e492249febecd4b25f83d1585fb4673c565bf0c',
+    stagedTree: 'b723e3b4085134a8865b9abce6fb5cab2f91b054',
+    ciLogSha256: 'e104071cfaef6c90dadbee7263d621d447adddd55b9d4e6df24a180c6fabde1a'
+  },
+  {
+    waveId: 'high-breadth',
+    stagedMerge: '0a221c2b6062358043694fbab7dd0625ad87c3c3',
+    stagedTree: 'c779b3889968ce8cee33dfa20584dcc0b658e89d',
+    ciLogSha256: '01a9887913543c680f9bf31c81312c8f219e78dc5bfd67d4ba86b3737012b3ae'
+  },
+  {
+    waveId: 'remaining-breadth',
+    stagedMerge: '6ca6772b25e6765c34358ca67b9ab0a59e376bbb',
+    stagedTree: '1616f5929fde09d1f9a66ededd6124244ca5e110',
+    ciLogSha256: '47323cec01f6f135f6b1a5ad1ce4f263d00023915d582c3debc5cf7eeedc2a6b'
+  }
+]
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 test
+> node --test tests/*.test.mjs
+
+✔ C303 frozen validator baseline and structural negative fixtures (22.431891ms)
+✔ C303 all 21 ordered profiles retain 18 canonical rows across six themes, all unknown initially (3.494103ms)
+✔ C303 typed discovery joins and legacy mapping/workflow foreign keys unchanged; no positive evidence inferred (11.41146ms)
+✔ existing Windows-style clean CRLF checkout repair is opt-in, exact, and refuses substantive edits (2196.234145ms)
+✔ C321 remediation optional display policy, UTC snapshot fixed explicitly, no default cutoff (2.238133ms)
+✔ C321 stale policy identical across canonical profile/distribution, domain/comparison and exact control queries; no native or control mode credit (18.86653ms)
+✔ C321 exact C307 detail shares the same age snapshot and preserves source and record history/checks (7.537437ms)
+✔ C321 retained reviewed disposition follow-up uses historical check wording, not pending acceptance (14.238316ms)
+✔ C319 deterministic nonpublishing no-change, partial/failure receipt preserves historical IDs and last success; retry is independent (1724.243726ms)
+✔ C319 exact accepted base and scope/source receipts; reject stale, malformed, wrong scope, unauthorized, duplicates and promotion (1828.622976ms)
+✔ C319 material correction/removal retains history, denies no-op and cross-path or unreviewed promotion (1720.509616ms)
+✔ C319 candidate path is isolated, traversal and symlink escape denied, no output writes (4.993417ms)
+✔ C319 new path and material change are separate, repeat base-bound candidate cannot replay against modified base (645.927947ms)
+✔ C319 explicit null control pair never aliases a non-control path; valid paired probe retains typed identity (1147.31511ms)
+✔ C304 fixture type checks independent axes, null dates, scoped mode and control pair (2812.474565ms)
+✔ C304 type and machine-readable shape enum contracts stay aligned (2.852699ms)
+✔ C304 initial documentary datasets distinguish research plan and no reviewed cells, not support (28.425017ms)
+✔ C304 frozen exact shape, type contract, and synthetic fixture hashes (25.798159ms)
+✔ C306 scoped scheduling native local and integration delivery never collapse; missing Slack setup is not unsupported or memory (10.470054ms)
+✔ C306 modes, evidence and lifecycle axes remain independent; only stable direct positive is current (19.162191ms)
+✔ C306 exact scope supersession and withdrawal, different scope preserves current documentary evidence (1.485532ms)
+✔ C306 contradictions are scoped and both exact record references preserved, no global negative (0.960531ms)
+✔ C306 unsuccessful or stale checks preserve prior evidence and success, never become unsupported or fresh support (5.168618ms)
+✔ C306 typed target/probe paths and exact explicit evidence only, no patch or context propagation (0.411223ms)
+✔ C306 deterministic ordering independent of input sequence; immutable inputs, scoped unknown placeholders and distinct members (88.685148ms)
+✔ C306 legacy release/workflow outputs remain unchanged by assessment projection; no inherited support (50.839461ms)
+✔ C306 positive withdrawal remains historical and receives no current native or scoped unsupported credit (5.694171ms)
+✔ actual checked-in documentary dataset is shape-valid (266.78904ms)
+✔ separate native and integration paths and typed leaf/facet/control records (12.248334ms)
+✔ shape rejects all required fields, enums, null fields, extra keys, malformed arrays and bounded notes (8.72006ms)
+✔ catalog and typed target references and scope are exact, no provider alias or crosswalk (18.191372ms)
+✔ strict ISO dates and chronology while a documented planned event may be future (7.222249ms)
+✔ positives and negative claims require scoped source evidence and never imply tested or inherited support (16.419368ms)
+✔ exact historical release/change/observation reference scope and no bare automatic native mapping (16.440947ms)
+✔ normalized uniqueness, scoped supersession, and stale or cyclic corrections are rejected (22.42569ms)
+✔ supersession cannot merely relabel cloned evidence, even with a later check (22.505849ms)
+✔ generic multi-product collections cannot authorize arbitrary descendant pages (10.641428ms)
+✔ C305/C308 evidence href requires explicit absolute HTTPS authority before WHATWG normalization (72.569264ms)
+✔ C312 existing overview, all agent/release, canonical historical, workflow/use-case hashes remain valid (13.54225ms)
+✔ C312 all agent profiles, 56 leaf routes, facet and reserved compare/control/domain are typed and stable (1.670137ms)
+✔ C312 reviewed ordinary paths round trip exact scope and mode; selected comparison origin returns to matrix (68.250112ms)
+✔ C312 malformed, unknown, unsafe, cross-agent and reserved-prefix collision route fallbacks (0.609948ms)
+✔ C312 resolved detail uses exact C307 qualified mode/source; crosswalk and history separate; empty/unavailable not unsupported (13.165359ms)
+✔ C312 explicit route agent wins over incompatible mounted category/search; filter change routes to fallback or generic empty selector (0.761434ms)
+✔ C311 canonical agent-first profiles: all 21 identities, six ordered themes and all 18 ordered capabilities, default includes unknowns (112.192911ms)
+✔ C311 12 domains, 56 typed leaves, model facet separate; outside manifest explicit unassessed (32.828325ms)
+✔ C311 comparison selects any/all 21 in catalog order; category/search intersection and empty (1.28878ms)
+✔ C311 actual Hermes memory path remains qualified by mode/evidence/lifecycle and partial research; unknown agent not unsupported (24.543114ms)
+✔ C311 same scoped path planned alternate cannot borrow released mode status or evidence; filters intersect per record (12.391967ms)
+✔ C311 contradictory scope, unsupported, withdrawal and scope mismatch retain distinct qualification (26.270968ms)
+✔ C311 rendered path source links use C307 exact reviewed source resolution; unsafe and foreign references never render (61.429454ms)
+✔ Domain-first compact overlay uses scoped qualifications, keeps exact matching mode and never treats omissions as unsupported (196.229226ms)
+✔ IMO02 rationale maps exact 13 domain/facet and six canonical groups; examples are taxonomy only (8.975048ms)
+✔ IMO03 annotation preserves mode identities and counts across all 1197 actual cells (1876.118087ms)
+✔ IMO03 synthetic uncertainty qualifications remain distinct (not market evidence) (127.912374ms)
+✔ C313 all seven frozen groups, ordered exact probes/actions and explicit model-provider facet; filter conjunction (6.533301ms)
+✔ C313 same exact control action across two agents uses C306; generic capability and wrong action cannot establish control (14.514208ms)
+✔ C313 standalone and explicit control-agent route, exact probe/action scoped path and safe route/back (14.58332ms)
+✔ C313 canonical distribution distinct IDs, overlap, filtered buckets and denominator; no control or leaf inflation (43.721288ms)
+✔ exact published frozen all-21 matrix, 24 independent leaf IDs, full-vs-pilot separate denominators (655.052282ms)
+✔ exact category subsets disjoint, pilot included once; absent siblings fail strict combined gate (415.550005ms)
+✔ reject missing/extra/duplicate targets, kind collision, control target/action drift (221.309602ms)
+✔ reject modified denominator/immutable manifest, omitted exclusion, unreviewed attempts and source registry drift (355.674761ms)
+✔ not-attempted must be honest: no dates, source outcome, claim, review or fabricated status (177.764959ms)
+✔ verify source ownership, approved URL/lineage, source status and real chronological dates (197.866029ms)
+✔ documented/negative/unknown records respect exact typed scope and actual checked evidence (127.95332ms)
+✔ partial/unavailable cannot manufacture last success; preserve previous reviewed evidence (312.986605ms)
+✔ conflicting requires two current documentary sources/path assertions with explicit rationale (45.90416ms)
+✔ generic discovery index alone cannot qualify a material claim and all current refs must have source checks (63.202294ms)
+✔ planned supersession cannot erase current comparable contradiction before or after promised date (122.936078ms)
+✔ positive withdrawal remains historical and does not itself create a current comparable conflict (35.640273ms)
+✔ exact agent-specific reviewed release lineage from provider-wide index can qualify; index alone cannot (137.245971ms)
+✔ exact native mode and original source locator, path summary, scope, evidence dates, review and limitations (25.11741ms)
+✔ per-mode record IDs do not borrow qualification from other active paths, planned metadata separate (46.009126ms)
+✔ same-scope superseded history retains original source, dates and status; stale and conflicting stay qualified (18.671319ms)
+✔ exact target kind/agent/control action and path scope; no cross-target or mis-scoped records (3.539542ms)
+✔ cross-agent, wrong official source, unsafe and generic provider descendant links fail closed (76.471236ms)
+✔ exact release/change/market-observation links and contextual legacy references cannot promote support (23.416076ms)
+✔ unassessed leaf/canonical and control coverage retain separate context-only legacy links and original inventory (21.754071ms)
+✔ empty accepted overlay preserves exact historical objects and candidate does not publish (173.703466ms)
+✔ synthetic fixture reset is independent of an already populated overlay and registry (254.10998ms)
+✔ synthetic publication requires all three lanes, exact receipt, and only adds scoped records (481.697385ms)
+✔ synthetic required mechanisms are independently adjudicated (622.849523ms)
+✔ synthetic candidate tampering and unsafe source rejection (129.593644ms)
+✔ review, owner and accepted receipt cannot be replaced by candidate flag (1808.414286ms)
+✔ synthetic failed partial checks preserve previous material and last-success (308.312392ms)
+✔ synthetic no-change and exact-scope correction/withdrawal preserve original history (841.766311ms)
+✔ synthetic receipt failure: no legacy publication, no prefilled or future proof, no missing owner activation (4636.90714ms)
+✔ SYNTHETIC stage proposal validates prospective composition without accepting it (1097.896924ms)
+✔ SYNTHETIC disposable Git stage and later activation: ancestry, exact blobs, CI artifact, pending invisibility (3095.223432ms)
+✔ C302 freezes independently specified 12-domain and 56-leaf inventory in additive contract (2.854181ms)
+✔ C302 pins exact contract and original legacy bytes; crosswalk has one explicit non-evidentiary row per original ID (1.110514ms)
+✔ C302 definition fixture uses typed identities, not bare slugs; no collisions across actual inventory (0.668536ms)
+✔ CEE02 empty overlay preserves exact historical data and all 1197 domain/facet view projections (3832.980616ms)
+✔ CEE02 persisted accepted input validates and separate CLI reports research rather than support (9100.09926ms)
+✔ CEE02 app consumption and build gate address only accepted composition (2.353522ms)
+✔ CEE02 synthetic native/negative and failed/partial projection retain exact scope and history (33.710401ms)
+✔ all 21 agents/56 leaves, exclusive released/preview-only/no-current buckets and no duplicates (403.281462ms)
+✔ category & selected product intersection, explicit empty, unknown and duplicate identities (1.157236ms)
+✔ default outcome exact named mechanisms and subset does not project other examples (14.812726ms)
+✔ scope exact source paths; duplicate path memberships not counted as additional agents (230.788907ms)
+✔ planned/unknown/withdrawn/or legacy records cannot establish current product breadth (1266.798047ms)
+✔ app stale guard withholds narrative while invalid authority errors remain errors (158.807928ms)
+✔ actual accepted outcome UI with 24 options and 56 inventory leaves, progressive evidence links and temporal fence (948.44968ms)
+✔ task ledger canonical criteria and dependency guard, evidence required for passing (10.429252ms)
+✔ C308 frozen lens seven ordered groups and typed representative actions, model-provider facet explicit (5.295688ms)
+✔ C308 action-specific control cannot inherit a generic or contextual capability record (294.863679ms)
+✔ C308 distinct canonical ID mode counts nonexclusive with qualified planned, preview, withdrawal and filters (25.605862ms)
+✔ C308 absent evidence, stale/outside scope, source failures, conflicts and unknown coverage count unknown not unsupported (22.829332ms)
+✔ collector preserves enriched release, adds prerelease, repeated refresh is idempotent (111.512759ms)
+✔ failed source preserves entries and last success (1.433815ms)
+✔ validator rejects wrong origin, wrong agent, and invalid dates (3.671198ms)
+✔ planned and released statuses remain distinct (1.662206ms)
+✔ research entry requires a successfully checked registered source (5.771807ms)
+✔ invalid feed payload does not replace existing records (0.841844ms)
+✔ pagination bounded and explicit partial (32.408159ms)
+✔ intelligence validator accepts source-linked analysis and cross references (18.934236ms)
+✔ validator rejects unknown or mismatched evidence, dates, enums, IDs, fields and duplicate mappings (8.504727ms)
+✔ candidate append is nonmutating and idempotent (15.574236ms)
+✔ corrections need explicit review; partial and failed collection cannot replace prior good analysis (4.29683ms)
+✔ collector returns bounded genuine changed bodies, skips known fingerprints and prereleases (2.760241ms)
+✔ collector retries partial existing research, records truncation, does not invent notes (3.499031ms)
+✔ collector rejects mismatched identity and stops source after rate limit (1.366826ms)
+✔ Landscape live ledger and spec retain separate 14 tasks / 42 criteria denominator (5.158404ms)
+✔ proposed baseline is explicit zero-progress draft; registered baseline allows real progress (3.407596ms)
+✔ do not count implemented, unverified or blocked work as complete, preserve unmet dependencies (3.147758ms)
+✔ reject ledger and spec omissions, duplicates, invalid task/criterion or changed acceptance (8.964697ms)
+✔ reject stale or invalid pins and invalid date, including coordinated wrong ledger/cycle pins (9.794439ms)
+✔ reject false verification, missing evidence, missing or inconsistent remaining work (20.388381ms)
+✔ dependency graph rejects unknown, duplicate, rootless and cyclic prerequisites (1.961512ms)
+✔ gates prevent starting or completing downstream before every verified prerequisite, even in reordered ledger (3.778738ms)
+✔ standalone load rejects any missing file without changing legacy stream reporting (4.1225ms)
+✔ market baseline requires every agent, preserves release history and can be reapplied (280.040175ms)
+✔ lane assignment and duplicate lane are rejected (86.832174ms)
+✔ documentation evidence needs exact verified official source and does not invent releases (148.079822ms)
+✔ failed source refresh preserves prior last success and immutable release conflicts fail (105.661893ms)
+✔ current observations and step evidence may be reverified but not rewritten silently (270.979455ms)
+✔ non-successful attempt cannot advance supplied lastSuccessAt or invent first success (313.442095ms)
+✔ phase scores are unweighted and never count partial as complete (2.789154ms)
+✔ phase report integrates complete ledger, actual data coverage and product requirements (1207.188902ms)
+✔ legacy phase ratios stay distinct; Phase 3 and expanded totals independently labeled (823.32126ms)
+✔ Phase 3 product ledger required; rejects stale baseline, missing duplicate changed clauses and false completion (536.255178ms)
+✔ C318 reproducible frozen reviewed rebuild; immutable pilot once and exact canonical order (3100.298701ms)
+✔ C318 rejects changed receipt, missing/extra sibling, altered review binding or pilot, duplicate and reordered canonical data (2262.837691ms)
+✔ C318 phase-report gate retains C301 null baseline until verified, refuses tampered accepted data after verification (1864.19207ms)
+✔ C318 all 21 canonical profiles preserve six themes and 18 rows, modes nonexclusive and qualifiers retained (554.090989ms)
+✔ C314 exact frozen categories and independent denominator counts; accepted pilot packet reuse only (484.811413ms)
+✔ C314 altered roster, lane path, target denominator or pilot hashes cannot masquerade as frozen plan (7.03355ms)
+✔ C314 lane rejects omissions, duplicate cells, copied pilot data, wrong action, category overlap and unassigned assertions (10.30742ms)
+✔ C314 exact lane attribution and evidence must survive C309 category validation (34.519197ms)
+✔ C314 cross-lane full gate requires each category exactly once and rejects shared assertions/targets (13.77481ms)
+✔ C314 cross-lane duplicate record IDs rejected even when individually valid (222.487529ms)
+✔ Phase 3B routes round-trip with safe overview fallback and no arbitrary routes (2.478699ms)
+✔ inventory enumerates current catalog exactly, preserving method and URLs (23.266148ms)
+✔ RSS: metadata only, no product attribution/status and rejects invalid date / foreign URL / DTD (14.065188ms)
+✔ Poke: dated anchored sections, unique identities for repeated title, rejects bad date/layout (1.338209ms)
+✔ retrieval scope, dedup, transient retries, rate limits and prior success retention (7.086821ms)
+✔ redirect, dynamic page and conflicting duplicates fail safely (1.772724ms)
+✔ drafts abstain without body and may not assert unsupported capability or workflow proof (18.75955ms)
+✔ packet has exact catalog identity, deterministic hash, and no gold (17.432017ms)
+✔ strict lock rejects missing source, dates, body hash, arbitrary fields, invalid spans, unsupported mapping (45.684997ms)
+✔ mixed factual kinds, exact status evidence, abstention and review gates (33.613257ms)
+✔ reviewed exact claim and mapping scoring, never publication approved (139.89753ms)
+✔ partial and unsupported facts do not pass, all omissions/mapping errors counted (22.560684ms)
+✔ exact replay yields the same proposal fingerprint and review rejects changed lock (11.950412ms)
+✔ actual cycle3 sanitized manifest and submission retain matching hashes without raw bodies (10.255851ms)
+✔ v2 requires explicit qualifiers and current function withdrawal; historical visibility cannot structurally masquerade as a removal (25.409161ms)
+✔ v2 adjudicates split/merged gold atoms once, optional mapping outside gold, and classification separately (83.142483ms)
+✔ fresh v2 independent holdout fingerprint, source count and contract freeze evidence are retained (2.26724ms)
+✔ historical baseline is honest and stable (9.305878ms)
+✔ checked source can report no material change (87.821376ms)
+✔ partial source cannot claim no change (1.364208ms)
+✔ failed source retains last success (1.188503ms)
+✔ every source is mandatory (0.473445ms)
+✔ material changes must cite evidence (2.428874ms)
+✔ previous weekly audit successes are retained on failure (2.131485ms)
+✔ dated records retain status while released freshness excludes prerelease (1.891895ms)
+✔ candidate evidence remains separate and not-created rejects details (1.813306ms)
+✔ previous future or same-week report is rejected (1.207431ms)
+✔ partial cannot regress recorded successful check or use future success (0.911555ms)
+✔ historical baseline may be predecessor to first weekly run (1.186349ms)
+✔ development rehearsal is explicitly labeled, stable, and cannot serve as weekly predecessor (29.61829ms)
+✔ weekly key and actual Eastern interval distinguish scheduled windows, recovery, and rehearsals (6.343139ms)
+✔ rehearsal stops same API after explicit rate/access restriction and retains skipped sources (6.776933ms)
+✔ robots uses conservative exact applicable groups and longest matching paths (3.22179ms)
+✔ strict RSS discovery identity, date, duplicate and publisher-scope guards (11.593238ms)
+✔ official article metadata and source-scoped paragraph fingerprint keep unknown release status (72.883011ms)
+✔ live-equivalent fixed retrieval contract never follows arbitrary feed links, repeats without duplicates (69.261698ms)
+✔ blocked or malformed retrieval never advances stale evidence or follows additional pages (43.73785ms)
+✔ a changed scoped body is review-required; title/date metadata changed and missing body do not erase history (8.516778ms)
+✔ committed sanitized live evidence and feasibility counts preserve canonical inventory (111.471299ms)
+✔ body adapters extract exact source identity, dates, body and unknown rollout from narrow known layouts (34.678043ms)
+✔ layout drift, impossible date, explicit product mismatch, duplicate identities fail (3.925171ms)
+✔ bounded retrieval and content-only changes preserve previous body and distinguish no-change from material review (11.246626ms)
+✔ scoped draft extraction never certifies unknown or prerelease capability, rejects wrong source by abstention (5.121406ms)
+✔ Grok RSS strict date/anchor equivalence fixture rejects false publication date (5.098992ms)
+✔ source feasibility extension preserves 45 distinct research identities and actual scoped body count (54.653322ms)
+✔ frozen holdout identity and measured failure are explicit; no tuning or calibration overlap (3.480263ms)
+✔ analyst proposal ties exact body/span hashes and scoped taxonomy hypothesis, never accepted claims (5.150375ms)
+✔ body retrieval never follows pagination or redirect; MIME, size and rate-limit failures retain prior success and no unauthorized data (9.571662ms)
+✔ replay real previously reviewed Siri status correction without mutating old snapshot or inventing release (50.745027ms)
+✔ reject stale base/prior fingerprint, source expansion and unsafe automatic approval (27.944687ms)
+✔ already-applied data no-op cannot certify caller-supplied historical before state (1.191848ms)
+✔ spec stable IDs and ledger statuses yield conservative completion counts (35.898009ms)
+✔ reject missing/duplicate tasks and invalid criterion evidence (12.993848ms)
+✔ pending or partial acceptance cannot be marked verified complete (3.645098ms)
+✔ reject a changed canonical acceptance clause or mismatched cycle baseline (0.378775ms)
+✔ present workstream ledgers conform to their specs; require both through release gate (20.718584ms)
+✔ Phase 3 is registered separately; strict prior stream status and counts retained (12.69297ms)
+✔ Phase 3 missing ledger is rejected even with legacy allowMissing; baseline must match (208.126502ms)
+✔ Phase 3 rejects omitted, duplicated or altered task/criterion and false completion (500.712409ms)
+✔ Phase 3 passed criterion cannot inflate counts without task implementation and verification (121.148655ms)
+✔ Phase 3 mandatory dependencies prevent verified or partially started downstream work (403.836462ms)
+✔ Phase 3 canonical dependency graph rejects unknown, duplicate, malformed, rootless and cyclic dependency rows (302.949593ms)
+✔ accepted baseline 746 releases, 268 changes, 358 mappings and 21 roster agents stay intact (32.814601ms)
+✔ runtime canonical fingerprint equals strict server-side fingerprint, changed inputs stale narrative (428.159392ms)
+✔ all roster agents accounted for; no dated records for Alien Agent and Instinct is not unsupported (5.609211ms)
+✔ deterministic chronological order and exact dedup even with multiple historical mappings (68.074616ms)
+✔ Hermes journey shows exact June setup, August continuity and December approval in order (2.661661ms)
+✔ filter dates inclusive, category/agent scope, kind and parent status keep distinct meanings (8.039386ms)
+✔ inferred and unmapped history retained but does not qualify as directly mapped capability (3.599691ms)
+✔ reject dangling/repeated joins, foreign source URL and malformed histories (455.042056ms)
+✔ semantic metadata rejects mismatched reference, duplicates, negative or inferred-only events, invalid review (3.764357ms)
+✔ separate status ledger reconciles exact task/criteria spec and rejects false passed verification (22.619453ms)
+✔ TL10 Landscape overview and twelve domain routes round-trip strictly without disturbing old view identities (2.720901ms)
+✔ TL10 actual reviewed pilot renders a digestible takeaway and scoped named outcomes rather than a score, with all 12 domains and 3 categories (272.141772ms)
+✔ TL11 all exact pilot refs resolve to the corresponding encoded scoped detail route and safe documentary source disclosure (298.911111ms)
+✔ TL11 selected domain opens its group without duplicating a featured card; Landscape sidebar is independent (234.022625ms)
+✔ TL11 stale snapshot or broken reference withholds narrative, retains gap/coverage access and never creates a positive claim (539.330678ms)
+✔ pinned accepted all-agent/12-domain granular denominator, category membership and documentary vs material counts (4.27394ms)
+✔ projection deterministic under input reordering; no material/mode double count; absence remains unknown (185.701928ms)
+✔ reject duplicate assessment IDs, duplicate granular coverage, unknown granular keys and wrong roster/domain memberships (14.253606ms)
+✔ actual pilot exact mode membership, scoped keys, resolved source links and preview/candidate gate (3.456634ms)
+✔ same raw pathKey in another scope resolves its own normalized path, never an arbitrary sibling (86.84925ms)
+✔ foreign exact IDs/path, planned/unknown/withdrawn/conflicting/source-failed/stale and unsafe URL cannot qualify (913.91355ms)
+✔ structural validator rejects missing/extra fields, duplicate IDs/refs, cross-agent/category/domain and stale review/snapshot (3.100029ms)
+✔ authoritative byte pins independently reject changes, without relying only on composed fingerprint (39.534874ms)
+✔ runtime verifies exact parsed snapshot and withholds stale roster, taxonomy, record or coverage inputs independently (529.010645ms)
+✔ ordinary app-check tolerates only stale authoritative inputs, not malformed current editorial data or other errors (12.167191ms)
+✔ bounded curation audit covers all catalog agents; pending discovery is not publication (257.413379ms)
+✔ independent review is bound to exact candidate revision; source failure cannot publish (10.39363ms)
+✔ canonical dedup strips tracking parameters; duplicate ID and same-source workflow rejected (38.858846ms)
+✔ missing source, wrong product agent, invalid evidence type, dates, or inadequate scope fail (56.181996ms)
+✔ archive preserves exact independently reviewed revision and matches proposed accepted records (3.94043ms)
+✔ actual second collection checks every agent recurring index, preserves duplicate dispositions and approved proposal delta (2.16458ms)
+✔ use-case registry covers every agent exactly once and marks sampling consistently (3.027418ms)
+✔ every use case has a unique identity, provenance, valid evidence type, and limits (1.3338ms)
+✔ separate discovery source registry covers each agent and each use case references a tracked source (34.364038ms)
+✔ direct released additions and improvements establish direct evidence (2.428574ms)
+✔ fixes, security and other changes alone do not establish capability (0.637932ms)
+✔ inferred and non-stable evidence are conditional (0.461258ms)
+✔ later and same-date removal invalidates unconditional assessment; newer release can reestablish (17.720672ms)
+✔ derived joins, coverage, grouping and workflow requirements preserve explicit unknown (3.245793ms)
+✔ workflow proof summary counts documented, conditional and unknown exactly once per step (0.437393ms)
+ℹ tests 254
+ℹ suites 0
+ℹ pass 254
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 21582.202323
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 build
+> npm run validate-capability-evidence-expansion && npm run validate-technology-landscape -- --app-check && npm run validate-competitive-intelligence -- --app-check && npm run validate-technology-evolution -- --app-check && tsc --noEmit && vite build
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-capability-evidence-expansion
+> node scripts/validate-capability-evidence-expansion.mjs
+
+CEE accepted overlay validation passed {
+  waves: 4,
+  planned: 1109,
+  attempted: 1109,
+  accessed: 1109,
+  reviewed: 1109,
+  material: 306,
+  blocked: 0,
+  acceptedDispositions: 1109,
+  plannedNotAttempted: 0,
+  outcomes: {
+    'not-attempted': 0,
+    unavailable: 0,
+    partial: 699,
+    'checked-no-qualifying-evidence': 147,
+    documented: 263,
+    conflicting: 0
+  }
+} Git proofs [
+  {
+    waveId: 'pilot',
+    stagedMerge: '6897e6586602ae9d02f9fa0e83eca0694a5a307d',
+    stagedTree: '79bf6ad37a270d586b8690c930cb5557080e8a28',
+    ciLogSha256: '6771b45414a11d536ee3141cb6e02150bdc2377446ff3ce7bac8ea7c9ec21bf8'
+  },
+  {
+    waveId: 'depth',
+    stagedMerge: '0e492249febecd4b25f83d1585fb4673c565bf0c',
+    stagedTree: 'b723e3b4085134a8865b9abce6fb5cab2f91b054',
+    ciLogSha256: 'e104071cfaef6c90dadbee7263d621d447adddd55b9d4e6df24a180c6fabde1a'
+  },
+  {
+    waveId: 'high-breadth',
+    stagedMerge: '0a221c2b6062358043694fbab7dd0625ad87c3c3',
+    stagedTree: 'c779b3889968ce8cee33dfa20584dcc0b658e89d',
+    ciLogSha256: '01a9887913543c680f9bf31c81312c8f219e78dc5bfd67d4ba86b3737012b3ae'
+  },
+  {
+    waveId: 'remaining-breadth',
+    stagedMerge: '6ca6772b25e6765c34358ca67b9ab0a59e376bbb',
+    stagedTree: '1616f5929fde09d1f9a66ededd6124244ca5e110',
+    ciLogSha256: '47323cec01f6f135f6b1a5ad1ce4f263d00023915d582c3debc5cf7eeedc2a6b'
+  }
+]
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-technology-landscape
+> node scripts/validate-technology-landscape.mjs --app-check
+
+{
+  "stale": false,
+  "candidateOnly": false,
+  "publishedFindingCount": 24,
+  "findings": 24,
+  "examples": 72,
+  "referencedRecords": 76,
+  "domainsRepresented": [
+    "automation",
+    "execution",
+    "governance",
+    "integration",
+    "interaction",
+    "knowledge-management",
+    "learning",
+    "memory",
+    "orchestration",
+    "persistence",
+    "reasoning",
+    "system-creation"
+  ],
+  "categoriesRepresented": [
+    "emerging",
+    "managed",
+    "self-hosted"
+  ],
+  "composedFingerprint": "46daf63209f7ad8aab4f1dfcbfeb1023ec40be37c9c6fd1a0a1d50002a26642a",
+  "runtimeFingerprint": "c12912d2d3c9973d28d13cbf9676ba1c54ba04ef876e680059dd8f82604db70e",
+  "coverage": {
+    "total": 1176,
+    "reviewed": 1176,
+    "material": 422,
+    "currentOrPreview": 413,
+    "noMaterial": 754,
+    "agentDomainRows": 252,
+    "categoryCounts": {
+      "managed": 8,
+      "self-hosted": 6,
+      "emerging": 7
+    },
+    "canonicalCoverage": 378,
+    "controlCoverage": 147,
+    "facetCoverage": 0,
+    "facetOutsideScope": 21
+  },
+  "staleOrInvalidFindings": 0,
+  "scope": "Documentary evidence and editorial structural checks only; independent semantic review remains required."
+}
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-competitive-intelligence
+> node scripts/validate-competitive-intelligence.mjs --app-check
+
+{
+  "stale": false,
+  "feature": "competitive-intelligence",
+  "agents": 21,
+  "leaves": 56,
+  "agentLeafCells": 1176,
+  "findings": 24,
+  "domains": 12,
+  "totals": {
+    "released": 344,
+    "previewOnly": 69,
+    "notEstablished": 763
+  },
+  "trend": "not-established-from-current-granular-snapshot",
+  "scope": "Documentary prevalence and existing independently reviewed named examples; not market share, adoption, or temporal trend."
+}
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-technology-evolution
+> node scripts/validate-technology-evolution.mjs --app-check
+
+{
+  "stale": false,
+  "candidateOnly": false,
+  "reviewStatus": "reviewed",
+  "baselineCommit": "15909636d4f954f647f4c9d6f75ed5474c0fdfc7",
+  "authorityFingerprint": "0495e98eac28e2e6c2d9457d8b19d43a062c1464dbba286448f8951cf529db3a",
+  "releases": 746,
+  "changes": 268,
+  "mappings": 358,
+  "agents": 21,
+  "canonicalCapabilities": 18,
+  "milestones": 31,
+  "milestoneAgents": 15,
+  "milestoneCapabilities": 16,
+  "directChanges": 250,
+  "milestonePublished": 31
+}
+vite v7.2.2 building client environment for production...
+transforming...
+✓ 72 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.44 kB │ gzip:   0.31 kB
+dist/assets/index-R4CH87EU.css     41.01 kB │ gzip:   8.82 kB
+dist/assets/index-YOi3GAWe.js   6,256.52 kB │ gzip: 675.52 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4.57s
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

@@ -23,8 +23,13 @@
     },
     {
       "id": "B303",
-      "status": "pending",
-      "evidence": []
+      "status": "passed",
+      "evidence": [
+        "docs/engineering/phase3b-completion/qa/actual-main-ci.txt",
+        "docs/engineering/phase3b-completion/qa/actual-main-strict.txt",
+        "docs/engineering/phase3b-completion/qa/actual-main-scope.json",
+        "docs/engineering/phase3b-completion/candidate-review.md"
+      ]
     },
     {
       "id": "B304",
@@ -36,8 +41,13 @@
     },
     {
       "id": "B305",
-      "status": "pending",
-      "evidence": []
+      "status": "passed",
+      "evidence": [
+        "docs/engineering/phase3b-completion/publication-verification.md",
+        "docs/engineering/phase3b-completion/qa/actual-main-ci.txt",
+        "docs/engineering/phase3b-completion/qa/actual-main-browser-assets.json",
+        "docs/engineering/phase3b-completion/qa/publication-status.json"
+      ]
     }
   ]
 }

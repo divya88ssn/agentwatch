@@ -1,0 +1,34 @@
+{
+  "phase": "3B",
+  "featuresComplete": 3,
+  "featuresTotal": 3,
+  "tasks": 29,
+  "totalTasks": 29,
+  "criteria": 87,
+  "totalCriteria": 87,
+  "integrationTasks": 5,
+  "integrationTotal": 5,
+  "features": [
+    {
+      "feature": "Technology Landscape",
+      "tasks": 14,
+      "totalTasks": 14,
+      "criteria": 42,
+      "totalCriteria": 42
+    },
+    {
+      "feature": "Competitive Intelligence",
+      "tasks": 7,
+      "totalTasks": 7,
+      "criteria": 21,
+      "totalCriteria": 21
+    },
+    {
+      "feature": "Technology Evolution",
+      "tasks": 8,
+      "totalTasks": 8,
+      "criteria": 24,
+      "totalCriteria": 24
+    }
+  ]
+}

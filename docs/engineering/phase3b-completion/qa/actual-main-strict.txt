@@ -1,0 +1,104 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-technology-landscape
+> node scripts/validate-technology-landscape.mjs
+
+{
+  "candidateOnly": false,
+  "publishedFindingCount": 24,
+  "findings": 24,
+  "examples": 72,
+  "referencedRecords": 76,
+  "domainsRepresented": [
+    "automation",
+    "execution",
+    "governance",
+    "integration",
+    "interaction",
+    "knowledge-management",
+    "learning",
+    "memory",
+    "orchestration",
+    "persistence",
+    "reasoning",
+    "system-creation"
+  ],
+  "categoriesRepresented": [
+    "emerging",
+    "managed",
+    "self-hosted"
+  ],
+  "composedFingerprint": "46daf63209f7ad8aab4f1dfcbfeb1023ec40be37c9c6fd1a0a1d50002a26642a",
+  "runtimeFingerprint": "c12912d2d3c9973d28d13cbf9676ba1c54ba04ef876e680059dd8f82604db70e",
+  "coverage": {
+    "total": 1176,
+    "reviewed": 1176,
+    "material": 422,
+    "currentOrPreview": 413,
+    "noMaterial": 754,
+    "agentDomainRows": 252,
+    "categoryCounts": {
+      "managed": 8,
+      "self-hosted": 6,
+      "emerging": 7
+    },
+    "canonicalCoverage": 378,
+    "controlCoverage": 147,
+    "facetCoverage": 0,
+    "facetOutsideScope": 21
+  },
+  "staleOrInvalidFindings": 0,
+  "scope": "Documentary evidence and editorial structural checks only; independent semantic review remains required."
+}
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-competitive-intelligence
+> node scripts/validate-competitive-intelligence.mjs
+
+{
+  "feature": "competitive-intelligence",
+  "agents": 21,
+  "leaves": 56,
+  "agentLeafCells": 1176,
+  "findings": 24,
+  "domains": 12,
+  "totals": {
+    "released": 344,
+    "previewOnly": 69,
+    "notEstablished": 763
+  },
+  "trend": "not-established-from-current-granular-snapshot",
+  "scope": "Documentary prevalence and existing independently reviewed named examples; not market share, adoption, or temporal trend."
+}
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> agentwatch@0.1.0 validate-technology-evolution
+> node scripts/validate-technology-evolution.mjs
+
+{
+  "stale": false,
+  "candidateOnly": false,
+  "reviewStatus": "reviewed",
+  "baselineCommit": "15909636d4f954f647f4c9d6f75ed5474c0fdfc7",
+  "authorityFingerprint": "0495e98eac28e2e6c2d9457d8b19d43a062c1464dbba286448f8951cf529db3a",
+  "releases": 746,
+  "changes": 268,
+  "mappings": 358,
+  "agents": 21,
+  "canonicalCapabilities": 18,
+  "milestones": 31,
+  "milestoneAgents": 15,
+  "milestoneCapabilities": 16,
+  "directChanges": 250,
+  "milestonePublished": 31
+}
