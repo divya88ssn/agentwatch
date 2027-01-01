@@ -45,7 +45,7 @@ Do not introduce a new official source, model call from browser, external runtim
 
 ## Implementation and review checkpoints
 
-Execution is authorized for Landscape only. See the [detailed 14-task backlog](../../engineering/phase3b-technology-landscape/tasks.md), [CI and lane requirements](../../engineering/phase3b-technology-landscape/ci.md), and [initial 42-criterion ledger](../../engineering/phase3b-technology-landscape/task-status.json). Continue approved tasks immediately; escalate actual owner UX review and material blockers, not an additional merge approval for the exact reviewed feature. Other Phase 3B tasks remain held. 
+Execution is authorized for Landscape only. See the [detailed 14-task backlog](../../engineering/phase3b-technology-landscape/tasks.md), [CI and lane requirements](../../engineering/phase3b-technology-landscape/ci.md), and [initial 42-criterion ledger](../../engineering/phase3b-technology-landscape/task-status.json). Continue approved tasks immediately; escalate actual owner UX review and material blockers, not an additional merge approval for the exact reviewed feature. Other Phase 3B tasks remain held.
 
 1. Contract and UX: freeze accepted data inputs, define semantic record schema, scoped evidence joins and readable example cards grounded in accepted records. Set stable IDs and exact acceptance checks.
 2. Candidate semantic synthesis: review evidence across all 21 agents and 12 domains using the already accepted dataset; derive qualified category comparisons, enabled behaviors and limits. No new source research. Record insufficient evidence without fabricating a contrast; independently verify claim entailment and composability.

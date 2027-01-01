@@ -30,7 +30,7 @@ Revised head `6ab15f38eaf4794555d51b3fbeeac6ed459b1a6f`, parent `0d04f78298ab962
 - package.json `f16dd295db3081eb64436b8c117dd4cb09ed4fe3886cb7d802172273b3875a67`
 
 Independent isolated checkout tests 10/10, candidate pilot, TypeScript and diff check all PASS. Runtime SHA-256 uses WebCrypto over canonically sorted parsed catalog/taxonomy/composed records/coverage, matching server pin `c12912d2d3c9973d28d13cbf9676ba1c54ba04ef876e680059dd8f82604db70e`; stale roster/taxonomy/record/coverage, unavailable crypto or failed digest rejected. Frontend working implementation reviewed for contract coordination: useEffect checks actual props, identity guard prevents one-frame stale result and only valid verification reaches projection/narrative. No findings before valid digest.
- 
+
 Narrow HOLD in direct --app-check path: input pins checked before loading/validating authoritative source data. Any byte drift is classified stale, even syntactically invalid or unaccepted authority if called standalone; normal dev/build CEE precheck and CI validators mitigate, but direct command should not downgrade malformed current authority. Requested accepted CEE verification and catalog validation before classifying pin mismatch. Dedicated strict publication validation stays separate.
 
 ### Final stale-safe correction — PASS

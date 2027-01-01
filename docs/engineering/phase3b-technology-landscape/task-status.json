@@ -530,31 +530,44 @@
       "id": "TL13",
       "title": "Owner experience review and scoped iteration",
       "specAcceptance": "Present actual runnable preview or screenshot walkthrough with user question and fixture; owner can evaluate enabled behaviors and category differences without raw matrix first; Record owner feedback and iterate within Landscape scope; re-review every changed material claim and affected UI/CI; no implementation of Competitive Intelligence or Technology Evolution; Owner accepts the working experience (not merely docs/screenshot generation); exact accepted candidate and review decision recorded; unmet criteria remain blocked and actionable.",
-      "implementation": "blocked",
-      "verification": "blocked",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl13-01",
           "criterion": "Present actual runnable preview or screenshot walkthrough with user question and fixture; owner can evaluate enabled behaviors and category differences without raw matrix first",
-          "status": "blocked",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/owner-acceptance.md",
+            "docs/engineering/phase3b-technology-landscape/README.md",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-results.json",
+            "https://github.com/divya88ssn/agentwatch/pull/84#issuecomment-8271414410"
+          ]
         },
         {
           "id": "tl13-02",
           "criterion": "Record owner feedback and iterate within Landscape scope; re-review every changed material claim and affected UI/CI; no implementation of Competitive Intelligence or Technology Evolution",
-          "status": "blocked",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/owner-acceptance.md",
+            "docs/engineering/phase3b-technology-landscape/README.md",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-results.json",
+            "https://github.com/divya88ssn/agentwatch/pull/84#issuecomment-8271414410"
+          ]
         },
         {
           "id": "tl13-03",
           "criterion": "Owner accepts the working experience (not merely docs/screenshot generation); exact accepted candidate and review decision recorded; unmet criteria remain blocked and actionable",
-          "status": "blocked",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/owner-acceptance.md",
+            "docs/engineering/phase3b-technology-landscape/README.md",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-results.json",
+            "https://github.com/divya88ssn/agentwatch/pull/84#issuecomment-8271414410"
+          ]
         }
       ],
-      "remaining": [
-        "Owner review of actual Landscape experience and any requested adjustments; record acceptance."
-      ]
+      "remaining": []
     },
     {
       "id": "TL14",
@@ -583,7 +596,7 @@
         }
       ],
       "remaining": [
-        "Await verified TL13; merge exact reviewed candidate to main and verify actual main CI and publication."
+        "Owner UX accepted; final exact-head review, authorized merge and actual-main verification pending."
       ]
     }
   ]
