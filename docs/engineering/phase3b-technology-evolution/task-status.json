@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "workstream": "phase3b-technology-evolution",
+  "baselineCommit": "15909636d4f954f647f4c9d6f75ed5474c0fdfc7",
+  "updatedAt": "2026-12-31",
+  "tasks": [
+    {
+      "id": "TE01",
+      "title": "Freeze baseline and scope",
+      "specAcceptance": "Baseline SHA and prior CI preserved; Detailed product scope and immutable input contract committed before implementation; Register isolated task ledger and CI requirements.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "te01-01",
+          "criterion": "Baseline SHA and prior CI preserved",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te01-02",
+          "criterion": "Detailed product scope and immutable input contract committed before implementation",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te01-03",
+          "criterion": "Register isolated task ledger and CI requirements",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "TE02",
+      "title": "Build canonical historical join",
+      "specAcceptance": "Every release and analyzed change reconciles to exact identities and 21 roster agents; Direct and inferred mappings separated; multiple mappings never duplicate change counts or infer leaf coverage; Invalid or unsafe identity/date/status/source inputs fail closed.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "te02-01",
+          "criterion": "Every release and analyzed change reconciles to exact identities and 21 roster agents",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te02-02",
+          "criterion": "Direct and inferred mappings separated; multiple mappings never duplicate change counts or infer leaf coverage",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te02-03",
+          "criterion": "Invalid or unsafe identity/date/status/source inputs fail closed",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "TE03",
+      "title": "Design semantic milestone schema",
+      "specAcceptance": "Stable event references bind exact release/change/canonical target and date; Practical enabled behavior, mechanism and limitations represented without unsupported launch or adoption claims; Runtime and strict validation distinguish input changes from invalid curated metadata.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "te03-01",
+          "criterion": "Stable event references bind exact release/change/canonical target and date",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te03-02",
+          "criterion": "Practical enabled behavior, mechanism and limitations represented without unsupported launch or adoption claims",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te03-03",
+          "criterion": "Runtime and strict validation distinguish input changes from invalid curated metadata",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "TE04",
+      "title": "Curate dated historical stories",
+      "specAcceptance": "Named Hermes three-event scheduling example accurately grounded; Broaden across agent categories and canonical capabilities wherever reviewed evidence permits; Every curated phrase independently reviewed against release/change evidence and scope.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "te04-01",
+          "criterion": "Named Hermes three-event scheduling example accurately grounded",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te04-02",
+          "criterion": "Broaden across agent categories and canonical capabilities wherever reviewed evidence permits",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te04-03",
+          "criterion": "Every curated phrase independently reviewed against release/change evidence and scope",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/semantic-review.md",
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "TE05",
+      "title": "Build time and capability navigation",
+      "specAcceptance": "Actual all-agent/category/capability/date/kind and release lifecycle filters work on common selection; Outcome-first chronological milestone display with concise meaningful changes and caveats; No fabricated claims for empty or missing evidence; 21 agent inventory remains inspectable.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "te05-01",
+          "criterion": "Actual all-agent/category/capability/date/kind and release lifecycle filters work on common selection",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te05-02",
+          "criterion": "Outcome-first chronological milestone display with concise meaningful changes and caveats",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te05-03",
+          "criterion": "No fabricated claims for empty or missing evidence; 21 agent inventory remains inspectable",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "TE06",
+      "title": "Build full historical evidence inventory",
+      "specAcceptance": "Inventory retains analyzed and unanalyzed releases and all distinct mapped/unmapped changes; Direct, inferred, lifecycle and kind identified separately; nonpositive events do not present as new capabilities; Evidence disclosure links exact parent release and independent official source safely.",
+      "implementation": "implemented",
+      "verification": "passed",
+      "acceptance": [
+        {
+          "id": "te06-01",
+          "criterion": "Inventory retains analyzed and unanalyzed releases and all distinct mapped/unmapped changes",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te06-02",
+          "criterion": "Direct, inferred, lifecycle and kind identified separately; nonpositive events do not present as new capabilities",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "te06-03",
+          "criterion": "Evidence disclosure links exact parent release and independent official source safely",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "TE07",
+      "title": "Validate features and regressions",
+      "specAcceptance": "Unit/adversarial fixtures cover joins, filters, lifecycle, dedup, stale and honest gaps; Strict feature gate and app-safe stale behavior; full baseline CI and preserved previous routes; Independent browser review desktop/mobile with all-agent and Hermes comprehension sample.",
+      "implementation": "partial",
+      "verification": "partial",
+      "acceptance": [
+        {
+          "id": "te07-01",
+          "criterion": "Unit/adversarial fixtures cover joins, filters, lifecycle, dedup, stale and honest gaps",
+          "status": "pending",
+          "evidence": []
+        },
+        {
+          "id": "te07-02",
+          "criterion": "Strict feature gate and app-safe stale behavior; full baseline CI and preserved previous routes",
+          "status": "pending",
+          "evidence": []
+        },
+        {
+          "id": "te07-03",
+          "criterion": "Independent browser review desktop/mobile with all-agent and Hermes comprehension sample",
+          "status": "pending",
+          "evidence": []
+        }
+      ],
+      "remaining": [
+        "Exact integrated candidate independent verification and actual main publication pending"
+      ]
+    },
+    {
+      "id": "TE08",
+      "title": "Publish and verify actual main",
+      "specAcceptance": "Independent semantic and exact-head code review completed and findings resolved; Exact reviewed feature merged to main under current owner authorization; actual main CI passes; Dated completion and task ledger record real review, scope, publication and verification evidence.",
+      "implementation": "not-started",
+      "verification": "not-run",
+      "acceptance": [
+        {
+          "id": "te08-01",
+          "criterion": "Independent semantic and exact-head code review completed and findings resolved",
+          "status": "pending",
+          "evidence": []
+        },
+        {
+          "id": "te08-02",
+          "criterion": "Exact reviewed feature merged to main under current owner authorization; actual main CI passes",
+          "status": "pending",
+          "evidence": []
+        },
+        {
+          "id": "te08-03",
+          "criterion": "Dated completion and task ledger record real review, scope, publication and verification evidence",
+          "status": "pending",
+          "evidence": []
+        }
+      ],
+      "remaining": [
+        "Implementation and independent review pending"
+      ]
+    }
+  ]
+}

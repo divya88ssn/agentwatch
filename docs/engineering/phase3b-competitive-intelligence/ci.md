@@ -1,0 +1,12 @@
+# Competitive Intelligence CI and lane ownership
+
+Feature implementation lane owns only Competitive Intelligence component, projection, CSS, tests, validator and feature documentation. Coordinator owns common app routes, package script wiring and serialized merge. Evolution lane independent. Reuse frozen reviewed semantic data, source joins and runtime snapshot from accepted Landscape. No new research/refresh schedule. No review by the author as a substitute for independent reviewers.
+
+- Check exact accepted main and baseline npm run ci plus previous status CLIs; preserve accepted data/ledger bytes; operate in isolated clone.
+- node --test tests/competitive-intelligence.test.mjs, node scripts/validate-competitive-intelligence.mjs, npm run ci; coordinator registers new validator and nav route. Ordinary app check should withhold stale narrative without blocking a legitimate authority refresh; strict publication requires fresh evidence, all 24 findings and 1176 unique cells.
+- Validate deterministic ordering, selected agent/category intersection, duplicate path/agent suppression, released versus preview-only paths, zero selected agents, invalid and missing reference, exact source links, no inferred current support, comparison with fewer than two named examples, stale snapshot, no trend claim without comparable time observations.
+- Actual integrated browser tests at desktop/mobile widths; check outcome-specific learning example, selection modes, empty/no comparable example, all 56 leaves/12 domains, exact source navigation, history link, focus/keyboard, no page errors/overflow. Regression on accepted sidebar and existing views.
+- Independent text/evidence review of actual product contrasts and all new explanatory claims, exact-head integrated tree same as merge candidate; actual accepted-main CI after authorized merge.
+- Report actual evidence and task criteria, not owner acceptance invented from authorization. User requested notification only once both remaining features are complete.
+
+Tracking semantics: standalone competitive-status.mjs validates the canonical task and criterion identities and dependency graph. Task "implemented" means candidate produced, not verified; a task is "passed" iff all three criteria have nonempty verification receipts, and passed criteria require passed prerequisite tasks. CI06 and CI07 are separate verification/publication gates. Pending criteria may carry candidate implementation evidence without counting as passed. No historical task counts change.

@@ -1,0 +1,113 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {readFileSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import {webcrypto} from 'node:crypto';
+import {evolution,loadEvolutionContext,validateTechnologyEvolution,baseline} from '../scripts/validate-technology-evolution.mjs';
+import {evolutionStatus} from '../scripts/evolution-status.mjs';
+const read=path=>readFileSync(new URL('../'+path,import.meta.url));
+const data=JSON.parse(read('data/technology-evolution.json'));
+const repo=fileURLToPath(new URL('../',import.meta.url));
+const current=loadEvolutionContext();
+const baselineContext=current.fingerprint===data.authorityFingerprint?current:loadEvolutionContext(path=>execFileSync('git',['show',baseline+':'+path],{cwd:repo,maxBuffer:64*1024*1024}));
+const {projection:p,inputs}=baselineContext;
+const clone=structuredClone;
+const base=evolution.emptyEvolutionFilter;
+const select=patch=>evolution.selectEvolution(p,{...base,...patch});
+
+test('accepted baseline 746 releases, 268 changes, 358 mappings and 21 roster agents stay intact',()=>{
+ const result=validateTechnologyEvolution(data,baselineContext);
+ assert.equal(result.releases,746);assert.equal(result.changes,268);assert.equal(result.mappings,358);
+ assert.equal(result.agents,21);assert.equal(result.canonicalCapabilities,18);
+ assert.equal(result.milestones,31);assert.equal(result.milestoneAgents,15);
+ assert.equal(new Set(p.events.map(e=>e.change.id)).size,268);
+ assert.equal(new Set(p.releases.map(r=>r.release.id)).size,746);
+ const inventory=select({});assert.equal(inventory.releases.length,746);assert.equal(inventory.events.length,268);assert.equal(inventory.agents.length,21);
+});
+test('runtime canonical fingerprint equals strict server-side fingerprint, changed inputs stale narrative',async()=>{
+ assert.equal(await evolution.evolutionFingerprint(inputs,webcrypto.subtle),baselineContext.fingerprint);
+ const changed=clone(inputs);changed.releases.entries[0].summary+=' reviewed later';
+ const hash=await evolution.evolutionFingerprint(changed,webcrypto.subtle);
+ assert.notEqual(hash,baselineContext.fingerprint);
+ assert.throws(()=>evolution.resolveEvolutionMilestones(data,p,hash),/snapshot changed/);
+ assert.throws(()=>evolution.resolveEvolutionMilestones(data,p,null),/snapshot changed/);
+ assert.equal(validateTechnologyEvolution(data,{projection:p,fingerprint:hash},{appCheck:true}).stale,true);
+ assert.throws(()=>validateTechnologyEvolution({...data,authorityFingerprint:'garbage'},{projection:p,fingerprint:hash},{appCheck:true}),/invalid semantic dataset identity/);
+ assert.throws(()=>validateTechnologyEvolution(data,{projection:p,fingerprint:hash}),/snapshot changed/);
+ assert.equal(validateTechnologyEvolution(data,current,{appCheck:true}).stale,current.fingerprint!==data.authorityFingerprint);
+});
+test('all roster agents accounted for; no dated records for Alien Agent and Instinct is not unsupported',()=>{
+ const rows=evolution.evolutionCoverage(p);assert.equal(rows.length,21);
+ assert.deepEqual(rows.filter(r=>r.releases===0).map(r=>r.agent.id).sort(),['alien','instinct']);
+ assert.equal(rows.reduce((n,r)=>n+r.releases,0),746);
+ assert.equal(rows.reduce((n,r)=>n+r.partial,0),106);
+ assert.equal(rows.reduce((n,r)=>n+r.notAnalyzed,0),640);
+ assert.equal(rows.reduce((n,r)=>n+r.changes,0),268);
+ assert.equal(select({agentId:'alien'}).releases.length,0);
+ assert.equal(select({agentId:'alien'}).agents.length,1);
+});
+test('deterministic chronological order and exact dedup even with multiple historical mappings',()=>{
+ const changed=clone(inputs);changed.releases.entries.reverse();changed.changes.changes.reverse();changed.mappings.mappings.reverse();
+ const reproject=evolution.buildEvolutionProjection(changed);
+ assert.deepEqual(reproject.events.map(e=>e.change.id),p.events.map(e=>e.change.id));
+ assert.deepEqual(reproject.releases.map(e=>e.release.id),p.releases.map(e=>e.release.id));
+ assert.ok(p.events.every((e,i)=>i===0||p.events[i-1].release.date<=e.release.date));
+ assert.equal(p.events.filter(e=>e.change.id==='hermes:github-495104602:approve-suggested-jobs').length,1);
+});
+test('Hermes journey shows exact June setup, August continuity and December approval in order',()=>{
+ const selected=select({agentId:'hermes',categoryId:'self-hosted',capabilityId:'scheduled-tasks'});
+ const keys=new Set(selected.events.map(e=>e.change.id));
+ const milestones=evolution.resolveEvolutionMilestones(data,p,baselineContext.fingerprint).filter(m=>keys.has(m.changeId));
+ assert.deepEqual(milestones.map(m=>m.event.release.date),['2026-06-19','2026-08-31','2026-12-23']);
+ assert.match(milestones[0].enabledBehavior,/cron syntax/);assert.match(milestones[1].enabledBehavior,/continuity is enabled/);assert.match(milestones[2].enabledBehavior,/accepts its card/);
+});
+test('filter dates inclusive, category/agent scope, kind and parent status keep distinct meanings',()=>{
+ assert.ok(select({from:'2026-12-23',to:'2026-12-23'}).events.every(e=>e.release.date==='2026-12-23'));
+ assert.ok(select({categoryId:'emerging'}).events.every(e=>e.agent.categoryId==='emerging'));
+ assert.ok(select({status:'beta'}).releases.every(r=>r.release.status==='beta'));
+ assert.ok(select({kind:'fixed'}).events.every(e=>e.change.kind==='fixed'));
+ assert.ok(select({kind:'removed'}).events.length>0);
+ assert.equal(select({categoryId:'managed',agentId:'hermes'}).error,'Agent is outside selected category');
+ assert.ok(select({from:'2026-12-31',to:'2025-01-01'}).error);
+});
+test('inferred and unmapped history retained but does not qualify as directly mapped capability',()=>{
+ const e=p.eventById.get('hermes:github-495104602:plugin-sdk-beta');
+ assert.equal(e.release.status,'released');assert.equal(e.direct.length,0);assert.equal(e.inferred.length,2);
+ const ids=f=>new Set(select(f).events.map(e=>e.change.id));
+ assert.equal(ids({capabilityId:'tool-execution'}).has(e.change.id),false);
+ assert.equal(ids({capabilityId:'tool-execution',includeInferred:true}).has(e.change.id),true);
+ assert.equal(ids({}).has('hermes:github-500218646:desktop-file-history'),true);
+});
+test('reject dangling/repeated joins, foreign source URL and malformed histories',()=>{
+ for(const edit of [
+  d=>d.changes.changes.push(clone(d.changes.changes[0])),
+  d=>d.mappings.mappings.push(clone(d.mappings.mappings[0])),
+  d=>{d.changes.changes[0].releaseId='unknown'},
+  d=>{d.mappings.mappings[0].capabilityId='terminal-execution'},
+  d=>{d.changes.changes[0].sourceUrl='https://help.openai.com/another-page'},
+  d=>{d.releases.entries[0].url='https://github.com/other/repo/releases/tag/x'},
+  d=>{d.releases.entries[0].date='2026-99-99'},
+  d=>{d.releases.entries[0].date='2030-01-01'},
+ ]){const d=clone(inputs);edit(d);assert.throws(()=>evolution.buildEvolutionProjection(d))}
+});
+test('semantic metadata rejects mismatched reference, duplicates, negative or inferred-only events, invalid review',()=>{
+ const mutate=fn=>{const d=clone(data);fn(d);return ()=>evolution.resolveEvolutionMilestones(d,p,baselineContext.fingerprint)};
+ assert.throws(mutate(d=>{d.milestones[0].releaseId='fake'}),/provenance/);
+ assert.throws(mutate(d=>{d.milestones[0].agentId='dots'}),/provenance/);
+ assert.throws(mutate(d=>{d.milestones.push(clone(d.milestones[0]))}),/duplicate/);
+ assert.throws(mutate(d=>{d.milestones[0].capabilityId='terminal-execution'}),/provenance/);
+ assert.throws(mutate(d=>{d.reviewStatus='pending';d.reviewRef='';d.reviewedAt=''}),/review required/);
+ const historical=p.events.find(e=>e.release.status==='beta'&&e.direct.length>0);
+ const fix=p.events.find(e=>e.change.kind==='fixed'&&e.direct.length>0);
+ assert.ok(historical);assert.ok(fix);
+ for(const e of [historical,fix]){
+  assert.throws(mutate(d=>Object.assign(d.milestones[0],{changeId:e.change.id,releaseId:e.release.id,agentId:e.agent.id,capabilityId:e.direct[0].capabilityId})),/nonreleased or nonpositive/);
+ }
+});
+test('separate status ledger reconciles exact task/criteria spec and rejects false passed verification',()=>{
+ const status=evolutionStatus();assert.equal(status.totalTasks,8);assert.equal(status.totalCriteria,24);
+ const ledger=JSON.parse(read('docs/engineering/phase3b-technology-evolution/task-status.json'));
+ ledger.tasks[0].verification='passed';ledger.tasks[0].implementation='not-started';
+ assert.throws(()=>evolutionStatus(ledger),/false completion/);
+});

@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "feature": "competitive-intelligence",
+  "baselineCommit": "15909636d4f954f647f4c9d6f75ed5474c0fdfc7",
+  "tasks": [
+    {
+      "id": "CI01",
+      "priority": "P0",
+      "layer": "tracking",
+      "task": "Pin baseline and freeze product/semantic contract",
+      "dependsOn": [],
+      "status": "passed",
+      "criteria": [
+        {
+          "id": "CI01.1",
+          "description": "Pin accepted main, preserve prior authority and ledger",
+          "status": "passed",
+          "evidence": [
+            "baselineCommit 15909636d4f954f647f4c9d6f75ed5474c0fdfc7; no accepted authority/ledger edits in feature diff",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "CI01.2",
+          "description": "Define outcome comparison, current prevalence, chronology boundary",
+          "status": "passed",
+          "evidence": [
+            "docs/product/phase3b/competitive-intelligence.md",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "CI01.3",
+          "description": "Register independent task/criterion status before implementation",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-competitive-intelligence/tasks.md plus scripts/competitive-status.mjs",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CI02",
+      "priority": "P0",
+      "layer": "domain",
+      "task": "Build selection and comparable current leaf projection",
+      "dependsOn": [
+        "CI01"
+      ],
+      "status": "passed",
+      "criteria": [
+        {
+          "id": "CI02.1",
+          "description": "Enumerate unique selected agent/56-leaf cells including no current evidence",
+          "status": "passed",
+          "evidence": [
+            "strict validator 1176 unique cells, 21 agents/56 leaves; focused tests 1–2",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "CI02.2",
+          "description": "Separate released and preview-only agent counts, deterministic scope and deduplication",
+          "status": "passed",
+          "evidence": [
+            "strict validator counts 344 released +69 preview-only +763 not-established; focused tests 1,4",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "CI02.3",
+          "description": "Exclude nonqualifying records, retain exact scoped references, no exclusivity or historical inference",
+          "status": "passed",
+          "evidence": [
+            "tests/competitive-intelligence.test.mjs exact source paths, duplicate/cross-agent guard and nonqualifying lifecycle tests",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CI03",
+      "priority": "P0",
+      "layer": "semantic",
+      "task": "Compose reviewed outcome examples and scope fences",
+      "dependsOn": [
+        "CI02"
+      ],
+      "status": "passed",
+      "criteria": [
+        {
+          "id": "CI03.1",
+          "description": "Reuse all 24 accepted semantic findings across 12 domains, without creating new unsupported claims",
+          "status": "passed",
+          "evidence": [
+            "strict validator 24 accepted findings/12 domains; no changed accepted data",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "CI03.2",
+          "description": "Present only selected named examples, limit incomplete comparisons, preserve context/conditions",
+          "status": "passed",
+          "evidence": [
+            "src/CompetitiveIntelligence.tsx selected examples and full-context fence; focused test 3",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "CI03.3",
+          "description": "Exact links and stale/invalid narrative withholding, no temporal trend claim from current snapshot",
+          "status": "passed",
+          "evidence": [
+            "focused tests 4,6,7 and runtime snapshot guard; no temporal assertion",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CI04",
+      "priority": "P1",
+      "layer": "UI",
+      "task": "Implement outcome-first comparison and filters",
+      "dependsOn": [
+        "CI03"
+      ],
+      "status": "passed",
+      "criteria": [
+        {
+          "id": "CI04.1",
+          "description": "Readable headline/shared behavior and named mechanism comparison",
+          "status": "passed",
+          "evidence": [
+            "src/CompetitiveIntelligence.tsx actual SSR outcome example, test 7",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "CI04.2",
+          "description": "User can choose outcome, category, products and reset, no uncontrolled filter wall",
+          "status": "passed",
+          "evidence": [
+            "src/CompetitiveIntelligence.tsx category/product picker/reset; focused test 2; interactive integrated browser review pending",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "CI04.3",
+          "description": "Responsive accessible empty and stale states, selected cohort and documented current breadth",
+          "status": "passed",
+          "evidence": [
+            "src/competitive-intelligence.css viewport rules; tests 2,6,7; integrated browser review pending",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CI05",
+      "priority": "P1",
+      "layer": "UI/evidence",
+      "task": "Progressive disclosure and full capability coverage",
+      "dependsOn": [
+        "CI03",
+        "CI04"
+      ],
+      "status": "passed",
+      "criteria": [
+        {
+          "id": "CI05.1",
+          "description": "All 56 leaves under 12 domains accessible, clear denominator and non-adoption caveats",
+          "status": "passed",
+          "evidence": [
+            "SSR 56 inventory leaves/12 domains; validator and focused tests 1,7",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "CI05.2",
+          "description": "Named exact pathway source, scope, mode, lifecycle and limits drilldown",
+          "status": "passed",
+          "evidence": [
+            "PathEvidence exact scoped source/route disclosures; focused tests 4,7",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        },
+        {
+          "id": "CI05.3",
+          "description": "Explain temporal uncertainty and link Evolution; existing Atlas evidence routes unaffected",
+          "status": "passed",
+          "evidence": [
+            "temporal fence and #evolution link; focused test 7; coordinator route verification pending",
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CI06",
+      "priority": "P1",
+      "layer": "QA",
+      "task": "Independent semantic, adversarial and browser review",
+      "dependsOn": [
+        "CI05"
+      ],
+      "status": "pending",
+      "criteria": [
+        {
+          "id": "CI06.1",
+          "description": "Full CI and feature-specific tests/validator pass on exact integrated candidate",
+          "status": "pending",
+          "evidence": []
+        },
+        {
+          "id": "CI06.2",
+          "description": "Independently assess selected-example semantic scope and adversarial paths/unknown/lifecycle",
+          "status": "pending",
+          "evidence": []
+        },
+        {
+          "id": "CI06.3",
+          "description": "Actual desktop/mobile and keyboard checks, existing views/sidebar retained",
+          "status": "pending",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "CI07",
+      "priority": "P1",
+      "layer": "publication",
+      "task": "Merge independently reviewed candidate and verify accepted main",
+      "dependsOn": [
+        "CI06"
+      ],
+      "status": "pending",
+      "criteria": [
+        {
+          "id": "CI07.1",
+          "description": "Exact-head approved review, narrow scope, no authority/schedule changes or direct push",
+          "status": "pending",
+          "evidence": []
+        },
+        {
+          "id": "CI07.2",
+          "description": "Authorized main merge and actual accepted-main CI",
+          "status": "pending",
+          "evidence": []
+        },
+        {
+          "id": "CI07.3",
+          "description": "Dated task/criterion results, limitations, implementation documentation with verifiable evidence",
+          "status": "pending",
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "15909636d4f954f647f4c9d6f75ed5474c0fdfc7",
+  "tasks": [
+    {
+      "id": "B301",
+      "status": "passed",
+      "evidence": [
+        "docs/engineering/phase3b-completion/tasks.md",
+        "docs/engineering/phase3b-completion/baseline.md"
+      ]
+    },
+    {
+      "id": "B302",
+      "status": "passed",
+      "evidence": [
+        "src/main.tsx",
+        "src/atlas-routing.ts",
+        "tests/phase3b-completion-routing.test.mjs",
+        "docs/engineering/phase3b-completion/candidate-review.md",
+        "docs/engineering/phase3b-completion/qa/browser-results.json"
+      ]
+    },
+    {
+      "id": "B303",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "B304",
+      "status": "passed",
+      "evidence": [
+        "docs/engineering/phase3b-completion/candidate-review.md",
+        "docs/engineering/phase3b-completion/qa/browser-results.json"
+      ]
+    },
+    {
+      "id": "B305",
+      "status": "pending",
+      "evidence": []
+    }
+  ]
+}

@@ -12,7 +12,7 @@ import type {Catalog,CapabilitiesDataset,Dataset,WorkflowsDataset} from './types
 export type AtlasOrigin='agents'|'domains'|'compare'|'controls';
 export type AtlasDetailRoute={kind:'detail';agentId:string;targetKind:CapabilityTargetKind;targetId:string;pathKey?:string;mode?:ImplementationMode;from:AtlasOrigin;controlProbeId?:string;controlAction?:ControlAction};
 export type AtlasRoute={kind:'agents';agentId?:string}|{kind:'domains';leafId?:string;facetId?:string}|{kind:'compare'}|{kind:'controls';agentId?:string}|AtlasDetailRoute;
-export type Route={view:'agent';id?:string;releaseId?:string}|{view:'capability';id?:string;atlas?:AtlasRoute}|{view:'workflow';id?:string}|{view:'use-cases';id?:string}|{view:'landscape';id?:string};
+export type Route={view:'agent';id?:string;releaseId?:string}|{view:'capability';id?:string;atlas?:AtlasRoute}|{view:'workflow';id?:string}|{view:'use-cases';id?:string}|{view:'landscape';id?:string}|{view:'competitive';id?:never}|{view:'evolution';id?:never};
 export type RouteContext={agents:ReadonlySet<string>;legacy:ReadonlySet<string>;leaves:ReadonlySet<string>;facets:ReadonlySet<string>;landscapeDomains:ReadonlySet<string>;workflows:ReadonlySet<string>;releaseOwners:ReadonlyMap<string,string>;paths:ReadonlyMap<string,ReadonlySet<ImplementationMode>>;probes:ReadonlyMap<string,ControlProbe>};
 const pathToken=(a:string,k:CapabilityTargetKind,t:string,p:string,probe?:string,action?:ControlAction)=>JSON.stringify([a,k,t,p,probe??null,action??null]);
 export function buildRouteContext(catalog:Pick<Catalog,'agents'>,legacy:CapabilitiesDataset,taxonomy:TaxonomyV2,releases:Dataset,workflows:WorkflowsDataset,records:readonly AssessmentRecord[],lens?:ControlLens):RouteContext{
@@ -95,6 +95,7 @@ export function parseRoute(hash:string,ctx:RouteContext):Route{
  if(view==='capability')return {view,id:p.length===2&&safeId(id)&&ctx.legacy.has(id)?id:undefined};
  if(view==='workflow')return {view,id:p.length===2&&safeId(id)&&ctx.workflows.has(id)?id:undefined};
  if(view==='landscape')return p.length===2&&safeId(id)&&ctx.landscapeDomains.has(id)?{view,id}:{view};
+ if(view==='competitive'||view==='evolution')return {view};
  if(view==='use-cases')return {view,id:p.length===2&&safeId(id)&&ctx.agents.has(id)?id:undefined};
  if(view==='agent'&&safeId(id)&&ctx.agents.has(id))return {view,id,releaseId:p.length===4&&part==='release'&&ctx.releaseOwners.get(release)===id?release:undefined};
  if(p.length===1&&safeId(view)&&ctx.agents.has(view))return {view:'agent',id:view};

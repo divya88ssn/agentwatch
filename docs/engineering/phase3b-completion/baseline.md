@@ -1,0 +1,27 @@
+# Accepted baseline verification
+
+Baseline `15909636d4f954f647f4c9d6f75ed5474c0fdfc7` fetched from origin/main before the implementation. Actual baseline CI (Dec 31 Eastern): 235 tests, 235 passed, zero failures/skips; all seven existing validators and Vite/TypeScript build; separate strict Landscape validation: 24 findings, 76 exact references, 1,176 agent-leaf cells, no invalid/stale findings. No dependency/schedule changes. Baseline run before any code changes. The original Phase 1–3A, CEE and Landscape status results will be compared to actual integrated/main results, excluding only any legitimate tool presentation differences.
+
+Baseline authority hashes (no changes permitted to these inputs):
+```text
+35fc4b0c07f2962c148ed3171ef8a45e66a9e55ff83885baf5e71c8557e88edb  data/capabilities.json
+e8de1aed9c57a894e955dcc0abfe85de01012942f73cadfb416dfe63719c708a  data/capability-assessment-coverage.json
+98ab174b8508e8e47a3c36e6131d44c897df6f0d71c76dcc25ae76f6e4728f20  data/capability-assessments.json
+72430030fea1a71cd1fab316cc4369ac1b911e2c0200b7804075d989b5ab6c9a  data/capability-evidence-expansion.json
+e29fa28a60cdc93f45f2dd095f3110e2ee717357556ad0c056e949c25436cd56  data/capability-taxonomy-v2.json
+8b6c779f6a4a0ab38ae149cbf74ab76fe44303b1eb78816eef3c48bc4f79941b  data/catalog.json
+a96c374c735976032b9e243f49ce2f9f59ec9bdbdea5b4bf19aa893a8fbbb391  data/changes.json
+dbedc5ff3cf3c1d075cf9463de0ee1e584f96812dcc39647a3c817a21cf9e726  data/controllability-lens.json
+39e8ca4912013589ceb33794343a62d36d35fe5e432d49e7eea9cf32c657ff6a  data/mappings.json
+f76f5929692b791c530c92a5f07547584f7566825f56ecc945d20376cad7a32e  data/market-coverage.json
+b7578d84571f8589b0305f1c67b7562fb2a0fa8c4bdb5c5df6dafce2d666f029  data/releases.json
+2118e20de0cc3f7bfca5303a773a8ae3757416e9b1690b013291a01a3af7b4ac  data/technology-landscape.json
+ef18dfec899ed1743fe823f6278063414ad73b7135d7204efa45bb58d9653d35  data/use-case-candidates.json
+695f099276b77fd18130de5e435c5363f5592090dabe33bc94b1ffad8fd34de5  data/use-case-collection-runs.json
+8a04ce330141bb289087b759a7a1d82cd83017fca0d1ecc6cae25339999286a1  data/use-case-curation-audit.json
+dcd20dfc1e3ec53ec09dd0a6b1659ec834a644da71fa0fc7e36198b44a04127d  data/use-case-curation-reviews.json
+68c018f952e349ae3e13c61062f662f661eaa15b721fd93bc5d6585d282af9c0  data/use-case-sources.json
+1a6571a4d382d0f09b7f9dc184793dd3a1aa25ac9942232c0d68c9ed1bd24dc3  data/use-cases.json
+6c4d4ce0e08cfd0af2b65f51d56e927da35e69f441f29cf1177a8ae5e927422a  data/workflow-steps.json
+5fca58692fefcaaec6db376ff5a887866ec7ea990d59926af9f91317da1b1d4c  data/workflows.json
+```
