@@ -1,0 +1,1423 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "870e5ecefdda5b451d3e8ac2b75a31aecdfaa070",
+  "composedFingerprint": "46daf63209f7ad8aab4f1dfcbfeb1023ec40be37c9c6fd1a0a1d50002a26642a",
+  "findings": [
+    {
+      "id": "automation-start-when-useful",
+      "domainId": "automation",
+      "relatedDomainIds": [],
+      "headline": "Have work start when it is useful, without asking again",
+      "enabledBehavior": "Choose a time for work to begin or set up a recurring check instead of manually starting every task.",
+      "significance": "Users can decide whether routine work should start automatically, whether it should inspect a condition first, or whether a particular task should start later.",
+      "contrast": "Dots illustrates a recurring morning calendar review; Hermes exposes gateway-based schedules and a user-supplied pre-check; Town offers a chosen task start time. These are documented examples, not category-wide defaults.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "The sources establish distinct scheduled behaviors, not comparative reliability, runtime success, actual user adoption or exclusive capabilities. Town recurrence is not established by this example.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Set a recurring check, such as a morning calendar review.",
+          "limitations": "Requires eligible Dot access and calendar connection for calendar review; timing, reliability and run limits are not established.",
+          "refs": [
+            {
+              "recordId": "cee-pilot-dots-schedule-execution-scheduled-tasks",
+              "agentId": "dots",
+              "targetId": "schedule-execution",
+              "pathKey": "dots-scheduled-tasks"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Schedule one-off or recurring work on a running gateway; an optional user-supplied pre-run script can skip invoking the model if its condition is false.",
+          "limitations": "The gateway must run; the specific pre-check is custom code, not automatic change detection or a requirement for all conditional paths.",
+          "refs": [
+            {
+              "recordId": "hermes-cee03-schedule-execution",
+              "agentId": "hermes",
+              "targetId": "schedule-execution",
+              "pathKey": "cee03-schedule-execution"
+            },
+            {
+              "recordId": "hermes-cee09-conditional-execution",
+              "agentId": "hermes",
+              "targetId": "conditional-execution",
+              "pathKey": "cee09-conditional-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Schedule a task to begin at a chosen time.",
+          "limitations": "The accepted excerpt establishes start-time choice, not recurrence semantics, precision, delivery, or execution success.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-breadth-town-schedule-execution-01",
+              "agentId": "town",
+              "targetId": "schedule-execution",
+              "pathKey": "cee-remaining-breadth-town-schedule-execution"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-b",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "learning-save-and-reuse-a-procedure",
+      "domainId": "learning",
+      "relatedDomainIds": [],
+      "headline": "Make a repeatable procedure available for future tasks",
+      "enabledBehavior": "Create a reusable skill or retain a taught procedure, then load an existing applicable skill when needed again.",
+      "significance": "Reusable instructions provide a way to revisit the same procedure without re-explaining it in full each time, provided the stored skill is available.",
+      "contrast": "Grok Bot saves instructions from chat and can load saved private-library skills when its computer is unavailable; Hermes creates SKILL.md artifacts and invokes installed named skills; Lindy can turn a reviewed walkthrough into a skill and reuse applicable saved procedures.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "Documented authoring and reuse paths are components, not tests of the same skill moving between products or of a particular taught procedure succeeding later. No claim of skill portability, quality or automatic model training.",
+      "examples": [
+        {
+          "agentId": "grok-bot",
+          "categoryId": "managed",
+          "how": "Grok Bot can save skills and notes from chat to Library; a documented private-library path can load saved skills when its computer is unavailable.",
+          "limitations": "Authoring is documented for Desktop 1.2.0+ and private-library reuse for Desktop 1.11.1+ with a saved skill and eligible access. Does not establish export or a universal skill schema.",
+          "refs": [
+            {
+              "recordId": "grok-bot-c315-v2-leaf-skill-authoring",
+              "agentId": "grok-bot",
+              "targetId": "skill-authoring",
+              "pathKey": "grok-bot-skill-authoring"
+            },
+            {
+              "recordId": "cee-remaining-grok-bot-skill-reuse",
+              "agentId": "grok-bot",
+              "targetId": "skill-reuse",
+              "pathKey": "remaining-breadth-skill-reuse"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Hermes can create reusable skill files through skill_manage; a user can invoke a named installed skill as a slash command to load its procedure for an applicable task.",
+          "limitations": "Requires installation and relevant enabled toolset, with approval/scanner settings that may restrict creation; reuse requires a relevant installed skill. Not a quality or compatibility guarantee.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-skill-authoring",
+              "agentId": "hermes",
+              "targetId": "skill-authoring",
+              "pathKey": "official-v2-leaf-skill-authoring"
+            },
+            {
+              "recordId": "hermes-cee09-skill-reuse",
+              "agentId": "hermes",
+              "targetId": "skill-reuse",
+              "pathKey": "cee09-skill-reuse"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Lindy allows recording or uploading a screen walkthrough, reviewing it and saving a reusable skill; a later applicable request can use an existing saved skill.",
+          "limitations": "Reuse requires a previously created applicable skill. The documented user-directed workflow does not establish artifact modification, export or arbitrary procedure execution.",
+          "refs": [
+            {
+              "recordId": "lindy-c317-v2-leaf-skill-authoring",
+              "agentId": "lindy",
+              "targetId": "skill-authoring",
+              "pathKey": "official-v2-leaf-skill-authoring"
+            },
+            {
+              "recordId": "cee-remaining-breadth-lindy-skill-reuse-01",
+              "agentId": "lindy",
+              "targetId": "skill-reuse",
+              "pathKey": "cee-remaining-breadth-lindy-skill-reuse"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "knowledge-use-existing-business-information",
+      "domainId": "knowledge-management",
+      "relatedDomainIds": [],
+      "headline": "Bring existing records into new work",
+      "enabledBehavior": "Use relevant information from connected services or synced notes to supply context for a particular task.",
+      "significance": "A user can work from existing records instead of manually gathering all the relevant information first.",
+      "contrast": "Duet can use connected billing information in a draft; Khoj can draw from synced notes in research; Town can retrieve connected customer records and call transcripts when researching a person.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These are different documented retrieval contexts, not proof of interchangeable connectors, general retrieval architecture, accuracy or successful end-to-end work.",
+      "examples": [
+        {
+          "agentId": "duet",
+          "categoryId": "managed",
+          "how": "Duet retrieves current unpaid invoices from connected Stripe and uses the data to draft reminders for review.",
+          "limitations": "Requires approved Stripe connector access and relevant invoice data; this is drafting for review, not sending reminders or a general vector/graph retrieval system.",
+          "refs": [
+            {
+              "recordId": "cee-high-duet-rag",
+              "agentId": "duet",
+              "targetId": "rag",
+              "pathKey": "high-breadth-rag"
+            }
+          ]
+        },
+        {
+          "agentId": "khoj",
+          "categoryId": "self-hosted",
+          "how": "Khoj 2.0 Research Mode draws from notes, web and code; retrieved documents provide context and links to underlying notes.",
+          "limitations": "Requires syncing notes through a supported client for local document retrieval. Web search may require a configured provider. No general embeddings or graph retrieval claim.",
+          "refs": [
+            {
+              "recordId": "khoj-cee07-rag",
+              "agentId": "khoj",
+              "targetId": "rag",
+              "pathKey": "cee07-rag"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Townie retrieves Salesforce CRM records and Gong call transcripts when researching a person.",
+          "limitations": "Requires authorized Salesforce and Gong connections. Scoped to person research, not arbitrary app retrieval or tested research quality.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-town-rag-01",
+              "agentId": "town",
+              "targetId": "rag",
+              "pathKey": "cee-high-breadth-town-rag"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "persistence-work-beyond-foreground",
+      "domainId": "persistence",
+      "relatedDomainIds": [],
+      "headline": "Let work progress outside the immediate interaction",
+      "enabledBehavior": "Choose a documented route that allows work to progress outside the immediate interaction.",
+      "significance": "This gives users options for stepping away from longer work or keeping a conversation responsive, depending on the runtime.",
+      "contrast": "Duet describes cloud work continuing after the app closes; Hermes describes background delegation within eligible sessions; Lindy describes Gmail inbox preparation before the user opens Gmail.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These are scoped examples, not guarantees of task completion, indefinite execution, host-off execution or recovery from interruption.",
+      "examples": [
+        {
+          "agentId": "duet",
+          "categoryId": "managed",
+          "how": "Let an already-started task run on Duet’s cloud computer after closing the app.",
+          "limitations": "Requires an eligible paid Claude account in supported countries, excluding EEA, UK and Switzerland; usage limits apply and a task can pause for input.",
+          "refs": [
+            {
+              "recordId": "duet-c315-v2-leaf-background-execution",
+              "agentId": "duet",
+              "targetId": "background-execution",
+              "pathKey": "duet-background-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Delegate a task in the background and continue interacting in the parent conversation; a handle is returned and the result arrives later.",
+          "limitations": "Requires a configured Hermes installation and eligible top-level foreground session able to receive a later message. One-shot, cron, Kanban, stateless API and inline gateway contexts or a full pool wait instead. Host and session durability varies.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-background-execution",
+              "agentId": "hermes",
+              "targetId": "background-execution",
+              "pathKey": "official-v2-leaf-background-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Have inbox messages labeled and drafts prepared before opening Gmail, with a morning recap of overnight inbox handling.",
+          "limitations": "Requires Gmail access and Lindy Chrome extension; limited to the documented inbox workflow, not arbitrary background tasks.",
+          "refs": [
+            {
+              "recordId": "cee-depth-lindy-background-execution-01",
+              "agentId": "lindy",
+              "targetId": "background-execution",
+              "pathKey": "cee-depth-lindy-background-execution"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-c",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "governance-set-approval-boundaries",
+      "domainId": "governance",
+      "relatedDomainIds": [],
+      "headline": "Choose which actions need a person to say yes",
+      "enabledBehavior": "Set supported permission or approval boundaries so selected actions require a user decision rather than proceeding solely on the agent’s request.",
+      "significance": "The user can tailor the point of intervention to the interface or tool the documented control applies to.",
+      "contrast": "Dots exposes app- and action-specific controls, Hermes exposes an explicit per-tool ask policy, and Lindy offers configured action approval in a Slack thread.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These are bounded user controls, not a guarantee against unauthorized action, a general security boundary, or proof every agent in a category behaves this way.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Choose which apps the dot may access and set action-specific allow, approval or block preferences.",
+          "limitations": "Eligible agent access. Scoped app/action controls alongside mandatory safeguards; no universal enforcement or runtime validation.",
+          "refs": [
+            {
+              "recordId": "cee-high-dots-permission-controls",
+              "agentId": "dots",
+              "targetId": "permission-controls",
+              "pathKey": "high-breadth-permission-controls"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Configure a matching tool ask rule requiring an authorized human to approve a matching invocation before it executes.",
+          "limitations": "Attended context and explicit configured rule required; unattended matching invocations block, restrictive deny rules may override, and exact-call approvals can suppress repeated prompts. Not OS isolation.",
+          "refs": [
+            {
+              "recordId": "hermes-cee03-approval-gates-configured-tool-confirmation",
+              "agentId": "hermes",
+              "targetId": "approval-gates",
+              "pathKey": "cee03-configured-tool-confirmation"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Select actions Lindy may perform autonomously and actions requiring approval in the Slack thread.",
+          "limitations": "Connected Slack and configured approval choices required; approvals scoped to Slack actions, not every action or all channels.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-lindy-approval-gates-01",
+              "agentId": "lindy",
+              "targetId": "approval-gates",
+              "pathKey": "cee-high-breadth-lindy-approval-gates"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-c",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "knowledge-trace-the-origin",
+      "domainId": "knowledge-management",
+      "relatedDomainIds": [],
+      "headline": "Trace a result back to its source",
+      "enabledBehavior": "Inspect source attribution alongside a response or report where the documented output includes it.",
+      "significance": "The reader has a route to check which record or passage a particular answer draws on, instead of treating the whole answer as unexplained.",
+      "contrast": "Duet may identify the origin of a number or summary; OpenClaw Deep Research can include source conflicts and gaps in a cited report; Lindy Brain includes a source with a retrieved answer.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "Source attribution does not establish that every claim is cited, evidence is correct, references are complete, or any answer passed an accuracy test.",
+      "examples": [
+        {
+          "agentId": "duet",
+          "categoryId": "managed",
+          "how": "Duet identifies an email, file or spreadsheet behind a disclosed number or summary when it judges attribution useful.",
+          "limitations": "Requires access to the source used. Attribution is conditional, not guaranteed for every claim.",
+          "refs": [
+            {
+              "recordId": "cee-high-duet-source-citations",
+              "agentId": "duet",
+              "targetId": "source-citations",
+              "pathKey": "high-breadth-source-citations"
+            }
+          ]
+        },
+        {
+          "agentId": "openclaw",
+          "categoryId": "self-hosted",
+          "how": "OpenClaw Deep Research in version 2026.11.10 returns cited reports with side-by-side quoted conflicting sources and unresolved gaps.",
+          "limitations": "Requires applicable web tools and source access or supplied files; scoped to this research-report mode.",
+          "refs": [
+            {
+              "recordId": "openclaw-cee07-source-citations",
+              "agentId": "openclaw",
+              "targetId": "source-citations",
+              "pathKey": "cee07-source-citations"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Lindy Brain checks stored files to answer a question and includes the supporting source.",
+          "limitations": "Requires authorized Brain files; does not establish citation precision or source attribution for all outputs.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-lindy-source-citations-01",
+              "agentId": "lindy",
+              "targetId": "source-citations",
+              "pathKey": "cee-high-breadth-lindy-source-citations"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "memory-reuse-facts-and-preferences",
+      "domainId": "memory",
+      "relatedDomainIds": [],
+      "headline": "Carry familiar facts and preferences into later work",
+      "enabledBehavior": "Retain specific facts or preferences for reuse in subsequent tasks or interactions.",
+      "significance": "Where the documented memory applies, a user can avoid restating the same context in each new request.",
+      "contrast": "Dots reuses content preferences; Hermes keeps environment facts and personal preferences in durable memory files; Town saves a specific conferencing preference for later scheduling.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These examples illustrate different kinds of retained information, not arbitrary lifelong memory, equivalent retention or broad memory-editing access.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Dots can learn preferred audiences, editorial style and creative standards through interaction and feedback, then apply those preferences to later content.",
+          "limitations": "Requires eligible agent access; does not establish general knowledge retrieval or direct editing of private memory artifacts.",
+          "refs": [
+            {
+              "recordId": "cee-high-dots-semantic-memory",
+              "agentId": "dots",
+              "targetId": "semantic-memory",
+              "pathKey": "high-breadth-semantic-memory"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Hermes keeps environment facts and learned conventions in MEMORY.md and user facts or preferences in USER.md; those facts and preferences are injected into the session prompt at session start.",
+          "limitations": "Requires enabled built-in memory; bounded character budget and session snapshot behavior apply. This is file-based facts/preferences, not vector retrieval.",
+          "refs": [
+            {
+              "recordId": "hermes-cee07-semantic-memory",
+              "agentId": "hermes",
+              "targetId": "semantic-memory",
+              "pathKey": "cee07-semantic-memory"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Town saves a conferencing preference and applies it on a later scheduling request.",
+          "limitations": "Requires a saved conferencing preference; specific scheduling behavior, not general personal memory.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-town-semantic-memory-01",
+              "agentId": "town",
+              "targetId": "semantic-memory",
+              "pathKey": "cee-high-breadth-town-semantic-memory"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "memory-revisit-a-specific-previous-decision",
+      "domainId": "memory",
+      "relatedDomainIds": [],
+      "headline": "Revisit a specific earlier conversation or decision",
+      "enabledBehavior": "Retrieve a retained episode, supporting excerpt or originating call rather than relying only on a general remembered preference.",
+      "significance": "A researcher can distinguish retrieving the context of what happened from merely reusing a saved fact.",
+      "contrast": "OpenClaw Knowledge can link recorded work decisions to supporting excerpts; Hermes searches retained conversation sessions; Lindy can retrieve the decision from a named previous meeting.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "The reviewed paths here establish only captured work events, retained conversations or filed meetings. No comparable managed example was established for this exact episode-retrieval leaf; that is an evidence gap, not an exclusion.",
+      "examples": [
+        {
+          "agentId": "openclaw",
+          "categoryId": "self-hosted",
+          "how": "With opt-in Knowledge enabled, OpenClaw 2026.11.10 can record work decisions and commitments with supporting excerpts and link earlier decisions to contextual sources in a project timeline.",
+          "limitations": "Requires Knowledge memory provider and relevant work evidence captured. Does not imply automatic capture of all experiences.",
+          "refs": [
+            {
+              "recordId": "openclaw-cee07-episodic-memory",
+              "agentId": "openclaw",
+              "targetId": "episodic-memory",
+              "pathKey": "cee07-episodic-memory"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Hermes uses built-in session_search to find earlier messages and surrounding context from a specific retained session.",
+          "limitations": "Requires the relevant prior session in state.db; the search may be lexical, not a general real-world episode archive.",
+          "refs": [
+            {
+              "recordId": "hermes-cee07-episodic-memory",
+              "agentId": "hermes",
+              "targetId": "episodic-memory",
+              "pathKey": "cee07-episodic-memory"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Lindy can answer a question about a named prior meeting and return the decision together with the source call.",
+          "limitations": "Requires Lindy to have attended and filed the meeting plus authorized folder access; not arbitrary personal-event recall.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-lindy-episodic-memory-01",
+              "agentId": "lindy",
+              "targetId": "episodic-memory",
+              "pathKey": "cee-high-breadth-lindy-episodic-memory"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "reasoning-see-a-plan-or-assign-a-job",
+      "domainId": "reasoning",
+      "relatedDomainIds": [],
+      "headline": "Distinguish a visible plan from an ongoing assignment",
+      "enabledBehavior": "Have the agent formulate a plan for a task or request a separate implementation plan before taking action.",
+      "significance": "Planning can give the user something explicit to inspect; a plan-only mode can separate deciding the approach from executing it.",
+      "contrast": "Gemini Task shows planned steps in its preview work panel; Perplexity Teammates plans an assigned ongoing job and follows through; Hermes plan mode instead writes an implementation plan without executing it.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These are different planning surfaces and assignments, not evidence of plan quality, reliable execution or an approval gate for every task. No qualifying emerging example was established for this exact task-planning leaf.",
+      "examples": [
+        {
+          "agentId": "spark",
+          "categoryId": "managed",
+          "how": "Gemini Task (formerly Spark), in preview, displays intended work and planned steps after task submission.",
+          "limitations": "Eligible personal account, Task access, history enabled, age 18+ and a supported region are required. No planning-quality or runtime assurance.",
+          "refs": [
+            {
+              "recordId": "cee-depth-spark-task-planning",
+              "agentId": "spark",
+              "targetId": "task-planning",
+              "pathKey": "depth-task-planning"
+            }
+          ]
+        },
+        {
+          "agentId": "perplexity",
+          "categoryId": "managed",
+          "how": "A Perplexity Teammate plans an assigned continuous job and follows through toward a reviewable result.",
+          "limitations": "Requires Max on web, Teammate setup and an assigned ongoing job; no deterministic plan schema or quality guarantee.",
+          "refs": [
+            {
+              "recordId": "cee-depth-perplexity-task-planning",
+              "agentId": "perplexity",
+              "targetId": "task-planning",
+              "pathKey": "depth-task-planning"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Hermes built-in plan mode inspects context and saves a Markdown implementation plan rather than executing it.",
+          "limitations": "Requires Hermes CLI or supported chat interface; writing the plan does not carry it out.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-task-planning",
+              "agentId": "hermes",
+              "targetId": "task-planning",
+              "pathKey": "official-v2-leaf-task-planning"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "reasoning-define-decision-boundaries",
+      "domainId": "reasoning",
+      "relatedDomainIds": [],
+      "headline": "Specify boundaries for a particular decision",
+      "enabledBehavior": "Use an explicit rule or setting to frame a specific class of actions rather than leaving the criterion unspecified.",
+      "significance": "The user can distinguish policy choices such as approvals, scheduling criteria and credential boundaries from a general claim of reasoning intelligence.",
+      "contrast": "Dots Custom Rules configure whether particular actions are allowed or need approval; Town lets a user configure how meeting-time options are offered; Alien checks whether a stored credential use matches its permitted domain.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These are purpose-specific decisions, not general rule engines or audited safety guarantees. A comparable self-hosted decision-rules path was not established in this reviewed leaf inventory.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Dots Custom Rules set whether a particular action is allowed, blocked or needs approval.",
+          "limitations": "Requires eligible Dot access and defined Custom Rules; built-in safeguards still apply. Not a general programmable decision engine.",
+          "refs": [
+            {
+              "recordId": "cee-high-dots-decision-rules",
+              "agentId": "dots",
+              "targetId": "decision-rules",
+              "pathKey": "high-breadth-decision-rules"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Town scheduling settings specify the number of meeting options, day distribution and how distinct, flexible or back-to-back options are offered.",
+          "limitations": "Requires configuring scheduling time-offer preferences; this is a scheduling rule, not a general decision engine.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-town-decision-rules-01",
+              "agentId": "town",
+              "targetId": "decision-rules",
+              "pathKey": "cee-high-breadth-town-decision-rules"
+            }
+          ]
+        },
+        {
+          "agentId": "alien",
+          "categoryId": "emerging",
+          "how": "Alien checks a credential use against its approved purpose and domain before filling from the vault, refusing the documented out-of-domain case.",
+          "limitations": "Requires an authorized stored credential. Documentary scope is this vault check, not independently tested credential safety.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-alien-decision-rules-01",
+              "agentId": "alien",
+              "targetId": "decision-rules",
+              "pathKey": "cee-high-breadth-alien-decision-rules"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "learning-retain-corrections-to-a-task",
+      "domainId": "learning",
+      "relatedDomainIds": [],
+      "headline": "Carry a correction forward to future work",
+      "enabledBehavior": "Apply documented feedback mechanisms to revise a reusable procedure or retain a corrected classification choice in a bounded workflow.",
+      "significance": "This distinguishes reusing unchanged instructions from a mechanism that can reflect a correction or replacement approach in later work.",
+      "contrast": "Hermes can revise skills through enabled background review, Nod preview can update an automatically learned procedure when an alternative works, and Lindy remembers a corrected Gmail sorting label.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "This compares scope-specific correction mechanisms, not measured improvement, model-weight learning or arbitrary self-optimization. The reviewed paths do not establish a matching managed example of procedure refinement.",
+      "examples": [
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "With background skill review enabled, Hermes can use observed corrections and tool failure/recovery signals to revise skills; review cadence is configurable.",
+          "limitations": "Feature can be disabled; observed corrections do not guarantee improved performance.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-feedback-refinement",
+              "agentId": "hermes",
+              "targetId": "feedback-refinement",
+              "pathKey": "official-v2-leaf-feedback-refinement"
+            }
+          ]
+        },
+        {
+          "agentId": "nod",
+          "categoryId": "self-hosted",
+          "how": "Nod 0.10.15 (preview) can update an automatically learned bot skill across chats when a task procedure stops working and a replacement approach is found.",
+          "limitations": "Requires an automatically learned skill with failed steps; user-authored or edited skills remain unchanged, and this is not model-weight learning.",
+          "refs": [
+            {
+              "recordId": "nod-cee05-feedback-refinement",
+              "agentId": "nod",
+              "targetId": "feedback-refinement",
+              "pathKey": "cee05-feedback-refinement"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Lindy can remember a user-corrected label in its automatic Gmail sorting workflow for subsequent labeling.",
+          "limitations": "Requires authorized Gmail and Lindy Chrome extension. Scope is remembering a label correction, not editing arbitrary reusable skills.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-breadth-lindy-experience-accumulation-01",
+              "agentId": "lindy",
+              "targetId": "experience-accumulation",
+              "pathKey": "cee-remaining-breadth-lindy-experience-accumulation"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-a",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "execution-browser-work-and-human-control",
+      "domainId": "execution",
+      "headline": "Operate websites with options for human supervision or handoff",
+      "enabledBehavior": "Work can include clicking or typing in a website, with some documented browser paths offering a user handoff or live view.",
+      "significance": "Compare where browser work runs and whether a person can supervise or take over a documented browser session.",
+      "contrast": "Dots uses a cloud browser with user takeover; OpenClaw offers handoff in supported Gateway-hosted tabs; Town provides a live browser view for page interaction. These are named examples rather than category-wide capabilities.",
+      "limitations": "Authorized website access and documented browser constraints apply; the Town live-view example does not establish a takeover mechanism. No comparative browser coverage, safety or completion reliability is established.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Operate websites in a cloud browser; the user can view the browser, take over, and return control.",
+          "limitations": "Requires an active personal Dot, eligible ChatGPT Pro access and supported region; sign-in, site blocking and safety gates still apply.",
+          "refs": [
+            {
+              "recordId": "dots-c310-v2-leaf-browser-execution",
+              "agentId": "dots",
+              "targetId": "browser-execution",
+              "pathKey": "dots-browser-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "openclaw",
+          "categoryId": "self-hosted",
+          "how": "Use agent-controlled Gateway-hosted browser tabs for clicks and typing and pause agent interactions during a human handoff.",
+          "limitations": "Documented in 2026.11.10 for supported Gateway-hosted tabs; authorized browser tool and account access; human sign-in or sensitive steps may require takeover.",
+          "refs": [
+            {
+              "recordId": "openclaw-cee05-browser-execution",
+              "agentId": "openclaw",
+              "targetId": "browser-execution",
+              "pathKey": "cee05-browser-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Open and interact with web pages in a live browser view.",
+          "limitations": "Authorized access needed for sites requiring sign-in; live browser operation not tested; no assertion of takeover.",
+          "refs": [
+            {
+              "recordId": "town-c317-v2-leaf-browser-execution",
+              "agentId": "town",
+              "targetId": "browser-execution",
+              "pathKey": "official-v2-leaf-browser-execution"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "reviewed",
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-b"
+    },
+    {
+      "id": "execution-work-with-permitted-files",
+      "domainId": "execution",
+      "headline": "Use and change work files within documented access boundaries",
+      "enabledBehavior": "An agent can work on specified files or document collections rather than only produce text in chat.",
+      "significance": "The location of the documents and the permitted operations determine which work can be performed and which access must be granted.",
+      "contrast": "Spark operates on connected Drive files and Docs; Hermes supplies file reading and patching tools in its configured environment; Town finds or creates documents in authorized Microsoft libraries. These are different named access scopes, not exclusive category features.",
+      "limitations": "Do not infer unrestricted filesystem access, full document-editor functionality, sharing authority, arbitrary file changes or a complete workflow from these scoped routes.",
+      "examples": [
+        {
+          "agentId": "spark",
+          "categoryId": "managed",
+          "how": "Search, read, rename or delete supported connected Drive files; edit Google Docs with authorization.",
+          "limitations": "Personal Google account, age 18+, history enabled, supported Task region and connected Workspace; shared edits require confirmation; no arbitrary local filesystem access.",
+          "refs": [
+            {
+              "recordId": "spark-c315-v2-leaf-file-operations",
+              "agentId": "spark",
+              "targetId": "file-operations",
+              "pathKey": "spark-file-operations"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Read files or patch files through the included file-operation tools.",
+          "limitations": "Requires installed Hermes and enabled applicable toolset; backend permissions govern the actual files accessible.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-file-operations",
+              "agentId": "hermes",
+              "targetId": "file-operations",
+              "pathKey": "official-v2-leaf-file-operations"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Find and create documents in OneDrive or SharePoint after enabling the connected Microsoft account.",
+          "limitations": "Limited to named connected libraries; organization admin approval may be required.",
+          "refs": [
+            {
+              "recordId": "town-c317-v2-leaf-file-operations",
+              "agentId": "town",
+              "targetId": "file-operations",
+              "pathKey": "official-v2-leaf-file-operations"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "reviewed",
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-b"
+    },
+    {
+      "id": "integration-bring-tools-to-the-agent",
+      "domainId": "integration",
+      "headline": "Give the agent access to tools offered by another system",
+      "enabledBehavior": "A configured MCP connection can make an external system’s offered data or tools available to the agent.",
+      "significance": "Compare where external tools are configured, how access is granted, and whether the documented path is a remote or hosted connection.",
+      "contrast": "Perplexity Computer accepts a user-provided remote MCP server; Hermes discovers callable tools from configured servers; Lindy turns tools of an authorized hosted MCP server into actions.",
+      "limitations": "Each example depends on a compatible, authorized server and its offered tools. MCP client capability is not server hosting, access to arbitrary services, unrestricted tool invocation or verified workflow completion.",
+      "examples": [
+        {
+          "agentId": "perplexity",
+          "categoryId": "managed",
+          "how": "Use data or tools in Computer workflows through a user-provided remote MCP server.",
+          "limitations": "Pro, Max or Enterprise; remote server URL, supported authentication and external server authorization, with admin controls where applicable; local MCP client or server hosting is not established.",
+          "refs": [
+            {
+              "recordId": "cee-depth-perplexity-mcp-client",
+              "agentId": "perplexity",
+              "targetId": "mcp-client",
+              "pathKey": "depth-mcp-client"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Discover configured MCP server tools and expose them to the agent as callable tools.",
+          "limitations": "Configured server and authorization required; server authentication, filters and availability apply; not MCP server mode.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-mcp-client",
+              "agentId": "hermes",
+              "targetId": "mcp-client",
+              "pathKey": "official-v2-leaf-mcp-client"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Connect an authorized hosted MCP server and turn its exposed tools into agent actions.",
+          "limitations": "Hosted MCP client route; server authorization and sharing settings apply; no universal tool support.",
+          "refs": [
+            {
+              "recordId": "lindy-c317-v2-leaf-mcp-client",
+              "agentId": "lindy",
+              "targetId": "mcp-client",
+              "pathKey": "official-v2-leaf-mcp-client"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "reviewed",
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-b"
+    },
+    {
+      "id": "integration-invoke-an-agent-from-another-app",
+      "domainId": "integration",
+      "headline": "Provide an entry point for another application to ask the agent for work",
+      "enabledBehavior": "A documented API or MCP-server path can let an authorized external client communicate with the agent.",
+      "significance": "Integration design must distinguish an external client calling an agent from an agent calling external tools; interfaces and authorization requirements differ.",
+      "contrast": "Grok Bot offers an inbound API conversation; Hermes can expose a configurable endpoint for compatible frontends; Town exposes its assistant to authorized MCP-capable apps.",
+      "limitations": "The three routes use different interfaces and permissions. Do not infer protocol interchangeability, arbitrary API creation, universal MCP server hosting, unrestricted client access, or end-to-end success.",
+      "examples": [
+        {
+          "agentId": "grok-bot",
+          "categoryId": "managed",
+          "how": "Let a client talk to a Grok Bot through its API; a connector requiring sign-in can return a private sign-in link in that conversation.",
+          "limitations": "Eligible Bot API access required; this is inbound API conversation, not generic outbound REST support.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-grok-bot-api-integration",
+              "agentId": "grok-bot",
+              "targetId": "api-integration",
+              "pathKey": "remaining-breadth-api-integration"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Enable the compatible API endpoint for frontends and request a final response or streamed progress.",
+          "limitations": "Requires enabled API server and running gateway, configured model/tool backends, authorized compatible client and valid scoped API key; not arbitrary API creation.",
+          "refs": [
+            {
+              "recordId": "hermes-cee09-api-integration",
+              "agentId": "hermes",
+              "targetId": "api-integration",
+              "pathKey": "cee09-api-integration"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Allow authorized MCP-capable clients to ask Town questions and hand it work.",
+          "limitations": "Paid Town plan and client authorization needed; documented Starter limit up to two tools, Pro and above (including Business) up to 20; no arbitrary endpoint hosting.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-breadth-town-mcp-server-01",
+              "agentId": "town",
+              "targetId": "mcp-server",
+              "pathKey": "cee-remaining-breadth-town-mcp-server"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "reviewed",
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-b"
+    },
+    {
+      "id": "automation-respond-to-specified-events",
+      "domainId": "automation",
+      "headline": "Start a task when a relevant event arrives, not only on a clock",
+      "enabledBehavior": "A task can be configured to start after a specified non-clock event, through the product’s documented trigger or external service connection.",
+      "significance": "A product’s supported event types, connections and setup determine which changes can initiate work; a specific event example does not imply a general event bus.",
+      "contrast": "Spark documents a delayed-flight event; Hermes documents authenticated webhook routes for external-service events; Town documents sessions triggered by incoming email.",
+      "limitations": "No arbitrary event source, universal connector, response timing, automatic completion or real-world reliability established. Each route is restricted to the documented compatible event and user authorization.",
+      "examples": [
+        {
+          "agentId": "spark",
+          "categoryId": "managed",
+          "how": "Run a defined task after a supported event such as a delayed flight.",
+          "limitations": "Personal Google account, age 18+, history enabled and supported Task region; no arbitrary event interface established.",
+          "refs": [
+            {
+              "recordId": "spark-c315-v2-leaf-event-execution",
+              "agentId": "spark",
+              "targetId": "event-execution",
+              "pathKey": "spark-event-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Start Hermes when a compatible external-service event reaches a configured webhook route, and optionally route its response.",
+          "limitations": "Running gateway with enabled webhook adapter, configured event route and HMAC secret, and compatible sender; destination access and external credentials are separate.",
+          "refs": [
+            {
+              "recordId": "hermes-cee05-event-execution",
+              "agentId": "hermes",
+              "targetId": "event-execution",
+              "pathKey": "cee05-event-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Create a Personal Assistant session triggered by incoming email.",
+          "limitations": "Requires connected mail and an incoming-email trigger configuration; no claim of arbitrary event sources.",
+          "refs": [
+            {
+              "recordId": "town-c317-v2-leaf-event-execution",
+              "agentId": "town",
+              "targetId": "event-execution",
+              "pathKey": "official-v2-leaf-event-execution"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "reviewed",
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-b"
+    },
+    {
+      "id": "orchestration-distinct-roles-and-configurations",
+      "domainId": "orchestration",
+      "headline": "Define distinct agent roles and configurations rather than using one generic remit",
+      "enabledBehavior": "Named agent configurations can represent different responsibilities, personas or tools, within the documented product-specific settings.",
+      "significance": "Role assignment and environment separation are different design decisions. The documented profile settings determine what can be differentiated.",
+      "contrast": "Grok Bot lets Team Bot managers set the identity and description; Hermes profiles configure distinct homes, persona, model and tools; NanoClaw configures instructions, memory and container per group. These named examples vary in depth of profile configuration.",
+      "limitations": "No conclusion about category-wide role availability, OS security isolation, independent credentials, access-policy enforcement or concurrent worker execution. Emerging agents have no example in this finding; that is not a negative capability conclusion.",
+      "examples": [
+        {
+          "agentId": "grok-bot",
+          "categoryId": "managed",
+          "how": "Configure a Team Bot’s identity, title and description.",
+          "limitations": "Owner or manager of the Team Bot; documented connected Slack management route; identity and descriptive remit only, not isolated worker execution or role-enforced access.",
+          "refs": [
+            {
+              "recordId": "cee-high-grok-bot-agent-profiles",
+              "agentId": "grok-bot",
+              "targetId": "agent-profiles",
+              "pathKey": "high-breadth-agent-profiles"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Select configured agent profiles with distinct homes, configuration, persona, model and tools.",
+          "limitations": "Local Hermes installation and configured profiles required; distinct config does not by itself prove sandboxing or independent credentials.",
+          "refs": [
+            {
+              "recordId": "hermes-cee07-agent-profiles",
+              "agentId": "hermes",
+              "targetId": "agent-profiles",
+              "pathKey": "cee07-agent-profiles"
+            }
+          ]
+        },
+        {
+          "agentId": "nanoclaw",
+          "categoryId": "self-hosted",
+          "how": "Set distinct instructions, memory and container per configured group, with provider configuration and available templates.",
+          "limitations": "Requires configured NanoClaw group or local template; no inference of separate runtime concurrency.",
+          "refs": [
+            {
+              "recordId": "nanoclaw-cee07-agent-profiles",
+              "agentId": "nanoclaw",
+              "targetId": "agent-profiles",
+              "pathKey": "cee07-agent-profiles"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "reviewed",
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-b"
+    },
+    {
+      "id": "orchestration-specialized-task-handoff",
+      "domainId": "orchestration",
+      "headline": "Hand scoped work to a different agent and incorporate its result",
+      "enabledBehavior": "A documented agent-to-agent handoff can separate parts of a task, and in some paths the child’s result is returned to the originating agent or incorporated into a named output.",
+      "significance": "Distinguish explicitly delegated subtasks and returned results from mere profile creation or coordination; handoff is not proof of parallel execution.",
+      "contrast": "Manus Cue documents an invite-only chained venue-research example; Hermes delegates goals and context to workers that summarize back; Town routes person-focused research to a research subagent and incorporates email analysis in the Daily Work Summary.",
+      "limitations": "These are scoped examples only, including Cue beta/preview. No generalized arbitrary assignment, security isolation, concurrency, throughput, or verified end-to-end workflow claim.",
+      "examples": [
+        {
+          "agentId": "manus-cue",
+          "categoryId": "managed",
+          "how": "In the documented Cue collaboration example, distinct agents hand venue research into a shortlist and recommendation deck.",
+          "limitations": "Beta/preview; Cue invite and account, multiple Cue agents in group; no claim every task works that way or runs concurrently.",
+          "refs": [
+            {
+              "recordId": "cee-depth-manus-cue-agent-delegation",
+              "agentId": "manus-cue",
+              "targetId": "agent-delegation",
+              "pathKey": "depth-agent-delegation"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Send a goal and context to a distinct worker using the delegation tool and return a summary to the parent.",
+          "limitations": "Installed Hermes and applicable toolset; delegation settings constrain tool and execution privileges.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-agent-delegation",
+              "agentId": "hermes",
+              "targetId": "agent-delegation",
+              "pathKey": "official-v2-leaf-agent-delegation"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Route person-focused requests to a research subagent; the documented Daily Work Summary incorporates its email analysis.",
+          "limitations": "Townie personal assistant and connected mail for summary; only documented research delegation, not generalized arbitrary delegation or parallel execution.",
+          "refs": [
+            {
+              "recordId": "cee-depth-town-agent-delegation-01",
+              "agentId": "town",
+              "targetId": "agent-delegation",
+              "pathKey": "cee-depth-town-agent-delegation"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "reviewed",
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-b"
+    },
+    {
+      "id": "persistence-specific-resume-routes",
+      "domainId": "persistence",
+      "relatedDomainIds": [],
+      "headline": "Continue through a supported interruption rather than start over",
+      "enabledBehavior": "Hand back a browser task or recover a specifically retained research or delegated job when the documented continuation conditions are met.",
+      "significance": "It matters which interruption the agent can handle: user hand-back, gateway restart and interrupted delegated work are different recovery situations.",
+      "contrast": "Duet describes continuing the same cloud browser state after manual control returns; OpenClaw retains eligible research jobs across gateway restart; Hermes offers an opt-in automatic continuation path for eligible background children.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These are not interchangeable recovery mechanisms or proof of arbitrary crash recovery. No inference about emerging agents is made from missing or unselected evidence.",
+      "examples": [
+        {
+          "agentId": "duet",
+          "categoryId": "managed",
+          "how": "Return control of the active cloud-browser task to Duet after taking over; it continues from the page state you left.",
+          "limitations": "Eligible Duet plan and supported country, active browser task and return of same browser control required; not arbitrary crash recovery or state-loss recovery.",
+          "refs": [
+            {
+              "recordId": "cee-depth-duet-task-resumption",
+              "agentId": "duet",
+              "targetId": "task-resumption",
+              "pathKey": "depth-task-resumption"
+            }
+          ]
+        },
+        {
+          "agentId": "openclaw",
+          "categoryId": "self-hosted",
+          "how": "Recover eligible portable-engine Deep Research work and operation receipts after gateway restart, using resume, status and result actions.",
+          "limitations": "Version-scoped 2026.11.10; seven-day retention and per-conversation limits. Does not establish arbitrary reasoning checkpoint recovery or all other research engines.",
+          "refs": [
+            {
+              "recordId": "openclaw-cee09-durable-checkpoints",
+              "agentId": "openclaw",
+              "targetId": "durable-checkpoints",
+              "pathKey": "cee09-durable-checkpoints"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Enable automatic delegation resumption so the gateway can resume eligible interrupted background children in the retained child conversation and worktree.",
+          "limitations": "Disabled by default; configured gateway, valid eligible child and retained worktree required. Nested children, deliberate stops and permanent failures excluded; deadline and two attempts bound retries. Do not assume unknown external side effects are safe to repeat.",
+          "refs": [
+            {
+              "recordId": "hermes-cee03-task-resumption-automatic-child-resume",
+              "agentId": "hermes",
+              "targetId": "task-resumption",
+              "pathKey": "cee03-automatic-child-resume"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-c",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "system-creation-working-app-artifacts",
+      "domainId": "system-creation",
+      "relatedDomainIds": [],
+      "headline": "Ask for a working tool, not just a description",
+      "enabledBehavior": "Request an application artifact of the kind supported by a named product: an in-app tracker, a hosted web app, or a linked internal application.",
+      "significance": "The resulting artifact type and where it operates determine what users can do with it; a tool inside an agent surface is not the same as a hosted app.",
+      "contrast": "Muse describes a personalized in-app tracker or planner, Grok Bot a hosted web app with database and sign-in and Lindy a linked internal app that stores data. These are specific documented build paths.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These examples are not independent build or deployment tests, and do not establish arbitrary infrastructure access, portability, secure implementation, or lack of comparable self-hosted paths.",
+      "examples": [
+        {
+          "agentId": "muse",
+          "categoryId": "managed",
+          "how": "Describe a tracker or planner that runs in Muse and stays updated; pin the resulting space in the app.",
+          "limitations": "Eligible Muse access in EU rollout. In-app tool only; not general deployable web apps or exportable code.",
+          "refs": [
+            {
+              "recordId": "cee-depth-muse-app-creation",
+              "agentId": "muse",
+              "targetId": "app-creation",
+              "pathKey": "depth-app-creation"
+            }
+          ]
+        },
+        {
+          "agentId": "grok-bot",
+          "categoryId": "managed",
+          "how": "Describe a working hosted web app with database and sign-in; use the Publish card for publishing.",
+          "limitations": "Eligible account and desktop 1.10.0+; security check before live publishing. No generic infrastructure specifications.",
+          "refs": [
+            {
+              "recordId": "grok-bot-c315-v2-leaf-app-creation",
+              "agentId": "grok-bot",
+              "targetId": "app-creation",
+              "pathKey": "grok-bot-app-creation"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Build a working internal application with stored data and its own link, with subsequent editable versions.",
+          "limitations": "Limited to Lindy Apps; connected external tools require permissions. No independent runtime test.",
+          "refs": [
+            {
+              "recordId": "lindy-c317-v2-leaf-app-creation",
+              "agentId": "lindy",
+              "targetId": "app-creation",
+              "pathKey": "official-v2-leaf-app-creation"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-c",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "system-creation-runnable-routines",
+      "domainId": "system-creation",
+      "relatedDomainIds": [],
+      "headline": "Turn a defined procedure into reusable runnable work",
+      "enabledBehavior": "Create a recurring job or editable routine that can run a described procedure within a supported task system.",
+      "significance": "The documented examples let users specify the job once and reuse its configuration rather than reentering every step manually.",
+      "contrast": "Perplexity Computer documents a connected enterprise reporting workflow, Hermes a persistent scheduled job that combines selected skills, and Town editable instructions and triggers in an owned routine thread.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These examples establish specific runnable artifacts or routine configurations, not interchangeable workflow engines, a portable format, arbitrary API creation or proven successful execution.",
+      "examples": [
+        {
+          "agentId": "perplexity",
+          "categoryId": "managed",
+          "how": "Configure the enterprise Computer in Slack to retrieve pipeline data and post a weekly summary.",
+          "limitations": "Enterprise Pro/Max, Slack Computer integration, named data-source connection, task/schedule and authorized Slack and Salesforce access required; just the documented example.",
+          "refs": [
+            {
+              "recordId": "cee-depth-perplexity-workflow-creation",
+              "agentId": "perplexity",
+              "targetId": "workflow-creation",
+              "pathKey": "depth-workflow-creation"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Create a persistent runnable job invoking selected skills on a schedule.",
+          "limitations": "Running Hermes scheduler and available skills required; tool and delivery permissions depend on the job. Not a general workflow editor or external deployment.",
+          "refs": [
+            {
+              "recordId": "hermes-cee05-workflow-creation",
+              "agentId": "hermes",
+              "targetId": "workflow-creation",
+              "pathKey": "cee05-workflow-creation"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Create a workflow from chat and edit its routine instructions and triggers in an owned routine thread.",
+          "limitations": "Create or own the Town routine; no claim of arbitrary executable format or export.",
+          "refs": [
+            {
+              "recordId": "town-c317-v2-leaf-workflow-creation",
+              "agentId": "town",
+              "targetId": "workflow-creation",
+              "pathKey": "official-v2-leaf-workflow-creation"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-c",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "governance-inspect-action-evidence",
+      "domainId": "governance",
+      "relatedDomainIds": [],
+      "headline": "Inspect a record of what the agent did",
+      "enabledBehavior": "Use a supported action log or locally exported trace to inspect documented actions or session details after or during work.",
+      "significance": "Different forms of evidence support different reviews: seeing an action entry is not the same as having complete runtime reconstruction.",
+      "contrast": "Muse describes an action and permission record, Hermes an exported local session trace, and Town logs of particular tool operations.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These named mechanisms do not constitute an immutable audit trail, complete internal reasoning, guaranteed replay or compliance certification.",
+      "examples": [
+        {
+          "agentId": "muse",
+          "categoryId": "managed",
+          "how": "Review the record of actions taken or planned and permissions the user approved.",
+          "limitations": "Eligible Muse account. Vendor-described action record, not low-level traces or independent audit certification.",
+          "refs": [
+            {
+              "recordId": "cee-high-muse-audit-trails",
+              "agentId": "muse",
+              "targetId": "audit-trails",
+              "pathKey": "high-breadth-audit-trails"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Export a session trace to a local JSONL file for inspection.",
+          "limitations": "CLI with access to local session history; default redaction applies. Do not treat this as complete observability or upload private traces.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-trace-access",
+              "agentId": "hermes",
+              "targetId": "trace-access",
+              "pathKey": "official-v2-leaf-trace-access"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Review action logs for specific operations, such as applying a label or archiving an email.",
+          "limitations": "Requires Town action or workflow logs access; no stated immutability, retention duration or compliance guarantee.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-town-audit-trails-01",
+              "agentId": "town",
+              "targetId": "audit-trails",
+              "pathKey": "cee-high-breadth-town-audit-trails"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-c",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "interaction-use-familiar-channel",
+      "domainId": "interaction",
+      "relatedDomainIds": [],
+      "headline": "Bring requests into an existing conversation channel",
+      "enabledBehavior": "Exchange requests and replies with a connected agent in a named messaging surface rather than always switching to its standalone interface.",
+      "significance": "The choice of channel and setup affects how a user can reach the agent, share context and see a response.",
+      "contrast": "Dots documents connected Slack or Teams messaging, Hermes documents Telegram through a configured gateway, and Tomo documents iMessage including group chats.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "Specific channel routes only; an interaction surface is not broad read/write permission, universal channel parity or proof all group members can safely initiate actions.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Message a dot through connected Slack or Teams and receive replies with context continuity.",
+          "limitations": "Eligible dot access, connected Slack or Teams and messaging-service authorization. Does not establish arbitrary external messaging.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-dots-messaging-interface-1",
+              "agentId": "dots",
+              "targetId": "messaging-interface",
+              "pathKey": "remaining-breadth-messaging-interface"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Send inputs and receive replies or results from Hermes in Telegram, including permitted groups.",
+          "limitations": "Telegram account, configured supported bot path, running Hermes gateway and authorized sender/bot connection. Hosted Team Gateway may use a different shared bot identity.",
+          "refs": [
+            {
+              "recordId": "hermes-cee09-messaging-interface",
+              "agentId": "hermes",
+              "targetId": "messaging-interface",
+              "pathKey": "cee09-messaging-interface"
+            }
+          ]
+        },
+        {
+          "agentId": "tomo",
+          "categoryId": "emerging",
+          "how": "Interact with Tomo using Apple iMessage, including group chats.",
+          "limitations": "Requires Apple iMessage; no claim about other text or voice channels or generalized group-action permissions.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-breadth-tomo-messaging-interface-01",
+              "agentId": "tomo",
+              "targetId": "messaging-interface",
+              "pathKey": "cee-remaining-breadth-tomo-messaging-interface"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-c",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "interaction-receive-results",
+      "domainId": "interaction",
+      "relatedDomainIds": [],
+      "headline": "Find the result where the agent can deliver it",
+      "enabledBehavior": "Retrieve a completed artifact or a result update through the product’s supported delivery path.",
+      "significance": "Delivery choices affect how a user can find the output and whether it appears in an editing surface, a local inbox or the initiating conversation.",
+      "contrast": "Duet makes editable artifacts available in Make and posts updates in its thread; Hermes has local scheduled-job delivery targets with bookkeeping; Town sends progress and a final response to a Slack thread.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These examples do not establish every channel, delivery success, timing guarantees, automatic notification for all actions, or completed-work quality.",
+      "examples": [
+        {
+          "agentId": "duet",
+          "categoryId": "managed",
+          "how": "Open completed editable research briefs, models, decks or dashboards in Make; review completion or decision updates in the main thread.",
+          "limitations": "Requires a completed task; in-product delivery only, no guarantee of external email or file hosting.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-duet-result-delivery",
+              "agentId": "duet",
+              "targetId": "result-delivery",
+              "pathKey": "remaining-breadth-result-delivery"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "For a scheduled runnable job, receive output at a local chat note or inbox depending on its creating surface and review delivery bookkeeping.",
+          "limitations": "Requires a runnable job and eligible local target; delivery is independent from run completion and can fail or be deliberately silent.",
+          "refs": [
+            {
+              "recordId": "hermes-cee09-result-delivery",
+              "agentId": "hermes",
+              "targetId": "result-delivery",
+              "pathKey": "cee09-result-delivery"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "See live progress updates and a final assistant response in a Slack thread.",
+          "limitations": "Authorized Slack connection and thread required; scoped Slack output, not generalized delivery or detailed execution trace.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-breadth-town-result-delivery-01",
+              "agentId": "town",
+              "targetId": "result-delivery",
+              "pathKey": "cee-remaining-breadth-town-result-delivery"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:36:11Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/semantic-review.md#lane-c",
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

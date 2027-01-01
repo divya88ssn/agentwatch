@@ -1,0 +1,192 @@
+[
+  {
+    "width": 1440,
+    "initial": {
+      "scroll": 600,
+      "view": 900,
+      "viewportWidth": 1440,
+      "pageWidth": 1440,
+      "heading": {
+        "top": 68.03125,
+        "bottom": 113.390625,
+        "width": 906.8125
+      },
+      "takeaway": {
+        "top": 194.890625,
+        "bottom": 613.859375,
+        "width": 906.8125
+      },
+      "takeawayText": {
+        "top": 302.484375,
+        "bottom": 374.484375,
+        "width": 408.40625
+      },
+      "featured": {
+        "top": 629.859375,
+        "bottom": 1332.890625,
+        "width": 906.8125
+      },
+      "domains": 12,
+      "categoryCount": 3
+    },
+    "findings": 24,
+    "refs": 76,
+    "all_agent_domain_rows": 252,
+    "exact_details_checked": 0,
+    "sidebarSha": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+    "errors": [],
+    "external": []
+  },
+  {
+    "width": 1024,
+    "initial": {
+      "scroll": 580,
+      "view": 900,
+      "viewportWidth": 1024,
+      "pageWidth": 1024,
+      "heading": {
+        "top": 66.5625,
+        "bottom": 143.96875,
+        "width": 526.65625
+      },
+      "takeaway": {
+        "top": 250.21875,
+        "bottom": 979.15625,
+        "width": 526.65625
+      },
+      "takeawayText": {
+        "top": 357.8125,
+        "bottom": 411.8125,
+        "width": 470.65625
+      },
+      "featured": {
+        "top": 995.15625,
+        "bottom": 2102.390625,
+        "width": 526.65625
+      },
+      "domains": 12,
+      "categoryCount": 3
+    },
+    "findings": 24,
+    "refs": 76,
+    "all_agent_domain_rows": 252,
+    "exact_details_checked": 0,
+    "sidebarSha": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+    "errors": [],
+    "external": []
+  },
+  {
+    "width": 768,
+    "initial": {
+      "scroll": 1407,
+      "view": 900,
+      "viewportWidth": 768,
+      "pageWidth": 768,
+      "heading": {
+        "top": 58.6875,
+        "bottom": 87.703125,
+        "width": 658.5
+      },
+      "takeaway": {
+        "top": 169.203125,
+        "bottom": 844.140625,
+        "width": 658.5
+      },
+      "takeawayText": {
+        "top": 276.796875,
+        "bottom": 330.796875,
+        "width": 602.5
+      },
+      "featured": {
+        "top": 860.140625,
+        "bottom": 1860.09375,
+        "width": 658.5
+      },
+      "domains": 12,
+      "categoryCount": 3
+    },
+    "findings": 24,
+    "refs": 76,
+    "all_agent_domain_rows": 252,
+    "exact_details_checked": 0,
+    "sidebarSha": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+    "errors": [],
+    "external": []
+  },
+  {
+    "width": 375,
+    "initial": {
+      "scroll": 1574,
+      "view": 800,
+      "viewportWidth": 375,
+      "pageWidth": 375,
+      "heading": {
+        "top": 53.8125,
+        "bottom": 109.96875,
+        "width": 301
+      },
+      "takeaway": {
+        "top": 240.96875,
+        "bottom": 1228.28125,
+        "width": 301
+      },
+      "takeawayText": {
+        "top": 368.15625,
+        "bottom": 476.15625,
+        "width": 245
+      },
+      "featured": {
+        "top": 1244.28125,
+        "bottom": 2710.015625,
+        "width": 301
+      },
+      "domains": 12,
+      "categoryCount": 3
+    },
+    "findings": 24,
+    "refs": 76,
+    "all_agent_domain_rows": 252,
+    "exact_details_checked": 0,
+    "sidebarSha": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+    "errors": [],
+    "external": []
+  },
+  {
+    "width": 320,
+    "initial": {
+      "scroll": 1708,
+      "view": 800,
+      "viewportWidth": 320,
+      "pageWidth": 320,
+      "heading": {
+        "top": 67.6875,
+        "bottom": 123.84375,
+        "width": 246
+      },
+      "takeaway": {
+        "top": 279.59375,
+        "bottom": 1450.09375,
+        "width": 246
+      },
+      "takeawayText": {
+        "top": 426.375,
+        "bottom": 570.375,
+        "width": 190
+      },
+      "featured": {
+        "top": 1466.09375,
+        "bottom": 3187.359375,
+        "width": 246
+      },
+      "domains": 12,
+      "categoryCount": 3
+    },
+    "findings": 24,
+    "refs": 76,
+    "all_agent_domain_rows": 252,
+    "exact_details_checked": 0,
+    "sidebarSha": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+    "errors": [],
+    "external": []
+  }
+]

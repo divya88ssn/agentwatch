@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "npm run validate-capability-evidence-expansion && vite --host 127.0.0.1",
-    "build": "npm run validate-capability-evidence-expansion && tsc --noEmit && vite build",
+    "dev": "npm run validate-capability-evidence-expansion && npm run validate-technology-landscape -- --app-check && vite --host 127.0.0.1",
+    "build": "npm run validate-capability-evidence-expansion && npm run validate-technology-landscape -- --app-check && tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "test": "node --test tests/*.test.mjs",
     "validate": "node scripts/validate-data.mjs",
@@ -21,7 +21,8 @@
     "validate-capability-assessments": "node scripts/validate-capability-assessments.mjs",
     "validate-capability-coverage": "node scripts/validate-capability-coverage.mjs",
     "validate-capability-evidence-expansion": "node scripts/validate-capability-evidence-expansion.mjs",
-    "cee-status": "node scripts/cee-status.mjs"
+    "cee-status": "node scripts/cee-status.mjs",
+    "validate-technology-landscape": "node scripts/validate-technology-landscape.mjs"
   },
   "dependencies": {
     "react": "19.2.0",

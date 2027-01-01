@@ -1,0 +1,204 @@
+{
+  "workstream": "phase3b-technology-landscape",
+  "baselineCommit": "870e5ecefdda5b451d3e8ac2b75a31aecdfaa070",
+  "trackingStatus": "registered",
+  "updatedAt": "2026-12-31",
+  "totalTasks": 14,
+  "verifiedComplete": 12,
+  "implementedNotVerified": 0,
+  "remainingTasks": 2,
+  "totalCriteria": 42,
+  "passedCriteria": 36,
+  "tasks": [
+    {
+      "id": "TL01",
+      "title": "Freeze baseline and register isolated tracking",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL02",
+      "title": "Freeze semantic finding and coverage contracts",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL01"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL03",
+      "title": "Build accepted-evidence projection and inventory",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL02"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL04",
+      "title": "Implement semantic validator and stale-finding rules",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL02"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL05",
+      "title": "Author and independently review comprehension fixture",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL03",
+        "TL04"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL06",
+      "title": "Curate knowledge, memory, reasoning and learning",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL05"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL07",
+      "title": "Curate execution, integration, automation and orchestration",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL05"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL08",
+      "title": "Curate persistence, system creation, governance and interaction",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL05"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL09",
+      "title": "Compose reviewed narrative and coverage dataset",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL06",
+        "TL07",
+        "TL08"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL10",
+      "title": "Implement Landscape overview and outcome cards",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL05"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL11",
+      "title": "Implement evidence drilldown, coverage disclosure and navigation",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL10"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL12",
+      "title": "Integrate and verify actual working preview",
+      "implementation": "implemented",
+      "verification": "passed",
+      "passed": 3,
+      "total": 3,
+      "dependencies": [
+        "TL09",
+        "TL11"
+      ],
+      "unmetDependencies": [],
+      "remaining": []
+    },
+    {
+      "id": "TL13",
+      "title": "Owner experience review and scoped iteration",
+      "implementation": "blocked",
+      "verification": "blocked",
+      "passed": 0,
+      "total": 3,
+      "dependencies": [
+        "TL12"
+      ],
+      "unmetDependencies": [],
+      "remaining": [
+        "Owner review of actual Landscape experience and any requested adjustments; record acceptance."
+      ]
+    },
+    {
+      "id": "TL14",
+      "title": "Independent final review and authorized main publication",
+      "implementation": "not-started",
+      "verification": "not-run",
+      "passed": 0,
+      "total": 3,
+      "dependencies": [
+        "TL13"
+      ],
+      "unmetDependencies": [
+        "TL13"
+      ],
+      "remaining": [
+        "Await verified TL13; merge exact reviewed candidate to main and verify actual main CI and publication."
+      ]
+    }
+  ]
+}

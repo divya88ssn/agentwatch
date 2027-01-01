@@ -1,0 +1,932 @@
+{
+  "head": "d3b99e98357f166b1ecb4371f18bb3bd36f0b869",
+  "tree": "10b07495784af80f21f97a92a7d226f674e42de8",
+  "checks": [
+    {
+      "name": "overview 320",
+      "pass": true,
+      "observed": {
+        "domains": 12,
+        "categoryPanels": 3,
+        "takeaways": 4,
+        "firstTakeawayY": 361.59375,
+        "overflow": false
+      }
+    },
+    {
+      "name": "pilot 320",
+      "pass": true,
+      "observed": {
+        "namedExamples": 3,
+        "recordRefs": 4,
+        "keyboardDisclosure": true
+      }
+    },
+    {
+      "name": "legacy sidebar 320",
+      "pass": true,
+      "observed": {
+        "sidebarMatchesBaseline": true,
+        "links": 18
+      }
+    },
+    {
+      "name": "overview 375",
+      "pass": true,
+      "observed": {
+        "domains": 12,
+        "categoryPanels": 3,
+        "takeaways": 4,
+        "firstTakeawayY": 322.96875,
+        "overflow": false
+      }
+    },
+    {
+      "name": "pilot 375",
+      "pass": true,
+      "observed": {
+        "namedExamples": 3,
+        "recordRefs": 4,
+        "keyboardDisclosure": true
+      }
+    },
+    {
+      "name": "legacy sidebar 375",
+      "pass": true,
+      "observed": {
+        "sidebarMatchesBaseline": true,
+        "links": 18
+      }
+    },
+    {
+      "name": "overview 768",
+      "pass": true,
+      "observed": {
+        "domains": 12,
+        "categoryPanels": 3,
+        "takeaways": 4,
+        "firstTakeawayY": 251.203125,
+        "overflow": false
+      }
+    },
+    {
+      "name": "pilot 768",
+      "pass": true,
+      "observed": {
+        "namedExamples": 3,
+        "recordRefs": 4,
+        "keyboardDisclosure": true
+      }
+    },
+    {
+      "name": "legacy sidebar 768",
+      "pass": true,
+      "observed": {
+        "sidebarMatchesBaseline": true,
+        "links": 18
+      }
+    },
+    {
+      "name": "overview 1024",
+      "pass": true,
+      "observed": {
+        "domains": 12,
+        "categoryPanels": 3,
+        "takeaways": 4,
+        "firstTakeawayY": 332.21875,
+        "overflow": false
+      }
+    },
+    {
+      "name": "pilot 1024",
+      "pass": true,
+      "observed": {
+        "namedExamples": 3,
+        "recordRefs": 4,
+        "keyboardDisclosure": true
+      }
+    },
+    {
+      "name": "legacy sidebar 1024",
+      "pass": true,
+      "observed": {
+        "sidebarMatchesBaseline": true,
+        "links": 18
+      }
+    },
+    {
+      "name": "overview 1440",
+      "pass": true,
+      "observed": {
+        "domains": 12,
+        "categoryPanels": 3,
+        "takeaways": 4,
+        "firstTakeawayY": 276.890625,
+        "overflow": false
+      }
+    },
+    {
+      "name": "pilot 1440",
+      "pass": true,
+      "observed": {
+        "namedExamples": 3,
+        "recordRefs": 4,
+        "keyboardDisclosure": true
+      }
+    },
+    {
+      "name": "legacy sidebar 1440",
+      "pass": true,
+      "observed": {
+        "sidebarMatchesBaseline": true,
+        "links": 18
+      }
+    },
+    {
+      "name": "domain knowledge-management",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 6,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain memory",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 6,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain reasoning",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 6,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain execution",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 6,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain integration",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 6,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain automation",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 7,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain orchestration",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 6,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain learning",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 9,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain persistence",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 6,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain system-creation",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 6,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain governance",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 6,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "domain interaction",
+      "pass": true,
+      "observed": {
+        "findings": 2,
+        "evidenceRefs": 6,
+        "coverageRows": 21
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-duet-rag",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-duet-rag",
+        "heading": "Claude Duet \u00b7 Rag"
+      }
+    },
+    {
+      "name": "exact evidence route khoj-cee07-rag",
+      "pass": true,
+      "observed": {
+        "ref": "khoj-cee07-rag",
+        "heading": "Khoj \u00b7 Rag"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-breadth-town-rag-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-breadth-town-rag-01",
+        "heading": "Town \u00b7 Rag"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-duet-source-citations",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-duet-source-citations",
+        "heading": "Claude Duet \u00b7 Source citations"
+      }
+    },
+    {
+      "name": "exact evidence route openclaw-cee07-source-citations",
+      "pass": true,
+      "observed": {
+        "ref": "openclaw-cee07-source-citations",
+        "heading": "OpenClaw \u00b7 Source citations"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-breadth-lindy-source-citations-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-breadth-lindy-source-citations-01",
+        "heading": "Lindy \u00b7 Source citations"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-dots-semantic-memory",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-dots-semantic-memory",
+        "heading": "ChatGPT dots \u00b7 Semantic memory"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee07-semantic-memory",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee07-semantic-memory",
+        "heading": "Hermes Agent \u00b7 Semantic memory"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-breadth-town-semantic-memory-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-breadth-town-semantic-memory-01",
+        "heading": "Town \u00b7 Semantic memory"
+      }
+    },
+    {
+      "name": "exact evidence route openclaw-cee07-episodic-memory",
+      "pass": true,
+      "observed": {
+        "ref": "openclaw-cee07-episodic-memory",
+        "heading": "OpenClaw \u00b7 Episodic memory"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee07-episodic-memory",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee07-episodic-memory",
+        "heading": "Hermes Agent \u00b7 Episodic memory"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-breadth-lindy-episodic-memory-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-breadth-lindy-episodic-memory-01",
+        "heading": "Lindy \u00b7 Episodic memory"
+      }
+    },
+    {
+      "name": "exact evidence route cee-depth-spark-task-planning",
+      "pass": true,
+      "observed": {
+        "ref": "cee-depth-spark-task-planning",
+        "heading": "Gemini Spark \u00b7 Task planning"
+      }
+    },
+    {
+      "name": "exact evidence route cee-depth-perplexity-task-planning",
+      "pass": true,
+      "observed": {
+        "ref": "cee-depth-perplexity-task-planning",
+        "heading": "Personal Computer \u00b7 Task planning"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-c310-v2-leaf-task-planning",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-c310-v2-leaf-task-planning",
+        "heading": "Hermes Agent \u00b7 Task planning"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-dots-decision-rules",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-dots-decision-rules",
+        "heading": "ChatGPT dots \u00b7 Decision rules"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-breadth-town-decision-rules-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-breadth-town-decision-rules-01",
+        "heading": "Town \u00b7 Decision rules"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-breadth-alien-decision-rules-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-breadth-alien-decision-rules-01",
+        "heading": "Alien Agent \u00b7 Decision rules"
+      }
+    },
+    {
+      "name": "exact evidence route dots-c310-v2-leaf-browser-execution",
+      "pass": true,
+      "observed": {
+        "ref": "dots-c310-v2-leaf-browser-execution",
+        "heading": "ChatGPT dots \u00b7 Browser execution"
+      }
+    },
+    {
+      "name": "exact evidence route openclaw-cee05-browser-execution",
+      "pass": true,
+      "observed": {
+        "ref": "openclaw-cee05-browser-execution",
+        "heading": "OpenClaw \u00b7 Browser execution"
+      }
+    },
+    {
+      "name": "exact evidence route town-c317-v2-leaf-browser-execution",
+      "pass": true,
+      "observed": {
+        "ref": "town-c317-v2-leaf-browser-execution",
+        "heading": "Town \u00b7 Browser execution"
+      }
+    },
+    {
+      "name": "exact evidence route spark-c315-v2-leaf-file-operations",
+      "pass": true,
+      "observed": {
+        "ref": "spark-c315-v2-leaf-file-operations",
+        "heading": "Gemini Spark \u00b7 File operations"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-c310-v2-leaf-file-operations",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-c310-v2-leaf-file-operations",
+        "heading": "Hermes Agent \u00b7 File operations"
+      }
+    },
+    {
+      "name": "exact evidence route town-c317-v2-leaf-file-operations",
+      "pass": true,
+      "observed": {
+        "ref": "town-c317-v2-leaf-file-operations",
+        "heading": "Town \u00b7 File operations"
+      }
+    },
+    {
+      "name": "exact evidence route cee-depth-perplexity-mcp-client",
+      "pass": true,
+      "observed": {
+        "ref": "cee-depth-perplexity-mcp-client",
+        "heading": "Personal Computer \u00b7 Mcp client"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-c310-v2-leaf-mcp-client",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-c310-v2-leaf-mcp-client",
+        "heading": "Hermes Agent \u00b7 Mcp client"
+      }
+    },
+    {
+      "name": "exact evidence route lindy-c317-v2-leaf-mcp-client",
+      "pass": true,
+      "observed": {
+        "ref": "lindy-c317-v2-leaf-mcp-client",
+        "heading": "Lindy \u00b7 Mcp client"
+      }
+    },
+    {
+      "name": "exact evidence route cee-remaining-grok-bot-api-integration",
+      "pass": true,
+      "observed": {
+        "ref": "cee-remaining-grok-bot-api-integration",
+        "heading": "Grok Bot \u00b7 Api integration"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee09-api-integration",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee09-api-integration",
+        "heading": "Hermes Agent \u00b7 Api integration"
+      }
+    },
+    {
+      "name": "exact evidence route cee-remaining-breadth-town-mcp-server-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-remaining-breadth-town-mcp-server-01",
+        "heading": "Town \u00b7 Mcp server"
+      }
+    },
+    {
+      "name": "exact evidence route cee-pilot-dots-schedule-execution-scheduled-tasks",
+      "pass": true,
+      "observed": {
+        "ref": "cee-pilot-dots-schedule-execution-scheduled-tasks",
+        "heading": "ChatGPT dots \u00b7 Schedule execution"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee03-schedule-execution",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee03-schedule-execution",
+        "heading": "Hermes Agent \u00b7 Schedule execution"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee09-conditional-execution",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee09-conditional-execution",
+        "heading": "Hermes Agent \u00b7 Conditional execution"
+      }
+    },
+    {
+      "name": "exact evidence route cee-remaining-breadth-town-schedule-execution-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-remaining-breadth-town-schedule-execution-01",
+        "heading": "Town \u00b7 Schedule execution"
+      }
+    },
+    {
+      "name": "exact evidence route spark-c315-v2-leaf-event-execution",
+      "pass": true,
+      "observed": {
+        "ref": "spark-c315-v2-leaf-event-execution",
+        "heading": "Gemini Spark \u00b7 Event execution"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee05-event-execution",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee05-event-execution",
+        "heading": "Hermes Agent \u00b7 Event execution"
+      }
+    },
+    {
+      "name": "exact evidence route town-c317-v2-leaf-event-execution",
+      "pass": true,
+      "observed": {
+        "ref": "town-c317-v2-leaf-event-execution",
+        "heading": "Town \u00b7 Event execution"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-grok-bot-agent-profiles",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-grok-bot-agent-profiles",
+        "heading": "Grok Bot \u00b7 Agent profiles"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee07-agent-profiles",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee07-agent-profiles",
+        "heading": "Hermes Agent \u00b7 Agent profiles"
+      }
+    },
+    {
+      "name": "exact evidence route nanoclaw-cee07-agent-profiles",
+      "pass": true,
+      "observed": {
+        "ref": "nanoclaw-cee07-agent-profiles",
+        "heading": "NanoClaw \u00b7 Agent profiles"
+      }
+    },
+    {
+      "name": "exact evidence route cee-depth-manus-cue-agent-delegation",
+      "pass": true,
+      "observed": {
+        "ref": "cee-depth-manus-cue-agent-delegation",
+        "heading": "Manus Cue \u00b7 Agent delegation"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-c310-v2-leaf-agent-delegation",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-c310-v2-leaf-agent-delegation",
+        "heading": "Hermes Agent \u00b7 Agent delegation"
+      }
+    },
+    {
+      "name": "exact evidence route cee-depth-town-agent-delegation-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-depth-town-agent-delegation-01",
+        "heading": "Town \u00b7 Agent delegation"
+      }
+    },
+    {
+      "name": "exact evidence route grok-bot-c315-v2-leaf-skill-authoring",
+      "pass": true,
+      "observed": {
+        "ref": "grok-bot-c315-v2-leaf-skill-authoring",
+        "heading": "Grok Bot \u00b7 Skill authoring"
+      }
+    },
+    {
+      "name": "exact evidence route cee-remaining-grok-bot-skill-reuse",
+      "pass": true,
+      "observed": {
+        "ref": "cee-remaining-grok-bot-skill-reuse",
+        "heading": "Grok Bot \u00b7 Skill reuse"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-c310-v2-leaf-skill-authoring",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-c310-v2-leaf-skill-authoring",
+        "heading": "Hermes Agent \u00b7 Skill authoring"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee09-skill-reuse",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee09-skill-reuse",
+        "heading": "Hermes Agent \u00b7 Skill reuse"
+      }
+    },
+    {
+      "name": "exact evidence route lindy-c317-v2-leaf-skill-authoring",
+      "pass": true,
+      "observed": {
+        "ref": "lindy-c317-v2-leaf-skill-authoring",
+        "heading": "Lindy \u00b7 Skill authoring"
+      }
+    },
+    {
+      "name": "exact evidence route cee-remaining-breadth-lindy-skill-reuse-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-remaining-breadth-lindy-skill-reuse-01",
+        "heading": "Lindy \u00b7 Skill reuse"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-c310-v2-leaf-feedback-refinement",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-c310-v2-leaf-feedback-refinement",
+        "heading": "Hermes Agent \u00b7 Feedback refinement"
+      }
+    },
+    {
+      "name": "exact evidence route nod-cee05-feedback-refinement",
+      "pass": true,
+      "observed": {
+        "ref": "nod-cee05-feedback-refinement",
+        "heading": "Nod \u00b7 Feedback refinement"
+      }
+    },
+    {
+      "name": "exact evidence route cee-remaining-breadth-lindy-experience-accumulation-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-remaining-breadth-lindy-experience-accumulation-01",
+        "heading": "Lindy \u00b7 Experience accumulation"
+      }
+    },
+    {
+      "name": "exact evidence route duet-c315-v2-leaf-background-execution",
+      "pass": true,
+      "observed": {
+        "ref": "duet-c315-v2-leaf-background-execution",
+        "heading": "Claude Duet \u00b7 Background execution"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-c310-v2-leaf-background-execution",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-c310-v2-leaf-background-execution",
+        "heading": "Hermes Agent \u00b7 Background execution"
+      }
+    },
+    {
+      "name": "exact evidence route cee-depth-lindy-background-execution-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-depth-lindy-background-execution-01",
+        "heading": "Lindy \u00b7 Background execution"
+      }
+    },
+    {
+      "name": "exact evidence route cee-depth-duet-task-resumption",
+      "pass": true,
+      "observed": {
+        "ref": "cee-depth-duet-task-resumption",
+        "heading": "Claude Duet \u00b7 Task resumption"
+      }
+    },
+    {
+      "name": "exact evidence route openclaw-cee09-durable-checkpoints",
+      "pass": true,
+      "observed": {
+        "ref": "openclaw-cee09-durable-checkpoints",
+        "heading": "OpenClaw \u00b7 Durable checkpoints"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee03-task-resumption-automatic-child-resume",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee03-task-resumption-automatic-child-resume",
+        "heading": "Hermes Agent \u00b7 Task resumption"
+      }
+    },
+    {
+      "name": "exact evidence route cee-depth-muse-app-creation",
+      "pass": true,
+      "observed": {
+        "ref": "cee-depth-muse-app-creation",
+        "heading": "Muse \u00b7 App creation"
+      }
+    },
+    {
+      "name": "exact evidence route grok-bot-c315-v2-leaf-app-creation",
+      "pass": true,
+      "observed": {
+        "ref": "grok-bot-c315-v2-leaf-app-creation",
+        "heading": "Grok Bot \u00b7 App creation"
+      }
+    },
+    {
+      "name": "exact evidence route lindy-c317-v2-leaf-app-creation",
+      "pass": true,
+      "observed": {
+        "ref": "lindy-c317-v2-leaf-app-creation",
+        "heading": "Lindy \u00b7 App creation"
+      }
+    },
+    {
+      "name": "exact evidence route cee-depth-perplexity-workflow-creation",
+      "pass": true,
+      "observed": {
+        "ref": "cee-depth-perplexity-workflow-creation",
+        "heading": "Personal Computer \u00b7 Workflow creation"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee05-workflow-creation",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee05-workflow-creation",
+        "heading": "Hermes Agent \u00b7 Workflow creation"
+      }
+    },
+    {
+      "name": "exact evidence route town-c317-v2-leaf-workflow-creation",
+      "pass": true,
+      "observed": {
+        "ref": "town-c317-v2-leaf-workflow-creation",
+        "heading": "Town \u00b7 Workflow creation"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-dots-permission-controls",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-dots-permission-controls",
+        "heading": "ChatGPT dots \u00b7 Permission controls"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee03-approval-gates-configured-tool-confirmation",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee03-approval-gates-configured-tool-confirmation",
+        "heading": "Hermes Agent \u00b7 Approval gates"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-breadth-lindy-approval-gates-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-breadth-lindy-approval-gates-01",
+        "heading": "Lindy \u00b7 Approval gates"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-muse-audit-trails",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-muse-audit-trails",
+        "heading": "Muse \u00b7 Audit trails"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-c310-v2-leaf-trace-access",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-c310-v2-leaf-trace-access",
+        "heading": "Hermes Agent \u00b7 Trace access"
+      }
+    },
+    {
+      "name": "exact evidence route cee-high-breadth-town-audit-trails-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-high-breadth-town-audit-trails-01",
+        "heading": "Town \u00b7 Audit trails"
+      }
+    },
+    {
+      "name": "exact evidence route cee-remaining-dots-messaging-interface-1",
+      "pass": true,
+      "observed": {
+        "ref": "cee-remaining-dots-messaging-interface-1",
+        "heading": "ChatGPT dots \u00b7 Messaging interface"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee09-messaging-interface",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee09-messaging-interface",
+        "heading": "Hermes Agent \u00b7 Messaging interface"
+      }
+    },
+    {
+      "name": "exact evidence route cee-remaining-breadth-tomo-messaging-interface-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-remaining-breadth-tomo-messaging-interface-01",
+        "heading": "Tomo \u00b7 Messaging interface"
+      }
+    },
+    {
+      "name": "exact evidence route cee-remaining-duet-result-delivery",
+      "pass": true,
+      "observed": {
+        "ref": "cee-remaining-duet-result-delivery",
+        "heading": "Claude Duet \u00b7 Result delivery"
+      }
+    },
+    {
+      "name": "exact evidence route hermes-cee09-result-delivery",
+      "pass": true,
+      "observed": {
+        "ref": "hermes-cee09-result-delivery",
+        "heading": "Hermes Agent \u00b7 Result delivery"
+      }
+    },
+    {
+      "name": "exact evidence route cee-remaining-breadth-town-result-delivery-01",
+      "pass": true,
+      "observed": {
+        "ref": "cee-remaining-breadth-town-result-delivery-01",
+        "heading": "Town \u00b7 Result delivery"
+      }
+    },
+    {
+      "name": "prior route #agent/dots",
+      "pass": true,
+      "observed": {
+        "route": "#agent/dots"
+      }
+    },
+    {
+      "name": "prior route #capability/memory",
+      "pass": true,
+      "observed": {
+        "route": "#capability/memory"
+      }
+    },
+    {
+      "name": "prior route #atlas-v2/compare",
+      "pass": true,
+      "observed": {
+        "route": "#atlas-v2/compare"
+      }
+    },
+    {
+      "name": "prior route #atlas-v2/controls",
+      "pass": true,
+      "observed": {
+        "route": "#atlas-v2/controls"
+      }
+    },
+    {
+      "name": "prior route #workflow",
+      "pass": true,
+      "observed": {
+        "route": "#workflow"
+      }
+    },
+    {
+      "name": "prior route #use-cases",
+      "pass": true,
+      "observed": {
+        "route": "#use-cases"
+      }
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "name": "overview-375.png",
+      "sha256": "fa8910706e6d8030af08b2d090c54cbf96202e9438541e20fe7bb770db63dda1"
+    },
+    {
+      "name": "scheduling-mobile.png",
+      "sha256": "0251c0e558b0a35155d6e140a84bef30e94d47cf33cef2d698ded078f141d081"
+    },
+    {
+      "name": "overview-1440.png",
+      "sha256": "221778e34ad8d42ce5a384098121174b2279cf7c6da8aeb906fb08033ff6cafb"
+    },
+    {
+      "name": "scheduling-comparison.png",
+      "sha256": "53292f5c7e8eacbbe154f720b543179a21b7ac70fce7a86ce0072b724596c463"
+    },
+    {
+      "name": "evidence-detail.png",
+      "sha256": "7399b95b545fcfe5e6d45d60ff7e0008bd91561ff4341c82c630d9aea1ff4e15"
+    }
+  ],
+  "browserVersion": "158.0.8127.0",
+  "passed": 109,
+  "failed": 0,
+  "exactEvidenceRoutes": 76
+}
