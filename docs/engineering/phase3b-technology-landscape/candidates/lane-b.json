@@ -1,0 +1,4868 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "870e5ecefdda5b451d3e8ac2b75a31aecdfaa070",
+  "composedFingerprint": "46daf63209f7ad8aab4f1dfcbfeb1023ec40be37c9c6fd1a0a1d50002a26642a",
+  "findings": [
+    {
+      "id": "execution-browser-work-and-human-control",
+      "domainId": "execution",
+      "headline": "Operate websites with options for human supervision or handoff",
+      "enabledBehavior": "Work can include clicking or typing in a website, with some documented browser paths offering a user handoff or live view.",
+      "significance": "Compare where browser work runs and whether a person can supervise or take over a documented browser session.",
+      "contrast": "Dots uses a cloud browser with user takeover; OpenClaw offers handoff in supported Gateway-hosted tabs; Town provides a live browser view for page interaction. These are named examples rather than category-wide capabilities.",
+      "limitations": "Authorized website access and documented browser constraints apply; the Town live-view example does not establish a takeover mechanism. No comparative browser coverage, safety or completion reliability is established.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Operate websites in a cloud browser; the user can view the browser, take over, and return control.",
+          "limitations": "Requires an active personal Dot, eligible ChatGPT Pro access and supported region; sign-in, site blocking and safety gates still apply.",
+          "refs": [
+            {
+              "recordId": "dots-c310-v2-leaf-browser-execution",
+              "agentId": "dots",
+              "targetId": "browser-execution",
+              "pathKey": "dots-browser-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "openclaw",
+          "categoryId": "self-hosted",
+          "how": "Use agent-controlled Gateway-hosted browser tabs for clicks and typing and pause agent interactions during a human handoff.",
+          "limitations": "Documented in 2026.11.10 for supported Gateway-hosted tabs; authorized browser tool and account access; human sign-in or sensitive steps may require takeover.",
+          "refs": [
+            {
+              "recordId": "openclaw-cee05-browser-execution",
+              "agentId": "openclaw",
+              "targetId": "browser-execution",
+              "pathKey": "cee05-browser-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Open and interact with web pages in a live browser view.",
+          "limitations": "Authorized access needed for sites requiring sign-in; live browser operation not tested; no assertion of takeover.",
+          "refs": [
+            {
+              "recordId": "town-c317-v2-leaf-browser-execution",
+              "agentId": "town",
+              "targetId": "browser-execution",
+              "pathKey": "official-v2-leaf-browser-execution"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "pending",
+      "reviewedAt": "",
+      "reviewRef": ""
+    },
+    {
+      "id": "execution-work-with-permitted-files",
+      "domainId": "execution",
+      "headline": "Use and change work files within documented access boundaries",
+      "enabledBehavior": "An agent can work on specified files or document collections rather than only produce text in chat.",
+      "significance": "The location of the documents and the permitted operations determine which work can be performed and which access must be granted.",
+      "contrast": "Spark operates on connected Drive files and Docs; Hermes supplies file reading and patching tools in its configured environment; Town finds or creates documents in authorized Microsoft libraries. These are different named access scopes, not exclusive category features.",
+      "limitations": "Do not infer unrestricted filesystem access, full document-editor functionality, sharing authority, arbitrary file changes or a complete workflow from these scoped routes.",
+      "examples": [
+        {
+          "agentId": "spark",
+          "categoryId": "managed",
+          "how": "Search, read, rename or delete supported connected Drive files; edit Google Docs with authorization.",
+          "limitations": "Personal Google account, age 18+, history enabled, supported Task region and connected Workspace; shared edits require confirmation; no arbitrary local filesystem access.",
+          "refs": [
+            {
+              "recordId": "spark-c315-v2-leaf-file-operations",
+              "agentId": "spark",
+              "targetId": "file-operations",
+              "pathKey": "spark-file-operations"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Read files or patch files through the included file-operation tools.",
+          "limitations": "Requires installed Hermes and enabled applicable toolset; backend permissions govern the actual files accessible.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-file-operations",
+              "agentId": "hermes",
+              "targetId": "file-operations",
+              "pathKey": "official-v2-leaf-file-operations"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Find and create documents in OneDrive or SharePoint after enabling the connected Microsoft account.",
+          "limitations": "Limited to named connected libraries; organization admin approval may be required.",
+          "refs": [
+            {
+              "recordId": "town-c317-v2-leaf-file-operations",
+              "agentId": "town",
+              "targetId": "file-operations",
+              "pathKey": "official-v2-leaf-file-operations"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "pending",
+      "reviewedAt": "",
+      "reviewRef": ""
+    },
+    {
+      "id": "integration-bring-tools-to-the-agent",
+      "domainId": "integration",
+      "headline": "Give the agent access to tools offered by another system",
+      "enabledBehavior": "A configured MCP connection can make an external system’s offered data or tools available to the agent.",
+      "significance": "Compare where external tools are configured, how access is granted, and whether the documented path is a remote or hosted connection.",
+      "contrast": "Perplexity Computer accepts a user-provided remote MCP server; Hermes discovers callable tools from configured servers; Lindy turns tools of an authorized hosted MCP server into actions.",
+      "limitations": "Each example depends on a compatible, authorized server and its offered tools. MCP client capability is not server hosting, access to arbitrary services, unrestricted tool invocation or verified workflow completion.",
+      "examples": [
+        {
+          "agentId": "perplexity",
+          "categoryId": "managed",
+          "how": "Use data or tools in Computer workflows through a user-provided remote MCP server.",
+          "limitations": "Pro, Max or Enterprise; remote server URL, supported authentication and external server authorization, with admin controls where applicable; local MCP client or server hosting is not established.",
+          "refs": [
+            {
+              "recordId": "cee-depth-perplexity-mcp-client",
+              "agentId": "perplexity",
+              "targetId": "mcp-client",
+              "pathKey": "depth-mcp-client"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Discover configured MCP server tools and expose them to the agent as callable tools.",
+          "limitations": "Configured server and authorization required; server authentication, filters and availability apply; not MCP server mode.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-mcp-client",
+              "agentId": "hermes",
+              "targetId": "mcp-client",
+              "pathKey": "official-v2-leaf-mcp-client"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Connect an authorized hosted MCP server and turn its exposed tools into agent actions.",
+          "limitations": "Hosted MCP client route; server authorization and sharing settings apply; no universal tool support.",
+          "refs": [
+            {
+              "recordId": "lindy-c317-v2-leaf-mcp-client",
+              "agentId": "lindy",
+              "targetId": "mcp-client",
+              "pathKey": "official-v2-leaf-mcp-client"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "pending",
+      "reviewedAt": "",
+      "reviewRef": ""
+    },
+    {
+      "id": "integration-invoke-an-agent-from-another-app",
+      "domainId": "integration",
+      "headline": "Provide an entry point for another application to ask the agent for work",
+      "enabledBehavior": "A documented API or MCP-server path can let an authorized external client communicate with the agent.",
+      "significance": "Integration design must distinguish an external client calling an agent from an agent calling external tools; interfaces and authorization requirements differ.",
+      "contrast": "Grok Bot offers an inbound API conversation; Hermes can expose a configurable endpoint for compatible frontends; Town exposes its assistant to authorized MCP-capable apps.",
+      "limitations": "The three routes use different interfaces and permissions. Do not infer protocol interchangeability, arbitrary API creation, universal MCP server hosting, unrestricted client access, or end-to-end success.",
+      "examples": [
+        {
+          "agentId": "grok-bot",
+          "categoryId": "managed",
+          "how": "Let a client talk to a Grok Bot through its API; a connector requiring sign-in can return a private sign-in link in that conversation.",
+          "limitations": "Eligible Bot API access required; this is inbound API conversation, not generic outbound REST support.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-grok-bot-api-integration",
+              "agentId": "grok-bot",
+              "targetId": "api-integration",
+              "pathKey": "remaining-breadth-api-integration"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Enable the compatible API endpoint for frontends and request a final response or streamed progress.",
+          "limitations": "Requires enabled API server and running gateway, configured model/tool backends, authorized compatible client and valid scoped API key; not arbitrary API creation.",
+          "refs": [
+            {
+              "recordId": "hermes-cee09-api-integration",
+              "agentId": "hermes",
+              "targetId": "api-integration",
+              "pathKey": "cee09-api-integration"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Allow authorized MCP-capable clients to ask Town questions and hand it work.",
+          "limitations": "Paid Town plan and client authorization needed; documented Starter limit up to two tools, Pro and above (including Business) up to 20; no arbitrary endpoint hosting.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-breadth-town-mcp-server-01",
+              "agentId": "town",
+              "targetId": "mcp-server",
+              "pathKey": "cee-remaining-breadth-town-mcp-server"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "pending",
+      "reviewedAt": "",
+      "reviewRef": ""
+    },
+    {
+      "id": "automation-start-when-useful",
+      "domainId": "automation",
+      "relatedDomainIds": [],
+      "headline": "Have work start when it is useful, without asking again",
+      "enabledBehavior": "Choose a time for work to begin or set up a recurring check instead of manually starting every task.",
+      "significance": "Users can decide whether routine work should start automatically, whether it should inspect a condition first, or whether a particular task should start later.",
+      "contrast": "Dots illustrates a recurring morning calendar review; Hermes exposes gateway-based schedules and a user-supplied pre-check; Town offers a chosen task start time. These are documented examples, not category-wide defaults.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "The sources establish distinct scheduled behaviors, not comparative reliability, runtime success, actual user adoption or exclusive capabilities. Town recurrence is not established by this example.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Set a recurring check, such as a morning calendar review.",
+          "limitations": "Requires eligible Dot access and calendar connection for calendar review; timing, reliability and run limits are not established.",
+          "refs": [
+            {
+              "recordId": "cee-pilot-dots-schedule-execution-scheduled-tasks",
+              "agentId": "dots",
+              "targetId": "schedule-execution",
+              "pathKey": "dots-scheduled-tasks"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Schedule one-off or recurring work on a running gateway; an optional user-supplied pre-run script can skip invoking the model if its condition is false.",
+          "limitations": "The gateway must run; the specific pre-check is custom code, not automatic change detection or a requirement for all conditional paths.",
+          "refs": [
+            {
+              "recordId": "hermes-cee03-schedule-execution",
+              "agentId": "hermes",
+              "targetId": "schedule-execution",
+              "pathKey": "cee03-schedule-execution"
+            },
+            {
+              "recordId": "hermes-cee09-conditional-execution",
+              "agentId": "hermes",
+              "targetId": "conditional-execution",
+              "pathKey": "cee09-conditional-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Schedule a task to begin at a chosen time.",
+          "limitations": "The accepted excerpt establishes start-time choice, not recurrence semantics, precision, delivery, or execution success.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-breadth-town-schedule-execution-01",
+              "agentId": "town",
+              "targetId": "schedule-execution",
+              "pathKey": "cee-remaining-breadth-town-schedule-execution"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:32:12Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/baseline-review.md#baseline-and-contract-independent-review",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "automation-respond-to-specified-events",
+      "domainId": "automation",
+      "headline": "Start a task when a relevant event arrives, not only on a clock",
+      "enabledBehavior": "A task can be configured to start after a specified non-clock event, through the product’s documented trigger or external service connection.",
+      "significance": "A product’s supported event types, connections and setup determine which changes can initiate work; a specific event example does not imply a general event bus.",
+      "contrast": "Spark documents a delayed-flight event; Hermes documents authenticated webhook routes for external-service events; Town documents sessions triggered by incoming email.",
+      "limitations": "No arbitrary event source, universal connector, response timing, automatic completion or real-world reliability established. Each route is restricted to the documented compatible event and user authorization.",
+      "examples": [
+        {
+          "agentId": "spark",
+          "categoryId": "managed",
+          "how": "Run a defined task after a supported event such as a delayed flight.",
+          "limitations": "Personal Google account, age 18+, history enabled and supported Task region; no arbitrary event interface established.",
+          "refs": [
+            {
+              "recordId": "spark-c315-v2-leaf-event-execution",
+              "agentId": "spark",
+              "targetId": "event-execution",
+              "pathKey": "spark-event-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Start Hermes when a compatible external-service event reaches a configured webhook route, and optionally route its response.",
+          "limitations": "Running gateway with enabled webhook adapter, configured event route and HMAC secret, and compatible sender; destination access and external credentials are separate.",
+          "refs": [
+            {
+              "recordId": "hermes-cee05-event-execution",
+              "agentId": "hermes",
+              "targetId": "event-execution",
+              "pathKey": "cee05-event-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Create a Personal Assistant session triggered by incoming email.",
+          "limitations": "Requires connected mail and an incoming-email trigger configuration; no claim of arbitrary event sources.",
+          "refs": [
+            {
+              "recordId": "town-c317-v2-leaf-event-execution",
+              "agentId": "town",
+              "targetId": "event-execution",
+              "pathKey": "official-v2-leaf-event-execution"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "pending",
+      "reviewedAt": "",
+      "reviewRef": ""
+    },
+    {
+      "id": "orchestration-distinct-roles-and-configurations",
+      "domainId": "orchestration",
+      "headline": "Define distinct agent roles and configurations rather than using one generic remit",
+      "enabledBehavior": "Named agent configurations can represent different responsibilities, personas or tools, within the documented product-specific settings.",
+      "significance": "Role assignment and environment separation are different design decisions. The documented profile settings determine what can be differentiated.",
+      "contrast": "Grok Bot lets Team Bot managers set the identity and description; Hermes profiles configure distinct homes, persona, model and tools; NanoClaw configures instructions, memory and container per group. These named examples vary in depth of profile configuration.",
+      "limitations": "No conclusion about category-wide role availability, OS security isolation, independent credentials, access-policy enforcement or concurrent worker execution. Emerging agents have no example in this finding; that is not a negative capability conclusion.",
+      "examples": [
+        {
+          "agentId": "grok-bot",
+          "categoryId": "managed",
+          "how": "Configure a Team Bot’s identity, title and description.",
+          "limitations": "Owner or manager of the Team Bot; documented connected Slack management route; identity and descriptive remit only, not isolated worker execution or role-enforced access.",
+          "refs": [
+            {
+              "recordId": "cee-high-grok-bot-agent-profiles",
+              "agentId": "grok-bot",
+              "targetId": "agent-profiles",
+              "pathKey": "high-breadth-agent-profiles"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Select configured agent profiles with distinct homes, configuration, persona, model and tools.",
+          "limitations": "Local Hermes installation and configured profiles required; distinct config does not by itself prove sandboxing or independent credentials.",
+          "refs": [
+            {
+              "recordId": "hermes-cee07-agent-profiles",
+              "agentId": "hermes",
+              "targetId": "agent-profiles",
+              "pathKey": "cee07-agent-profiles"
+            }
+          ]
+        },
+        {
+          "agentId": "nanoclaw",
+          "categoryId": "self-hosted",
+          "how": "Set distinct instructions, memory and container per configured group, with provider configuration and available templates.",
+          "limitations": "Requires configured NanoClaw group or local template; no inference of separate runtime concurrency.",
+          "refs": [
+            {
+              "recordId": "nanoclaw-cee07-agent-profiles",
+              "agentId": "nanoclaw",
+              "targetId": "agent-profiles",
+              "pathKey": "cee07-agent-profiles"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "pending",
+      "reviewedAt": "",
+      "reviewRef": ""
+    },
+    {
+      "id": "orchestration-specialized-task-handoff",
+      "domainId": "orchestration",
+      "headline": "Hand scoped work to a different agent and incorporate its result",
+      "enabledBehavior": "A documented agent-to-agent handoff can separate parts of a task, and in some paths the child’s result is returned to the originating agent or incorporated into a named output.",
+      "significance": "Distinguish explicitly delegated subtasks and returned results from mere profile creation or coordination; handoff is not proof of parallel execution.",
+      "contrast": "Manus Cue documents an invite-only chained venue-research example; Hermes delegates goals and context to workers that summarize back; Town routes person-focused research to a research subagent and incorporates email analysis in the Daily Work Summary.",
+      "limitations": "These are scoped examples only, including Cue beta/preview. No generalized arbitrary assignment, security isolation, concurrency, throughput, or verified end-to-end workflow claim.",
+      "examples": [
+        {
+          "agentId": "manus-cue",
+          "categoryId": "managed",
+          "how": "In the documented Cue collaboration example, distinct agents hand venue research into a shortlist and recommendation deck.",
+          "limitations": "Beta/preview; Cue invite and account, multiple Cue agents in group; no claim every task works that way or runs concurrently.",
+          "refs": [
+            {
+              "recordId": "cee-depth-manus-cue-agent-delegation",
+              "agentId": "manus-cue",
+              "targetId": "agent-delegation",
+              "pathKey": "depth-agent-delegation"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Send a goal and context to a distinct worker using the delegation tool and return a summary to the parent.",
+          "limitations": "Installed Hermes and applicable toolset; delegation settings constrain tool and execution privileges.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-agent-delegation",
+              "agentId": "hermes",
+              "targetId": "agent-delegation",
+              "pathKey": "official-v2-leaf-agent-delegation"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Route person-focused requests to a research subagent; the documented Daily Work Summary incorporates its email analysis.",
+          "limitations": "Townie personal assistant and connected mail for summary; only documented research delegation, not generalized arbitrary delegation or parallel execution.",
+          "refs": [
+            {
+              "recordId": "cee-depth-town-agent-delegation-01",
+              "agentId": "town",
+              "targetId": "agent-delegation",
+              "pathKey": "cee-depth-town-agent-delegation"
+            }
+          ]
+        }
+      ],
+      "relatedDomainIds": [],
+      "interpretation": "bounded-synthesis",
+      "reviewStatus": "pending",
+      "reviewedAt": "",
+      "reviewRef": ""
+    }
+  ],
+  "coverage": [
+    {
+      "agentId": "dots",
+      "categoryId": "managed",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "dots-c310-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "dots-c310-v2-leaf-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "dots-c310-v2-leaf-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-depth-dots-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-dots-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-dots-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "duet",
+      "categoryId": "managed",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "duet-c315-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "duet-c315-v2-leaf-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "duet-c315-v2-leaf-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-depth-duet-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-duet-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-duet-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "muse",
+      "categoryId": "managed",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 3,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "muse-c315-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "muse-c315-v2-leaf-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "muse-c315-v2-leaf-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "spark",
+      "categoryId": "managed",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "eligible": 3,
+      "noMaterial": 1,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "spark-c315-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "spark-c315-v2-leaf-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "spark-c315-v2-leaf-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-high-spark-code-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-spark-code-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-spark-code-execution"
+          ]
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "spark-c315-v2-leaf-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "spark-c315-v2-leaf-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "spark-c315-v2-leaf-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "grok-bot",
+      "categoryId": "managed",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-depth-grok-bot-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-grok-bot-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-grok-bot-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "grok-bot-c315-v2-leaf-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "grok-bot-c315-v2-leaf-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "grok-bot-c315-v2-leaf-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "perplexity",
+      "categoryId": "managed",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-depth-perplexity-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-perplexity-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-perplexity-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "perplexity-c315-v2-leaf-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "perplexity-c315-v2-leaf-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "perplexity-c315-v2-leaf-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "manus-cue",
+      "categoryId": "managed",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "eligible": 3,
+      "noMaterial": 1,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-depth-manus-cue-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-manus-cue-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-manus-cue-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-high-manus-cue-code-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-manus-cue-code-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-manus-cue-code-execution"
+          ]
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-depth-manus-cue-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-manus-cue-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-manus-cue-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "siri",
+      "categoryId": "managed",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 3,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "siri-c315-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "siri-c315-v2-leaf-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "siri-c315-v2-leaf-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "openclaw",
+      "categoryId": "self-hosted",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "eligible": 3,
+      "noMaterial": 1,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee07-terminal-execution",
+            "openclaw-cee07-terminal-execution-2"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee07-terminal-execution",
+            "openclaw-cee07-terminal-execution-2"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee07-terminal-execution",
+            "openclaw-cee07-terminal-execution-2"
+          ]
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee05-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee05-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee05-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee05-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee05-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee05-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "hermes",
+      "categoryId": "self-hosted",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "eligible": 4,
+      "noMaterial": 0,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-cee03-terminal-execution"
+          ],
+          "documentaryRecordIds": [
+            "hermes-cee03-terminal-execution"
+          ],
+          "eligibleRecordIds": [
+            "hermes-cee03-terminal-execution"
+          ]
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-c310-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "hermes-c310-v2-leaf-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "hermes-c310-v2-leaf-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-cee07-code-execution"
+          ],
+          "documentaryRecordIds": [
+            "hermes-cee07-code-execution"
+          ],
+          "eligibleRecordIds": [
+            "hermes-cee07-code-execution"
+          ]
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-c310-v2-leaf-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "hermes-c310-v2-leaf-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "hermes-c310-v2-leaf-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "nod",
+      "categoryId": "self-hosted",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nod-c316-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "nod-c316-v2-leaf-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "nod-c316-v2-leaf-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nod-c316-v2-leaf-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "nod-c316-v2-leaf-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "nod-c316-v2-leaf-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "khoj",
+      "categoryId": "self-hosted",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "open-interpreter",
+      "categoryId": "self-hosted",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "open-interpreter-cee07-terminal-execution"
+          ],
+          "documentaryRecordIds": [
+            "open-interpreter-cee07-terminal-execution"
+          ],
+          "eligibleRecordIds": [
+            "open-interpreter-cee07-terminal-execution"
+          ]
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "open-interpreter-c316-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "nanoclaw",
+      "categoryId": "self-hosted",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-cee07-terminal-execution"
+          ],
+          "documentaryRecordIds": [
+            "nanoclaw-cee07-terminal-execution"
+          ],
+          "eligibleRecordIds": [
+            "nanoclaw-cee07-terminal-execution"
+          ]
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-cee05-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "nanoclaw-cee05-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "nanoclaw-cee05-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "instinct",
+      "categoryId": "emerging",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "poke",
+      "categoryId": "emerging",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 3,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "poke-c317-v2-leaf-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "poke-c317-v2-leaf-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "poke-c317-v2-leaf-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "alien",
+      "categoryId": "emerging",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 3,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "alien-c317-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "alien-c317-v2-leaf-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "alien-c317-v2-leaf-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "fo",
+      "categoryId": "emerging",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "town",
+      "categoryId": "emerging",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "town-c317-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "town-c317-v2-leaf-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "town-c317-v2-leaf-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "town-c317-v2-leaf-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "town-c317-v2-leaf-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "town-c317-v2-leaf-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "lindy",
+      "categoryId": "emerging",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "lindy-c317-v2-leaf-browser-execution"
+          ],
+          "documentaryRecordIds": [
+            "lindy-c317-v2-leaf-browser-execution"
+          ],
+          "eligibleRecordIds": [
+            "lindy-c317-v2-leaf-browser-execution"
+          ]
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "lindy-c317-v2-leaf-file-operations"
+          ],
+          "documentaryRecordIds": [
+            "lindy-c317-v2-leaf-file-operations"
+          ],
+          "eligibleRecordIds": [
+            "lindy-c317-v2-leaf-file-operations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "tomo",
+      "categoryId": "emerging",
+      "domainId": "execution",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "terminal-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "browser-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "code-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "file-operations",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "dots",
+      "categoryId": "managed",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "dots-c310-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "dots-c310-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "dots-c310-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "duet",
+      "categoryId": "managed",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "duet-c315-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "duet-c315-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "duet-c315-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "muse",
+      "categoryId": "managed",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "muse-c315-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "muse-c315-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "muse-c315-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "spark",
+      "categoryId": "managed",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "spark-c315-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "spark-c315-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "spark-c315-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "grok-bot",
+      "categoryId": "managed",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 3,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-grok-bot-api-integration"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-grok-bot-api-integration"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-grok-bot-api-integration"
+          ]
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "grok-bot-c315-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "grok-bot-c315-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "grok-bot-c315-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "perplexity",
+      "categoryId": "managed",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "eligible": 3,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-depth-perplexity-mcp-client"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-perplexity-mcp-client"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-perplexity-mcp-client"
+          ]
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-remaining-perplexity-api-integration"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-perplexity-api-integration"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-perplexity-api-integration"
+          ]
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-depth-perplexity-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-perplexity-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-perplexity-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "manus-cue",
+      "categoryId": "managed",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "manus-cue-c315-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "manus-cue-c315-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "manus-cue-c315-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "siri",
+      "categoryId": "managed",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 5,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "openclaw",
+      "categoryId": "self-hosted",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 5,
+      "releasedOrPreview": 5,
+      "eligible": 5,
+      "noMaterial": 0,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "c310-openclaw-v2-leaf-mcp-client"
+          ],
+          "documentaryRecordIds": [
+            "c310-openclaw-v2-leaf-mcp-client"
+          ],
+          "eligibleRecordIds": [
+            "c310-openclaw-v2-leaf-mcp-client"
+          ]
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee09-mcp-server"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee09-mcp-server"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee09-mcp-server"
+          ]
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee09-api-integration"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee09-api-integration"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee09-api-integration"
+          ]
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee05-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee05-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee05-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee09-webhook-integration"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee09-webhook-integration"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee09-webhook-integration"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "hermes",
+      "categoryId": "self-hosted",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 5,
+      "releasedOrPreview": 5,
+      "eligible": 5,
+      "noMaterial": 0,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-c310-v2-leaf-mcp-client"
+          ],
+          "documentaryRecordIds": [
+            "hermes-c310-v2-leaf-mcp-client"
+          ],
+          "eligibleRecordIds": [
+            "hermes-c310-v2-leaf-mcp-client"
+          ]
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-cee09-mcp-server"
+          ],
+          "documentaryRecordIds": [
+            "hermes-cee09-mcp-server"
+          ],
+          "eligibleRecordIds": [
+            "hermes-cee09-mcp-server"
+          ]
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-cee09-api-integration"
+          ],
+          "documentaryRecordIds": [
+            "hermes-cee09-api-integration"
+          ],
+          "eligibleRecordIds": [
+            "hermes-cee09-api-integration"
+          ]
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-c310-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "hermes-c310-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "hermes-c310-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-cee09-webhook-integration"
+          ],
+          "documentaryRecordIds": [
+            "hermes-cee09-webhook-integration"
+          ],
+          "eligibleRecordIds": [
+            "hermes-cee09-webhook-integration"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "nod",
+      "categoryId": "self-hosted",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nod-c316-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "nod-c316-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "nod-c316-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "khoj",
+      "categoryId": "self-hosted",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "khoj-c316-v2-leaf-mcp-client"
+          ],
+          "documentaryRecordIds": [
+            "khoj-c316-v2-leaf-mcp-client"
+          ],
+          "eligibleRecordIds": [
+            "khoj-c316-v2-leaf-mcp-client"
+          ]
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "open-interpreter",
+      "categoryId": "self-hosted",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "open-interpreter-cee09-api-integration"
+          ],
+          "documentaryRecordIds": [
+            "open-interpreter-cee09-api-integration"
+          ],
+          "eligibleRecordIds": [
+            "open-interpreter-cee09-api-integration"
+          ]
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "nanoclaw",
+      "categoryId": "self-hosted",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "eligible": 4,
+      "noMaterial": 1,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-cee05-mcp-client"
+          ],
+          "documentaryRecordIds": [
+            "nanoclaw-cee05-mcp-client"
+          ],
+          "eligibleRecordIds": [
+            "nanoclaw-cee05-mcp-client"
+          ]
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-cee09-api-integration"
+          ],
+          "documentaryRecordIds": [
+            "nanoclaw-cee09-api-integration"
+          ],
+          "eligibleRecordIds": [
+            "nanoclaw-cee09-api-integration"
+          ]
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-cee05-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "nanoclaw-cee05-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "nanoclaw-cee05-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-cee09-webhook-integration"
+          ],
+          "documentaryRecordIds": [
+            "nanoclaw-cee09-webhook-integration"
+          ],
+          "eligibleRecordIds": [
+            "nanoclaw-cee09-webhook-integration"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "instinct",
+      "categoryId": "emerging",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 5,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "poke",
+      "categoryId": "emerging",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "poke-c317-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "poke-c317-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "poke-c317-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "alien",
+      "categoryId": "emerging",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 3,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "alien-c317-v2-leaf-mcp-client"
+          ],
+          "documentaryRecordIds": [
+            "alien-c317-v2-leaf-mcp-client"
+          ],
+          "eligibleRecordIds": [
+            "alien-c317-v2-leaf-mcp-client"
+          ]
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-breadth-alien-api-integration-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-breadth-alien-api-integration-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-breadth-alien-api-integration-01"
+          ]
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "fo",
+      "categoryId": "emerging",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 5,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "town",
+      "categoryId": "emerging",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "eligible": 3,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-breadth-town-mcp-server-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-breadth-town-mcp-server-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-breadth-town-mcp-server-01"
+          ]
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-breadth-town-api-integration-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-breadth-town-api-integration-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-breadth-town-api-integration-01"
+          ]
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "town-c317-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "town-c317-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "town-c317-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "lindy",
+      "categoryId": "emerging",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 5,
+      "releasedOrPreview": 5,
+      "eligible": 5,
+      "noMaterial": 0,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "lindy-c317-v2-leaf-mcp-client"
+          ],
+          "documentaryRecordIds": [
+            "lindy-c317-v2-leaf-mcp-client"
+          ],
+          "eligibleRecordIds": [
+            "lindy-c317-v2-leaf-mcp-client"
+          ]
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-breadth-lindy-mcp-server-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-breadth-lindy-mcp-server-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-breadth-lindy-mcp-server-01"
+          ]
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-breadth-lindy-api-integration-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-breadth-lindy-api-integration-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-breadth-lindy-api-integration-01"
+          ]
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "lindy-c317-v2-leaf-app-connectors"
+          ],
+          "documentaryRecordIds": [
+            "lindy-c317-v2-leaf-app-connectors"
+          ],
+          "eligibleRecordIds": [
+            "lindy-c317-v2-leaf-app-connectors"
+          ]
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-breadth-lindy-webhook-integration-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-breadth-lindy-webhook-integration-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-breadth-lindy-webhook-integration-01"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "tomo",
+      "categoryId": "emerging",
+      "domainId": "integration",
+      "leafCount": 5,
+      "reviewed": 5,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 5,
+      "leafDispositions": [
+        {
+          "targetId": "mcp-client",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "mcp-server",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "api-integration",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "app-connectors",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "webhook-integration",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "dots",
+      "categoryId": "managed",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "eligible": 3,
+      "noMaterial": 1,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-pilot-dots-schedule-execution-scheduled-tasks"
+          ],
+          "documentaryRecordIds": [
+            "cee-pilot-dots-schedule-execution-scheduled-tasks"
+          ],
+          "eligibleRecordIds": [
+            "cee-pilot-dots-schedule-execution-scheduled-tasks"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "dots-c310-v2-leaf-recurring-execution"
+          ],
+          "documentaryRecordIds": [
+            "dots-c310-v2-leaf-recurring-execution"
+          ],
+          "eligibleRecordIds": [
+            "dots-c310-v2-leaf-recurring-execution"
+          ]
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-remaining-dots-conditional-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-dots-conditional-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-dots-conditional-execution"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "duet",
+      "categoryId": "managed",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-remaining-duet-schedule-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-duet-schedule-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-duet-schedule-execution"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "duet-c315-v2-leaf-recurring-execution"
+          ],
+          "documentaryRecordIds": [
+            "duet-c315-v2-leaf-recurring-execution"
+          ],
+          "eligibleRecordIds": [
+            "duet-c315-v2-leaf-recurring-execution"
+          ]
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "muse",
+      "categoryId": "managed",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "spark",
+      "categoryId": "managed",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "eligible": 4,
+      "noMaterial": 0,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-remaining-spark-schedule-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-spark-schedule-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-spark-schedule-execution"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "spark-c315-v2-leaf-recurring-execution"
+          ],
+          "documentaryRecordIds": [
+            "spark-c315-v2-leaf-recurring-execution"
+          ],
+          "eligibleRecordIds": [
+            "spark-c315-v2-leaf-recurring-execution"
+          ]
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "spark-c315-v2-leaf-event-execution"
+          ],
+          "documentaryRecordIds": [
+            "spark-c315-v2-leaf-event-execution"
+          ],
+          "eligibleRecordIds": [
+            "spark-c315-v2-leaf-event-execution"
+          ]
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-remaining-spark-conditional-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-spark-conditional-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-spark-conditional-execution"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "grok-bot",
+      "categoryId": "managed",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "grok-bot-c315-v2-leaf-event-execution"
+          ],
+          "documentaryRecordIds": [
+            "grok-bot-c315-v2-leaf-event-execution"
+          ],
+          "eligibleRecordIds": [
+            "grok-bot-c315-v2-leaf-event-execution"
+          ]
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-grok-bot-conditional-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-grok-bot-conditional-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-grok-bot-conditional-execution"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "perplexity",
+      "categoryId": "managed",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "eligible": 3,
+      "noMaterial": 1,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-remaining-perplexity-schedule-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-perplexity-schedule-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-perplexity-schedule-execution"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-depth-perplexity-recurring-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-perplexity-recurring-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-perplexity-recurring-execution"
+          ]
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-depth-perplexity-event-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-perplexity-event-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-perplexity-event-execution"
+          ]
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "manus-cue",
+      "categoryId": "managed",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-manus-cue-schedule-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-manus-cue-schedule-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-manus-cue-schedule-execution"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-depth-manus-cue-event-execution"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-manus-cue-event-execution"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-manus-cue-event-execution"
+          ]
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "siri",
+      "categoryId": "managed",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "openclaw",
+      "categoryId": "self-hosted",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "eligible": 4,
+      "noMaterial": 0,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee09-schedule-execution"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee09-schedule-execution"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee09-schedule-execution"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee05-recurring-execution"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee05-recurring-execution"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee05-recurring-execution"
+          ]
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee05-event-execution"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee05-event-execution"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee05-event-execution"
+          ]
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee09-conditional-execution"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee09-conditional-execution"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee09-conditional-execution"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "hermes",
+      "categoryId": "self-hosted",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "eligible": 4,
+      "noMaterial": 0,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-cee03-schedule-execution"
+          ],
+          "documentaryRecordIds": [
+            "hermes-cee03-schedule-execution"
+          ],
+          "eligibleRecordIds": [
+            "hermes-cee03-schedule-execution"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-c310-v2-leaf-recurring-execution"
+          ],
+          "documentaryRecordIds": [
+            "hermes-c310-v2-leaf-recurring-execution"
+          ],
+          "eligibleRecordIds": [
+            "hermes-c310-v2-leaf-recurring-execution"
+          ]
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-cee05-event-execution",
+            "hermes-cee05-event-execution-2"
+          ],
+          "documentaryRecordIds": [
+            "hermes-cee05-event-execution",
+            "hermes-cee05-event-execution-2"
+          ],
+          "eligibleRecordIds": [
+            "hermes-cee05-event-execution",
+            "hermes-cee05-event-execution-2"
+          ]
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-cee09-conditional-execution"
+          ],
+          "documentaryRecordIds": [
+            "hermes-cee09-conditional-execution"
+          ],
+          "eligibleRecordIds": [
+            "hermes-cee09-conditional-execution"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "nod",
+      "categoryId": "self-hosted",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nod-cee09-schedule-execution"
+          ],
+          "documentaryRecordIds": [
+            "nod-cee09-schedule-execution"
+          ],
+          "eligibleRecordIds": [
+            "nod-cee09-schedule-execution"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nod-c316-v2-leaf-recurring-execution"
+          ],
+          "documentaryRecordIds": [
+            "nod-c316-v2-leaf-recurring-execution"
+          ],
+          "eligibleRecordIds": [
+            "nod-c316-v2-leaf-recurring-execution"
+          ]
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "khoj",
+      "categoryId": "self-hosted",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "open-interpreter",
+      "categoryId": "self-hosted",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "nanoclaw",
+      "categoryId": "self-hosted",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 4,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 0,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-cee09-schedule-execution"
+          ],
+          "documentaryRecordIds": [
+            "nanoclaw-cee09-schedule-execution"
+          ],
+          "eligibleRecordIds": [
+            "nanoclaw-cee09-schedule-execution"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-c316-v2-leaf-recurring-execution"
+          ],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-c316-v2-leaf-event-execution"
+          ],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-cee09-conditional-execution"
+          ],
+          "documentaryRecordIds": [
+            "nanoclaw-cee09-conditional-execution"
+          ],
+          "eligibleRecordIds": [
+            "nanoclaw-cee09-conditional-execution"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "instinct",
+      "categoryId": "emerging",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "poke",
+      "categoryId": "emerging",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "alien",
+      "categoryId": "emerging",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 3,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-breadth-alien-schedule-execution-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-breadth-alien-schedule-execution-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-breadth-alien-schedule-execution-01"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "fo",
+      "categoryId": "emerging",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "town",
+      "categoryId": "emerging",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "eligible": 4,
+      "noMaterial": 0,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-breadth-town-schedule-execution-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-breadth-town-schedule-execution-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-breadth-town-schedule-execution-01"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "town-c317-v2-leaf-recurring-execution"
+          ],
+          "documentaryRecordIds": [
+            "town-c317-v2-leaf-recurring-execution"
+          ],
+          "eligibleRecordIds": [
+            "town-c317-v2-leaf-recurring-execution"
+          ]
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "town-c317-v2-leaf-event-execution"
+          ],
+          "documentaryRecordIds": [
+            "town-c317-v2-leaf-event-execution"
+          ],
+          "eligibleRecordIds": [
+            "town-c317-v2-leaf-event-execution"
+          ]
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-breadth-town-conditional-execution-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-breadth-town-conditional-execution-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-breadth-town-conditional-execution-01"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "lindy",
+      "categoryId": "emerging",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-remaining-breadth-lindy-schedule-execution-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-remaining-breadth-lindy-schedule-execution-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-remaining-breadth-lindy-schedule-execution-01"
+          ]
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "lindy-c317-v2-leaf-recurring-execution"
+          ],
+          "documentaryRecordIds": [
+            "lindy-c317-v2-leaf-recurring-execution"
+          ],
+          "eligibleRecordIds": [
+            "lindy-c317-v2-leaf-recurring-execution"
+          ]
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "tomo",
+      "categoryId": "emerging",
+      "domainId": "automation",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "schedule-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "recurring-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "event-execution",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "conditional-execution",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "dots",
+      "categoryId": "managed",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 3,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-high-dots-agent-profiles"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-dots-agent-profiles"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-dots-agent-profiles"
+          ]
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "duet",
+      "categoryId": "managed",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "muse",
+      "categoryId": "managed",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 3,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-high-muse-agent-coordination"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-muse-agent-coordination"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-muse-agent-coordination"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "spark",
+      "categoryId": "managed",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "grok-bot",
+      "categoryId": "managed",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-high-grok-bot-agent-profiles"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-grok-bot-agent-profiles"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-grok-bot-agent-profiles"
+          ]
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-high-grok-bot-agent-coordination"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-grok-bot-agent-coordination"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-grok-bot-agent-coordination"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "perplexity",
+      "categoryId": "managed",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-high-perplexity-agent-profiles"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-perplexity-agent-profiles"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-perplexity-agent-profiles"
+          ]
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [
+            "cee-high-perplexity-agent-coordination"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-perplexity-agent-coordination"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-perplexity-agent-coordination"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "manus-cue",
+      "categoryId": "managed",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "eligible": 3,
+      "noMaterial": 1,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-high-manus-cue-agent-profiles"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-manus-cue-agent-profiles"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-manus-cue-agent-profiles"
+          ]
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-depth-manus-cue-agent-delegation"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-manus-cue-agent-delegation"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-manus-cue-agent-delegation"
+          ]
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-high-manus-cue-agent-coordination"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-manus-cue-agent-coordination"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-manus-cue-agent-coordination"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "siri",
+      "categoryId": "managed",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "openclaw",
+      "categoryId": "self-hosted",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "eligible": 3,
+      "noMaterial": 1,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee07-agent-profiles"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee07-agent-profiles"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee07-agent-profiles"
+          ]
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee05-agent-delegation"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee05-agent-delegation"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee05-agent-delegation"
+          ]
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "openclaw-cee07-agent-coordination"
+          ],
+          "documentaryRecordIds": [
+            "openclaw-cee07-agent-coordination"
+          ],
+          "eligibleRecordIds": [
+            "openclaw-cee07-agent-coordination"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "hermes",
+      "categoryId": "self-hosted",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "eligible": 4,
+      "noMaterial": 0,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-cee07-agent-profiles"
+          ],
+          "documentaryRecordIds": [
+            "hermes-cee07-agent-profiles"
+          ],
+          "eligibleRecordIds": [
+            "hermes-cee07-agent-profiles"
+          ]
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-c310-v2-leaf-agent-delegation"
+          ],
+          "documentaryRecordIds": [
+            "hermes-c310-v2-leaf-agent-delegation"
+          ],
+          "eligibleRecordIds": [
+            "hermes-c310-v2-leaf-agent-delegation"
+          ]
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-c310-v2-leaf-parallel-agents"
+          ],
+          "documentaryRecordIds": [
+            "hermes-c310-v2-leaf-parallel-agents"
+          ],
+          "eligibleRecordIds": [
+            "hermes-c310-v2-leaf-parallel-agents"
+          ]
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "hermes-cee07-agent-coordination"
+          ],
+          "documentaryRecordIds": [
+            "hermes-cee07-agent-coordination"
+          ],
+          "eligibleRecordIds": [
+            "hermes-cee07-agent-coordination"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "nod",
+      "categoryId": "self-hosted",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "eligible": 3,
+      "noMaterial": 1,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nod-cee07-agent-profiles"
+          ],
+          "documentaryRecordIds": [
+            "nod-cee07-agent-profiles"
+          ],
+          "eligibleRecordIds": [
+            "nod-cee07-agent-profiles"
+          ]
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nod-c316-v2-leaf-parallel-agents"
+          ],
+          "documentaryRecordIds": [
+            "nod-c316-v2-leaf-parallel-agents"
+          ],
+          "eligibleRecordIds": [
+            "nod-c316-v2-leaf-parallel-agents"
+          ]
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nod-cee07-agent-coordination"
+          ],
+          "documentaryRecordIds": [
+            "nod-cee07-agent-coordination"
+          ],
+          "eligibleRecordIds": [
+            "nod-cee07-agent-coordination"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "khoj",
+      "categoryId": "self-hosted",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "open-interpreter",
+      "categoryId": "self-hosted",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "nanoclaw",
+      "categoryId": "self-hosted",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-cee07-agent-profiles"
+          ],
+          "documentaryRecordIds": [
+            "nanoclaw-cee07-agent-profiles"
+          ],
+          "eligibleRecordIds": [
+            "nanoclaw-cee07-agent-profiles"
+          ]
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "nanoclaw-cee07-agent-coordination"
+          ],
+          "documentaryRecordIds": [
+            "nanoclaw-cee07-agent-coordination"
+          ],
+          "eligibleRecordIds": [
+            "nanoclaw-cee07-agent-coordination"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "instinct",
+      "categoryId": "emerging",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "poke",
+      "categoryId": "emerging",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "alien",
+      "categoryId": "emerging",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "checked-no-qualifying-evidence",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "fo",
+      "categoryId": "emerging",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "town",
+      "categoryId": "emerging",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "eligible": 2,
+      "noMaterial": 2,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-depth-town-agent-delegation-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-depth-town-agent-delegation-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-depth-town-agent-delegation-01"
+          ]
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-high-breadth-town-agent-coordination-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-breadth-town-agent-coordination-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-breadth-town-agent-coordination-01"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "lindy",
+      "categoryId": "emerging",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "eligible": 0,
+      "noMaterial": 4,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "tomo",
+      "categoryId": "emerging",
+      "domainId": "orchestration",
+      "leafCount": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "eligible": 1,
+      "noMaterial": 3,
+      "leafDispositions": [
+        {
+          "targetId": "agent-profiles",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-delegation",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "parallel-agents",
+          "outcome": "partial",
+          "materialRecordIds": [],
+          "documentaryRecordIds": [],
+          "eligibleRecordIds": []
+        },
+        {
+          "targetId": "agent-coordination",
+          "outcome": "documented",
+          "materialRecordIds": [
+            "cee-high-breadth-tomo-agent-coordination-01"
+          ],
+          "documentaryRecordIds": [
+            "cee-high-breadth-tomo-agent-coordination-01"
+          ],
+          "eligibleRecordIds": [
+            "cee-high-breadth-tomo-agent-coordination-01"
+          ]
+        }
+      ]
+    }
+  ]
+}

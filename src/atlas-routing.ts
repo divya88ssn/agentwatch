@@ -12,8 +12,8 @@ import type {Catalog,CapabilitiesDataset,Dataset,WorkflowsDataset} from './types
 export type AtlasOrigin='agents'|'domains'|'compare'|'controls';
 export type AtlasDetailRoute={kind:'detail';agentId:string;targetKind:CapabilityTargetKind;targetId:string;pathKey?:string;mode?:ImplementationMode;from:AtlasOrigin;controlProbeId?:string;controlAction?:ControlAction};
 export type AtlasRoute={kind:'agents';agentId?:string}|{kind:'domains';leafId?:string;facetId?:string}|{kind:'compare'}|{kind:'controls';agentId?:string}|AtlasDetailRoute;
-export type Route={view:'agent';id?:string;releaseId?:string}|{view:'capability';id?:string;atlas?:AtlasRoute}|{view:'workflow';id?:string}|{view:'use-cases';id?:string};
-export type RouteContext={agents:ReadonlySet<string>;legacy:ReadonlySet<string>;leaves:ReadonlySet<string>;facets:ReadonlySet<string>;workflows:ReadonlySet<string>;releaseOwners:ReadonlyMap<string,string>;paths:ReadonlyMap<string,ReadonlySet<ImplementationMode>>;probes:ReadonlyMap<string,ControlProbe>};
+export type Route={view:'agent';id?:string;releaseId?:string}|{view:'capability';id?:string;atlas?:AtlasRoute}|{view:'workflow';id?:string}|{view:'use-cases';id?:string}|{view:'landscape';id?:string};
+export type RouteContext={agents:ReadonlySet<string>;legacy:ReadonlySet<string>;leaves:ReadonlySet<string>;facets:ReadonlySet<string>;landscapeDomains:ReadonlySet<string>;workflows:ReadonlySet<string>;releaseOwners:ReadonlyMap<string,string>;paths:ReadonlyMap<string,ReadonlySet<ImplementationMode>>;probes:ReadonlyMap<string,ControlProbe>};
 const pathToken=(a:string,k:CapabilityTargetKind,t:string,p:string,probe?:string,action?:ControlAction)=>JSON.stringify([a,k,t,p,probe??null,action??null]);
 export function buildRouteContext(catalog:Pick<Catalog,'agents'>,legacy:CapabilitiesDataset,taxonomy:TaxonomyV2,releases:Dataset,workflows:WorkflowsDataset,records:readonly AssessmentRecord[],lens?:ControlLens):RouteContext{
  const paths=new Map<string,Set<ImplementationMode>>();
@@ -30,7 +30,7 @@ export function buildRouteContext(catalog:Pick<Catalog,'agents'>,legacy:Capabili
   const assessment=selectCapabilityAssessment(records,[],query);
   for(const path of assessment.paths)paths.set(pathToken(query.agentId,query.targetKind,query.targetId,path.key,query.controlProbeId,query.controlAction),new Set(path.modeDetails.map(m=>m.mode)));
  }
- return {agents:new Set(catalog.agents.map(a=>a.id)),legacy:new Set(legacy.capabilities.map(c=>c.id)),leaves:new Set(taxonomy.leaves.map(l=>l.id)),facets:new Set(taxonomy.facets.map(f=>f.id)),workflows:new Set(workflows.workflows.map(w=>w.id)),releaseOwners:new Map(releases.entries.map(r=>[r.id,r.agentId])),paths,probes};
+ return {agents:new Set(catalog.agents.map(a=>a.id)),legacy:new Set(legacy.capabilities.map(c=>c.id)),leaves:new Set(taxonomy.leaves.map(l=>l.id)),facets:new Set(taxonomy.facets.map(f=>f.id)),landscapeDomains:new Set(taxonomy.domains.map(d=>d.id)),workflows:new Set(workflows.workflows.map(w=>w.id)),releaseOwners:new Map(releases.entries.map(r=>[r.id,r.agentId])),paths,probes};
 }
 const atlasFallback:Route={view:'capability'};
 const safeId=(s:string)=>typeof s==='string'&&/^[a-z0-9][a-z0-9_-]*$/i.test(s);
@@ -94,6 +94,7 @@ export function parseRoute(hash:string,ctx:RouteContext):Route{
  }
  if(view==='capability')return {view,id:p.length===2&&safeId(id)&&ctx.legacy.has(id)?id:undefined};
  if(view==='workflow')return {view,id:p.length===2&&safeId(id)&&ctx.workflows.has(id)?id:undefined};
+ if(view==='landscape')return p.length===2&&safeId(id)&&ctx.landscapeDomains.has(id)?{view,id}:{view};
  if(view==='use-cases')return {view,id:p.length===2&&safeId(id)&&ctx.agents.has(id)?id:undefined};
  if(view==='agent'&&safeId(id)&&ctx.agents.has(id))return {view,id,releaseId:p.length===4&&part==='release'&&ctx.releaseOwners.get(release)===id?release:undefined};
  if(p.length===1&&safeId(view)&&ctx.agents.has(view))return {view:'agent',id:view};

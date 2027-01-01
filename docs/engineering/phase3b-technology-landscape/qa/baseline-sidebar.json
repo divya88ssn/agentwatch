@@ -1,0 +1,22 @@
+{
+  "320": {
+    "asideSHA256": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+    "links": 18
+  },
+  "375": {
+    "asideSHA256": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+    "links": 18
+  },
+  "768": {
+    "asideSHA256": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+    "links": 18
+  },
+  "1024": {
+    "asideSHA256": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+    "links": 18
+  },
+  "1440": {
+    "asideSHA256": "d16b7b0e0274e1390e8d19ead3efd78e713f7e88cfed6752e01c016b0ee2de9c",
+    "links": 18
+  }
+}

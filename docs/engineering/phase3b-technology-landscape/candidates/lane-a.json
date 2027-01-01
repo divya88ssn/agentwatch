@@ -1,0 +1,3862 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "870e5ecefdda5b451d3e8ac2b75a31aecdfaa070",
+  "composedFingerprint": "46daf63209f7ad8aab4f1dfcbfeb1023ec40be37c9c6fd1a0a1d50002a26642a",
+  "lane": "A",
+  "domainIds": [
+    "knowledge-management",
+    "memory",
+    "reasoning",
+    "learning"
+  ],
+  "findings": [
+    {
+      "id": "knowledge-use-existing-business-information",
+      "domainId": "knowledge-management",
+      "relatedDomainIds": [],
+      "headline": "Bring existing records into new work",
+      "enabledBehavior": "Use relevant information from connected services or synced notes to supply context for a particular task.",
+      "significance": "A user can work from existing records instead of manually gathering all the relevant information first.",
+      "contrast": "Duet can use connected billing information in a draft; Khoj can draw from synced notes in research; Town can retrieve connected customer records and call transcripts when researching a person.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These are different documented retrieval contexts, not proof of interchangeable connectors, general retrieval architecture, accuracy or successful end-to-end work.",
+      "examples": [
+        {
+          "agentId": "duet",
+          "categoryId": "managed",
+          "how": "Duet retrieves current unpaid invoices from connected Stripe and uses the data to draft reminders for review.",
+          "limitations": "Requires approved Stripe connector access and relevant invoice data; this is drafting for review, not sending reminders or a general vector/graph retrieval system.",
+          "refs": [
+            {
+              "recordId": "cee-high-duet-rag",
+              "agentId": "duet",
+              "targetId": "rag",
+              "pathKey": "high-breadth-rag"
+            }
+          ]
+        },
+        {
+          "agentId": "khoj",
+          "categoryId": "self-hosted",
+          "how": "Khoj 2.0 Research Mode draws from notes, web and code; retrieved documents provide context and links to underlying notes.",
+          "limitations": "Requires syncing notes through a supported client for local document retrieval. Web search may require a configured provider. No general embeddings or graph retrieval claim.",
+          "refs": [
+            {
+              "recordId": "khoj-cee07-rag",
+              "agentId": "khoj",
+              "targetId": "rag",
+              "pathKey": "cee07-rag"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Townie retrieves Salesforce CRM records and Gong call transcripts when researching a person.",
+          "limitations": "Requires authorized Salesforce and Gong connections. Scoped to person research, not arbitrary app retrieval or tested research quality.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-town-rag-01",
+              "agentId": "town",
+              "targetId": "rag",
+              "pathKey": "cee-high-breadth-town-rag"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "",
+      "reviewRef": "",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "knowledge-trace-the-origin",
+      "domainId": "knowledge-management",
+      "relatedDomainIds": [],
+      "headline": "Trace a result back to its source",
+      "enabledBehavior": "Inspect source attribution alongside a response or report where the documented output includes it.",
+      "significance": "The reader has a route to check which record or passage a particular answer draws on, instead of treating the whole answer as unexplained.",
+      "contrast": "Duet may identify the origin of a number or summary; OpenClaw Deep Research can include source conflicts and gaps in a cited report; Lindy Brain includes a source with a retrieved answer.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "Source attribution does not establish that every claim is cited, evidence is correct, references are complete, or any answer passed an accuracy test.",
+      "examples": [
+        {
+          "agentId": "duet",
+          "categoryId": "managed",
+          "how": "Duet identifies an email, file or spreadsheet behind a disclosed number or summary when it judges attribution useful.",
+          "limitations": "Requires access to the source used. Attribution is conditional, not guaranteed for every claim.",
+          "refs": [
+            {
+              "recordId": "cee-high-duet-source-citations",
+              "agentId": "duet",
+              "targetId": "source-citations",
+              "pathKey": "high-breadth-source-citations"
+            }
+          ]
+        },
+        {
+          "agentId": "openclaw",
+          "categoryId": "self-hosted",
+          "how": "OpenClaw Deep Research in version 2026.11.10 returns cited reports with side-by-side quoted conflicting sources and unresolved gaps.",
+          "limitations": "Requires applicable web tools and source access or supplied files; scoped to this research-report mode.",
+          "refs": [
+            {
+              "recordId": "openclaw-cee07-source-citations",
+              "agentId": "openclaw",
+              "targetId": "source-citations",
+              "pathKey": "cee07-source-citations"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Lindy Brain checks stored files to answer a question and includes the supporting source.",
+          "limitations": "Requires authorized Brain files; does not establish citation precision or source attribution for all outputs.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-lindy-source-citations-01",
+              "agentId": "lindy",
+              "targetId": "source-citations",
+              "pathKey": "cee-high-breadth-lindy-source-citations"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "",
+      "reviewRef": "",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "memory-reuse-facts-and-preferences",
+      "domainId": "memory",
+      "relatedDomainIds": [],
+      "headline": "Carry familiar facts and preferences into later work",
+      "enabledBehavior": "Retain specific facts or preferences for reuse in subsequent tasks or interactions.",
+      "significance": "Where the documented memory applies, a user can avoid restating the same context in each new request.",
+      "contrast": "Dots reuses content preferences; Hermes keeps environment facts and personal preferences in durable memory files; Town saves a specific conferencing preference for later scheduling.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These examples illustrate different kinds of retained information, not arbitrary lifelong memory, equivalent retention or broad memory-editing access.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Dots can learn preferred audiences, editorial style and creative standards through interaction and feedback, then apply those preferences to later content.",
+          "limitations": "Requires eligible agent access; does not establish general knowledge retrieval or direct editing of private memory artifacts.",
+          "refs": [
+            {
+              "recordId": "cee-high-dots-semantic-memory",
+              "agentId": "dots",
+              "targetId": "semantic-memory",
+              "pathKey": "high-breadth-semantic-memory"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Hermes keeps environment facts and learned conventions in MEMORY.md and user facts or preferences in USER.md; those facts and preferences are injected into the session prompt at session start.",
+          "limitations": "Requires enabled built-in memory; bounded character budget and session snapshot behavior apply. This is file-based facts/preferences, not vector retrieval.",
+          "refs": [
+            {
+              "recordId": "hermes-cee07-semantic-memory",
+              "agentId": "hermes",
+              "targetId": "semantic-memory",
+              "pathKey": "cee07-semantic-memory"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Town saves a conferencing preference and applies it on a later scheduling request.",
+          "limitations": "Requires a saved conferencing preference; specific scheduling behavior, not general personal memory.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-town-semantic-memory-01",
+              "agentId": "town",
+              "targetId": "semantic-memory",
+              "pathKey": "cee-high-breadth-town-semantic-memory"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "",
+      "reviewRef": "",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "memory-revisit-a-specific-previous-decision",
+      "domainId": "memory",
+      "relatedDomainIds": [],
+      "headline": "Revisit a specific earlier conversation or decision",
+      "enabledBehavior": "Retrieve a retained episode, supporting excerpt or originating call rather than relying only on a general remembered preference.",
+      "significance": "A researcher can distinguish retrieving the context of what happened from merely reusing a saved fact.",
+      "contrast": "OpenClaw Knowledge can link recorded work decisions to supporting excerpts; Hermes searches retained conversation sessions; Lindy can retrieve the decision from a named previous meeting.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "The reviewed paths here establish only captured work events, retained conversations or filed meetings. No comparable managed example was established for this exact episode-retrieval leaf; that is an evidence gap, not an exclusion.",
+      "examples": [
+        {
+          "agentId": "openclaw",
+          "categoryId": "self-hosted",
+          "how": "With opt-in Knowledge enabled, OpenClaw 2026.11.10 can record work decisions and commitments with supporting excerpts and link earlier decisions to contextual sources in a project timeline.",
+          "limitations": "Requires Knowledge memory provider and relevant work evidence captured. Does not imply automatic capture of all experiences.",
+          "refs": [
+            {
+              "recordId": "openclaw-cee07-episodic-memory",
+              "agentId": "openclaw",
+              "targetId": "episodic-memory",
+              "pathKey": "cee07-episodic-memory"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Hermes uses built-in session_search to find earlier messages and surrounding context from a specific retained session.",
+          "limitations": "Requires the relevant prior session in state.db; the search may be lexical, not a general real-world episode archive.",
+          "refs": [
+            {
+              "recordId": "hermes-cee07-episodic-memory",
+              "agentId": "hermes",
+              "targetId": "episodic-memory",
+              "pathKey": "cee07-episodic-memory"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Lindy can answer a question about a named prior meeting and return the decision together with the source call.",
+          "limitations": "Requires Lindy to have attended and filed the meeting plus authorized folder access; not arbitrary personal-event recall.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-lindy-episodic-memory-01",
+              "agentId": "lindy",
+              "targetId": "episodic-memory",
+              "pathKey": "cee-high-breadth-lindy-episodic-memory"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "",
+      "reviewRef": "",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "reasoning-see-a-plan-or-assign-a-job",
+      "domainId": "reasoning",
+      "relatedDomainIds": [],
+      "headline": "Distinguish a visible plan from an ongoing assignment",
+      "enabledBehavior": "Have the agent formulate a plan for a task or request a separate implementation plan before taking action.",
+      "significance": "Planning can give the user something explicit to inspect; a plan-only mode can separate deciding the approach from executing it.",
+      "contrast": "Gemini Task shows planned steps in its preview work panel; Perplexity Teammates plans an assigned ongoing job and follows through; Hermes plan mode instead writes an implementation plan without executing it.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These are different planning surfaces and assignments, not evidence of plan quality, reliable execution or an approval gate for every task. No qualifying emerging example was established for this exact task-planning leaf.",
+      "examples": [
+        {
+          "agentId": "spark",
+          "categoryId": "managed",
+          "how": "Gemini Task (formerly Spark), in preview, displays intended work and planned steps after task submission.",
+          "limitations": "Eligible personal account, Task access, history enabled, age 18+ and a supported region are required. No planning-quality or runtime assurance.",
+          "refs": [
+            {
+              "recordId": "cee-depth-spark-task-planning",
+              "agentId": "spark",
+              "targetId": "task-planning",
+              "pathKey": "depth-task-planning"
+            }
+          ]
+        },
+        {
+          "agentId": "perplexity",
+          "categoryId": "managed",
+          "how": "A Perplexity Teammate plans an assigned continuous job and follows through toward a reviewable result.",
+          "limitations": "Requires Max on web, Teammate setup and an assigned ongoing job; no deterministic plan schema or quality guarantee.",
+          "refs": [
+            {
+              "recordId": "cee-depth-perplexity-task-planning",
+              "agentId": "perplexity",
+              "targetId": "task-planning",
+              "pathKey": "depth-task-planning"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Hermes built-in plan mode inspects context and saves a Markdown implementation plan rather than executing it.",
+          "limitations": "Requires Hermes CLI or supported chat interface; writing the plan does not carry it out.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-task-planning",
+              "agentId": "hermes",
+              "targetId": "task-planning",
+              "pathKey": "official-v2-leaf-task-planning"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "",
+      "reviewRef": "",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "reasoning-define-decision-boundaries",
+      "domainId": "reasoning",
+      "relatedDomainIds": [],
+      "headline": "Specify boundaries for a particular decision",
+      "enabledBehavior": "Use an explicit rule or setting to frame a specific class of actions rather than leaving the criterion unspecified.",
+      "significance": "The user can distinguish policy choices such as approvals, scheduling criteria and credential boundaries from a general claim of reasoning intelligence.",
+      "contrast": "Dots Custom Rules configure whether particular actions are allowed or need approval; Town lets a user configure how meeting-time options are offered; Alien checks whether a stored credential use matches its permitted domain.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "These are purpose-specific decisions, not general rule engines or audited safety guarantees. A comparable self-hosted decision-rules path was not established in this reviewed leaf inventory.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Dots Custom Rules set whether a particular action is allowed, blocked or needs approval.",
+          "limitations": "Requires eligible Dot access and defined Custom Rules; built-in safeguards still apply. Not a general programmable decision engine.",
+          "refs": [
+            {
+              "recordId": "cee-high-dots-decision-rules",
+              "agentId": "dots",
+              "targetId": "decision-rules",
+              "pathKey": "high-breadth-decision-rules"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Town scheduling settings specify the number of meeting options, day distribution and how distinct, flexible or back-to-back options are offered.",
+          "limitations": "Requires configuring scheduling time-offer preferences; this is a scheduling rule, not a general decision engine.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-town-decision-rules-01",
+              "agentId": "town",
+              "targetId": "decision-rules",
+              "pathKey": "cee-high-breadth-town-decision-rules"
+            }
+          ]
+        },
+        {
+          "agentId": "alien",
+          "categoryId": "emerging",
+          "how": "Alien checks a credential use against its approved purpose and domain before filling from the vault, refusing the documented out-of-domain case.",
+          "limitations": "Requires an authorized stored credential. Documentary scope is this vault check, not independently tested credential safety.",
+          "refs": [
+            {
+              "recordId": "cee-high-breadth-alien-decision-rules-01",
+              "agentId": "alien",
+              "targetId": "decision-rules",
+              "pathKey": "cee-high-breadth-alien-decision-rules"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "",
+      "reviewRef": "",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "learning-save-and-reuse-a-procedure",
+      "domainId": "learning",
+      "relatedDomainIds": [],
+      "headline": "Make a repeatable procedure available for future tasks",
+      "enabledBehavior": "Create a reusable skill or retain a taught procedure, then load an existing applicable skill when needed again.",
+      "significance": "Reusable instructions provide a way to revisit the same procedure without re-explaining it in full each time, provided the stored skill is available.",
+      "contrast": "Grok Bot saves instructions from chat and can load saved private-library skills when its computer is unavailable; Hermes creates SKILL.md artifacts and invokes installed named skills; Lindy can turn a reviewed walkthrough into a skill and reuse applicable saved procedures.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "Documented authoring and reuse paths are components, not tests of the same skill moving between products or of a particular taught procedure succeeding later. No claim of skill portability, quality or automatic model training.",
+      "examples": [
+        {
+          "agentId": "grok-bot",
+          "categoryId": "managed",
+          "how": "Grok Bot can save skills and notes from chat to Library; a documented private-library path can load saved skills when its computer is unavailable.",
+          "limitations": "Authoring is documented for Desktop 1.2.0+ and private-library reuse for Desktop 1.11.1+ with a saved skill and eligible access. Does not establish export or a universal skill schema.",
+          "refs": [
+            {
+              "recordId": "grok-bot-c315-v2-leaf-skill-authoring",
+              "agentId": "grok-bot",
+              "targetId": "skill-authoring",
+              "pathKey": "grok-bot-skill-authoring"
+            },
+            {
+              "recordId": "cee-remaining-grok-bot-skill-reuse",
+              "agentId": "grok-bot",
+              "targetId": "skill-reuse",
+              "pathKey": "remaining-breadth-skill-reuse"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Hermes can create reusable skill files through skill_manage; a user can invoke a named installed skill as a slash command to load its procedure for an applicable task.",
+          "limitations": "Requires installation and relevant enabled toolset, with approval/scanner settings that may restrict creation; reuse requires a relevant installed skill. Not a quality or compatibility guarantee.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-skill-authoring",
+              "agentId": "hermes",
+              "targetId": "skill-authoring",
+              "pathKey": "official-v2-leaf-skill-authoring"
+            },
+            {
+              "recordId": "hermes-cee09-skill-reuse",
+              "agentId": "hermes",
+              "targetId": "skill-reuse",
+              "pathKey": "cee09-skill-reuse"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Lindy allows recording or uploading a screen walkthrough, reviewing it and saving a reusable skill; a later applicable request can use an existing saved skill.",
+          "limitations": "Reuse requires a previously created applicable skill. The documented user-directed workflow does not establish artifact modification, export or arbitrary procedure execution.",
+          "refs": [
+            {
+              "recordId": "lindy-c317-v2-leaf-skill-authoring",
+              "agentId": "lindy",
+              "targetId": "skill-authoring",
+              "pathKey": "official-v2-leaf-skill-authoring"
+            },
+            {
+              "recordId": "cee-remaining-breadth-lindy-skill-reuse-01",
+              "agentId": "lindy",
+              "targetId": "skill-reuse",
+              "pathKey": "cee-remaining-breadth-lindy-skill-reuse"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "",
+      "reviewRef": "",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "learning-retain-corrections-to-a-task",
+      "domainId": "learning",
+      "relatedDomainIds": [],
+      "headline": "Carry a correction forward to future work",
+      "enabledBehavior": "Apply documented feedback mechanisms to revise a reusable procedure or retain a corrected classification choice in a bounded workflow.",
+      "significance": "This distinguishes reusing unchanged instructions from a mechanism that can reflect a correction or replacement approach in later work.",
+      "contrast": "Hermes can revise skills through enabled background review, Nod preview can update an automatically learned procedure when an alternative works, and Lindy remembers a corrected Gmail sorting label.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "This compares scope-specific correction mechanisms, not measured improvement, model-weight learning or arbitrary self-optimization. The reviewed paths do not establish a matching managed example of procedure refinement.",
+      "examples": [
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "With background skill review enabled, Hermes can use observed corrections and tool failure/recovery signals to revise skills; review cadence is configurable.",
+          "limitations": "Feature can be disabled; observed corrections do not guarantee improved performance.",
+          "refs": [
+            {
+              "recordId": "hermes-c310-v2-leaf-feedback-refinement",
+              "agentId": "hermes",
+              "targetId": "feedback-refinement",
+              "pathKey": "official-v2-leaf-feedback-refinement"
+            }
+          ]
+        },
+        {
+          "agentId": "nod",
+          "categoryId": "self-hosted",
+          "how": "Nod 0.10.15 (preview) can update an automatically learned bot skill across chats when a task procedure stops working and a replacement approach is found.",
+          "limitations": "Requires an automatically learned skill with failed steps; user-authored or edited skills remain unchanged, and this is not model-weight learning.",
+          "refs": [
+            {
+              "recordId": "nod-cee05-feedback-refinement",
+              "agentId": "nod",
+              "targetId": "feedback-refinement",
+              "pathKey": "cee05-feedback-refinement"
+            }
+          ]
+        },
+        {
+          "agentId": "lindy",
+          "categoryId": "emerging",
+          "how": "Lindy can remember a user-corrected label in its automatic Gmail sorting workflow for subsequent labeling.",
+          "limitations": "Requires authorized Gmail and Lindy Chrome extension. Scope is remembering a label correction, not editing arbitrary reusable skills.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-breadth-lindy-experience-accumulation-01",
+              "agentId": "lindy",
+              "targetId": "experience-accumulation",
+              "pathKey": "cee-remaining-breadth-lindy-experience-accumulation"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "",
+      "reviewRef": "",
+      "reviewStatus": "pending"
+    }
+  ],
+  "coverage": [
+    {
+      "agentId": "dots",
+      "categoryId": "managed",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 5,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "duet",
+      "categoryId": "managed",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "partial": 6
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "rag",
+        "source-citations"
+      ],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "muse",
+      "categoryId": "managed",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 6
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "rag"
+      ],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "spark",
+      "categoryId": "managed",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 6
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "rag"
+      ],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "grok-bot",
+      "categoryId": "managed",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "currentQualifying": 3,
+      "dispositionCounts": {
+        "documented": 3,
+        "partial": 3
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "content-ingestion",
+        "rag",
+        "source-citations"
+      ],
+      "gaps": [
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "perplexity",
+      "categoryId": "managed",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 3,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "partial": 6
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "content-ingestion",
+        "rag"
+      ],
+      "gaps": [
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": [
+            "cee-high-perplexity-source-citations"
+          ]
+        }
+      ]
+    },
+    {
+      "agentId": "manus-cue",
+      "categoryId": "managed",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 5,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "rag"
+      ],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "siri",
+      "categoryId": "managed",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 6
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "rag"
+      ],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "openclaw",
+      "categoryId": "self-hosted",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 5,
+      "releasedOrPreview": 5,
+      "currentQualifying": 5,
+      "dispositionCounts": {
+        "documented": 5,
+        "partial": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "content-ingestion",
+        "content-indexing",
+        "semantic-retrieval",
+        "rag",
+        "source-citations"
+      ],
+      "gaps": [
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "hermes",
+      "categoryId": "self-hosted",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 6,
+      "releasedOrPreview": 6,
+      "currentQualifying": 6,
+      "dispositionCounts": {
+        "documented": 6
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "content-ingestion",
+        "content-indexing",
+        "semantic-retrieval",
+        "rag",
+        "graph-rag",
+        "source-citations"
+      ],
+      "gaps": []
+    },
+    {
+      "agentId": "nod",
+      "categoryId": "self-hosted",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 6
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "khoj",
+      "categoryId": "self-hosted",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "currentQualifying": 4,
+      "dispositionCounts": {
+        "documented": 4,
+        "partial": 2
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "content-ingestion",
+        "content-indexing",
+        "rag",
+        "source-citations"
+      ],
+      "gaps": [
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "open-interpreter",
+      "categoryId": "self-hosted",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 6
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "nanoclaw",
+      "categoryId": "self-hosted",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 6
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "instinct",
+      "categoryId": "emerging",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 3,
+        "checked-no-qualifying-evidence": 3
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "poke",
+      "categoryId": "emerging",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4,
+        "checked-no-qualifying-evidence": 2
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "alien",
+      "categoryId": "emerging",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 3,
+        "checked-no-qualifying-evidence": 3
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "fo",
+      "categoryId": "emerging",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 4,
+        "partial": 2
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "town",
+      "categoryId": "emerging",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "currentQualifying": 3,
+      "dispositionCounts": {
+        "documented": 3,
+        "partial": 2,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "content-ingestion",
+        "content-indexing",
+        "rag"
+      ],
+      "gaps": [
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "lindy",
+      "categoryId": "emerging",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "currentQualifying": 3,
+      "dispositionCounts": {
+        "documented": 3,
+        "partial": 2,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "content-ingestion",
+        "rag",
+        "source-citations"
+      ],
+      "gaps": [
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "tomo",
+      "categoryId": "emerging",
+      "domainId": "knowledge-management",
+      "totalLeaves": 6,
+      "reviewed": 6,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 3,
+        "checked-no-qualifying-evidence": 3
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "content-ingestion",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "content-indexing",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-retrieval",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "rag",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "graph-rag",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "source-citations",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "dots",
+      "categoryId": "managed",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 1,
+        "documented": 1,
+        "partial": 3
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "long-term-memory",
+        "semantic-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "duet",
+      "categoryId": "managed",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "partial": 4,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "short-term-memory",
+        "long-term-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "muse",
+      "categoryId": "managed",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "partial": 4,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "long-term-memory",
+        "semantic-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "spark",
+      "categoryId": "managed",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "currentQualifying": 3,
+      "dispositionCounts": {
+        "partial": 4,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "short-term-memory",
+        "long-term-memory",
+        "semantic-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "grok-bot",
+      "categoryId": "managed",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 4,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "procedural-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "long-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "perplexity",
+      "categoryId": "managed",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "currentQualifying": 3,
+      "dispositionCounts": {
+        "partial": 5
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "short-term-memory",
+        "long-term-memory",
+        "semantic-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "manus-cue",
+      "categoryId": "managed",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "documented": 1,
+        "checked-no-qualifying-evidence": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "short-term-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "long-term-memory",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "siri",
+      "categoryId": "managed",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 5
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "short-term-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "long-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "openclaw",
+      "categoryId": "self-hosted",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 5,
+      "releasedOrPreview": 5,
+      "currentQualifying": 5,
+      "dispositionCounts": {
+        "documented": 5
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "short-term-memory",
+        "long-term-memory",
+        "episodic-memory",
+        "semantic-memory",
+        "procedural-memory"
+      ],
+      "gaps": []
+    },
+    {
+      "agentId": "hermes",
+      "categoryId": "self-hosted",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 5,
+      "releasedOrPreview": 5,
+      "currentQualifying": 5,
+      "dispositionCounts": {
+        "documented": 5
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "short-term-memory",
+        "long-term-memory",
+        "episodic-memory",
+        "semantic-memory",
+        "procedural-memory"
+      ],
+      "gaps": []
+    },
+    {
+      "agentId": "nod",
+      "categoryId": "self-hosted",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "currentQualifying": 4,
+      "dispositionCounts": {
+        "documented": 4,
+        "partial": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "short-term-memory",
+        "long-term-memory",
+        "semantic-memory",
+        "procedural-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "khoj",
+      "categoryId": "self-hosted",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 4,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "long-term-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "open-interpreter",
+      "categoryId": "self-hosted",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 5
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "long-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "nanoclaw",
+      "categoryId": "self-hosted",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "documented": 1,
+        "partial": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "short-term-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "long-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "instinct",
+      "categoryId": "emerging",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "long-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "poke",
+      "categoryId": "emerging",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 5
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "long-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "alien",
+      "categoryId": "emerging",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "long-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "fo",
+      "categoryId": "emerging",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "long-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "town",
+      "categoryId": "emerging",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "documented": 2,
+        "partial": 3
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "short-term-memory",
+        "semantic-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "long-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "lindy",
+      "categoryId": "emerging",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "currentQualifying": 4,
+      "dispositionCounts": {
+        "partial": 1,
+        "documented": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "long-term-memory",
+        "episodic-memory",
+        "semantic-memory",
+        "procedural-memory"
+      ],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "tomo",
+      "categoryId": "emerging",
+      "domainId": "memory",
+      "totalLeaves": 5,
+      "reviewed": 5,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "short-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "long-term-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "episodic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "semantic-memory",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "procedural-memory",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "dots",
+      "categoryId": "managed",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 1,
+        "partial": 3
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "decision-rules"
+      ],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "duet",
+      "categoryId": "managed",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "decision-rules"
+      ],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "muse",
+      "categoryId": "managed",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "task-planning",
+        "decision-rules"
+      ],
+      "gaps": [
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "spark",
+      "categoryId": "managed",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "currentQualifying": 3,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "task-planning",
+        "task-decomposition",
+        "decision-rules"
+      ],
+      "gaps": [
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "grok-bot",
+      "categoryId": "managed",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 3,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "decision-rules"
+      ],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "perplexity",
+      "categoryId": "managed",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "task-planning"
+      ],
+      "gaps": [
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "manus-cue",
+      "categoryId": "managed",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 3,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "task-decomposition"
+      ],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "siri",
+      "categoryId": "managed",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "openclaw",
+      "categoryId": "self-hosted",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 3,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "reflection"
+      ],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "hermes",
+      "categoryId": "self-hosted",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "currentQualifying": 3,
+      "dispositionCounts": {
+        "documented": 3,
+        "partial": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "task-planning",
+        "task-decomposition",
+        "reflection"
+      ],
+      "gaps": [
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "nod",
+      "categoryId": "self-hosted",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "khoj",
+      "categoryId": "self-hosted",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "open-interpreter",
+      "categoryId": "self-hosted",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "nanoclaw",
+      "categoryId": "self-hosted",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "instinct",
+      "categoryId": "emerging",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 3,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "poke",
+      "categoryId": "emerging",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 3,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "alien",
+      "categoryId": "emerging",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 3,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "decision-rules"
+      ],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "fo",
+      "categoryId": "emerging",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "town",
+      "categoryId": "emerging",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 2,
+        "documented": 1,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "decision-rules"
+      ],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "lindy",
+      "categoryId": "emerging",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 3,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "tomo",
+      "categoryId": "emerging",
+      "domainId": "reasoning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 2,
+        "checked-no-qualifying-evidence": 2
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "task-planning",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "task-decomposition",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "decision-rules",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "reflection",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "dots",
+      "categoryId": "managed",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-reuse"
+      ],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "duet",
+      "categoryId": "managed",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "skill-reuse",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "muse",
+      "categoryId": "managed",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "skill-reuse",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "spark",
+      "categoryId": "managed",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-authoring",
+        "skill-reuse"
+      ],
+      "gaps": [
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "grok-bot",
+      "categoryId": "managed",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "documented": 2,
+        "partial": 2
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-authoring",
+        "skill-reuse"
+      ],
+      "gaps": [
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "perplexity",
+      "categoryId": "managed",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-reuse"
+      ],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "manus-cue",
+      "categoryId": "managed",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "skill-reuse",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "siri",
+      "categoryId": "managed",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "skill-reuse",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "openclaw",
+      "categoryId": "self-hosted",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "currentQualifying": 4,
+      "dispositionCounts": {
+        "documented": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-authoring",
+        "skill-reuse",
+        "experience-accumulation",
+        "feedback-refinement"
+      ],
+      "gaps": []
+    },
+    {
+      "agentId": "hermes",
+      "categoryId": "self-hosted",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "currentQualifying": 4,
+      "dispositionCounts": {
+        "documented": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-authoring",
+        "skill-reuse",
+        "experience-accumulation",
+        "feedback-refinement"
+      ],
+      "gaps": []
+    },
+    {
+      "agentId": "nod",
+      "categoryId": "self-hosted",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 4,
+      "releasedOrPreview": 4,
+      "currentQualifying": 4,
+      "dispositionCounts": {
+        "documented": 4
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-authoring",
+        "skill-reuse",
+        "experience-accumulation",
+        "feedback-refinement"
+      ],
+      "gaps": []
+    },
+    {
+      "agentId": "khoj",
+      "categoryId": "self-hosted",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 4
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "skill-reuse",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "open-interpreter",
+      "categoryId": "self-hosted",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 1,
+      "releasedOrPreview": 1,
+      "currentQualifying": 1,
+      "dispositionCounts": {
+        "partial": 3,
+        "documented": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-reuse"
+      ],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "nanoclaw",
+      "categoryId": "self-hosted",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "documented": 2,
+        "partial": 2
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-authoring",
+        "experience-accumulation"
+      ],
+      "gaps": [
+        {
+          "targetId": "skill-reuse",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "instinct",
+      "categoryId": "emerging",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 3,
+        "partial": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "skill-reuse",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "poke",
+      "categoryId": "emerging",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "partial": 3,
+        "checked-no-qualifying-evidence": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "skill-reuse",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "alien",
+      "categoryId": "emerging",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 3,
+        "partial": 1
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "skill-reuse",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "fo",
+      "categoryId": "emerging",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 2,
+        "partial": 2
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "skill-reuse",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "town",
+      "categoryId": "emerging",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 2,
+      "releasedOrPreview": 2,
+      "currentQualifying": 2,
+      "dispositionCounts": {
+        "documented": 2,
+        "partial": 2
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-authoring",
+        "experience-accumulation"
+      ],
+      "gaps": [
+        {
+          "targetId": "skill-reuse",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "lindy",
+      "categoryId": "emerging",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 3,
+      "releasedOrPreview": 3,
+      "currentQualifying": 3,
+      "dispositionCounts": {
+        "documented": 3,
+        "partial": 1
+      },
+      "outcome": "documentary-example-available",
+      "qualifyingLeafIds": [
+        "skill-authoring",
+        "skill-reuse",
+        "experience-accumulation"
+      ],
+      "gaps": [
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    },
+    {
+      "agentId": "tomo",
+      "categoryId": "emerging",
+      "domainId": "learning",
+      "totalLeaves": 4,
+      "reviewed": 4,
+      "material": 0,
+      "releasedOrPreview": 0,
+      "currentQualifying": 0,
+      "dispositionCounts": {
+        "checked-no-qualifying-evidence": 2,
+        "partial": 2
+      },
+      "outcome": "insufficient-current-qualifying-evidence",
+      "qualifyingLeafIds": [],
+      "gaps": [
+        {
+          "targetId": "skill-authoring",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "skill-reuse",
+          "reason": "Checked official sources; no qualifying evidence. Not unsupported.",
+          "disposition": "checked-no-qualifying-evidence",
+          "recordIds": []
+        },
+        {
+          "targetId": "experience-accumulation",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        },
+        {
+          "targetId": "feedback-refinement",
+          "reason": "Research partial; scope or evidence remains unresolved.",
+          "disposition": "partial",
+          "recordIds": []
+        }
+      ]
+    }
+  ]
+}

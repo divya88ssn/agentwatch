@@ -7,391 +7,553 @@
     {
       "id": "TL01",
       "title": "Freeze baseline and register isolated tracking",
-      "specAcceptance": "Pin actual accepted main and report baseline CI, data checksums and composition fingerprint before changed code; preserve Phase 1–3A and maintenance ledgers; Register a standalone Landscape ledger with exact task and criterion acceptance, verified dependency checks, counts, and rejection of missing/false/stale completion; Document owner-authorized continuation, UX-only review gate, and already-authorized owner-reviewed exact-head main publication; no change to unrelated task/schedule reporting.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "specAcceptance": "Pin actual accepted main and report baseline CI, data checksums and composition fingerprint before changed code; preserve Phase 1\u20133A and maintenance ledgers; Register a standalone Landscape ledger with exact task and criterion acceptance, verified dependency checks, counts, and rejection of missing/false/stale completion; Document owner-authorized continuation, UX-only review gate, and already-authorized owner-reviewed exact-head main publication; no change to unrelated task/schedule reporting.",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl01-01",
-          "criterion": "Pin actual accepted main and report baseline CI, data checksums and composition fingerprint before changed code; preserve Phase 1–3A and maintenance ledgers",
-          "status": "pending",
-          "evidence": []
+          "criterion": "Pin actual accepted main and report baseline CI, data checksums and composition fingerprint before changed code; preserve Phase 1\u20133A and maintenance ledgers",
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/baseline-review.md",
+            "scripts/landscape-status.mjs",
+            "tests/landscape-status.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/tracking-baseline.json"
+          ]
         },
         {
           "id": "tl01-02",
           "criterion": "Register a standalone Landscape ledger with exact task and criterion acceptance, verified dependency checks, counts, and rejection of missing/false/stale completion",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/baseline-review.md",
+            "scripts/landscape-status.mjs",
+            "tests/landscape-status.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/tracking-baseline.json"
+          ]
         },
         {
           "id": "tl01-03",
           "criterion": "Document owner-authorized continuation, UX-only review gate, and already-authorized owner-reviewed exact-head main publication; no change to unrelated task/schedule reporting",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/baseline-review.md",
+            "scripts/landscape-status.mjs",
+            "tests/landscape-status.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/tracking-baseline.json"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL02",
       "title": "Freeze semantic finding and coverage contracts",
       "specAcceptance": "Define stable finding and domain/category/agent IDs, semantic headline, enabled behavior, practical significance, mechanism/contrast, limitations, interpretation class, scope/lifecycle, snapshot and review metadata; Reference exact existing granular assessment record IDs and scoped paths; qualify cross-capability possibilities without implying documented integration or actual usage; Contract fixtures distinguish category-wide claims from named examples, exact scope, material evidence, stale/unknown, and nonexclusive modes; independent review freezes schema before downstream acceptance.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl02-01",
           "criterion": "Define stable finding and domain/category/agent IDs, semantic headline, enabled behavior, practical significance, mechanism/contrast, limitations, interpretation class, scope/lifecycle, snapshot and review metadata",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/semantic-contract.md",
+            "docs/engineering/phase3b-technology-landscape/baseline-review.md",
+            "b5778787adabd64248f9fb8810f9d7df80f1f32e"
+          ]
         },
         {
           "id": "tl02-02",
           "criterion": "Reference exact existing granular assessment record IDs and scoped paths; qualify cross-capability possibilities without implying documented integration or actual usage",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/semantic-contract.md",
+            "docs/engineering/phase3b-technology-landscape/baseline-review.md",
+            "b5778787adabd64248f9fb8810f9d7df80f1f32e"
+          ]
         },
         {
           "id": "tl02-03",
           "criterion": "Contract fixtures distinguish category-wide claims from named examples, exact scope, material evidence, stale/unknown, and nonexclusive modes; independent review freezes schema before downstream acceptance",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/semantic-contract.md",
+            "docs/engineering/phase3b-technology-landscape/baseline-review.md",
+            "b5778787adabd64248f9fb8810f9d7df80f1f32e"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL03",
       "title": "Build accepted-evidence projection and inventory",
       "specAcceptance": "Compose existing baseline plus accepted expansion through current selector semantics; no new raw source retrieval or copied authority, retain stable references and exact path/source/coverage context; Enumerate 21 agents in 8/6/7 category populations and 12 domains/56 granular leaves as 1176 unique cells; keep canonical/control/facet denominators separate and all coverage states explicit; Test deterministic ordering, duplicate scoped paths and mode overlap, cross-agent/target/scope mismatch, withdrawn/preview/planned/inferred/unknown and no parent-to-child inference; compare against actual accepted cumulative audit.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl03-01",
           "criterion": "Compose existing baseline plus accepted expansion through current selector semantics; no new raw source retrieval or copied authority, retain stable references and exact path/source/coverage context",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/technology-landscape.ts",
+            "tests/technology-landscape.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/backend-final-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json"
+          ]
         },
         {
           "id": "tl03-02",
           "criterion": "Enumerate 21 agents in 8/6/7 category populations and 12 domains/56 granular leaves as 1176 unique cells; keep canonical/control/facet denominators separate and all coverage states explicit",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/technology-landscape.ts",
+            "tests/technology-landscape.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/backend-final-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json"
+          ]
         },
         {
           "id": "tl03-03",
           "criterion": "Test deterministic ordering, duplicate scoped paths and mode overlap, cross-agent/target/scope mismatch, withdrawn/preview/planned/inferred/unknown and no parent-to-child inference; compare against actual accepted cumulative audit",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/technology-landscape.ts",
+            "tests/technology-landscape.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/backend-final-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL04",
       "title": "Implement semantic validator and stale-finding rules",
       "specAcceptance": "Validate all required fields, stable identity, category/domain membership, unique finding IDs, exact agent/target/path/record refs, lifecycle/scope qualifiers and review status against composed accepted data; Reject dangling or cross-agent/scope records and unsupported evidence claims, and flag or suppress stale findings on changed snapshot/referenced evidence without treating unknown as absence; structural checks never substitute for semantic review; Deterministic positive and adversarial fixtures pass; CI runs new validator offline with no network/model dependency and existing gates continue passing.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl04-01",
           "criterion": "Validate all required fields, stable identity, category/domain membership, unique finding IDs, exact agent/target/path/record refs, lifecycle/scope qualifiers and review status against composed accepted data",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "scripts/validate-technology-landscape.mjs",
+            "src/technology-landscape.ts",
+            "tests/technology-landscape.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/backend-final-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/exact-candidate-ci.txt"
+          ]
         },
         {
           "id": "tl04-02",
           "criterion": "Reject dangling or cross-agent/scope records and unsupported evidence claims, and flag or suppress stale findings on changed snapshot/referenced evidence without treating unknown as absence; structural checks never substitute for semantic review",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "scripts/validate-technology-landscape.mjs",
+            "src/technology-landscape.ts",
+            "tests/technology-landscape.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/backend-final-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/exact-candidate-ci.txt"
+          ]
         },
         {
           "id": "tl04-03",
           "criterion": "Deterministic positive and adversarial fixtures pass; CI runs new validator offline with no network/model dependency and existing gates continue passing",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "scripts/validate-technology-landscape.mjs",
+            "src/technology-landscape.ts",
+            "tests/technology-landscape.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/backend-final-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/exact-candidate-ci.txt"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL05",
       "title": "Author and independently review comprehension fixture",
       "specAcceptance": "Resolve exact Dots, Hermes and Town scheduling paths from accepted data; lead with recurring check, optional bespoke pre-check and task start-time choices rather than support labels; Every assertion links named agent, exact scoped path, evidence source, lifecycle and mechanism; no recurrence restriction for Town, category-wide inference, cost/performance or actual use claim; Independent review of wording and comprehension question confirms scope, limits and exact references; approved schema and sample become fixture for parallel synthesis and UI.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl05-01",
           "criterion": "Resolve exact Dots, Hermes and Town scheduling paths from accepted data; lead with recurring check, optional bespoke pre-check and task start-time choices rather than support labels",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/pilot.json",
+            "docs/engineering/phase3b-technology-landscape/baseline-review.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json"
+          ]
         },
         {
           "id": "tl05-02",
           "criterion": "Every assertion links named agent, exact scoped path, evidence source, lifecycle and mechanism; no recurrence restriction for Town, category-wide inference, cost/performance or actual use claim",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/pilot.json",
+            "docs/engineering/phase3b-technology-landscape/baseline-review.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json"
+          ]
         },
         {
           "id": "tl05-03",
           "criterion": "Independent review of wording and comprehension question confirms scope, limits and exact references; approved schema and sample become fixture for parallel synthesis and UI",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/pilot.json",
+            "docs/engineering/phase3b-technology-landscape/baseline-review.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL06",
       "title": "Curate knowledge, memory, reasoning and learning",
       "specAcceptance": "Review every roster agent in knowledge-management, memory, reasoning and learning using accepted data only; record all 84 agent-domain dispositions with explicit material/gaps; Author readable enabled-behavior findings and bounded mechanisms/contrasts with named examples from applicable categories; retain exact evidence references and limitations; never claim support from missing evidence or conflate skill use and learning; Independent reviewer verifies every material phrase and cross-capability inference; packet reconciles all four domains without manufactured minimum claims.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl06-01",
           "criterion": "Review every roster agent in knowledge-management, memory, reasoning and learning using accepted data only; record all 84 agent-domain dispositions with explicit material/gaps",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-a.json",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-a-findings.md",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-a-independent-review.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md"
+          ]
         },
         {
           "id": "tl06-02",
           "criterion": "Author readable enabled-behavior findings and bounded mechanisms/contrasts with named examples from applicable categories; retain exact evidence references and limitations; never claim support from missing evidence or conflate skill use and learning",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-a.json",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-a-findings.md",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-a-independent-review.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md"
+          ]
         },
         {
           "id": "tl06-03",
           "criterion": "Independent reviewer verifies every material phrase and cross-capability inference; packet reconciles all four domains without manufactured minimum claims",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-a.json",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-a-findings.md",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-a-independent-review.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL07",
       "title": "Curate execution, integration, automation and orchestration",
       "specAcceptance": "Review every roster agent in execution, integration, automation and orchestration using accepted data only; record all 84 agent-domain dispositions, pilot reused once; Author functional possibilities and bounded contrasts with exact prerequisites, native/configuration/integration distinctions and named examples; no category-wide or arbitrary external access inference; Independent reviewer verifies each material phrase and conditional combination; packet preserves all four domains and pilot limits with explicit gaps.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl07-01",
           "criterion": "Review every roster agent in execution, integration, automation and orchestration using accepted data only; record all 84 agent-domain dispositions, pilot reused once",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-b.json",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-b-findings.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md"
+          ]
         },
         {
           "id": "tl07-02",
           "criterion": "Author functional possibilities and bounded contrasts with exact prerequisites, native/configuration/integration distinctions and named examples; no category-wide or arbitrary external access inference",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-b.json",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-b-findings.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md"
+          ]
         },
         {
           "id": "tl07-03",
           "criterion": "Independent reviewer verifies each material phrase and conditional combination; packet preserves all four domains and pilot limits with explicit gaps",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-b.json",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-b-findings.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL08",
       "title": "Curate persistence, system creation, governance and interaction",
       "specAcceptance": "Review every roster agent in persistence, system-creation, governance and interaction using accepted data only; record all 84 agent-domain dispositions; Author readable enabled behaviors and bounded contrasts with scoped access, background continuity, interfaces or governance limits; do not infer deployment, autonomy, actual safety, quality or demand; Independent reviewer verifies each material phrase and combination; packet reconciles all four domains and missing evidence without manufactured claims.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl08-01",
           "criterion": "Review every roster agent in persistence, system-creation, governance and interaction using accepted data only; record all 84 agent-domain dispositions",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-c.json",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-c-findings.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md"
+          ]
         },
         {
           "id": "tl08-02",
           "criterion": "Author readable enabled behaviors and bounded contrasts with scoped access, background continuity, interfaces or governance limits; do not infer deployment, autonomy, actual safety, quality or demand",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-c.json",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-c-findings.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md"
+          ]
         },
         {
           "id": "tl08-03",
           "criterion": "Independent reviewer verifies each material phrase and combination; packet reconciles all four domains and missing evidence without manufactured claims",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-c.json",
+            "docs/engineering/phase3b-technology-landscape/candidates/lane-c-findings.md",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL09",
       "title": "Compose reviewed narrative and coverage dataset",
       "specAcceptance": "Integrate only independently adjudicated findings from disjoint lane packets; deduplicate pilot and record distinct claim identities, exact baseline fingerprint and review provenance; Reconcile 252 agent-domain dispositions across 21 agents and 12 domains, all 1176 underlying granular cells accounted for, 8/6/7 categories; show meaningful documented contrasts or explicit insufficiency, without quota-driven claims; Feature validator and independent combined semantic review pass on exact composition; all source-of-truth input bytes, existing classification and prior ledgers unchanged.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl09-01",
           "criterion": "Integrate only independently adjudicated findings from disjoint lane packets; deduplicate pilot and record distinct claim identities, exact baseline fingerprint and review provenance",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/technology-landscape.json",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json"
+          ]
         },
         {
           "id": "tl09-02",
           "criterion": "Reconcile 252 agent-domain dispositions across 21 agents and 12 domains, all 1176 underlying granular cells accounted for, 8/6/7 categories; show meaningful documented contrasts or explicit insufficiency, without quota-driven claims",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/technology-landscape.json",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json"
+          ]
         },
         {
           "id": "tl09-03",
           "criterion": "Feature validator and independent combined semantic review pass on exact composition; all source-of-truth input bytes, existing classification and prior ledgers unchanged",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "data/technology-landscape.json",
+            "docs/engineering/phase3b-technology-landscape/semantic-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL10",
       "title": "Implement Landscape overview and outcome cards",
       "specAcceptance": "Default Landscape view explains enabled behaviors and practical significance with curated takeaways and named comparative examples across all three categories; no raw capability grid, verification score or filter wall in foreground; Progressive disclosure by existing domain with concise contrasts and visible material caveats; missing categories/domains presented respectfully, no unsupported ranking or implying outcome/adoption; mobile and keyboard layout usable; Pilot fixture renders from real validated findings not hardcoded marketing copy; preserve existing navigation/sidebar and all other features; component and route tests pass.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl10-01",
           "criterion": "Default Landscape view explains enabled behaviors and practical significance with curated takeaways and named comparative examples across all three categories; no raw capability grid, verification score or filter wall in foreground",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/TechnologyLandscape.tsx",
+            "src/technology-landscape.css",
+            "tests/technology-landscape-ui.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/qa/independent-ui-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/overview-1440.png"
+          ]
         },
         {
           "id": "tl10-02",
           "criterion": "Progressive disclosure by existing domain with concise contrasts and visible material caveats; missing categories/domains presented respectfully, no unsupported ranking or implying outcome/adoption; mobile and keyboard layout usable",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/TechnologyLandscape.tsx",
+            "src/technology-landscape.css",
+            "tests/technology-landscape-ui.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/qa/independent-ui-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/overview-1440.png"
+          ]
         },
         {
           "id": "tl10-03",
           "criterion": "Pilot fixture renders from real validated findings not hardcoded marketing copy; preserve existing navigation/sidebar and all other features; component and route tests pass",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/TechnologyLandscape.tsx",
+            "src/technology-landscape.css",
+            "tests/technology-landscape-ui.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/qa/independent-ui-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/overview-1440.png"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL11",
       "title": "Implement evidence drilldown, coverage disclosure and navigation",
       "specAcceptance": "Each displayed finding can reveal exact contributing agent, domain/leaf, mode, lifecycle, scope/prerequisites, source URL/check date, reference snapshot and linked existing detail route; All three categories and 12 domains accessible; selected claim references resolve, stale/unknown conspicuously qualified and coverage denominator accessible on request, not primary experience; Keyboard/focus/mobile/back navigation and missing evidence cases tested; existing Atlas sidebar, Agent Compare, Canonical Profile, controls, release routes, use cases preserved.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl11-01",
           "criterion": "Each displayed finding can reveal exact contributing agent, domain/leaf, mode, lifecycle, scope/prerequisites, source URL/check date, reference snapshot and linked existing detail route",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/atlas-routing.ts",
+            "src/main.tsx",
+            "src/TechnologyLandscape.tsx",
+            "tests/technology-landscape-ui.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/qa/independent-ui-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-results.json"
+          ]
         },
         {
           "id": "tl11-02",
           "criterion": "All three categories and 12 domains accessible; selected claim references resolve, stale/unknown conspicuously qualified and coverage denominator accessible on request, not primary experience",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/atlas-routing.ts",
+            "src/main.tsx",
+            "src/TechnologyLandscape.tsx",
+            "tests/technology-landscape-ui.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/qa/independent-ui-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-results.json"
+          ]
         },
         {
           "id": "tl11-03",
           "criterion": "Keyboard/focus/mobile/back navigation and missing evidence cases tested; existing Atlas sidebar, Agent Compare, Canonical Profile, controls, release routes, use cases preserved",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "src/atlas-routing.ts",
+            "src/main.tsx",
+            "src/TechnologyLandscape.tsx",
+            "tests/technology-landscape-ui.test.mjs",
+            "docs/engineering/phase3b-technology-landscape/qa/independent-ui-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-results.json"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL12",
       "title": "Integrate and verify actual working preview",
       "specAcceptance": "Run actual full baseline and feature gates, ledger strict checks; actual preview uses reviewed semantic data for every intended domain and all 21 agents represented in coverage, no mock-only demo; Independent browser and semantic review at five viewport widths, real all-category comprehension fixture and representative per-domain cards/drilldown; verify source references, no page errors, no unintended external requests or changed sidebar; Save actual screenshots, routes, checks and results linked to precise candidate tree/SHA; report what user can see, outstanding limitations, and exact actionable UX review without merge-only prompt.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "tl12-01",
           "criterion": "Run actual full baseline and feature gates, ledger strict checks; actual preview uses reviewed semantic data for every intended domain and all 21 agents represented in coverage, no mock-only demo",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/README.md",
+            "docs/engineering/phase3b-technology-landscape/qa/exact-candidate-ci.txt",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-results.json",
+            "docs/engineering/phase3b-technology-landscape/qa/independent-ui-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-build-assets.sha256"
+          ]
         },
         {
           "id": "tl12-02",
           "criterion": "Independent browser and semantic review at five viewport widths, real all-category comprehension fixture and representative per-domain cards/drilldown; verify source references, no page errors, no unintended external requests or changed sidebar",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/README.md",
+            "docs/engineering/phase3b-technology-landscape/qa/exact-candidate-ci.txt",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-results.json",
+            "docs/engineering/phase3b-technology-landscape/qa/independent-ui-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-build-assets.sha256"
+          ]
         },
         {
           "id": "tl12-03",
           "criterion": "Save actual screenshots, routes, checks and results linked to precise candidate tree/SHA; report what user can see, outstanding limitations, and exact actionable UX review without merge-only prompt",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-landscape/README.md",
+            "docs/engineering/phase3b-technology-landscape/qa/exact-candidate-ci.txt",
+            "docs/engineering/phase3b-technology-landscape/qa/strict-validator.json",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-results.json",
+            "docs/engineering/phase3b-technology-landscape/qa/independent-ui-review.md",
+            "docs/engineering/phase3b-technology-landscape/qa/browser-build-assets.sha256"
+          ]
         }
       ],
-      "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
-      ]
+      "remaining": []
     },
     {
       "id": "TL13",
       "title": "Owner experience review and scoped iteration",
       "specAcceptance": "Present actual runnable preview or screenshot walkthrough with user question and fixture; owner can evaluate enabled behaviors and category differences without raw matrix first; Record owner feedback and iterate within Landscape scope; re-review every changed material claim and affected UI/CI; no implementation of Competitive Intelligence or Technology Evolution; Owner accepts the working experience (not merely docs/screenshot generation); exact accepted candidate and review decision recorded; unmet criteria remain blocked and actionable.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "blocked",
+      "verification": "blocked",
       "acceptance": [
         {
           "id": "tl13-01",
           "criterion": "Present actual runnable preview or screenshot walkthrough with user question and fixture; owner can evaluate enabled behaviors and category differences without raw matrix first",
-          "status": "pending",
+          "status": "blocked",
           "evidence": []
         },
         {
           "id": "tl13-02",
           "criterion": "Record owner feedback and iterate within Landscape scope; re-review every changed material claim and affected UI/CI; no implementation of Competitive Intelligence or Technology Evolution",
-          "status": "pending",
+          "status": "blocked",
           "evidence": []
         },
         {
           "id": "tl13-03",
           "criterion": "Owner accepts the working experience (not merely docs/screenshot generation); exact accepted candidate and review decision recorded; unmet criteria remain blocked and actionable",
-          "status": "pending",
+          "status": "blocked",
           "evidence": []
         }
       ],
       "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
+        "Owner review of actual Landscape experience and any requested adjustments; record acceptance."
       ]
     },
     {
@@ -421,7 +583,7 @@
         }
       ],
       "remaining": [
-        "Implement and independently verify the three listed acceptance criteria."
+        "Await verified TL13; merge exact reviewed candidate to main and verify actual main CI and publication."
       ]
     }
   ]

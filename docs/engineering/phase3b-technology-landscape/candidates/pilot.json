@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "870e5ecefdda5b451d3e8ac2b75a31aecdfaa070",
+  "composedFingerprint": "46daf63209f7ad8aab4f1dfcbfeb1023ec40be37c9c6fd1a0a1d50002a26642a",
+  "findings": [
+    {
+      "id": "automation-start-when-useful",
+      "domainId": "automation",
+      "relatedDomainIds": [],
+      "headline": "Have work start when it is useful, without asking again",
+      "enabledBehavior": "Choose a time for work to begin or set up a recurring check instead of manually starting every task.",
+      "significance": "Users can decide whether routine work should start automatically, whether it should inspect a condition first, or whether a particular task should start later.",
+      "contrast": "Dots illustrates a recurring morning calendar review; Hermes exposes gateway-based schedules and a user-supplied pre-check; Town offers a chosen task start time. These are documented examples, not category-wide defaults.",
+      "interpretation": "bounded-synthesis",
+      "limitations": "The sources establish distinct scheduled behaviors, not comparative reliability, runtime success, actual user adoption or exclusive capabilities. Town recurrence is not established by this example.",
+      "examples": [
+        {
+          "agentId": "dots",
+          "categoryId": "managed",
+          "how": "Set a recurring check, such as a morning calendar review.",
+          "limitations": "Requires eligible Dot access and calendar connection for calendar review; timing, reliability and run limits are not established.",
+          "refs": [
+            {
+              "recordId": "cee-pilot-dots-schedule-execution-scheduled-tasks",
+              "agentId": "dots",
+              "targetId": "schedule-execution",
+              "pathKey": "dots-scheduled-tasks"
+            }
+          ]
+        },
+        {
+          "agentId": "hermes",
+          "categoryId": "self-hosted",
+          "how": "Schedule one-off or recurring work on a running gateway; an optional user-supplied pre-run script can skip invoking the model if its condition is false.",
+          "limitations": "The gateway must run; the specific pre-check is custom code, not automatic change detection or a requirement for all conditional paths.",
+          "refs": [
+            {
+              "recordId": "hermes-cee03-schedule-execution",
+              "agentId": "hermes",
+              "targetId": "schedule-execution",
+              "pathKey": "cee03-schedule-execution"
+            },
+            {
+              "recordId": "hermes-cee09-conditional-execution",
+              "agentId": "hermes",
+              "targetId": "conditional-execution",
+              "pathKey": "cee09-conditional-execution"
+            }
+          ]
+        },
+        {
+          "agentId": "town",
+          "categoryId": "emerging",
+          "how": "Schedule a task to begin at a chosen time.",
+          "limitations": "The accepted excerpt establishes start-time choice, not recurrence semantics, precision, delivery, or execution success.",
+          "refs": [
+            {
+              "recordId": "cee-remaining-breadth-town-schedule-execution-01",
+              "agentId": "town",
+              "targetId": "schedule-execution",
+              "pathKey": "cee-remaining-breadth-town-schedule-execution"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2027-01-01T02:32:12Z",
+      "reviewRef": "docs/engineering/phase3b-technology-landscape/baseline-review.md#baseline-and-contract-independent-review",
+      "reviewStatus": "reviewed"
+    }
+  ]
+}
