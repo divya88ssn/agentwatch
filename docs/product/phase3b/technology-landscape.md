@@ -1,6 +1,6 @@
 # Phase 3B.1 — Technology Landscape: semantic category intelligence
 
-**December 31, 2026 (Eastern); draft scope for owner review.** This is the only active proposed Phase 3B implementation. Do not implement Competitive Intelligence or Technology Evolution until the owner has reviewed the actual working Landscape UI, iterated on it and authorized continuation. Preserve Phase 3A as accepted.
+**December 31, 2026 (Eastern); owner-authorized Landscape implementation, working UI review pending.** This is the only active proposed Phase 3B implementation. Do not implement Competitive Intelligence or Technology Evolution until the owner has reviewed the actual working Landscape UI, iterated on it and authorized continuation. Preserve Phase 3A as accepted.
 
 ## User question and outcome
 
@@ -44,6 +44,8 @@ Use the accepted catalog, taxonomy, assessments, accepted evidence expansion and
 Do not introduce a new official source, model call from browser, external runtime, new database, use-case registry entry or refresh schedule. Use validated versioned JSON for reviewed narrative metadata and deterministic TypeScript analytics/selectors to support it; no new source-of-truth copy of existing assessments. Reference accepted record identity rather than copying evidence text. Recompute or mark stale when relevant evidence changes; no silent changes or auto-publication. Unknown and disclosure semantics follow existing assessment contract. An LLM is optional during offline curation and its output must be checked for entailment; no expert chat in this implementation.
 
 ## Implementation and review checkpoints
+
+Execution is authorized for Landscape only. See the [detailed 14-task backlog](../../engineering/phase3b-technology-landscape/tasks.md), [CI and lane requirements](../../engineering/phase3b-technology-landscape/ci.md), and [initial 42-criterion ledger](../../engineering/phase3b-technology-landscape/task-status.json). Continue approved tasks immediately; escalate actual owner UX review and material blockers, not an additional merge approval for the exact reviewed feature. Other Phase 3B tasks remain held. 
 
 1. Contract and UX: freeze accepted data inputs, define semantic record schema, scoped evidence joins and readable example cards grounded in accepted records. Set stable IDs and exact acceptance checks.
 2. Candidate semantic synthesis: review evidence across all 21 agents and 12 domains using the already accepted dataset; derive qualified category comparisons, enabled behaviors and limits. No new source research. Record insufficient evidence without fabricating a contrast; independently verify claim entailment and composability.
