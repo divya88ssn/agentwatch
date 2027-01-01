@@ -231,61 +231,78 @@
       "id": "TE07",
       "title": "Validate features and regressions",
       "specAcceptance": "Unit/adversarial fixtures cover joins, filters, lifecycle, dedup, stale and honest gaps; Strict feature gate and app-safe stale behavior; full baseline CI and preserved previous routes; Independent browser review desktop/mobile with all-agent and Hermes comprehension sample.",
-      "implementation": "partial",
-      "verification": "partial",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "te07-01",
           "criterion": "Unit/adversarial fixtures cover joins, filters, lifecycle, dedup, stale and honest gaps",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
         },
         {
           "id": "te07-02",
           "criterion": "Strict feature gate and app-safe stale behavior; full baseline CI and preserved previous routes",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-completion/qa/actual-main-ci.txt",
+            "docs/engineering/phase3b-completion/qa/actual-main-strict.txt",
+            "docs/engineering/phase3b-completion/qa/actual-main-scope.json"
+          ]
         },
         {
           "id": "te07-03",
           "criterion": "Independent browser review desktop/mobile with all-agent and Hermes comprehension sample",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-completion/qa/browser-results.json",
+            "docs/engineering/phase3b-completion/qa/actual-main-browser-assets.json"
+          ]
         }
       ],
-      "remaining": [
-        "Exact integrated candidate independent verification and actual main publication pending"
-      ]
+      "remaining": []
     },
     {
       "id": "TE08",
       "title": "Publish and verify actual main",
       "specAcceptance": "Independent semantic and exact-head code review completed and findings resolved; Exact reviewed feature merged to main under current owner authorization; actual main CI passes; Dated completion and task ledger record real review, scope, publication and verification evidence.",
-      "implementation": "not-started",
-      "verification": "not-run",
+      "implementation": "implemented",
+      "verification": "passed",
       "acceptance": [
         {
           "id": "te08-01",
           "criterion": "Independent semantic and exact-head code review completed and findings resolved",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-technology-evolution/semantic-review.md",
+            "docs/engineering/phase3b-technology-evolution/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
         },
         {
           "id": "te08-02",
           "criterion": "Exact reviewed feature merged to main under current owner authorization; actual main CI passes",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-completion/publication-verification.md",
+            "docs/engineering/phase3b-completion/qa/actual-main-ci.txt",
+            "docs/engineering/phase3b-completion/qa/actual-main-browser-assets.json"
+          ]
         },
         {
           "id": "te08-03",
           "criterion": "Dated completion and task ledger record real review, scope, publication and verification evidence",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-completion/publication-verification.md",
+            "docs/engineering/phase3b-technology-evolution/README.md"
+          ]
         }
       ],
-      "remaining": [
-        "Implementation and independent review pending"
-      ]
+      "remaining": []
     }
   ]
 }

@@ -58,7 +58,7 @@
           "description": "Enumerate unique selected agent/56-leaf cells including no current evidence",
           "status": "passed",
           "evidence": [
-            "strict validator 1176 unique cells, 21 agents/56 leaves; focused tests 1–2",
+            "strict validator 1176 unique cells, 21 agents/56 leaves; focused tests 1\u20132",
             "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
             "docs/engineering/phase3b-completion/candidate-review.md"
           ]
@@ -220,25 +220,35 @@
       "dependsOn": [
         "CI05"
       ],
-      "status": "pending",
+      "status": "passed",
       "criteria": [
         {
           "id": "CI06.1",
           "description": "Full CI and feature-specific tests/validator pass on exact integrated candidate",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-completion/qa/actual-main-ci.txt",
+            "docs/engineering/phase3b-completion/qa/actual-main-strict.txt",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
         },
         {
           "id": "CI06.2",
           "description": "Independently assess selected-example semantic scope and adversarial paths/unknown/lifecycle",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-competitive-intelligence/independent-review.md",
+            "docs/engineering/phase3b-completion/candidate-review.md"
+          ]
         },
         {
           "id": "CI06.3",
           "description": "Actual desktop/mobile and keyboard checks, existing views/sidebar retained",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-completion/qa/browser-results.json",
+            "docs/engineering/phase3b-completion/qa/actual-main-browser-assets.json"
+          ]
         }
       ]
     },
@@ -250,25 +260,36 @@
       "dependsOn": [
         "CI06"
       ],
-      "status": "pending",
+      "status": "passed",
       "criteria": [
         {
           "id": "CI07.1",
           "description": "Exact-head approved review, narrow scope, no authority/schedule changes or direct push",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-completion/candidate-review.md",
+            "docs/engineering/phase3b-completion/qa/actual-main-scope.json",
+            "docs/engineering/phase3b-completion/publication-verification.md"
+          ]
         },
         {
           "id": "CI07.2",
           "description": "Authorized main merge and actual accepted-main CI",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-completion/publication-verification.md",
+            "docs/engineering/phase3b-completion/qa/actual-main-ci.txt",
+            "docs/engineering/phase3b-completion/qa/actual-main-browser-assets.json"
+          ]
         },
         {
           "id": "CI07.3",
           "description": "Dated task/criterion results, limitations, implementation documentation with verifiable evidence",
-          "status": "pending",
-          "evidence": []
+          "status": "passed",
+          "evidence": [
+            "docs/engineering/phase3b-completion/publication-verification.md",
+            "docs/engineering/phase3b-competitive-intelligence/README.md"
+          ]
         }
       ]
     }

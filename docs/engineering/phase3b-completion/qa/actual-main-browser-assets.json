@@ -1,0 +1,11 @@
+{
+  "mainCommit": "9b593542a37a2bbcf649c1a417837967fa631a0e",
+  "candidateBrowserHead": "5ac64afff23ec2dbea788f89285905ee4c6b637d",
+  "candidateBrowserTree": "c0853af84059fb76524a35690dc982d8c614b1ad",
+  "assets": {
+    "index.html": "6e55a4070fc133820f692d200f5d472a6a345359c4296699041252d62e059b36",
+    "assets/index-YOi3GAWe.js": "3eabbc52d72d82f0ea9991129988c57996f0b50720665e504e69f2e4f959aa53",
+    "assets/index-R4CH87EU.css": "3b02d70abcc9ba8ac6f9bfa95877d6b3c22662a9799e1d76c3064f31d1f2e32c"
+  },
+  "exactMatch": true
+}
