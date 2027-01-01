@@ -1,6 +1,6 @@
 # AgentWatch — proposed product evolution and phased implementation roadmap
 
-**Proposed product roadmap, December 30, 2026 (Eastern); Phase 3 UX revised December 31.** Owner requested repository storage; detailed implementation and main publication remain separately gated.
+**Proposed product roadmap, December 30, 2026 (Eastern); Phase 3 UX revised December 31; Phase 3B user-facing intelligence scope added December 31.** Owner requested repository storage; detailed implementation and main publication remain separately gated.
 **Inputs:** Owner-supplied curated ideas, December 30, 2026 (10 pages); accepted AgentWatch repository [ef6bc9a](https://github.com/divya88ssn/agentwatch/tree/ef6bc9a263aea62852b2521ceaf79310f93970a1).
 **Scope:** Translate all seven idea clusters into one coherent intelligence product, distinguish existing extensions from new features, and sequence implementation by evidence dependencies. Commercial claims in the supplied document are research leads, not newly verified market facts.
 
@@ -94,6 +94,25 @@ All gates below are **proposed**, not claimed complete. Phase numbers continue t
 
 Prioritize memory/knowledge/learning, control surfaces, integration, observability/evaluation and governance within C3-03 before exhaustive backfill. No attempt to test all 21 runtimes at this stage.
 
+### Phase 3B — Technology & Competitive Intelligence (new user-facing capabilities)
+
+**Owner scope clarification, December 31, 2026 (Eastern):** Phase 3B is an implementation phase, not merely a research agenda. Build six user-facing analytical and decision capabilities using the accepted Agent Explorer, Capability Atlas, historical releases, implementation-mode assessments, agent/category metadata and controllability evidence already available. Complete and review Phase 3B before beginning Phase 4. The existing Phase 3 capability and evidence foundation is referred to as Phase 3A for roadmap sequencing only; retain its historical task IDs, specifications, routes and completion records.
+
+| Purpose | Questions AgentWatch helps answer | Proposed user-facing capability |
+|---|---|---|
+| Technology landscape | How do managed, self-hosted and emerging agents differ in their capabilities? | Category and agent landscape view showing domain-level evidence distributions, implementation-mode mix, and source-backed distinctions, with drilldown to existing assessments. |
+| Competitive intelligence | Which capabilities are becoming standard across agents? Which differentiate particular products? | Capability prevalence, differentiation and convergence explorer: select agents/categories and see shared, distinctive and unverified capabilities; show historical convergence only where comparable dated evidence supports it. |
+| Technology selection | Which agent is a suitable foundation for a specific application or workflow? | Requirements-based selection: choose must-have and optional capabilities plus applicable implementation modes; compare evidenced matches, unmet requirements and unknowns, with explainable scoped evidence rather than a universal agent score. |
+| Build vs. buy | What is available natively, what can be configured, and what requires an integration or custom development? | Implementation-path decision view for selected agents or capability bundles, showing native, configurable, integration-dependent, custom-build required, explicitly unsupported and unverified paths, applicable restrictions and dependencies. |
+| Platform extensibility | Which agents expose sufficient memory, skills, execution, integration and governance controls for building products on top of them? | Extensibility and controllability lens: compare documented read/change/test/govern/transfer access, prerequisites and limitations for a chosen platform-building scenario, with links to the existing controls and capability evidence. |
+| Technology evolution | Which capabilities are vendors introducing, expanding or changing over time, based on their release histories? | Capability evolution explorer with dated releases, feature changes, domain/capability mappings and original sources; distinguish new/expanded/changed/removed capability evidence, planned items and incomplete historical coverage. |
+
+**Shared data boundary:** All six features derive from existing accepted repository datasets and reuse stable agent, capability, assessment, control, release and source IDs. Preserve the original six themes/18 canonical capabilities, 12 domains/56 granular capabilities, six implementation modes, current scope/lifecycle/evidence distinctions, existing left sidebar and detail routes. Do not introduce a new taxonomy, additional agent research, sources, schedule, commercial registry, runtime testing or new source-of-truth copies. Current documented evidence is not automatically evidence of historical availability; do not backdate a current claim or infer an unavailable/unsupported capability from missing evidence. Where comparisons lack qualifying evidence, show the gap and denominator rather than fabricate rankings, trend lines or scores.
+
+**Product outcome:** A researcher can move from an explicit technology or platform decision to a traceable result using these six capabilities and drill into the underlying evidence. The accepted Phase 3A audit reviewed 1,176 granular agent-capability cells, of which 422 have material documentary evidence and 754 do not; coverage is not support or demand. Each proposed analytical view must preserve scope, availability, evidence quality and last-check date, disclose relevant denominators and historical limitations, and remain separate from actual user demand or willingness-to-pay claims.
+
+**Next implementation gate:** Develop feature-level specifications, ordered data/domain/UI tasks, machine-readable completion tracking, acceptance criteria and CI/independent review checkpoints before coding. Reuse existing UI primitives and avoid redundant views or filters; agree on interaction design before implementation. This roadmap amendment does not itself authorize coding, new research, automatic publishing or the Phase 4 workstream. Phase 4 concerns observed workflow and pain intelligence, not technical capability comparisons.
+
 ### Phase 4 — Evolve Use-case Registry into observed workflow and pain intelligence
 **Objective:** Understand what users are building repeatedly, what problem they solve, and where do-it-yourself customization creates friction or risk.
 
@@ -166,7 +185,8 @@ Future workforce management and agent-to-agent commercial networks belong in the
 | Priority | Capability | Why now / dependency |
 |---|---|---|
 | P0 | 3. Taxonomy and control surface lens | Shared technical evidence vocabulary is the prerequisite for sound commercial feasibility judgments; expand existing work |
-| P0 | 4. Observed workflows and pains | Existing registry can reveal repeated jobs and friction; no need to wait until all 21 matrix cells are researched once shared contract is stable |
+| P0 | 3B. Technology and competitive intelligence | Convert accepted Phase 3A evidence into six user-facing decision capabilities before Phase 4; reuse existing datasets |
+| P0 | 4. Observed workflows and pains | Begin after Phase 3B implementation and owner review; connect observed use and pain to the technical landscape |
 | P1 | 5. Commercial registry | After entity/evidence contracts and enough cross-linked patterns; commercial source research can start separately when approved |
 | P2 | 6. Opportunity explorer | Depends on independently curated demand and feasibility evidence; design the card schema early but populate/rank only after prior evidence |
 | Later gated | 7. Research experiments | Requires decision-worthy hypotheses, access approval, synthetic/consented evaluation and credible buyer discovery |
@@ -194,4 +214,4 @@ Proposed evidence-first success test: a researcher can identify an opportunity f
 - pp. 7–9: opportunity categories, competitive risks and positioning → Phases 5–6; not forecast valuations.
 - pp. 9–10: expertise portability and workforce vision → Phase 3 research criteria; Phase 7 experiments and decision, not premature runtime build.
 
-**Recommended next execution decision:** implement Phase 3’s taxonomy, assessment and control lens under the [detailed Phase 3 backlog](../engineering/phase3-capability-atlas/tasks.md) once separately authorized. Phase 4 evidence schema can be designed after the shared contract settles; commercial research is a distinct subsequent workstream. This proposal does not authorize execution, publication, new scheduled runs or a commercial product build. See [Phase 3 scope and acceptance](phase3/README.md).
+**Recommended next execution decision:** scope and independently review the six Phase 3B user-facing features and their detailed implementation backlog using the accepted [Phase 3 foundation](../engineering/phase3-capability-atlas/tasks.md). Complete Phase 3B implementation and owner review before commencing Phase 4; commercial research is a distinct subsequent workstream. This proposal does not authorize execution, publication, new scheduled runs or a commercial product build. See [Phase 3 scope and acceptance](phase3/README.md).
