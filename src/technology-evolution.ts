@@ -168,3 +168,30 @@ export function buildAgentTimeline(proj:EvolutionProjection,agentId:string):Evol
    withoutAnalysis:releases.filter(r=>!r.analysis||r.analysis.status==='unavailable').length,groups};
  });
 }
+
+// CT02: comparison display projection only. Fill the four calendar-quarter
+// positions in each observed year, including intervening years without records.
+// A null record is a coverage gap, never evidence of zero vendor changes.
+export type ComparativeQuarter={
+ key:string;year:number;quarter:number;record:EvolutionQuarter|null;
+ counts:{theme:CapabilitiesDataset['themes'][number];changes:number|null}[];
+};
+export type ComparativeAgent={agent:Agent;quarters:ComparativeQuarter[];releaseCount:number;changeCount:number};
+export type ComparativeLane={category:Catalog['categories'][number];agents:ComparativeAgent[]};
+export function buildComparativeTimeline(proj:EvolutionProjection):ComparativeLane[]{
+ return proj.inputs.catalog.categories.map(category=>({category,agents:proj.inputs.catalog.agents.filter(a=>a.categoryId===category.id).map(agent=>{
+  const timeline=buildAgentTimeline(proj,agent.id);
+  const byKey=new Map(timeline.map(q=>[q.key,q]));
+  const quarters:ComparativeQuarter[]=[];
+  if(timeline.length){
+   for(let year=timeline[timeline.length-1].year;year>=timeline[0].year;year--){
+    for(let quarter=4;quarter>=1;quarter--){
+     const key=year+'-Q'+quarter,record=byKey.get(key)??null;
+     quarters.push({key,year,quarter,record,counts:proj.inputs.capabilities.themes.map(theme=>({theme,
+      changes:record?record.groups.find(g=>g.theme.id===theme.id)!.changes:null}))});
+    }
+   }
+  }
+  return {agent,quarters,releaseCount:timeline.reduce((n,q)=>n+q.releases.length,0),changeCount:timeline.reduce((n,q)=>n+q.changes,0)};
+ })}));
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "baseline": "392cd48cbda6f55193613f006762349b8665f49b",
+  "tasks": [
+    {
+      "id": "CT01",
+      "status": "verified",
+      "evidence": [
+        "product spec and task backlog committed before code",
+        "scoped remote feature branch created before CT02"
+      ]
+    },
+    {
+      "id": "CT02",
+      "status": "verified",
+      "evidence": [
+        "buildComparativeTimeline reuses prior projection",
+        "13/13 focused tests passed, all 746 releases and 268 changes reconciled across 21 agents"
+      ]
+    },
+    {
+      "id": "CT03",
+      "status": "verified-structurally",
+      "evidence": [
+        "two accessible tabs; existing Individual Timeline stays mounted with original filters and contents",
+        "comparative component renders all 21 named agents in 3 lanes, newest-first rows, six count cells and explicit gaps",
+        "TypeScript and 2/2 focused actual React SSR tests passed"
+      ]
+    },
+    {
+      "id": "CT04",
+      "status": "verified-with-visual-limitation",
+      "evidence": [
+        "npm run ci: 259/259 tests, zero failures/skips, validators/TypeScript/production build passed",
+        "strict Evolution validator passed; 746 releases, 268 changes, 358 mappings, 21 agents unchanged",
+        "SSR renders both tab structures, three lanes, all 21 agent identities and exact six-category counts including zero and unknown",
+        "desktop/mobile live browser unavailable; owner visual and interactive review pending"
+      ]
+    },
+    {
+      "id": "CT05",
+      "status": "owner-authorized",
+      "evidence": [
+        "PR #89 created and exact candidate tree verified",
+        "January 2 owner authorized merge of active eligible PRs without further approval",
+        "Actual main CI will be recorded in the PR conversation; do not infer post-merge success from this candidate receipt."
+      ]
+    }
+  ]
+}

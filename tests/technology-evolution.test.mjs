@@ -157,3 +157,35 @@ test('TE-R1 Q1 OpenClaw and inferred mappings retain actual historical scope',()
   assert.deepEqual(labels.sort(),oracle.sort());
  }
 });
+
+test('CT02 comparison lanes contain all 21 agents, four descending quarters per year and exact distinct mapped change counts',()=>{
+ const lanes=evolution.buildComparativeTimeline(p);
+ assert.deepEqual(lanes.map(l=>[l.category.id,l.agents.length]),[['managed',8],['self-hosted',6],['emerging',7]]);
+ let releases=0,changes=0;
+ for(const lane of lanes)for(const a of lane.agents){
+  assert.equal(a.agent.categoryId,lane.category.id);
+  const rows=p.releases.filter(r=>r.agent.id===a.agent.id);
+  assert.equal(a.releaseCount,rows.length);
+  assert.equal(a.changeCount,rows.flatMap(r=>r.events).length);
+  assert.deepEqual(a.quarters.map(q=>q.key),a.quarters.map(q=>q.key).sort().reverse());
+  assert.equal(a.quarters.length%4,0);
+  if(!rows.length){assert.equal(a.quarters.length,0);continue}
+  const firstYear=Number(rows[0].release.date.slice(0,4)),lastYear=Number(rows.at(-1).release.date.slice(0,4));
+  assert.equal(a.quarters.length,(lastYear-firstYear+1)*4);
+  for(const quarter of a.quarters){
+   const expected=rows.filter(r=>r.release.date.slice(0,4)===String(quarter.year)&&Math.ceil(+r.release.date.slice(5,7)/3)===quarter.quarter);
+   assert.equal(quarter.counts.length,6);
+   assert.equal(quarter.record===null,expected.length===0);
+   if(!expected.length){assert.ok(quarter.counts.every(c=>c.changes===null));continue}
+   assert.equal(quarter.record.releases.length,expected.length);
+   const events=expected.flatMap(r=>r.events);
+   for(const c of quarter.counts){
+    const ids=new Set(p.inputs.capabilities.capabilities.filter(x=>x.themeId===c.theme.id).map(x=>x.id));
+    const count=events.filter(e=>[...e.direct,...e.inferred].some(m=>ids.has(m.capabilityId))).length;
+    assert.equal(c.changes,count);
+   }
+   releases+=quarter.record.releases.length;changes+=quarter.record.changes;
+  }
+ }
+ assert.equal(releases,746);assert.equal(changes,268);
+});
