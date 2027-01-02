@@ -19,8 +19,12 @@
     },
     {
       "id": "QF03",
-      "status": "pending",
-      "evidence": []
+      "status": "implemented",
+      "evidence": [
+        "quarter-first lanes, six exact theme groups per quarter; named agents inside groups only",
+        "release identity/status/date/title, mapped change kind and canonical capabilities including inferred labels; official release links",
+        "Individual Timeline unchanged; TypeScript and 2/2 focus SSR tests passed"
+      ]
     },
     {
       "id": "QF04",

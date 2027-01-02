@@ -1,6 +1,6 @@
 // Per-agent chronological release timeline over exact canonical history.
 import React,{useMemo,useRef,useState} from 'react';
-import type {EvolutionInputs,EvolutionChange,EvolutionRelease,EvolutionProjection,EvolutionQuarter,CanonicalAssociation,ComparativeQuarter,ComparativeAgent} from './technology-evolution';
+import type {EvolutionInputs,EvolutionChange,EvolutionRelease,EvolutionProjection,EvolutionQuarter,CanonicalAssociation,ComparativeQuarter,ComparativeGroup} from './technology-evolution';
 import {buildEvolutionProjection,buildAgentTimeline,canonicalAssociations,buildComparativeTimeline} from './technology-evolution';
 import type {Status,FeatureChange} from './types';
 import {routeHash} from './atlas-routing';
@@ -59,39 +59,54 @@ function Quarter({quarter,projection,initiallyOpen}:{quarter:EvolutionQuarter;pr
   </div>
  </details>;
 }
-// CT03: compact comparative view is purely a different projection of the
-// existing historical evidence. It never changes the individual selection.
-const shortTheme:Record<string,string>={continuity:'Context',automation:'Automation',research:'Research',execution:'Execution',governance:'Governance',experience:'Interface'};
-const laneName:Record<string,string>={managed:'Managed', 'self-hosted':'Self-hosted',emerging:'Emerging'};
-function ComparativeQuarterRow({q}:{q:ComparativeQuarter}){
- const r=q.record;
- const partial=r?.releases.filter(row=>row.analysis?.status==='partial').length??0;
- return <div className={'ct-quarter'+(r?'':' ct-gap')} data-ct-quarter={q.key}>
-  <div className="ct-quarter-head"><strong>Q{q.quarter} {q.year}</strong><span>{r?r.releases.length+' releases · '+r.changes+' changes':'No release records'}</span></div>
-  <div className="ct-count-grid" aria-label={'Six canonical category counts for Q'+q.quarter+' '+q.year}>
-   {q.counts.map(c=><div key={c.theme.id} className="ct-count-cell" data-theme={c.theme.id} data-ct-count={c.changes===null?'unknown':c.changes} aria-label={c.theme.name+': '+(c.changes===null?'no recorded release history':c.changes+' mapped changes')} title={c.theme.name}>
-    <span>{shortTheme[c.theme.id]??c.theme.name}</span><b>{c.changes===null?'—':c.changes}</b>
+// QF03: time is dominant; agents occur only inside exact quarter/theme
+// release groups, never as separate comparative timeline cards.
+const laneName:Record<string,string>={managed:'Managed','self-hosted':'Self-hosted',emerging:'Emerging'};
+function ComparativeGroupCard({group}:{group:ComparativeGroup}){
+ return <section className="ct-theme-group" data-ct-theme={group.theme.id} data-theme={group.theme.id} data-ct-count={group.changes===null?'unknown':group.changes}>
+  <div className="ct-theme-header"><h4><i className="te-dot" aria-hidden="true"/>{group.theme.name}</h4><span>{group.changes===null?'—':group.changes+' changes'}</span></div>
+  {group.agents.length?<div className="ct-theme-agents">{group.agents.map(a=><div className="ct-mapped-agent" data-ct-agent={a.agent.id} key={a.agent.id}>
+   <strong className="ct-agent-name">{a.agent.name}</strong>
+   {a.releases.map(({row,changes})=><div className="ct-mapped-release" key={row.release.id} data-ct-release={row.release.id}>
+    <div className="ct-release-date"><time dateTime={row.release.date}>{row.release.date}</time> · {statuses[row.release.status]}</div>
+    <a className="ct-release-title" href={routeHash({view:'agent',id:row.agent.id,releaseId:row.release.id})}>{row.release.title}</a>
+    {changes.map(({event,capabilities})=><div className="ct-mapped-change" key={event.change.id} data-ct-change={event.change.id}>
+     <div className="ct-change-title">{event.change.title}<span className="ct-change-kind">{kinds[event.change.kind]}</span></div>
+     <div className="ct-capabilities">{capabilities.map(({capability,relevance})=><a className={'te-capability '+(relevance==='inferred'?'te-inferred':'')} key={capability.id} data-ct-capability={capability.id} data-relevance={relevance} href={routeHash({view:'capability',id:capability.id})}>{capability.name}{relevance==='inferred'?' (inferred)':''}</a>)}</div>
+    </div>)}
+    <SourceLink url={row.release.url} label="Official release"/>
    </div>)}
-  </div>
-  {r&&(r.withoutAnalysis>0||partial>0||r.unmapped>0)&&<p className="ct-coverage">{r.withoutAnalysis>0?r.withoutAnalysis+' without analysis. ':''}{partial>0?partial+' partial. ':''}{r.unmapped>0?r.unmapped+' unmapped change(s).':''}</p>}
- </div>;
+  </div>)}</div>:<p className="ct-no-mapping">{group.changes===null?'No release records.':'No mapped changes recorded.'}</p>}
+ </section>;
 }
-function ComparativeAgentCard({item}:{item:ComparativeAgent}){
- return <article className="ct-agent" data-ct-agent={item.agent.id}>
-  <header className="ct-agent-header"><h3>{item.agent.name}</h3><span>{item.releaseCount} recorded releases · {item.changeCount} changes</span></header>
-  {item.quarters.length?<div className="ct-agent-timeline">{item.quarters.map(q=><ComparativeQuarterRow key={q.key} q={q}/>)}</div>:<p className="ct-no-history">No recorded dated release history.</p>}
- </article>;
+function ComparativeQuarterCard({q,initiallyOpen}:{q:ComparativeQuarter;initiallyOpen:boolean}){
+ const [open,setOpen]=useState(initiallyOpen);
+ return <details className={'ct-quarter'+(q.releases.length?'':' ct-gap')} data-ct-quarter={q.key} open={open} onToggle={e=>setOpen(e.currentTarget.open)}>
+  <summary className="ct-quarter-head"><strong>Q{q.quarter} {q.year}</strong><span>{months[q.quarter-1]} · {q.releases.length?q.releases.length+' releases, '+q.changes+' changes':'No release records'}</span>
+   <span className="ct-quarter-preview">{q.groups.map(g=><span key={g.theme.id} data-theme={g.theme.id} title={g.theme.name}><i className="te-dot" aria-hidden="true"/>{g.changes===null?'—':g.changes}</span>)}</span>
+  </summary>
+  <div className="ct-quarter-body">
+   {q.releaseAgents.length>0&&<p className="ct-release-agents"><strong>Agents with dated releases:</strong> {q.releaseAgents.map(a=>a.name).join(', ')}</p>}
+   {(q.withoutAnalysis>0||q.partial>0||q.unmapped>0)&&<p className="ct-coverage">{q.withoutAnalysis>0?q.withoutAnalysis+' releases without analysis. ':''}{q.partial>0?q.partial+' partially analyzed. ':''}{q.unmapped>0?q.unmapped+' unmapped changes.':''}</p>}
+   <div className="ct-theme-list">{q.groups.map(g=><ComparativeGroupCard key={g.theme.id} group={g}/>)}</div>
+  </div>
+ </details>;
 }
 export function ComparativeTimeline({projection}:{projection:EvolutionProjection}){
  const lanes=useMemo(()=>buildComparativeTimeline(projection),[projection]);
  return <div className="ct-view" aria-label="Comparative release timeline">
-  <div className="ct-intro"><h2>Comparative Timeline</h2><p>All 21 agents, grouped by market category. Each vertical agent timeline runs newest quarter first, with counts of mapped changes under the six canonical categories.</p></div>
+  <div className="ct-intro"><h2>Comparative Timeline</h2><p>Compare releases within each market category, quarter by quarter. In each quarter, the six color-coded capability categories show which agents released which mapped changes and capabilities.</p></div>
   <div className="te-legend" aria-label="Six canonical capability categories">{projection.inputs.capabilities.themes.map(t=><span key={t.id} data-theme={t.id}><i className="te-dot" aria-hidden="true"/>{t.name}</span>)}</div>
-  <p className="te-muted">Counts include direct and inferred historical mappings. A change may count in more than one group. 0 means no mapped changes in the recorded history; — means no dated release records for that quarter. Partial and missing analysis are not evidence of absence.</p>
-  <div className="ct-lanes">{lanes.map(lane=><section className="ct-lane" key={lane.category.id} data-ct-lane={lane.category.id} aria-label={lane.category.name}>
-   <div className="ct-lane-header"><h2>{laneName[lane.category.id]??lane.category.name}</h2><span>{lane.agents.length} agents</span></div>
-   {lane.agents.map(item=><ComparativeAgentCard item={item} key={item.agent.id}/>)}
-  </section>)}</div>
+  <p className="te-muted">Newest quarter first. Counts are distinct historical changes within a category, including explicitly marked inferred associations; a change can appear in several categories. 0 means no recorded mapping; — means no dated release records. Missing analysis is not evidence of absence.</p>
+  <div className="ct-lanes">{lanes.map(lane=>{
+   const recorded=new Set(lane.quarters.flatMap(q=>q.releaseAgents.map(a=>a.id)));
+   const noHistory=lane.agents.filter(a=>!recorded.has(a.id));
+   return <section className="ct-lane" key={lane.category.id} data-ct-lane={lane.category.id} aria-label={lane.category.name}>
+    <div className="ct-lane-header"><h2>{laneName[lane.category.id]??lane.category.name}</h2><span>{lane.agents.length} agents</span></div>
+    {noHistory.length>0&&<p className="ct-no-history">No dated history: {noHistory.map(a=>a.name).join(', ')}.</p>}
+    <div className="ct-lane-timeline">{lane.quarters.map((q,i)=><ComparativeQuarterCard key={q.key} q={q} initiallyOpen={i===0}/>)}</div>
+   </section>;
+  })}</div>
  </div>;
 }
 export function TechnologyEvolution(inputs:EvolutionInputs){
@@ -129,7 +144,7 @@ export function TechnologyEvolution(inputs:EvolutionInputs){
    {!projection.value?<p role="alert">Historical joins could not be validated. {projection.error}</p>:timeline.length?<div className="te-quarters" key={agent?.id}>{timeline.map((q,i)=><Quarter key={q.key} quarter={q} projection={projection.value!} initiallyOpen={i===timeline.length-1}/>)}</div>:<p className="te-empty">No recorded dated release history for this agent. This is not evidence that no releases exist.</p>}
   </section>
   </div>
-  <div id="te-comparative-panel" role="tabpanel" aria-labelledby="te-comparative-tab" hidden={tab!=='comparative'}>
+  <div id="te-comparative-panel" role="tabpanel" aria-labelledby="te-comparative-tab" tabIndex={0} hidden={tab!=='comparative'}>
    {tab==='comparative'&&(projection.value?<ComparativeTimeline projection={projection.value}/>:<p role="alert">Historical joins could not be validated. {projection.error}</p>)}
   </div>
  </section>;
