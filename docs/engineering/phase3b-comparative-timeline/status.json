@@ -20,8 +20,12 @@
     },
     {
       "id": "CT03",
-      "status": "pending",
-      "evidence": []
+      "status": "implemented",
+      "evidence": [
+        "two accessible tabs; existing Individual Timeline stays mounted with original filters and contents",
+        "comparative component renders all 21 named agents in 3 lanes, newest-first rows, six count cells and explicit gaps",
+        "TypeScript and 2/2 focused actual React SSR tests passed"
+      ]
     },
     {
       "id": "CT04",
