@@ -1,1 +1,36 @@
-{"schemaVersion":1,"baseline":"48f5e6b87da161edd1b0719163def004c7f38154","tasks":[{"id":"QF01","status":"implemented","evidence":["scope and backlog before code"]},{"id":"QF02","status":"pending","evidence":[]},{"id":"QF03","status":"pending","evidence":[]},{"id":"QF04","status":"pending","evidence":[]},{"id":"QF05","status":"pending","evidence":[]}]}
+{
+  "schemaVersion": 1,
+  "baseline": "48f5e6b87da161edd1b0719163def004c7f38154",
+  "tasks": [
+    {
+      "id": "QF01",
+      "status": "verified",
+      "evidence": [
+        "scope/backlog committed and remote branch verified before code"
+      ]
+    },
+    {
+      "id": "QF02",
+      "status": "verified",
+      "evidence": [
+        "quarter-first projection reconciles 746 releases, 268 changes, 358 exact mappings and 21 agent identities",
+        "13/13 focused tests passed"
+      ]
+    },
+    {
+      "id": "QF03",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "QF04",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "QF05",
+      "status": "pending",
+      "evidence": []
+    }
+  ]
+}
