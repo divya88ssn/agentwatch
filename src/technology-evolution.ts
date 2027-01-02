@@ -121,3 +121,50 @@ export function resolveEvolutionMilestones(dataset:unknown,proj:EvolutionProject
  });
  return ms.sort((a,b)=>eventCmp(a.event,b.event));
 }
+
+// Owner UX amendment (TE-R1): chronological quarters are display sections,
+// not filters. Group by existing canonical IDs, never granular capabilities.
+export type CanonicalAssociation={
+ theme:CapabilitiesDataset['themes'][number];
+ capabilities:{capability:CapabilitiesDataset['capabilities'][number];relevance:'direct'|'inferred';rationale:string}[];
+};
+export function canonicalAssociations(proj:EvolutionProjection,event:EvolutionChange):CanonicalAssociation[]{
+ const byCapability=new Map([...event.direct,...event.inferred].map(m=>[m.capabilityId,m]));
+ return proj.inputs.capabilities.themes.flatMap(theme=>{
+  const capabilities=proj.inputs.capabilities.capabilities.filter(c=>c.themeId===theme.id&&byCapability.has(c.id)).map(capability=>{
+   const m=byCapability.get(capability.id)!;
+   return {capability,relevance:m.relevance,rationale:m.rationale};
+  });
+  return capabilities.length?[{theme,capabilities}]:[];
+ });
+}
+export type EvolutionQuarter={
+ key:string;year:number;quarter:number;releases:EvolutionRelease[];
+ changes:number;unmapped:number;withoutAnalysis:number;
+ groups:{theme:CapabilitiesDataset['themes'][number];changes:number;capabilities:{capability:CapabilitiesDataset['capabilities'][number];direct:number;inferred:number}[]}[];
+};
+export function buildAgentTimeline(proj:EvolutionProjection,agentId:string):EvolutionQuarter[]{
+ if(!proj.agentById.has(agentId))return [];
+ const partitions=new Map<string,EvolutionRelease[]>();
+ for(const row of proj.releases){
+  if(row.agent.id!==agentId)continue;
+  const year=row.release.date.slice(0,4),quarter=Math.ceil(Number(row.release.date.slice(5,7))/3);
+  const key=year+'-Q'+quarter;
+  const rows=partitions.get(key)??[];rows.push(row);partitions.set(key,rows);
+ }
+ return [...partitions.entries()].sort(([a],[b])=>cmp(a,b)).map(([key,releases])=>{
+  const events=releases.flatMap(r=>r.events);
+  const associations=events.map(event=>canonicalAssociations(proj,event));
+  const groups=proj.inputs.capabilities.themes.map(theme=>{
+   const perGroup=associations.flatMap(xs=>xs.filter(x=>x.theme.id===theme.id));
+   const capabilities=proj.inputs.capabilities.capabilities.filter(c=>c.themeId===theme.id).map(capability=>{
+    const refs=perGroup.flatMap(x=>x.capabilities.filter(m=>m.capability.id===capability.id));
+    return {capability,direct:refs.filter(m=>m.relevance==='direct').length,inferred:refs.filter(m=>m.relevance==='inferred').length};
+   }).filter(x=>x.direct+x.inferred>0);
+   return {theme,changes:perGroup.length,capabilities};
+  });
+  return {key,year:Number(key.slice(0,4)),quarter:Number(key.at(-1)),releases,changes:events.length,
+   unmapped:associations.filter(xs=>xs.length===0).length,
+   withoutAnalysis:releases.filter(r=>!r.analysis||r.analysis.status==='unavailable').length,groups};
+ });
+}

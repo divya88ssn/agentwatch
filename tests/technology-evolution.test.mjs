@@ -111,3 +111,49 @@ test('separate status ledger reconciles exact task/criteria spec and rejects fal
  ledger.tasks[0].verification='passed';ledger.tasks[0].implementation='not-started';
  assert.throws(()=>evolutionStatus(ledger),/false completion/);
 });
+
+test('TE-R1 chronological quarters for every named agent preserve all releases and exact distinct changes',()=>{
+ let total=0,changes=0;
+ for(const a of p.inputs.catalog.agents){
+  const quarters=evolution.buildAgentTimeline(p,a.id);
+  assert.deepEqual(quarters.map(q=>q.key),quarters.map(q=>q.key).sort());
+  const rows=quarters.flatMap(q=>q.releases);
+  assert.deepEqual(rows.map(r=>r.release.id),p.releases.filter(r=>r.agent.id===a.id).map(r=>r.release.id));
+  for(const q of quarters){
+   assert.ok(q.releases.every(r=>r.release.date.slice(0,4)===String(q.year)&&Math.ceil(+r.release.date.slice(5,7)/3)===q.quarter));
+   assert.equal(q.groups.length,6);
+   const events=q.releases.flatMap(r=>r.events);
+   assert.equal(q.changes,new Set(events.map(e=>e.change.id)).size);
+   assert.equal(q.unmapped,events.filter(e=>e.direct.length+e.inferred.length===0).length);
+   for(const g of q.groups){
+    const own=p.inputs.capabilities.capabilities.filter(c=>c.themeId===g.theme.id);
+    const ids=new Set(own.map(c=>c.id));
+    assert.equal(g.changes,events.filter(e=>[...e.direct,...e.inferred].some(m=>ids.has(m.capabilityId))).length);
+    for(const c of own){
+     const direct=events.filter(e=>e.direct.some(m=>m.capabilityId===c.id)).length;
+     const inferred=events.filter(e=>e.inferred.some(m=>m.capabilityId===c.id)).length;
+     const actual=g.capabilities.find(x=>x.capability.id===c.id);
+     assert.deepEqual(actual?[actual.direct,actual.inferred]:[0,0],[direct,inferred]);
+    }
+   }
+   total+=q.releases.length;changes+=q.changes;
+  }
+ }
+ assert.equal(total,746);assert.equal(changes,268);
+ assert.deepEqual(evolution.buildAgentTimeline(p,'alien'),[]);
+ assert.deepEqual(evolution.buildAgentTimeline(p,'nonexistent'),[]);
+});
+test('TE-R1 Q1 OpenClaw and inferred mappings retain actual historical scope',()=>{
+ const q=evolution.buildAgentTimeline(p,'openclaw').find(q=>q.key==='2026-Q1');
+ assert.ok(q);assert.equal(q.releases.length,66);
+ assert.ok(q.releases.every(r=>r.release.date>='2026-01-01'&&r.release.date<='2026-03-31'));
+ const event=p.eventById.get('hermes:github-495104602:plugin-sdk-beta');
+ const groups=evolution.canonicalAssociations(p,event);
+ assert.equal(groups.flatMap(x=>x.capabilities).length,2);
+ assert.ok(groups.flatMap(x=>x.capabilities).every(c=>c.relevance==='inferred'));
+ for(const e of p.events){
+  const labels=evolution.canonicalAssociations(p,e).flatMap(g=>g.capabilities.map(c=>[g.theme.id,c.capability.id,c.relevance]));
+  const oracle=[...e.direct,...e.inferred].map(m=>[p.capabilityById.get(m.capabilityId).themeId,m.capabilityId,m.relevance]);
+  assert.deepEqual(labels.sort(),oracle.sort());
+ }
+});
