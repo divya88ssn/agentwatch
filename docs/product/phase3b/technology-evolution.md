@@ -1,5 +1,7 @@
 # Phase 3B.3 — Technology Evolution
 
+**Current UX:** [January 2, 2027 canonical timeline amendment](technology-evolution-timeline-amendment.md) supersedes the Experience section below. The historical implementation and evidence contracts are retained.
+
 Authorized December 31, 2026, 11:36 PM Eastern, after Landscape acceptance. The owner will review the integrated implementation in the morning; complete independent review and merge without another owner gate. Competitive Intelligence is a distinct companion feature; leave Phase 4, technology selection, build vs buy and extensibility out of scope.
 
 ## Research question
