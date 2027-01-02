@@ -39,10 +39,11 @@
     },
     {
       "id": "CT05",
-      "status": "candidate-ready",
+      "status": "owner-authorized",
       "evidence": [
-        "exact candidate tree and baseline verified; scoped PR publication pending",
-        "merge only after explicit owner publication direction; actual-main verification recorded after merge"
+        "PR #89 created and exact candidate tree verified",
+        "January 2 owner authorized merge of active eligible PRs without further approval",
+        "Actual main CI will be recorded in the PR conversation; do not infer post-merge success from this candidate receipt."
       ]
     }
   ]
