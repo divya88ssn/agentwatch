@@ -2,10 +2,36 @@
   "schemaVersion": 1,
   "baseline": "392cd48cbda6f55193613f006762349b8665f49b",
   "tasks": [
-    {"id":"CT01","status":"implemented","evidence":["product spec and task backlog committed before code"]},
-    {"id":"CT02","status":"pending","evidence":[]},
-    {"id":"CT03","status":"pending","evidence":[]},
-    {"id":"CT04","status":"pending","evidence":[]},
-    {"id":"CT05","status":"pending","evidence":[]}
+    {
+      "id": "CT01",
+      "status": "verified",
+      "evidence": [
+        "product spec and task backlog committed before code",
+        "scoped remote feature branch created before CT02"
+      ]
+    },
+    {
+      "id": "CT02",
+      "status": "verified",
+      "evidence": [
+        "buildComparativeTimeline reuses prior projection",
+        "13/13 focused tests passed, all 746 releases and 268 changes reconciled across 21 agents"
+      ]
+    },
+    {
+      "id": "CT03",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "CT04",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "CT05",
+      "status": "pending",
+      "evidence": []
+    }
   ]
 }
