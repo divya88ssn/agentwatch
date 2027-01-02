@@ -20,7 +20,7 @@
     },
     {
       "id": "CT03",
-      "status": "implemented",
+      "status": "verified-structurally",
       "evidence": [
         "two accessible tabs; existing Individual Timeline stays mounted with original filters and contents",
         "comparative component renders all 21 named agents in 3 lanes, newest-first rows, six count cells and explicit gaps",
@@ -29,13 +29,21 @@
     },
     {
       "id": "CT04",
-      "status": "pending",
-      "evidence": []
+      "status": "verified-with-visual-limitation",
+      "evidence": [
+        "npm run ci: 259/259 tests, zero failures/skips, validators/TypeScript/production build passed",
+        "strict Evolution validator passed; 746 releases, 268 changes, 358 mappings, 21 agents unchanged",
+        "SSR renders both tab structures, three lanes, all 21 agent identities and exact six-category counts including zero and unknown",
+        "desktop/mobile live browser unavailable; owner visual and interactive review pending"
+      ]
     },
     {
       "id": "CT05",
-      "status": "pending",
-      "evidence": []
+      "status": "candidate-ready",
+      "evidence": [
+        "exact candidate tree and baseline verified; scoped PR publication pending",
+        "merge only after explicit owner publication direction; actual-main verification recorded after merge"
+      ]
     }
   ]
 }
