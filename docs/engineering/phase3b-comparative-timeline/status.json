@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "baseline": "392cd48cbda6f55193613f006762349b8665f49b",
+  "tasks": [
+    {"id":"CT01","status":"implemented","evidence":["product spec and task backlog committed before code"]},
+    {"id":"CT02","status":"pending","evidence":[]},
+    {"id":"CT03","status":"pending","evidence":[]},
+    {"id":"CT04","status":"pending","evidence":[]},
+    {"id":"CT05","status":"pending","evidence":[]}
+  ]
+}
