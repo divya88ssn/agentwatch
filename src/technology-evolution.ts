@@ -169,29 +169,57 @@ export function buildAgentTimeline(proj:EvolutionProjection,agentId:string):Evol
  });
 }
 
-// CT02: comparison display projection only. Fill the four calendar-quarter
-// positions in each observed year, including intervening years without records.
-// A null record is a coverage gap, never evidence of zero vendor changes.
+// QF02: quarter-first comparison; reuses exact historical joins, never
+// infers capability support or introduces release records from a gap.
+export type ComparativeMappedChange={event:EvolutionChange;capabilities:CanonicalAssociation['capabilities']};
+export type ComparativeRelease={row:EvolutionRelease;changes:ComparativeMappedChange[]};
+export type ComparativeGroup={theme:CapabilitiesDataset['themes'][number];changes:number|null;agents:{agent:Agent;releases:ComparativeRelease[]}[]};
 export type ComparativeQuarter={
- key:string;year:number;quarter:number;record:EvolutionQuarter|null;
- counts:{theme:CapabilitiesDataset['themes'][number];changes:number|null}[];
+ key:string;year:number;quarter:number;releases:EvolutionRelease[];releaseAgents:Agent[];
+ changes:number;withoutAnalysis:number;partial:number;unmapped:number;groups:ComparativeGroup[];
 };
-export type ComparativeAgent={agent:Agent;quarters:ComparativeQuarter[];releaseCount:number;changeCount:number};
-export type ComparativeLane={category:Catalog['categories'][number];agents:ComparativeAgent[]};
+export type ComparativeLane={category:Catalog['categories'][number];agents:Agent[];quarters:ComparativeQuarter[]};
+const quarterKey=(r:Entry)=>r.date.slice(0,4)+'-Q'+Math.ceil(Number(r.date.slice(5,7))/3);
 export function buildComparativeTimeline(proj:EvolutionProjection):ComparativeLane[]{
- return proj.inputs.catalog.categories.map(category=>({category,agents:proj.inputs.catalog.agents.filter(a=>a.categoryId===category.id).map(agent=>{
-  const timeline=buildAgentTimeline(proj,agent.id);
-  const byKey=new Map(timeline.map(q=>[q.key,q]));
+ const {catalog,capabilities}=proj.inputs;
+ return catalog.categories.map(category=>{
+  const agents=catalog.agents.filter(a=>a.categoryId===category.id);
+  const eligible=new Set(agents.map(a=>a.id));
+  const rows=proj.releases.filter(r=>eligible.has(r.agent.id));
+  const partitions=new Map<string,EvolutionRelease[]>();
+  for(const row of rows){const key=quarterKey(row.release),bucket=partitions.get(key)??[];bucket.push(row);partitions.set(key,bucket)}
   const quarters:ComparativeQuarter[]=[];
-  if(timeline.length){
-   for(let year=timeline[timeline.length-1].year;year>=timeline[0].year;year--){
-    for(let quarter=4;quarter>=1;quarter--){
-     const key=year+'-Q'+quarter,record=byKey.get(key)??null;
-     quarters.push({key,year,quarter,record,counts:proj.inputs.capabilities.themes.map(theme=>({theme,
-      changes:record?record.groups.find(g=>g.theme.id===theme.id)!.changes:null}))});
+  if(rows.length)for(let year=Number(rows[rows.length-1].release.date.slice(0,4));year>=Number(rows[0].release.date.slice(0,4));year--){
+   for(let quarter=4;quarter>=1;quarter--){
+    const key=year+'-Q'+quarter,releases=[...(partitions.get(key)??[])].reverse();
+    // Each event is visited once; each exact theme association enters its
+    // category once, with all mapped capabilities and relevance intact.
+    const grouped=new Map<string,Map<string,{agent:Agent;releases:Map<string,ComparativeRelease>}>>();
+    let unmapped=0,changes=0;
+    for(const row of releases)for(const event of row.events){
+     changes++;
+     const associations=canonicalAssociations(proj,event);
+     if(!associations.length)unmapped++;
+     for(const association of associations){
+      const group=grouped.get(association.theme.id)??new Map();
+      grouped.set(association.theme.id,group);
+      const agentGroup=group.get(row.agent.id)??{agent:row.agent,releases:new Map<string,ComparativeRelease>()};
+      group.set(row.agent.id,agentGroup);
+      const releaseGroup=agentGroup.releases.get(row.release.id)??{row,changes:[]};
+      agentGroup.releases.set(row.release.id,releaseGroup);
+      releaseGroup.changes.push({event,capabilities:association.capabilities});
+     }
     }
+    const groups=capabilities.themes.map(theme=>{
+     const mappedAgents=[...(grouped.get(theme.id)?.values()??[])].map(a=>({agent:a.agent,releases:[...a.releases.values()]}));
+     return {theme,changes:releases.length?mappedAgents.reduce((n,a)=>n+a.releases.reduce((m,r)=>m+r.changes.length,0),0):null,agents:mappedAgents};
+    });
+    const releaseAgentIds=new Set(releases.map(r=>r.agent.id));
+    quarters.push({key,year,quarter,releases,releaseAgents:agents.filter(a=>releaseAgentIds.has(a.id)),changes,unmapped,
+     withoutAnalysis:releases.filter(r=>!r.analysis||r.analysis.status==='unavailable').length,
+     partial:releases.filter(r=>r.analysis?.status==='partial').length,groups});
    }
   }
-  return {agent,quarters,releaseCount:timeline.reduce((n,q)=>n+q.releases.length,0),changeCount:timeline.reduce((n,q)=>n+q.changes,0)};
- })}));
+  return {category,agents,quarters};
+ });
 }

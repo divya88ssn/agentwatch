@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "baseline": "48f5e6b87da161edd1b0719163def004c7f38154",
+  "tasks": [
+    {
+      "id": "QF01",
+      "status": "verified",
+      "evidence": [
+        "scope/backlog committed and remote branch verified before code"
+      ]
+    },
+    {
+      "id": "QF02",
+      "status": "verified",
+      "evidence": [
+        "quarter-first projection reconciles 746 releases, 268 changes, 358 exact mappings and 21 agent identities",
+        "13/13 focused tests passed"
+      ]
+    },
+    {
+      "id": "QF03",
+      "status": "verified-structurally",
+      "evidence": [
+        "quarter-first lanes, six exact theme groups per quarter; named agents inside groups only",
+        "release identity/status/date/title, mapped change kind and canonical capabilities including inferred labels; official release links",
+        "Individual Timeline unchanged; TypeScript and 2/2 focus SSR tests passed"
+      ]
+    },
+    {
+      "id": "QF04",
+      "status": "verified-with-visual-limitation",
+      "evidence": [
+        "259/259 full candidate tests, zero failures/skips, validators/TypeScript/production build passed",
+        "QF02 and QF03 reconcile all 358 exact mapping identities, 746 releases, 268 changes; individual tab regression passed",
+        "cloud Chromium unavailable, live visual confirmation unrun"
+      ]
+    },
+    {
+      "id": "QF05",
+      "status": "owner-authorized-candidate-ready",
+      "evidence": [
+        "standing publication direction applies; exact candidate code tree reconciled, merge and actual-main CI receipt pending"
+      ]
+    }
+  ]
+}

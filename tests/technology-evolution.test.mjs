@@ -158,34 +158,44 @@ test('TE-R1 Q1 OpenClaw and inferred mappings retain actual historical scope',()
  }
 });
 
-test('CT02 comparison lanes contain all 21 agents, four descending quarters per year and exact distinct mapped change counts',()=>{
+test('QF02 lanes are quarter-first: all releases, changes, agents and exact canonical mapping identities reconcile',()=>{
  const lanes=evolution.buildComparativeTimeline(p);
  assert.deepEqual(lanes.map(l=>[l.category.id,l.agents.length]),[['managed',8],['self-hosted',6],['emerging',7]]);
- let releases=0,changes=0;
- for(const lane of lanes)for(const a of lane.agents){
-  assert.equal(a.agent.categoryId,lane.category.id);
-  const rows=p.releases.filter(r=>r.agent.id===a.agent.id);
-  assert.equal(a.releaseCount,rows.length);
-  assert.equal(a.changeCount,rows.flatMap(r=>r.events).length);
-  assert.deepEqual(a.quarters.map(q=>q.key),a.quarters.map(q=>q.key).sort().reverse());
-  assert.equal(a.quarters.length%4,0);
-  if(!rows.length){assert.equal(a.quarters.length,0);continue}
-  const firstYear=Number(rows[0].release.date.slice(0,4)),lastYear=Number(rows.at(-1).release.date.slice(0,4));
-  assert.equal(a.quarters.length,(lastYear-firstYear+1)*4);
-  for(const quarter of a.quarters){
-   const expected=rows.filter(r=>r.release.date.slice(0,4)===String(quarter.year)&&Math.ceil(+r.release.date.slice(5,7)/3)===quarter.quarter);
-   assert.equal(quarter.counts.length,6);
-   assert.equal(quarter.record===null,expected.length===0);
-   if(!expected.length){assert.ok(quarter.counts.every(c=>c.changes===null));continue}
-   assert.equal(quarter.record.releases.length,expected.length);
+ let releases=0,changes=0,mappings=0;
+ for(const lane of lanes){
+  const rows=p.releases.filter(r=>r.agent.categoryId===lane.category.id);
+  assert.ok(lane.agents.every(a=>a.categoryId===lane.category.id));
+  assert.deepEqual(lane.quarters.map(q=>q.key),lane.quarters.map(q=>q.key).sort().reverse());
+  assert.equal(lane.quarters.length%4,0);
+  assert.equal(lane.quarters.length,(Number(rows.at(-1).release.date.slice(0,4))-Number(rows[0].release.date.slice(0,4))+1)*4);
+  for(const q of lane.quarters){
+   const expected=rows.filter(r=>r.release.date.slice(0,4)===String(q.year)&&Math.ceil(+r.release.date.slice(5,7)/3)===q.quarter);
+   assert.deepEqual(q.releases.map(r=>r.release.id),expected.map(r=>r.release.id).reverse());
+   assert.deepEqual(q.releaseAgents.map(a=>a.id).sort(),[...new Set(expected.map(r=>r.agent.id))].sort());
+   assert.equal(q.groups.length,6);
+   assert.equal(q.changes,expected.flatMap(r=>r.events).length);
+   assert.equal(q.withoutAnalysis,expected.filter(r=>!r.analysis||r.analysis.status==='unavailable').length);
+   assert.equal(q.partial,expected.filter(r=>r.analysis?.status==='partial').length);
    const events=expected.flatMap(r=>r.events);
-   for(const c of quarter.counts){
-    const ids=new Set(p.inputs.capabilities.capabilities.filter(x=>x.themeId===c.theme.id).map(x=>x.id));
-    const count=events.filter(e=>[...e.direct,...e.inferred].some(m=>ids.has(m.capabilityId))).length;
-    assert.equal(c.changes,count);
+   assert.equal(q.unmapped,events.filter(e=>e.direct.length+e.inferred.length===0).length);
+   if(!expected.length)assert.ok(q.groups.every(g=>g.changes===null&&!g.agents.length));
+   for(const group of q.groups){
+    const ids=new Set(p.inputs.capabilities.capabilities.filter(c=>c.themeId===group.theme.id).map(c=>c.id));
+    const expectedEvents=events.filter(e=>[...e.direct,...e.inferred].some(m=>ids.has(m.capabilityId)));
+    assert.equal(group.changes,expected.length?expectedEvents.length:null);
+    const actual=group.agents.flatMap(a=>a.releases.flatMap(r=>r.changes.map(c=>({agent:a.agent.id,release:r.row.release.id,...c}))));
+    assert.equal(new Set(actual.map(x=>x.event.change.id)).size,actual.length);
+    assert.deepEqual(actual.map(x=>x.event.change.id).sort(),expectedEvents.map(e=>e.change.id).sort());
+    const actualRefs=actual.flatMap(x=>x.capabilities.map(c=>[x.agent,x.release,x.event.change.id,c.capability.id,c.relevance].join('|'))).sort();
+    const expectedRefs=expectedEvents.flatMap(e=>[...e.direct,...e.inferred].filter(m=>ids.has(m.capabilityId)).map(m=>[e.agent.id,e.release.id,e.change.id,m.capabilityId,m.relevance].join('|'))).sort();
+    assert.deepEqual(actualRefs,expectedRefs);mappings+=actualRefs.length;
    }
-   releases+=quarter.record.releases.length;changes+=quarter.record.changes;
+   releases+=q.releases.length;changes+=q.changes;
   }
  }
- assert.equal(releases,746);assert.equal(changes,268);
+ assert.equal(releases,746);assert.equal(changes,268);assert.equal(mappings,358);
+ const managedQ4=lanes[0].quarters[0];
+ assert.equal(managedQ4.key,'2026-Q4');
+ assert.ok(managedQ4.groups.some(g=>g.agents.length>1));
+ assert.ok(managedQ4.groups.flatMap(g=>g.agents).every(a=>a.agent.categoryId==='managed'));
 });

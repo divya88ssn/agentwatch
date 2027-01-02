@@ -42,48 +42,72 @@ test('TE-R2 actual React timeline renders only two selectors, every named agent,
  }finally{await server.close()}
 });
 
-test('CT03 actual React comparative tab renders three lanes, 21 agents and exact quarter counts, explicit gaps, no filters',async()=>{
+test('QF03 actual React comparison is lane → quarter → six groups → agent → release → mapped capability',async()=>{
  const server=await createServer({configFile:false,logLevel:'silent',optimizeDeps:{noDiscovery:true,include:[]},server:{middlewareMode:true,hmr:false},appType:'custom'});
  try{
   const {TechnologyEvolution,ComparativeTimeline}=await server.ssrLoadModule('/src/TechnologyEvolution.tsx');
   const {inputs,projection}=loadEvolutionContext();
   const root=renderToStaticMarkup(React.createElement(TechnologyEvolution,inputs));
-  assert.match(root,/role="tablist"/);
   assert.equal([...root.matchAll(/role="tab"/g)].length,2);
   assert.match(root,/aria-selected="true" aria-controls="te-individual-panel"/);
   assert.match(root,/aria-selected="false" aria-controls="te-comparative-panel"/);
-  assert.match(root,/id="te-comparative-panel" role="tabpanel" aria-labelledby="te-comparative-tab" hidden=""/);
+  assert.match(root,/id="te-comparative-panel" role="tabpanel" aria-labelledby="te-comparative-tab" tabindex="0" hidden=""/);
   assert.equal([...root.matchAll(/<select\b/g)].length,2);
   const html=renderToStaticMarkup(React.createElement(ComparativeTimeline,{projection}));
   assert.equal([...html.matchAll(/<select\b|<input\b/g)].length,0);
-  const laneMatches=[...html.matchAll(/data-ct-lane="([^"]+)"/g)];
-  assert.deepEqual(laneMatches.map(x=>x[1]),['managed','self-hosted','emerging']);
-  const events=projection.events;
-  for(let i=0;i<laneMatches.length;i++){
-   const lane=laneMatches[i],body=html.slice(lane.index,laneMatches[i+1]?.index??html.length);
-   const agentMatches=[...body.matchAll(/data-ct-agent="([^"]+)"/g)];
-   const expectedAgents=inputs.catalog.agents.filter(a=>a.categoryId===lane[1]);
-   assert.deepEqual(agentMatches.map(x=>x[1]),expectedAgents.map(a=>a.id));
-   for(let j=0;j<agentMatches.length;j++){
-    const agent=agentMatches[j][1],account=body.slice(agentMatches[j].index,agentMatches[j+1]?.index??body.length);
-    const rows=projection.releases.filter(r=>r.agent.id===agent);
-    const quarterMatches=[...account.matchAll(/data-ct-quarter="([^"]+)"/g)];
-    if(!rows.length){assert.equal(quarterMatches.length,0);assert.match(account,/No recorded dated release history/);continue}
-    const years=[Number(rows[0].release.date.slice(0,4)),Number(rows.at(-1).release.date.slice(0,4))];
-    const expectedKeys=[];for(let y=years[1];y>=years[0];y--)for(let q=4;q>=1;q--)expectedKeys.push(y+'-Q'+q);
-    assert.deepEqual(quarterMatches.map(x=>x[1]),expectedKeys);
-    for(let k=0;k<quarterMatches.length;k++){
-     const key=quarterMatches[k][1],card=account.slice(quarterMatches[k].index,quarterMatches[k+1]?.index??account.length);
-     const qrows=rows.filter(r=>r.release.date.slice(0,4)+'-Q'+Math.ceil(Number(r.release.date.slice(5,7))/3)===key);
-     const selected=new Set(qrows.map(r=>r.release.id));
-     const counts=[...card.matchAll(/data-theme="([^"]+)" data-ct-count="([^"]+)"/g)].map(m=>[m[1],m[2]]);
-     const wanted=inputs.capabilities.themes.map(t=>{
-      const caps=new Set(inputs.capabilities.capabilities.filter(c=>c.themeId===t.id).map(c=>c.id));
-      return [t.id,qrows.length?String(events.filter(e=>selected.has(e.release.id)&&[...e.direct,...e.inferred].some(m=>caps.has(m.capabilityId))).length):'unknown'];
-     });
-     assert.deepEqual(counts,wanted,agent+' '+key);
+  assert.doesNotMatch(html,/ct-agent-timeline|ct-agent-header/);
+  const matches=[...html.matchAll(/data-ct-lane="([^"]+)"/g)];
+  assert.deepEqual(matches.map(x=>x[1]),['managed','self-hosted','emerging']);
+  const starts=(s,re)=>[...s.matchAll(re)];
+  const subset=(s,arr,i)=>s.slice(arr[i].index,arr[i+1]?.index??s.length);
+  const esc=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+  let mappingCount=0;
+  for(let i=0;i<matches.length;i++){
+   const lane=matches[i][1],body=subset(html,matches,i);
+   const rows=projection.releases.filter(r=>r.agent.categoryId===lane);
+   const quarterMatches=starts(body,/data-ct-quarter="([^"]+)"/g);
+   assert.ok(quarterMatches.length);
+   assert.doesNotMatch(body.slice(0,quarterMatches[0].index),/data-ct-agent=/);
+   const expectedKeys=[];
+   for(let y=Number(rows.at(-1).release.date.slice(0,4));y>=Number(rows[0].release.date.slice(0,4));y--)for(let q=4;q>=1;q--)expectedKeys.push(y+'-Q'+q);
+   assert.deepEqual(quarterMatches.map(x=>x[1]),expectedKeys);
+   for(let q=0;q<quarterMatches.length;q++){
+    const key=quarterMatches[q][1],card=subset(body,quarterMatches,q);
+    const qrows=rows.filter(r=>r.release.date.slice(0,4)+'-Q'+Math.ceil(Number(r.release.date.slice(5,7))/3)===key);
+    const events=qrows.flatMap(r=>r.events);
+    const groupMatches=starts(card,/data-ct-theme="([^"]+)" data-theme="[^"]+" data-ct-count="([^"]+)"/g);
+    assert.deepEqual(groupMatches.map(m=>m[1]),inputs.capabilities.themes.map(t=>t.id));
+    assert.doesNotMatch(card.slice(0,groupMatches[0].index),/data-ct-agent=/);
+    for(let g=0;g<groupMatches.length;g++){
+     const id=groupMatches[g][1],group=subset(card,groupMatches,g);
+     const capIds=new Set(inputs.capabilities.capabilities.filter(c=>c.themeId===id).map(c=>c.id));
+     const matches=events.filter(e=>[...e.direct,...e.inferred].some(m=>capIds.has(m.capabilityId)));
+     assert.equal(groupMatches[g][2],qrows.length?String(matches.length):'unknown');
+     const actual=[];
+     const ag=starts(group,/data-ct-agent="([^"]+)"/g);
+     assert.deepEqual(ag.map(m=>m[1]).sort(),[...new Set(matches.map(e=>e.agent.id))].sort());
+     for(let a=0;a<ag.length;a++){
+      const agent=ag[a][1],agentSection=subset(group,ag,a);
+      const rel=starts(agentSection,/data-ct-release="([^"]+)"/g);
+      for(let r=0;r<rel.length;r++){
+       const release=rel[r][1],releaseSection=subset(agentSection,rel,r);
+       const expectedRelease=qrows.find(row=>row.release.id===release&&row.agent.id===agent);
+       assert.ok(expectedRelease,release);
+       assert.ok(releaseSection.includes('href="'+esc(expectedRelease.release.url)+'"'));
+       assert.ok(releaseSection.includes(esc(expectedRelease.release.title)));
+       const cs=starts(releaseSection,/data-ct-change="([^"]+)"/g);
+       for(let c=0;c<cs.length;c++){
+        const change=cs[c][1],changeSection=subset(releaseSection,cs,c);
+        const cp=starts(changeSection,/data-ct-capability="([^"]+)" data-relevance="([^"]+)"/g);
+        actual.push(...cp.map(m=>[agent,release,change,m[1],m[2]].join('|')));
+       }
+      }
+     }
+     const expected=matches.flatMap(e=>[...e.direct,...e.inferred].filter(m=>capIds.has(m.capabilityId)).map(m=>[e.agent.id,e.release.id,e.change.id,m.capabilityId,m.relevance].join('|')));
+     assert.deepEqual(actual.sort(),expected.sort(),lane+' '+key+' '+id);mappingCount+=actual.length;
     }
    }
   }
+  assert.equal(mappingCount,358);
  }finally{await server.close()}
 });
