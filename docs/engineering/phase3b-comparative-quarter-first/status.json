@@ -19,7 +19,7 @@
     },
     {
       "id": "QF03",
-      "status": "implemented",
+      "status": "verified-structurally",
       "evidence": [
         "quarter-first lanes, six exact theme groups per quarter; named agents inside groups only",
         "release identity/status/date/title, mapped change kind and canonical capabilities including inferred labels; official release links",
@@ -28,13 +28,19 @@
     },
     {
       "id": "QF04",
-      "status": "pending",
-      "evidence": []
+      "status": "verified-with-visual-limitation",
+      "evidence": [
+        "259/259 full candidate tests, zero failures/skips, validators/TypeScript/production build passed",
+        "QF02 and QF03 reconcile all 358 exact mapping identities, 746 releases, 268 changes; individual tab regression passed",
+        "cloud Chromium unavailable, live visual confirmation unrun"
+      ]
     },
     {
       "id": "QF05",
-      "status": "pending",
-      "evidence": []
+      "status": "owner-authorized-candidate-ready",
+      "evidence": [
+        "standing publication direction applies; exact candidate code tree reconciled, merge and actual-main CI receipt pending"
+      ]
     }
   ]
 }
